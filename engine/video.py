@@ -1,4 +1,4 @@
-"""Make a video: Edge TTS voice-over + Pexels stock footage + burned-in captions, rendered with ffmpeg."""
+"""Make a video: Edge TTS voice-over + Pixabay/Pexels stock footage + burned-in captions, rendered with ffmpeg."""
 import asyncio
 import json
 import os
@@ -58,19 +58,63 @@ def tts(text, voice, mp3):
 
 
 # ---------- stock footage ----------
+def _download(url, dest):
+    with requests.get(url, stream=True, timeout=120) as s:
+        s.raise_for_status()
+        with open(dest, "wb") as out:
+            for chunk in s.iter_content(1 << 20):
+                out.write(chunk)
+
+
+def _queries(query):
+    words = (query or "city").split()
+    return list(dict.fromkeys([query, " ".join(words[:2]), words[0]]))
+
+
+def pixabay_clip(query, kind, dest, used):
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key:
+        return None
+    for q in _queries(query):
+        try:
+            r = requests.get("https://pixabay.com/api/videos/",
+                             params={"key": key, "q": q[:100], "per_page": 20, "safesearch": "true"}, timeout=30)
+            use("pixabay_calls")
+            hits = [h for h in r.json().get("hits", []) if ("pb", h["id"]) not in used]
+        except Exception as e:
+            log("footage", f"Pixabay search failed for '{q}': {e}", "warn")
+            continue
+        if not hits:
+            continue
+        def shape(h):
+            m = h["videos"].get("medium") or {}
+            portrait = (m.get("height") or 0) > (m.get("width") or 1)
+            return portrait == (kind == "short")
+        pool = [h for h in hits if shape(h)] or hits
+        h = random.choice(pool[:6])
+        files = [f for f in (h["videos"].get(k) for k in ("large", "medium", "small")) if f and f.get("url")]
+        if not files:
+            continue
+        f = min(files, key=lambda f: abs((f.get("width") or 0) - SIZES[kind][0]))
+        _download(f["url"], dest)
+        used.add(("pb", h["id"]))
+        return {"file": dest, "credit": f"{h.get('user', 'Pixabay')} (Pixabay)", "query": q}
+    return None
+
+
 def pexels_clip(query, kind, dest, used):
     key = os.environ.get("PEXELS_API_KEY")
     if not key:
         return None
     orient = "portrait" if kind == "short" else "landscape"
     want_w = SIZES[kind][0]
-    for q in [query, " ".join(query.split()[:2]), query.split()[0] if query else "city"]:
+    for q in _queries(query):
         try:
             r = requests.get("https://api.pexels.com/videos/search", headers={"Authorization": key},
                              params={"query": q, "orientation": orient, "per_page": 12, "size": "medium"},
                              timeout=30)
             use("pexels_calls")
-            vids = [v for v in r.json().get("videos", []) if v["id"] not in used]
+            vids = [v for v in r.json().get("videos", []) if ("px", v["id"]) not in used]
         except Exception as e:
             log("footage", f"Pexels search failed for '{q}': {e}", "warn")
             continue
@@ -81,13 +125,24 @@ def pexels_clip(query, kind, dest, used):
         if not files:
             continue
         f = min(files, key=lambda f: abs(f["width"] - want_w))
-        with requests.get(f["link"], stream=True, timeout=120) as s:
-            s.raise_for_status()
-            with open(dest, "wb") as out:
-                for chunk in s.iter_content(1 << 20):
-                    out.write(chunk)
-        used.add(v["id"])
-        return {"file": dest, "credit": v.get("user", {}).get("name", "Pexels"), "query": q}
+        _download(f["link"], dest)
+        used.add(("px", v["id"]))
+        return {"file": dest, "credit": f"{v.get('user', {}).get('name', 'Pexels')} (Pexels)", "query": q}
+    return None
+
+
+def stock_clip(query, kind, dest, used):
+    """Try each free stock source in turn (Pixabay, then Pexels)."""
+    sources = [pixabay_clip, pexels_clip]
+    if kind == "short":
+        sources.reverse()  # Pexels has more vertical footage, when a key is available
+    for src in sources:
+        try:
+            clip = src(query, kind, dest, used)
+            if clip:
+                return clip
+        except Exception as e:
+            log("footage", f"{src.__name__} failed: {e}", "warn")
     return None
 
 
@@ -172,7 +227,7 @@ def make_video(vid_id, kind, script, voice, language):
         mp3 = d / f"a{i:02d}.mp3"
         words = tts(text, voice, mp3)
         dur = duration(mp3)
-        clip = pexels_clip(sc.get("visual", "nature"), kind, d / f"raw{i:02d}.mp4", used)
+        clip = stock_clip(sc.get("visual", "nature"), kind, d / f"raw{i:02d}.mp4", used)
         seg = d / f"v{i:02d}.mp4"
         vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps=30,setsar=1"
         if clip:

@@ -256,7 +256,7 @@ function renderAnalysis(){
 function renderUsage(){
   const u=D.usage||{days:{}},days=Object.keys(u.days||{}).sort(),today=u.days[localDay(Date.now())]||u.days[days.at(-1)]||{};
   const L=u.limits||{gemini_calls:250,yt_units:10000,pexels_calls:4800,fb_calls:4800};
-  const rows=[['AI requests (Gemini)','gemini_calls',L.gemini_calls],['AI tokens read','gemini_in'],['AI tokens written','gemini_out'],['YouTube API units','yt_units',L.yt_units],['Stock footage requests','pexels_calls',L.pexels_calls],['Voice characters','tts_chars'],['Facebook API calls','fb_calls',L.fb_calls],['Cloud minutes','minutes'],['Engine cycles','runs']];
+  const rows=[['AI requests (Gemini)','gemini_calls',L.gemini_calls],['AI tokens read','gemini_in'],['AI tokens written','gemini_out'],['YouTube API units','yt_units',L.yt_units],['Stock footage requests (Pixabay)','pixabay_calls',L.pixabay_calls||2400],['Stock footage requests (Pexels)','pexels_calls',L.pexels_calls],['Voice characters','tts_chars'],['Facebook API calls','fb_calls',L.fb_calls],['Cloud minutes','minutes'],['Engine cycles','runs']];
   $('#usebars').innerHTML=rows.map(([n,k,l])=>{const v=today[k]||0;return `<div class="bar"><span>${n}</span><b>${fmt(v)}${l?' / '+fmt(l):''}</b>${l?`<div class="tr"><i style="width:${Math.min(100,v/l*100)}%"></i></div>`:''}</div>`}).join('');
   const last=days.slice(-7).reverse();
   $('#usetable').innerHTML=`<tr><th>Day</th><th>AI tokens</th><th>Minutes</th><th>YT units</th></tr>`+last.map(d=>{const x=u.days[d];return `<tr><td>${esc(d.slice(5))}</td><td>${fmt((x.gemini_in||0)+(x.gemini_out||0))}</td><td>${fmt(x.minutes)}</td><td>${fmt(x.yt_units)}</td></tr>`}).join('')+`<tr><td><b>All time</b></td><td><b>${fmt((u.totals?.gemini_in||0)+(u.totals?.gemini_out||0))}</b></td><td><b>${fmt(u.totals?.minutes)}</b></td><td><b>${fmt(u.totals?.yt_units)}</b></td></tr>`;
@@ -281,7 +281,7 @@ function renderSettings(){
   $('#s-yt').value=c.platforms?.youtube===false?'0':'1';$('#s-fb').value=c.platforms?.facebook===false?'0':'1';$('#s-priv').value=c.youtube_privacy||'public';$('#s-avoid').value=c.avoid||'';
 }
 function renderHealth(){
-  const h=D.health||{},r=[['Google Gemini (AI writing)',h.gemini],['Pexels (stock footage)',h.pexels],['YouTube connection',h.youtube],['Facebook Page connection',h.facebook],['GitHub key on this device',!!KEY]];
+  const h=D.health||{},r=[['Google Gemini (AI writing)',h.gemini],['Stock footage (Pixabay or Pexels)',h.footage],['YouTube connection',h.youtube],['Facebook Page connection',h.facebook],['GitHub key on this device',!!KEY]];
   $('#health').innerHTML=r.map(([n,v])=>`<tr><td>${n}</td><td class="${v?'ok':'no'}">${v?'Connected':(h.checked||n.startsWith('GitHub')?'Missing':'Checked after the first cycle')}</td></tr>`).join('');
 }
 function render(){renderTop();renderQueue();renderAnalysis();renderUsage();renderLog();renderLib();renderSettings();renderHealth()}

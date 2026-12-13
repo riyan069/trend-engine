@@ -108,6 +108,7 @@ FREE_LIMITS = {
     "gemini_calls": 250,      # typical free-tier requests per day for Flash models
     "yt_units": 10000,        # YouTube Data API daily quota
     "pexels_calls": 4800,     # 200 per hour
+    "pixabay_calls": 2400,    # 100 per minute; kept conservative
     "tts_chars": None,        # Edge voices: no published limit
     "fb_calls": 4800,         # Graph API: ~200 per user per hour
 }

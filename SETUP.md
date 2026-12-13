@@ -17,9 +17,13 @@ After that the engine runs in the cloud 24/7. You control it from the dashboard 
 3. In GitHub, go to **Settings → Secrets and variables → Actions → New repository secret**.
    Add a secret named `GEMINI_API_KEY` with the key as its value.
 
-## 3. Get the free stock-footage key (Pexels)
-1. Sign up at https://www.pexels.com/api/ and request an API key. It is instant.
-2. Add it as the secret `PEXELS_API_KEY`.
+## 3. Get the free stock-footage key (Pixabay)
+1. Sign up for free at https://pixabay.com/accounts/register/ and confirm your email.
+2. Open https://pixabay.com/api/docs/ while logged in. Your key is shown in green under
+   **Parameters → key (required)**. Copy it.
+3. Add it as the secret `PIXABAY_API_KEY`.
+4. Optional: if Pexels starts giving out keys again (https://www.pexels.com/api/), you can also add `PEXELS_API_KEY`
+   for more vertical footage. The engine uses whichever keys it finds.
 
 ## 4. Connect YouTube
 1. Go to https://console.cloud.google.com/ and create a project, for example "trend engine".

@@ -49,13 +49,13 @@ def fetch_asset(name):
 def health(ctl):
     h = {
         "gemini": bool(os.environ.get("GEMINI_API_KEY")),
-        "pexels": bool(os.environ.get("PEXELS_API_KEY")),
+        "footage": bool(os.environ.get("PIXABAY_API_KEY") or os.environ.get("PEXELS_API_KEY")),
         "youtube": all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")),
         "facebook": all(os.environ.get(k) for k in ("FB_PAGE_ID", "FB_PAGE_TOKEN")),
         "checked": iso(),
     }
     save("health.json", h)
-    missing = [k for k in ("gemini", "pexels", "youtube", "facebook") if not h[k]]
+    missing = [k for k in ("gemini", "footage", "youtube", "facebook") if not h[k]]
     if missing:
         log("setup", "Missing secrets: " + ", ".join(missing), "warn")
     return h
@@ -277,8 +277,8 @@ def main():
         apply_decisions(ctl, videos)
         do_uploads(ctl, videos, yt, h)
         refresh_stats(ctl, videos, yt, h)
-        if not (h["gemini"] and h["pexels"]):
-            log("plan", "Add the Gemini and Pexels keys to start making videos", "warn")
+        if not (h["gemini"] and h["footage"]):
+            log("plan", "Add the Gemini key and a Pixabay (or Pexels) key to start making videos", "warn")
         else:
             kind = next_job(ctl, videos)
             if kind:
