@@ -196,14 +196,19 @@ async function api(p,o={}){
 }
 async function read(file,def){
   try{
-    if(KEY&&REPO){const r=await api('/contents/'+file+'?ref=main&t='+Date.now(),{headers:{Accept:'application/vnd.github.raw+json'}});return JSON.parse(await r.text())}
-    const r=await fetch(file+'?t='+Date.now());if(!r.ok)return def;return await r.json();
+    if(KEY&&REPO){const r=await api('/contents/'+file+'?ref=main',{cache:'no-cache',headers:{Accept:'application/vnd.github.raw+json'}});return JSON.parse(await r.text())}
+    const r=await fetch(file,{cache:'no-cache'});if(!r.ok)return def;return await r.json();
   }catch(e){return def}
 }
 const b64e=s=>btoa(String.fromCharCode(...new TextEncoder().encode(s)));
 const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
+let SAVING=false;
 async function editControl(fn,msg){
   if(!KEY){toast('Add your GitHub key in Setup first');location.hash='setup';throw new Error('no key')}
+  SAVING=true;toast('Saving… on a slow connection this can take up to a minute');
+  try{return await editControlInner(fn,msg)}finally{SAVING=false}
+}
+async function editControlInner(fn,msg){
   let last='';
   for(let i=0;i<4;i++){
     // read the file at the exact latest commit, so the version we change is never stale
@@ -252,7 +257,8 @@ $('#queuelist').addEventListener('click',async e=>{
   const b=e.target.closest('[data-a]');if(!b)return;const card=b.closest('[data-id]'),id=card.dataset.id;
   const d={action:b.dataset.a};card.querySelectorAll('[data-f]').forEach(i=>d[i.dataset.f]=i.value);
   b.disabled=true;
-  try{await editControl(c=>{c.decisions=c.decisions||{};c.decisions[id]=d},`${d.action} ${id}`);toast(d.action==='approve'?'Approved. It will post within the hour.':'Rejected.');
+  const v0=D.videos[id]||{};for(const k of Object.keys(d))if(k!=='action'&&d[k]===v0[k])delete d[k];
+  try{await editControl(c=>{const old=c.decisions||{};c.decisions={};for(const k in old)if(D.videos[k]&&D.videos[k].status==='waiting')c.decisions[k]=old[k];c.decisions[id]=d},`${d.action} ${id}`);toast(d.action==='approve'?'Approved. It will post within the hour.':'Rejected.');
     if(d.action==='approve')dispatch().catch(()=>{});renderQueue()}
   catch(err){b.disabled=false;if(err.message!=='no key')toast('Could not save: '+err.message,1)}
 });
@@ -265,7 +271,7 @@ function renderAnalysis(){
   $('#yp').innerHTML=(t.youtube_trending||[]).slice(0,10).map(x=>`<li>${esc(x.title)} <span class="meta">${fmt(x.views_per_hour)}/h</span></li>`).join('')||'<li class="meta">Needs the YouTube connection</li>';
 }
 function renderUsage(){
-  const u=D.usage||{days:{}},days=Object.keys(u.days||{}).sort(),today=u.days[localDay(Date.now())]||u.days[days.at(-1)]||{};
+  const u=D.usage&&D.usage.days?D.usage:{days:{}},days=Object.keys(u.days).sort(),today=u.days[localDay(Date.now())]||u.days[days.at(-1)]||{};
   const L=u.limits||{gemini_calls:250,yt_units:10000,pexels_calls:4800,fb_calls:4800};
   const rows=[['AI requests (Gemini)','gemini_calls',L.gemini_calls],['AI tokens read','gemini_in'],['AI tokens written','gemini_out'],['YouTube API units','yt_units',L.yt_units],['Stock footage requests (Pixabay)','pixabay_calls',L.pixabay_calls||2400],['Stock footage requests (Pexels)','pexels_calls',L.pexels_calls],['Natural AI voice requests','gemini_tts_calls'],['AI pictures (Cloudflare)','cf_images',L.cf_images||100],['AI pictures (backup service)','pollinations_calls'],['Voice characters','tts_chars'],['Facebook API calls','fb_calls',L.fb_calls],['Cloud minutes','minutes'],['Engine cycles','runs']];
   $('#usebars').innerHTML=rows.map(([n,k,l])=>{const v=today[k]||0;return `<div class="bar"><span>${n}</span><b>${fmt(v)}${l?' / '+fmt(l):''}</b>${l?`<div class="tr"><i style="width:${Math.min(100,v/l*100)}%"></i></div>`:''}</div>`}).join('');
@@ -298,18 +304,22 @@ function renderHealth(){
 function render(){renderTop();renderQueue();renderAnalysis();renderUsage();renderLog();renderLib();renderSettings();renderHealth()}
 async function load(){
   if(!REPO){render();return}
+  if(load.busy||SAVING||document.hidden)return;load.busy=true;
+  try{await loadInner()}finally{load.busy=false}
+}
+async function loadInner(){
   const [ctl,videos,trends,usage,log,health,status]=await Promise.all([read('control.json',{}),read('data/videos.json',{}),read('data/trends.json',{}),read('data/usage.json',{days:{}}),read('data/log.json',[]),read('data/health.json',{}),read('data/status.json',{})]);
   D={ctl,videos,trends,usage,log,health,status};render();renderRuns();
 }
 $('#power').addEventListener('click',async()=>{
-  const on=!D.ctl.running;$('#power').disabled=true;
+  const on=!D.ctl.running;$('#power').disabled=true;$('#power').textContent=on?'Starting…':'Stopping…';
   try{await editControl(c=>c.running=on,on?'Start engine':'Stop engine');
     if(on){await api('/actions/workflows/engine.yml/enable',{method:'PUT'}).catch(()=>{});await dispatch();toast('Started. The first cycle is running now.')}else toast('Stopped. No more videos will be made.');
     renderTop()}catch(e){if(e.message!=='no key')toast('Could not change: '+e.message,1)}
   $('#power').disabled=false;
 });
 $('#runnow').addEventListener('click',async()=>{try{if(!KEY){toast('Add your GitHub key in Setup first');return}await dispatch();toast('A cycle is starting. Watch Live activity.');setTimeout(renderRuns,4000)}catch(e){toast('Could not start: '+e.message,1)}});
-for(const m of ['approval','auto'])$('#m-'+m).addEventListener('click',async()=>{try{await editControl(c=>c.mode=m,'Mode '+m);renderTop();toast(m==='auto'?'Auto mode: videos post by themselves at your posting hours.':'Approval mode: you approve every video.')}catch(e){if(e.message!=='no key')toast('Could not change: '+e.message,1)}});
+for(const m of ['approval','auto'])$('#m-'+m).addEventListener('click',async()=>{$('#m-'+m).textContent='Saving…';try{await editControl(c=>c.mode=m,'Mode '+m);renderTop();toast(m==='auto'?'Auto mode: videos post by themselves at your posting hours.':'Approval mode: you approve every video.')}catch(e){if(e.message!=='no key')toast('Could not change: '+e.message,1)}finally{$('#m-'+m).textContent=m==='auto'?'Auto':'Approval'}});
 $('#sf').addEventListener('submit',async e=>{e.preventDefault();
   try{await editControl(c=>{c.region=$('#s-region').value;c.language=$('#s-language').value;c.voice=$('#s-voice').value;c.shorts_per_day=+$('#s-shorts').value;c.long_per_day=+$('#s-long').value;c.long_minutes=+$('#s-min').value;
     c.post_hours=$('#s-hours').value.split(',').map(x=>parseInt(x)).filter(x=>x>=0&&x<24);c.timezone=$('#s-tz').value.trim()||'UTC';c.max_waiting=+$('#s-wait').value||6;
@@ -319,7 +329,8 @@ $('#kf').addEventListener('submit',e=>{e.preventDefault();KEY=$('#key').value.tr
 $('#forget').addEventListener('click',()=>{KEY='';ls('te-key',null);toast('Key removed.');render()});
 $('#lvl').addEventListener('change',renderLog);
 $('#toast').addEventListener('click',()=>$('#toast').style.display='none');
-load();const timer=setInterval(load,45000);
+load();const timer=setInterval(load,90000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 }
 </script>
 </body>
