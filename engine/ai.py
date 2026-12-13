@@ -10,7 +10,7 @@ from .util import log, use
 API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 
 
-def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, step="ai"):
+def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, step="ai", tries=3):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise RuntimeError("GEMINI_API_KEY secret is missing")
@@ -22,13 +22,14 @@ def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, st
     models = list(dict.fromkeys([model, "gemini-flash-latest", "gemini-2.5-flash"]))
     last = None
     for m in models:
-        for attempt in range(3):
+        for attempt in range(tries):
             r = requests.post(API.format(m=m), params={"key": key}, json=body, timeout=180)
             use("gemini_calls")
             if r.status_code == 429 or r.status_code >= 500:
                 last = f"{r.status_code} {r.text[:200]}"
                 log(step, f"Gemini busy ({r.status_code}), waiting before retry", "warn")
-                time.sleep(20 * (attempt + 1))
+                if attempt + 1 < tries:
+                    time.sleep(20 * (attempt + 1))
                 continue
             break
         if r.status_code == 404:
@@ -101,15 +102,20 @@ Sort by score, highest first."""
     return gemini(prompt, ctl.get("gemini_model"), step="analyse")
 
 
-def research(ctl, topic, angle):
+def research(ctl, topic, angle, news_fn=None):
     prompt = f"""Today, research this trending topic for a short factual video: "{topic}" (angle: {angle}).
 Region of viewers: {ctl['region']}. Give 8-15 bullet points of accurate, current facts, numbers and context,
 and say clearly what is confirmed vs. unconfirmed. Plain text, English."""
-    try:
-        return gemini(prompt, ctl.get("gemini_model"), json_mode=False, search=True, step="research")
-    except Exception as e:
-        log("research", f"Web-grounded research failed, writing from general knowledge: {e}", "warn")
+    if not ctl.get("skip_grounding"):
+        try:
+            return gemini(prompt, ctl.get("gemini_model"), json_mode=False, search=True, step="research", tries=1)
+        except Exception as e:
+            log("research", f"Gemini web search not available on the free tier right now ({str(e)[:80]}). Using Google News instead.", "warn")
+    news = news_fn(topic, ctl["region"]) if news_fn else []
+    if not news:
         return ""
+    return "Latest news headlines and snippets (treat as the only reliable recent facts):\n" + "\n".join(
+        f"- {n['title']} ({n['source']}, {n['date']})" + (f": {n['snippet']}" if n.get("snippet") else "") for n in news)
 
 
 def write_script(ctl, cand, kind, facts):
@@ -140,5 +146,13 @@ Return JSON:
 "hashtags": ["3-5 hashtags{', include #shorts' if kind == 'short' else ''}"],
 "thumbnail_text": "2-4 words, huge, emotional",
 "category_id": "YouTube category id number as string, e.g. 24 Entertainment, 25 News, 27 Education, 28 Science & Tech, 17 Sports",
-"scenes": [{{"narration": "1-2 sentences spoken in this scene", "visual": "2-4 word ENGLISH stock footage search query, concrete and filmable"}}]}}"""
+"broll": "2-3 word ENGLISH stock search for the whole topic, very common subject (e.g. cricket stadium)",
+"scenes": [{{"narration": "1-2 sentences spoken in this scene",
+  "visual": "2-3 word ENGLISH stock footage query of a literal, common, filmable subject",
+  "visual_backup": "1-2 word simpler ENGLISH query"}}]}}
+
+Stock footage rules: footage comes from free stock libraries that only have generic clips. Never use names of
+people, teams, nicknames, brands or places in visual queries. Describe what the camera literally sees,
+e.g. "cricket stadium crowd", "cricket ball bat", "football players running", "phone screen typing",
+"city traffic night", "rain window". Keep every visual matching the topic's real-world setting (no snow for a cricket match)."""
     return gemini(prompt, ctl.get("gemini_model"), step="script")

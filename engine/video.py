@@ -67,8 +67,21 @@ def _download(url, dest):
 
 
 def _queries(query):
-    words = (query or "city").split()
-    return list(dict.fromkeys([query, " ".join(words[:2]), words[0]]))
+    qs = query if isinstance(query, list) else [query]
+    out = []
+    for q in qs:
+        if not q:
+            continue
+        words = q.split()
+        out += [q, " ".join(words[:2])]
+    return list(dict.fromkeys(out or ["city"]))
+
+
+def _relevant(tags, query):
+    """True when at least one meaningful query word appears in the clip's tags."""
+    t = (tags or "").lower()
+    words = [w for w in query.lower().split() if len(w) > 2]
+    return not words or any(w.rstrip("s") in t for w in words)
 
 
 def pixabay_clip(query, kind, dest, used):
@@ -80,7 +93,7 @@ def pixabay_clip(query, kind, dest, used):
             r = requests.get("https://pixabay.com/api/videos/",
                              params={"key": key, "q": q[:100], "per_page": 20, "safesearch": "true"}, timeout=30)
             use("pixabay_calls")
-            hits = [h for h in r.json().get("hits", []) if ("pb", h["id"]) not in used]
+            hits = [h for h in r.json().get("hits", []) if ("pb", h["id"]) not in used and _relevant(h.get("tags"), q)]
         except Exception as e:
             log("footage", f"Pixabay search failed for '{q}': {e}", "warn")
             continue
@@ -227,7 +240,8 @@ def make_video(vid_id, kind, script, voice, language):
         mp3 = d / f"a{i:02d}.mp3"
         words = tts(text, voice, mp3)
         dur = duration(mp3)
-        clip = stock_clip(sc.get("visual", "nature"), kind, d / f"raw{i:02d}.mp4", used)
+        queries = [sc.get("visual"), sc.get("visual_backup"), script.get("broll")]
+        clip = stock_clip(queries, kind, d / f"raw{i:02d}.mp4", used)
         seg = d / f"v{i:02d}.mp4"
         vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps=30,setsar=1"
         if clip:
@@ -235,7 +249,7 @@ def make_video(vid_id, kind, script, voice, language):
             run(["ffmpeg", "-y", "-stream_loop", "-1", "-i", str(clip["file"]), "-t", f"{dur:.3f}", "-vf", vf,
                  "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", str(seg)])
         else:
-            log("footage", f"No stock clip for '{sc.get('visual')}', using a colour background", "warn")
+            log("footage", f"No matching stock clip for '{sc.get('visual')}', using a colour background", "warn")
             run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c=0x0b1f4b:s={w}x{h}:r=30", "-t", f"{dur:.3f}",
                  "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(seg)])
         scenes.append({"offset": offset, "dur": dur, "narration": text, "words": words, "audio": mp3, "video": seg})

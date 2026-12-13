@@ -60,3 +60,27 @@ def youtube_popular(yt, region):
     log("trends", f"YouTube trending {region}: {len(out)} videos",
         top=[f'{x["title"][:60]} ({x["views_per_hour"]:,}/h)' for x in out[:5]])
     return out
+
+
+def google_news(topic, region, limit=10):
+    """Free fact source: recent Google News headlines and snippets for a topic."""
+    out = []
+    for hl in ("en", "bn") if region == "BD" else ("en",):
+        try:
+            r = requests.get("https://news.google.com/rss/search",
+                             params={"q": f"{topic} when:3d", "hl": hl, "gl": region, "ceid": f"{region}:{hl}"},
+                             timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+            root = ET.fromstring(r.content)
+        except Exception as e:
+            log("research", f"Google News unavailable: {e}", "warn")
+            continue
+        for it in list(root.iter("item"))[:limit]:
+            snippet = re.sub(r"<[^>]+>", " ", it.findtext("description") or "")
+            snippet = re.sub(r"\s+", " ", snippet).strip()
+            title = (it.findtext("title") or "").strip()
+            out.append({"title": title, "source": it.findtext("source") or "",
+                        "date": (it.findtext("pubDate") or "")[:16],
+                        "snippet": "" if snippet.startswith(title[:30]) else snippet[:300]})
+    log("research", f"Found {len(out)} recent news articles about the topic",
+        headlines=[n["title"] for n in out[:5]])
+    return out

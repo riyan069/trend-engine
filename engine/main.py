@@ -217,9 +217,9 @@ def generate(ctl, videos, yt, kind):
     log("analyse", f"Chose \"{pick['topic']}\" for a {kind} video (score {pick.get('score')})",
         why=pick.get("why"), audience=pick.get("audience"))
 
-    facts = ai.research(ctl, pick["topic"], pick.get("angle", ""))
+    facts = ai.research(ctl, pick["topic"], pick.get("angle", ""), trends.google_news)
     if facts:
-        log("research", "Collected fresh facts from the web", facts=facts[:600])
+        log("research", "Fact sheet ready for the script", facts=facts[:800])
     script = ai.write_script(ctl, pick, kind, facts)
     log("script", f"Script ready: {len(script.get('scenes', []))} scenes", title=script.get("title_youtube"))
 
