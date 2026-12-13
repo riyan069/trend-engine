@@ -169,6 +169,13 @@ a{color:var(--acc)}
 </main>
 <div id="toast" role="status"></div>
 <script>
+const VERSION='v6';
+window.addEventListener('error',e=>{try{toast('Page error: '+e.message,1)}catch(_){}});
+window.addEventListener('unhandledrejection',e=>{try{toast('Error: '+((e.reason&&e.reason.message)||e.reason),1)}catch(_){}});
+document.addEventListener('pointerdown',e=>{const box=document.querySelector('.ctrls');if(!box)return;const r=box.getBoundingClientRect();
+  if(e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom&&!box.contains(e.target)){const t=e.target;
+    toast('Your click was caught by something on top of the buttons: <'+t.tagName.toLowerCase()+(t.id?' id='+t.id:'')+(t.className&&typeof t.className==='string'?' class='+t.className:'')+'>. A browser extension may be covering them.',1)}},true);
+
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -312,6 +319,7 @@ async function loadInner(){
   D={ctl,videos,trends,usage,log,health,status};render();renderRuns();
 }
 $('#power').addEventListener('click',async()=>{
+  if(!D||!D.ctl){toast('Still loading your data. Wait a few seconds and tap again.',1);return}
   const on=!D.ctl.running;$('#power').disabled=true;$('#power').textContent=on?'Starting…':'Stopping…';
   try{await editControl(c=>c.running=on,on?'Start engine':'Stop engine');
     if(on){await api('/actions/workflows/engine.yml/enable',{method:'PUT'}).catch(()=>{});await dispatch();toast('Started. The first cycle is running now.')}else toast('Stopped. No more videos will be made.');
@@ -329,6 +337,7 @@ $('#kf').addEventListener('submit',e=>{e.preventDefault();KEY=$('#key').value.tr
 $('#forget').addEventListener('click',()=>{KEY='';ls('te-key',null);toast('Key removed.');render()});
 $('#lvl').addEventListener('change',renderLog);
 $('#toast').addEventListener('click',()=>$('#toast').style.display='none');
+document.querySelector('h1').insertAdjacentHTML('beforeend',' <small style="font-size:14px;opacity:.6">'+VERSION+'</small>');
 load();const timer=setInterval(load,90000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 }
