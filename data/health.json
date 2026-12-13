@@ -1,7 +1,8 @@
 {
  "gemini": true,
  "footage": true,
- "youtube": false,
+ "images": true,
+ "youtube": true,
  "facebook": false,
- "checked": "2026-12-13T17:58:01+00:00"
+ "checked": "2026-12-13T19:27:09+00:00"
 }

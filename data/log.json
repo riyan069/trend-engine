@@ -312,5 +312,171 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-13T19:27:09+00:00",
+  "run": "49153238080",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (manual run, approval mode)"
+ },
+ {
+  "t": "2026-12-13T19:27:09+00:00",
+  "run": "49153238080",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-13T19:27:09+00:00",
+  "run": "49153238080",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-13T19:27:09+00:00",
+  "run": "49153238080",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "palace vs man utd (5,000+)",
+    "hoffenheim vs bayern munich standings (2,000+)",
+    "real sociedad vs getafe (2,000+)",
+    "napoli vs milan (500+)",
+    "জুনিয়র বৃত্তি পরীক্ষার গণিত প্রশ্ন (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-13T19:27:10+00:00",
+  "run": "49153238080",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,447,145/h)",
+    "GTA 6 Without Breaking Any Laws! (322,410/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (265,728/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (148,027/h)",
+    "WE BOUGHT OUR FIRST HOUSE | GTA 6 GAMEPLAY #10 (111,861/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-13T19:28:33+00:00",
+  "run": "49153238080",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2965 tokens in, 1521 out"
+ },
+ {
+  "t": "2026-12-13T19:28:33+00:00",
+  "run": "49153238080",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"MonsterVerse: Godzilla x Kong Supernova Lore\" (score 88, trend: Godzilla x Kong: Supernova | Official Teaser Trailer)"
+ },
+ {
+  "t": "2026-12-13T19:28:33+00:00",
+  "run": "49153238080",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "It's a Monster Mash as 'Godzilla x Kong: Supernova' Officially Debuts First Teaser Trailer - IMDb",
+    "Godzilla and Kong team up as they battle an extraterrestrial menace after crystalline meteors land on Earth.\n\n“Godzilla x Kong: Supernova” is scheduled to premiere in March 2027.\n\nLink to full story in the comments. - Facebook",
+    "Godzilla x Kong: Supernova Trailer Lands With Sam Neill’s Final Role - 25YearsLaterSite.com",
+    "Wild Monsterverse Theory Claims Godzilla x Kong: Supernova Is A Time Travel Movie - ScreenRant",
+    "SpaceGodzilla, Explained: Everything To Know Before Godzilla x Kong: Supernova - Tokyo Weekender"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-13T19:28:33+00:00",
+  "run": "49153238080",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"MonsterVerse: Godzilla x Kong Supernova Lore\" for a short video (score 88)",
+  "detail": {
+   "why": "MonsterVerse creature explainers achieve exceptional completion and retention rates on Bangladeshi Facebook & YouTube.",
+   "audience": "Teens and young adult action/sci-fi fans in Bangladesh; massive Facebook video demographic."
+  }
+ },
+ {
+  "t": "2026-12-13T19:28:33+00:00",
+  "run": "49153238080",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- It's a Monster Mash as 'Godzilla x Kong: Supernova' Officially Debuts First Teaser Trailer - IMDb (IMDb, Sun, 13 Dec 2026)\n- Godzilla and Kong team up as they battle an extraterrestrial menace after crystalline meteors land on Earth.\n\n“Godzilla x Kong: Supernova” is scheduled to premiere in March 2027.\n\nLink to full story in the comments. - Facebook (Facebook, Sun, 13 Dec 2026)\n- Godzilla x Kong: Supernova Trailer Lands With Sam Neill’s Final Role - 25YearsLaterSite.com (25YearsLaterSite.com, Sat, 12 Dec 2026)\n- Wild Monsterverse Theory Claims Godzilla x Kong: Supernova Is A Time Travel Movie - ScreenRant (ScreenRant, Fri, 11 Dec 2026)\n- SpaceGodzilla, Explained: Everything To Know Before Godzilla x Kong: Super"
+  }
+ },
+ {
+  "t": "2026-12-13T19:29:29+00:00",
+  "run": "49153238080",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 1446 tokens in, 1080 out"
+ },
+ {
+  "t": "2026-12-13T19:29:29+00:00",
+  "run": "49153238080",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 7 scenes",
+  "detail": {
+   "title": "গডজিলা ও কং-এর নতুন শত্রু কে? Godzilla x Kong Supernova!"
+  }
+ },
+ {
+  "t": "2026-12-13T19:29:46+00:00",
+  "run": "49153238080",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-13T19:30:11+00:00",
+  "run": "49153238080",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/7 ready (36s so far, 5 AI pictures)"
+ },
+ {
+  "t": "2026-12-13T19:30:25+00:00",
+  "run": "49153238080",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 7/7 ready (50s so far, 7 AI pictures)"
+ },
+ {
+  "t": "2026-12-13T19:30:36+00:00",
+  "run": "49153238080",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 50 seconds, 6.3 MB"
+ },
+ {
+  "t": "2026-12-13T19:30:37+00:00",
+  "run": "49153238080",
+  "step": "plan",
+  "level": "info",
+  "msg": "Waiting for your approval in the dashboard"
+ },
+ {
+  "t": "2026-12-13T19:30:37+00:00",
+  "run": "49153238080",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
