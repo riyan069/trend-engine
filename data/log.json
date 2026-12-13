@@ -873,5 +873,33 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-13T20:49:25+00:00",
+  "run": "49161984095",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (manual run, approval mode)"
+ },
+ {
+  "t": "2026-12-13T20:49:25+00:00",
+  "run": "49161984095",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-13T20:49:25+00:00",
+  "run": "49161984095",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (3 shorts, 1 long). Next videos tomorrow."
+ },
+ {
+  "t": "2026-12-13T20:49:25+00:00",
+  "run": "49161984095",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
