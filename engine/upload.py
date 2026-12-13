@@ -4,8 +4,7 @@ import requests
 
 from .util import log, use
 
-YT_SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
-             "https://www.googleapis.com/auth/youtube.readonly"]
+YT_SCOPES = None  # use whatever scopes the saved login was granted
 
 
 def youtube_client():
@@ -30,7 +29,7 @@ def youtube_upload(yt, v, file, thumb, privacy):
     if v.get("credits"):
         desc += "\n\nStock footage: " + ", ".join(v["credits"][:8])
     body = {
-        "snippet": {"title": title[:100], "description": desc[:4900], "tags": v.get("tags", [])[:15],
+        "snippet": {"title": title[:100], "description": desc[:4900], "tags": fit_tags(v.get("tags", [])),
                     "categoryId": str(v.get("category_id") or "24")},
         "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False},
     }
@@ -53,6 +52,41 @@ def youtube_upload(yt, v, file, thumb, privacy):
         except Exception as e:
             log("upload", f"Custom thumbnail not set (verify your channel by phone to allow it): {e}", "warn")
     return vid
+
+
+def fit_tags(tags, limit=480):
+    out, size = [], 0
+    for t in tags:
+        t = str(t).replace("#", "").replace("<", "").replace(">", "").strip()
+        if not t or t.lower() in (x.lower() for x in out):
+            continue
+        cost = len(t) + (2 if " " in t else 0) + (1 if out else 0)
+        if size + cost > limit:
+            break
+        out.append(t)
+        size += cost
+    return out
+
+
+def youtube_extras(yt, v, ctl):
+    """After upload: add to the matching playlist and post the first comment (needs the wider YouTube login)."""
+    pl = (ctl.get("playlists") or {}).get(v.get("playlist", ""))
+    if pl:
+        try:
+            yt.playlistItems().insert(part="snippet", body={"snippet": {
+                "playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": v["yt_id"]}}}).execute()
+            use("yt_units", 50)
+            log("upload", f"Added to playlist '{v['playlist']}'")
+        except Exception as e:
+            log("upload", f"Playlist add skipped: {str(e)[:140]}", "warn")
+    if v.get("comment") and ctl.get("post_comment", True):
+        try:
+            yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": v["yt_id"], "topLevelComment": {
+                "snippet": {"textOriginal": v["comment"][:500]}}}}).execute()
+            use("yt_units", 50)
+            log("upload", "Posted the first comment. Pin it in YouTube Studio for more replies.")
+        except Exception as e:
+            log("upload", f"First comment skipped: {str(e)[:140]}", "warn")
 
 
 def _insert(yt, body, file):

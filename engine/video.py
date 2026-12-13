@@ -158,6 +158,8 @@ WrapStyle: 0
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,{font},{size},&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,{align},70,70,{margin},1
 Style: Hot,{font},{size},&H0000E6FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,{align},70,70,{margin},1
+Style: Hook,{font},{int(size * 1.15)},&H00FFFFFF,&H000000FF,&H005F11E0,&H005F11E0,-1,0,0,0,100,100,0,0,3,18,0,8,80,80,{230 if kind == "short" else 70},1
+Style: Sub,{font},{int(size * 0.95)},&H00FFFFFF,&H000000FF,&H000000CC,&H000000CC,-1,0,0,0,100,100,0,0,3,16,0,8,80,80,{230 if kind == "short" else 70},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -188,8 +190,12 @@ def caption_lines(scenes, kind):
     return lines
 
 
-def write_ass(path, kind, font, lines):
+def write_ass(path, kind, font, lines, hook="", total=0, sub_text=""):
     out = [ass_header(kind, font)]
+    if hook:
+        out.append(f"Dialogue: 1,{_ts(0)},{_ts(min(3.2, total))},Hook,,0,0,0,,{_clean(hook)}")
+    if sub_text and total > 12:
+        out.append(f"Dialogue: 1,{_ts(total - 3.0)},{_ts(total)},Sub,,0,0,0,,{_clean(sub_text)}")
     for i, (a, b, t) in enumerate(lines):
         style = "Hot" if (kind == "short" and i % 2 == 1) else "Default"
         out.append(f"Dialogue: 0,{_ts(a)},{_ts(b)},{style},,0,0,0,,{_clean(t)}")
@@ -273,7 +279,7 @@ def make_video(vid_id, kind, script, ctl):
                 run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c=0x0b1f4b:s={w}x{h}:r=30", "-t", f"{dur:.3f}",
                      "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(seg)])
         scenes.append({"offset": offset, "dur": dur, "narration": sc["narration"].strip(), "words": vo["words"],
-                       "audio": vo["audio"], "video": seg})
+                       "audio": vo["audio"], "video": seg, "chapter": (sc.get("chapter") or "").strip()})
         offset += dur
         if (i + 1) % 5 == 0 or i + 1 == total:
             log("render", f"Scene {i + 1}/{total} ready ({offset:.0f}s so far, {ai_count} AI pictures)")
@@ -284,7 +290,9 @@ def make_video(vid_id, kind, script, ctl):
     (d / "a.txt").write_text("".join(f"file '{s['audio'].name}'\n" for s in scenes))
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(d / "v.txt"), "-c", "copy", str(d / "video.mp4")])
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(d / "a.txt"), "-c:a", "aac", "-b:a", "160k", str(d / "audio.m4a")])
-    write_ass(d / "subs.ass", kind, font, caption_lines(scenes, kind))
+    sub_text = ctl.get("subscribe_text") or ("সাবস্ক্রাইব করুন 🔔" if font == "Noto Sans Bengali" else "Subscribe for more")
+    write_ass(d / "subs.ass", kind, font, caption_lines(scenes, kind), script.get("hook_text", ""), offset,
+              sub_text.replace("🔔", "").strip())
     out = d / f"{vid_id}.mp4"
     run(["ffmpeg", "-y", "-i", str(d / "video.mp4"), "-i", str(d / "audio.m4a"),
          "-vf", f"ass={_esc_filter_path(d / 'subs.ass')}", "-map", "0:v", "-map", "1:a",
@@ -305,4 +313,5 @@ def make_video(vid_id, kind, script, ctl):
     run(["ffmpeg", "-y", "-i", str(thumb), "-vf", "scale=360:-2", "-q:v", "5", str(small)])
     log("render", f"Video rendered: {offset:.0f} seconds, {out.stat().st_size / 1e6:.1f} MB")
     return {"file": out, "thumb": thumb, "thumb_small": small, "seconds": round(offset, 1),
-            "credits": sorted(set(credits)), "ai_images": ai_count}
+            "credits": sorted(set(credits)), "ai_images": ai_count,
+            "chapters": [(round(sc["offset"]), sc["chapter"]) for sc in scenes if sc["chapter"]]}

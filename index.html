@@ -54,6 +54,7 @@ textarea{min-height:90px}
 .row{display:flex;gap:10px;flex-wrap:wrap}
 .row>*{flex:1}
 .meta{font-size:14px;color:var(--soft)}
+.opts{display:flex;flex-direction:column;gap:6px}.opt{background:var(--bg);color:var(--ink);border:1px dashed var(--line);text-align:start;font-weight:500;font-size:14px;min-height:40px;padding:6px 12px}.opt:hover{border-color:var(--acc)}
 .tag{display:inline-block;background:var(--accs);color:var(--ink);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
 .bars{display:grid;gap:10px}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center}
@@ -235,12 +236,14 @@ function renderQueue(){
   <div class="b"><div><span class="tag">${v.type==='short'?'Short / Reel':'Long video'}</span> <span class="meta">${Math.round(v.seconds||0)}s · score ${esc(v.score)} · ${esc(ago(v.created))}</span></div>
   <div class="meta"><b>${esc(v.topic)}</b>: ${esc(v.why)}</div>
   <label>YouTube title<input data-f="title_youtube" value="${esc(d.title_youtube||v.title_youtube)}" maxlength="100"></label>
+  ${(v.title_options||[]).length>1?`<div class="opts">${v.title_options.map(t=>`<button type="button" class="opt" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>`:''}
   <label>Facebook title<input data-f="title_facebook" value="${esc(d.title_facebook||v.title_facebook)}" maxlength="250"></label>
-  <details><summary>Description, caption and script</summary><label>YouTube description<textarea data-f="description">${esc(d.description||v.description)}</textarea></label><label>Facebook caption<textarea data-f="facebook_caption">${esc(d.facebook_caption||v.facebook_caption)}</textarea></label><p class="meta">${esc((v.hashtags||[]).join(' '))}</p><p class="meta">${esc(v.narration)}</p></details>
+  <details><summary>Description, caption and script</summary><label>YouTube description<textarea data-f="description">${esc(d.description||v.description)}</textarea></label><label>Facebook caption<textarea data-f="facebook_caption">${esc(d.facebook_caption||v.facebook_caption)}</textarea></label>${v.comment!==undefined?`<label>First comment (pin it in YouTube Studio)<input data-f="comment" value="${esc(d.comment||v.comment)}" maxlength="500"></label>`:''}<p class="meta">Tags: ${esc((v.tags||[]).join(', '))}</p>${v.playlist?`<p class="meta">Playlist: ${esc(v.playlist)}</p>`:''}<p class="meta">${esc((v.hashtags||[]).join(' '))}</p><p class="meta">${esc(v.narration)}</p></details>
   ${st?`<p class="tag">${esc(st)}</p>`:`<div class="row"><button class="btn" data-a="approve">Approve and post</button><button class="rej" data-a="reject">Reject</button></div>`}
   <a class="meta" href="${esc(v.url)}">Download video</a></div></article>`}).join(''):'<p class="empty">Nothing waiting. New videos appear here as the engine makes them.</p>';
 }
 $('#queuelist').addEventListener('click',async e=>{
+  const o=e.target.closest('.opt');if(o){o.closest('.b').querySelector('[data-f=title_youtube]').value=o.dataset.t;return}
   const b=e.target.closest('[data-a]');if(!b)return;const card=b.closest('[data-id]'),id=card.dataset.id;
   const d={action:b.dataset.a};card.querySelectorAll('[data-f]').forEach(i=>d[i.dataset.f]=i.value);
   b.disabled=true;

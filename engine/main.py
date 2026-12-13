@@ -68,7 +68,7 @@ def apply_decisions(ctl, videos):
         v = videos.get(vid_id)
         if not v or v["status"] != "waiting":
             continue
-        for k in ("title_youtube", "title_facebook", "description", "facebook_caption"):
+        for k in ("title_youtube", "title_facebook", "description", "facebook_caption", "comment"):
             if d.get(k):
                 v[k] = d[k]
         if d.get("action") == "approve":
@@ -103,6 +103,7 @@ def do_uploads(ctl, videos, yt, h):
         if ctl["platforms"].get("youtube") and h["youtube"] and not v.get("yt_id"):
             try:
                 v["yt_id"] = upload.youtube_upload(yt, v, file, thumb, ctl.get("youtube_privacy", "public"))
+                upload.youtube_extras(yt, v, ctl)
                 ok = True
             except Exception as e:
                 v.setdefault("errors", []).append(f"YouTube: {e}")
@@ -253,7 +254,10 @@ def generate(ctl, videos, yt, kind):
         "score": pick.get("score"), "why": pick.get("why"), "audience": pick.get("audience"),
         "title_youtube": script.get("title_youtube", pick["topic"]),
         "title_facebook": script.get("title_facebook") or script.get("title_youtube", pick["topic"]),
-        "description": script.get("description", ""), "facebook_caption": script.get("facebook_caption", ""),
+        "description": build_description(ctl, script, kind, out.get("chapters", []), videos),
+        "facebook_caption": script.get("facebook_caption", ""),
+        "title_options": script.get("title_options", []), "hook_text": script.get("hook_text", ""),
+        "comment": script.get("comment", ""), "playlist": script.get("playlist", ""),
         "tags": script.get("tags", []), "hashtags": script.get("hashtags", []),
         "thumbnail_text": script.get("thumbnail_text", ""), "category_id": script.get("category_id", "24"),
         "narration": " ".join(s.get("narration", "") for s in script.get("scenes", [])),
@@ -268,6 +272,31 @@ def generate(ctl, videos, yt, kind):
         v["status"] = "waiting"
         log("plan", "Waiting for your approval in the dashboard")
     videos[vid_id] = v
+
+
+def build_description(ctl, script, kind, chapters, videos):
+    bangla = str(ctl.get("language", "")).lower().startswith("bang")
+    parts = [(script.get("description_body") or script.get("description") or "").strip()]
+    if kind == "long":
+        ch = []
+        for sec, title in chapters:
+            if not ch:
+                ch.append((0, title))
+            elif sec - ch[-1][0] >= 10:
+                ch.append((sec, title))
+        if len(ch) >= 3:
+            parts.append(("অধ্যায়" if bangla else "Chapters") + "\n" +
+                         "\n".join(f"{s // 60}:{s % 60:02d} {t}" for s, t in ch))
+    handle = (ctl.get("channel_handle") or "").strip()
+    if handle:
+        parts.append(("🔔 প্রতিদিনের ট্রেন্ড আপডেট পেতে সাবস্ক্রাইব করুন: " if bangla else "🔔 Subscribe for daily trends: ")
+                     + f"https://www.youtube.com/{handle}?sub_confirmation=1")
+    recent = [v for v in sorted(videos.values(), key=lambda v: v.get("posted", ""), reverse=True)
+              if v.get("yt_id") and v.get("status") == "posted"][:2]
+    if recent:
+        parts.append(("▶️ আরও দেখুন:" if bangla else "▶️ Watch next:") + "\n" +
+                     "\n".join(f"{v['title_youtube']}: https://youtu.be/{v['yt_id']}" for v in recent))
+    return "\n\n".join(p for p in parts if p)
 
 
 def prune(videos):

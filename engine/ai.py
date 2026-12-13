@@ -135,20 +135,46 @@ Facts you may use (use ONLY these for specific claims; do not invent numbers):
 
 {RULES}
 
-Make it highly watchable: first line is a strong hook that creates curiosity in under 3 seconds, short punchy
-sentences, a surprising fact every few seconds, and end with a question that invites comments plus a follow call.
+GROWTH RULES (views, watch time, likes, comments, subscribers):
+- Retention: the first sentence is the hook. It must create curiosity or promise a payoff in under 3 seconds
+  (a surprising fact, a bold question, or "what nobody tells you about..."). No greetings, no "hello friends",
+  no channel intro. Every 2-3 sentences add a new surprising detail. Save the most interesting fact for the end.
+- {'Short: make the last sentence flow naturally back into the first, so the video loops.' if kind == 'short' else 'Long video: split into 4-6 sections, each opening with a mini-hook. Tease what is coming next.'}
+- Ending: one question viewers can answer in a word or two (easy to comment), then a short natural call to like and
+  subscribe for daily trend updates. No begging, no fake urgency, no "comment 1 if" bait.
+
+TITLE RULES: honest curiosity plus a clear subject. The main search keyword (as people actually type it, often in
+English, e.g. "Godzilla x Kong", "BAN vs SA") within the first 4 words. {'Under 55 characters' if kind == 'short' else '50-70 characters'}.
+Bangla with the key English term is best for this audience. Use a question, a number, or a strong emotional word.
+No ALL CAPS, at most one emoji, never misleading. Write 3 different options and choose the strongest.
+
+DESCRIPTION RULES: first 2 lines are a second hook and contain the main keyword plus one related search phrase
+(these lines show in search). Then a short, useful summary with 2-3 more keywords used naturally. No links and no
+hashtags in "description_body" (the system adds them).
+
+TAG RULES: 12-18 tags, under 450 characters in total. First tag = the exact main keyword. Then: English variants,
+Bangla script variants, Banglish (Bangla in English letters) variants, 2-3 broader category tags, 1-2 long-tail
+phrases people search. No "#", no repeated words-only tags, nothing unrelated.
+
+HASHTAG RULES: exactly 3 (the first 3 show above the title): the main topic, the broader category, and
+{'#shorts' if kind == 'short' else 'one Bangla trend tag'}. CamelCase English or Bangla, no spaces.
 
 Return JSON:
-{{"title_youtube": "max 70 chars, keyword first, honest curiosity",
-"title_facebook": "max 80 chars",
-"description": "YouTube description: 2-line hook, then {'2-4' if kind == 'short' else '8-12'} lines of summary, then a follow/subscribe line",
-"facebook_caption": "2-5 lines, conversational, ends with a question",
-"tags": ["10-15 search tags, mix of {ctl['language']} and English"],
-"hashtags": ["3-5 hashtags{', include #shorts' if kind == 'short' else ''}"],
+{{"title_options": ["3 different titles"],
+"title_youtube": "the strongest of the 3",
+"title_facebook": "max 80 chars, conversational version",
+"hook_text": "3-6 word on-screen text for the first 3 seconds, the same promise as the hook",
+"description_body": "2-line hook, then {'2-4' if kind == 'short' else '6-10'} lines of summary",
+"facebook_caption": "2-5 lines, conversational, ends with the comment question",
+"comment": "a friendly first comment from the channel that asks the same easy question, max 150 chars",
+"tags": ["..."],
+"hashtags": ["#...", "#...", "#..."],
 "thumbnail_text": "2-4 words, huge, emotional",
-"category_id": "YouTube category id number as string, e.g. 24 Entertainment, 25 News, 27 Education, 28 Science & Tech, 17 Sports",
+"playlist": "one of: {', '.join(ctl.get('playlists', {}).keys()) or 'sports, entertainment, tech, news'}",
+"category_id": "YouTube category id number as string, e.g. 24 Entertainment, 25 News, 27 Education, 28 Science & Tech, 17 Sports, 20 Gaming",
 "broll": "2-3 word ENGLISH stock search for the whole topic, very common subject (e.g. cricket stadium)",
 "scenes": [{{"narration": "1-2 sentences spoken in this scene",
+  "chapter": "{'empty string' if kind == 'short' else '2-4 word section title on the FIRST scene of each section, otherwise empty string'}",
   "image_prompt": "detailed ENGLISH description of ONE picture that shows exactly what this sentence says: subject, action, setting, mood, camera angle",
   "visual": "2-3 word ENGLISH stock footage query of a literal, common, filmable subject",
   "visual_backup": "1-2 word simpler ENGLISH query"}}]}}
