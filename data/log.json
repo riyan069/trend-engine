@@ -1,1 +1,168 @@
-[]
+[
+ {
+  "t": "2026-12-13T16:13:53+00:00",
+  "run": "49132646314",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (manual run, approval mode)"
+ },
+ {
+  "t": "2026-12-13T16:13:53+00:00",
+  "run": "49132646314",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: youtube, facebook"
+ },
+ {
+  "t": "2026-12-13T16:13:53+00:00",
+  "run": "49132646314",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-13T16:13:54+00:00",
+  "run": "49132646314",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "bangladesh national cricket team vs south africa national cricket team match scorecard (50,000+)",
+    "hoffenheim vs bayern (2,000+)",
+    "spain u-17 vs italy u-17 (2,000+)",
+    "coventry vs aston villa (2,000+)",
+    "আসিফ মাহমুদ (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-13T16:13:57+00:00",
+  "run": "49132646314",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-13T16:15:53+00:00",
+  "run": "49132646314",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 971 tokens in, 1384 out"
+ },
+ {
+  "t": "2026-12-13T16:15:53+00:00",
+  "run": "49132646314",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Bangladesh vs South Africa Cricket Clash\" for a long video (score 95)",
+  "detail": {
+   "why": "Cricket content featuring the national team is the single most viral and emotionally resonant sports topic in Bangladesh.",
+   "audience": "Cricket lovers across Bangladesh and the Bengali diaspora; estimated 500K-1M potential reach."
+  }
+ },
+ {
+  "t": "2026-12-13T16:15:53+00:00",
+  "run": "49132646314",
+  "step": "research",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-13T16:16:13+00:00",
+  "run": "49132646314",
+  "step": "research",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-13T16:16:53+00:00",
+  "run": "49132646314",
+  "step": "research",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-13T16:17:53+00:00",
+  "run": "49132646314",
+  "step": "research",
+  "level": "warn",
+  "msg": "Web-grounded research failed, writing from general knowledge: Gemini error 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": "
+ },
+ {
+  "t": "2026-12-13T16:18:56+00:00",
+  "run": "49132646314",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 493 tokens in, 2059 out"
+ },
+ {
+  "t": "2026-12-13T16:18:56+00:00",
+  "run": "49132646314",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 21 scenes",
+  "detail": {
+   "title": "বাংলাদেশ বনাম দক্ষিণ আফ্রিকা: টি-টোয়েন্টিতে প্রোটিয়ারা কেন সবচেয়ে কঠিন?"
+  }
+ },
+ {
+  "t": "2026-12-13T16:19:29+00:00",
+  "run": "49132646314",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/21 ready (60s so far)"
+ },
+ {
+  "t": "2026-12-13T16:20:14+00:00",
+  "run": "49132646314",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 10/21 ready (124s so far)"
+ },
+ {
+  "t": "2026-12-13T16:20:59+00:00",
+  "run": "49132646314",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 15/21 ready (189s so far)"
+ },
+ {
+  "t": "2026-12-13T16:21:47+00:00",
+  "run": "49132646314",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 20/21 ready (255s so far)"
+ },
+ {
+  "t": "2026-12-13T16:21:58+00:00",
+  "run": "49132646314",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 21/21 ready (269s so far)"
+ },
+ {
+  "t": "2026-12-13T16:23:29+00:00",
+  "run": "49132646314",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 269 seconds, 124.4 MB"
+ },
+ {
+  "t": "2026-12-13T16:23:36+00:00",
+  "run": "49132646314",
+  "step": "plan",
+  "level": "info",
+  "msg": "Waiting for your approval in the dashboard"
+ },
+ {
+  "t": "2026-12-13T16:23:36+00:00",
+  "run": "49132646314",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ }
+]

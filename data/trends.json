@@ -1,0 +1,169 @@
+{
+ "time": "2026-12-13T16:15:53+00:00",
+ "run": "49132646314",
+ "summary": "Cricket dominates Bangladesh search interest heavily with the Bangladesh vs South Africa series, alongside strong interest in international football and national megaprojects. High-risk political topics like attacks on political coordinators have been omitted in favor of viral sports analysis and science/infrastructure explainers.",
+ "google_trends": [
+  {
+   "title": "bangladesh national cricket team vs south africa national cricket team match scorecard",
+   "searches": 50000,
+   "news": [
+    "Ball by Ball Commentary & Live Score - SA vs BAN, 2nd T20I",
+    "Rain plays spoilsport after Ferreira's epic ton"
+   ]
+  },
+  {
+   "title": "hoffenheim vs bayern",
+   "searches": 2000,
+   "news": [
+    "Kompany ändert Startaufstellung der Bayern auf 3 Positionen",
+    "Die TSG-Startelf gegen München"
+   ]
+  },
+  {
+   "title": "spain u-17 vs italy u-17",
+   "searches": 2000,
+   "news": [
+    "Spain vs Italy football, FIFA U-17 World Cup 2026 final: Know where to watch ESP vs ITA live streaming and telecast in India",
+    "Qatar U17 World Cup Soccer Final"
+   ]
+  },
+  {
+   "title": "coventry vs aston villa",
+   "searches": 2000,
+   "news": [
+    "Coventry v Aston Villa: Premier League – live",
+    "Betfred promo code: Get £50 free bets for Coventry vs Aston Villa with BETFRED50"
+   ]
+  },
+  {
+   "title": "আসিফ মাহমুদ",
+   "searches": 1000,
+   "news": [
+    "আসিফ মাহমুদকে হত্যার উদ্দেশ্যে পেট্রোল বোমা হামলা চালিয়েছে আওয়ামী লীগ",
+    "আসিফ-সিফাতকে হত্যার উদ্দেশ্যে পেট্রোলবোমা নিক্ষেপ : এনসিপি"
+   ]
+  },
+  {
+   "title": "giovanni simeone",
+   "searches": 1000,
+   "news": [
+    "El gol de Lautaro Martínez ante Torino",
+    "Lautaro Martínez alcanzó los 250 goles oficiales"
+   ]
+  },
+  {
+   "title": "rennes vs monaco",
+   "searches": 200,
+   "news": [
+    "Preview: Rennes vs Monaco - prediction, team news, lineups",
+    "Rennes-Monaco, Sunday in Ligue 1: Rennes arrive with four absentees"
+   ]
+  },
+  {
+   "title": "fenerbahçe vs trabzonspor",
+   "searches": 200,
+   "news": [
+    "Fenerbahçe, Kadıköy’de Trabzonspor’u Ağırlıyor: Heyecan Nesine’de",
+    "Fenerbahçe'de maç saati öncesi kadro gelişmesinin"
+   ]
+  },
+  {
+   "title": "রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র নির্মাণ প্রকল্প",
+   "searches": 200,
+   "news": []
+  },
+  {
+   "title": "bruno guimarães",
+   "searches": 200,
+   "news": [
+    "Bruno Guimaraes in four-word response to critics after Arsenal goal vs Bournemouth",
+    "Fans Work Out Bruno Guimaraes’ 4-Word Comment Aimed at Critics After Arsenal Goal"
+   ]
+  }
+ ],
+ "youtube_trending": [],
+ "candidates": [
+  {
+   "topic": "Bangladesh vs South Africa Cricket Clash",
+   "angle": "Statistical breakdown and historical records: Why South Africa is one of Bangladesh's toughest opponents in fast-paced T20 cricket, highlighted by memorable individual batting masterclasses.",
+   "best_format": "long",
+   "score": 95,
+   "audience": "Cricket lovers across Bangladesh and the Bengali diaspora; estimated 500K-1M potential reach.",
+   "signals": "Google Trends #1 with 50,000+ searches for BAN vs SA match scorecard.",
+   "why": "Cricket content featuring the national team is the single most viral and emotionally resonant sports topic in Bangladesh.",
+   "risk": "low"
+  },
+  {
+   "topic": "Rooppur Nuclear Power Plant Engineering Feat",
+   "angle": "How Rooppur works: An engaging educational visual explainer covering reactor safety, energy capacity, and how nuclear energy will impact Bangladesh's national grid.",
+   "best_format": "long",
+   "score": 88,
+   "audience": "Tech enthusiasts, students, general public interested in national mega-infrastructure; 200K-400K reach.",
+   "signals": "Google Trends Bangladesh search for রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র নির্মাণ প্রকল্প.",
+   "why": "Infrastructure and mega-project explainers have high watch-time, long shelf-life, and strong organic Facebook shareability in BD.",
+   "risk": "low"
+  },
+  {
+   "topic": "Lautaro Martínez and Argentina's Striker Legacy",
+   "angle": "From youth academies to 250 career goals: How Lautaro Martínez evolved into one of world football's most lethal finishers alongside Argentina's rising stars.",
+   "best_format": "short",
+   "score": 82,
+   "audience": "Die-hard Argentine football supporters in Bangladesh; 300K+ potential viewers.",
+   "signals": "Trending searches around Giovanni Simeone and Lautaro Martínez's 250th career goal news.",
+   "why": "Argentina football fandom in Bangladesh is massive, driving viral views on Facebook reels and YouTube shorts.",
+   "risk": "low"
+  },
+  {
+   "topic": "Spain vs Italy U-17: The World's Next Football Wonders",
+   "angle": "Scouting the future superstars: Who are the standout prodigies from Spain and Italy U-17 ready to dominate European club football in the next 5 years?",
+   "best_format": "long",
+   "score": 78,
+   "audience": "Global football followers, FIFA gaming fans, and youth talent enthusiasts; 150K-250K reach.",
+   "signals": "Google Trends: spain u-17 vs italy u-17 with 2,000+ searches.",
+   "why": "Bangladeshi football fans love discovering future stars of Barcelona, Real Madrid, and Serie A before they hit prime time.",
+   "risk": "low"
+  },
+  {
+   "topic": "Bayern Munich's High-Scoring Machine Under Vincent Kompany",
+   "angle": "Tactical breakdown: How Bayern Munich overhauled their attack this season to become Europe's most feared goal-scoring unit.",
+   "best_format": "short",
+   "score": 74,
+   "audience": "European club football fans and tactical analysis followers; 100K-200K reach.",
+   "signals": "Google Trends: hoffenheim vs bayern with 2,000+ searches.",
+   "why": "Clips breaking down European football powerhouses perform reliably on YouTube Shorts with visual b-roll.",
+   "risk": "low"
+  },
+  {
+   "topic": "Bruno Guimarães: Brazil's Premier League Engine",
+   "angle": "The untold story of Bruno Guimarães: Overcoming early doubts to captain Newcastle and anchor Brazil's midfield transformation.",
+   "best_format": "short",
+   "score": 70,
+   "audience": "Brazil national team and English Premier League fans in Bangladesh; 100K-180K reach.",
+   "signals": "Google Trends: bruno guimarães with 200+ searches and viral quotes responding to critics.",
+   "why": "Brazil players enjoy automatic recognition and emotional loyalty among Bangladeshi sports viewers.",
+   "risk": "low"
+  },
+  {
+   "topic": "Aston Villa's Resurgence into European Elite",
+   "angle": "From mid-table mediocrity to Champions League giant-killers: The tactical blueprint behind Aston Villa's rise against historic rivals.",
+   "best_format": "long",
+   "score": 67,
+   "audience": "Premier League tactical fans and football enthusiasts; 80K-150K reach.",
+   "signals": "Google Trends: coventry vs aston villa with 2,000+ searches.",
+   "why": "Underdog and tactical turnaround stories in the Premier League hold strong retention among passionate football viewers.",
+   "risk": "low"
+  },
+  {
+   "topic": "The Fiercest Derbies in Turkish Football: Fenerbahçe vs Trabzonspor",
+   "angle": "More than just a game: Why matches between Istanbul and Black Sea powerhouses produce football's wildest drama and emotional passion.",
+   "best_format": "short",
+   "score": 63,
+   "audience": "Football culture and sports drama fans; 50K-120K reach.",
+   "signals": "Google Trends: fenerbahçe vs trabzonspor with 200+ searches.",
+   "why": "High-intensity football rivalry stories with dramatic visual narratives captivate short-form audiences on Facebook.",
+   "risk": "low"
+  }
+ ],
+ "made": "long",
+ "chosen": "Bangladesh vs South Africa Cricket Clash"
+}

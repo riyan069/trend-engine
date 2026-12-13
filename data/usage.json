@@ -1,0 +1,31 @@
+{
+ "days": {
+  "2026-12-13": {
+   "gemini_calls": 6,
+   "gemini_in": 1464,
+   "gemini_out": 5122,
+   "tts_chars": 3900,
+   "pixabay_calls": 21,
+   "runs": 1,
+   "minutes": 9.71
+  }
+ },
+ "totals": {
+  "gemini_calls": 6,
+  "gemini_in": 1464,
+  "gemini_out": 5122,
+  "tts_chars": 3900,
+  "pixabay_calls": 21,
+  "runs": 1,
+  "minutes": 9.71
+ },
+ "limits": {
+  "gemini_calls": 250,
+  "yt_units": 10000,
+  "pexels_calls": 4800,
+  "pixabay_calls": 2400,
+  "tts_chars": null,
+  "fb_calls": 4800
+ },
+ "cost_usd": 0
+}
