@@ -160,7 +160,8 @@ def refresh_stats(ctl, videos, yt, h):
 def next_job(ctl, videos):
     zone = tz(ctl)
     local = now_utc().astimezone(zone)
-    today = [v for v in videos.values() if parse_iso(v["created"]).astimezone(zone).date() == local.date()]
+    today = [v for v in videos.values() if parse_iso(v["created"]).astimezone(zone).date() == local.date()
+             and v["status"] not in ("rejected", "failed")]
     waiting = [v for v in videos.values() if v["status"] in ("waiting", "ready", "approved")]
     if len(waiting) >= int(ctl.get("max_waiting", 6)):
         log("plan", f"{len(waiting)} videos are already waiting to be posted, not making more yet")
