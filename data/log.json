@@ -1088,5 +1088,82 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-13T21:00:09+00:00",
+  "run": "49163088446",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (manual run, approval mode)"
+ },
+ {
+  "t": "2026-12-13T21:00:09+00:00",
+  "run": "49163088446",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-13T21:00:10+00:00",
+  "run": "49163088446",
+  "step": "approve",
+  "level": "info",
+  "msg": "You approved: Love & War পেছনের অজানা গল্প: বানসালির মহাকাব্যিক সিনেমা"
+ },
+ {
+  "t": "2026-12-13T21:00:10+00:00",
+  "run": "49163088446",
+  "step": "approve",
+  "level": "info",
+  "msg": "You approved: Man United কেন ক্রিস্টাল প্যালেসের কাছে হারে?"
+ },
+ {
+  "t": "2026-12-13T21:00:13+00:00",
+  "run": "49163088446",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/cy1mbl8xnJg (public)"
+ },
+ {
+  "t": "2026-12-13T21:00:18+00:00",
+  "run": "49163088446",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/CsQBm_tD15E (public)"
+ },
+ {
+  "t": "2026-12-13T21:00:19+00:00",
+  "run": "49163088446",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-13T21:00:19+00:00",
+  "run": "49163088446",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-13T21:00:19+00:00",
+  "run": "49163088446",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-13T21:00:19+00:00",
+  "run": "49163088446",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (3 shorts, 1 long). Next videos tomorrow."
+ },
+ {
+  "t": "2026-12-13T21:00:19+00:00",
+  "run": "49163088446",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
