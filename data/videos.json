@@ -150,22 +150,8 @@
   "asset": "20261213-1929-0b6c.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261213-1929-0b6c.mp4",
   "thumb": "data/thumbs/20261213-1929-0b6c.jpg",
-  "status": "posted",
-  "yt_id": "Uanz8MsLbw4",
-  "posted": "2026-12-13T20:09:55+00:00",
-  "stats": {
-   "yt_views": 0,
-   "yt_likes": 0,
-   "yt_comments": 0,
-   "total_views": 0,
-   "checked": "2026-12-13T20:09:55+00:00",
-   "history": [
-    [
-     "2026-12-13T20:09:55+00:00",
-     0
-    ]
-   ]
-  }
+  "status": "approved",
+  "wrong_channel_yt_id": "Uanz8MsLbw4"
  },
  "20261213-2010-ecb5": {
   "id": "20261213-2010-ecb5",
