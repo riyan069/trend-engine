@@ -249,7 +249,7 @@ function renderAnalysis(){
   const t=D.trends||{};
   $('#ansub').textContent=t.time?`${ago(t.time)} · ${t.summary||''}`:'No analysis yet. It appears after the first cycle that makes a video.';
   const c=t.candidates||[];
-  $('#cands').innerHTML=c.length?c.map(x=>`<div class="bar${x.topic===t.chosen?' pick':''}"><span><b>${esc(x.topic)}</b>${x.topic===t.chosen?' <span class="tag">chosen</span>':''} <span class="meta">${esc(x.best_format)} · risk ${esc(x.risk)}</span></span><b>${esc(x.score)}</b><div class="tr"><i style="width:${Math.max(2,Math.min(100,+x.score||0))}%"></i></div><small>${esc(x.angle)} · ${esc(x.audience)} · ${esc(x.signals)}</small></div>`).join(''):'<p class="empty">Waiting for the first analysis.</p>';
+  $('#cands').innerHTML=c.length?c.map(x=>`<div class="bar${x.topic===t.chosen?' pick':''}"><span><b>${esc(x.topic)}</b>${x.topic===t.chosen?' <span class="tag">chosen</span>':''} <span class="meta">${esc(x.best_format)} · risk ${esc(x.risk)}${x.from_trends===false?' · not in trend data, skipped':''}</span></span><b>${esc(x.score)}</b><div class="tr"><i style="width:${Math.max(2,Math.min(100,+x.score||0))}%"></i></div><small>${esc(x.angle)} · ${esc(x.audience)} · ${esc(x.signals)}</small></div>`).join(''):'<p class="empty">Waiting for the first analysis.</p>';
   $('#gt').innerHTML=(t.google_trends||[]).slice(0,10).map(x=>`<li>${esc(x.title)} <span class="meta">${fmt(x.searches)}+ searches</span></li>`).join('')||'<li class="meta">None yet</li>';
   $('#yp').innerHTML=(t.youtube_trending||[]).slice(0,10).map(x=>`<li>${esc(x.title)} <span class="meta">${fmt(x.views_per_hour)}/h</span></li>`).join('')||'<li class="meta">Needs the YouTube connection</li>';
 }

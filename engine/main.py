@@ -204,22 +204,37 @@ def generate(ctl, videos, yt, kind):
     cands = ranked.get("candidates", [])
     analysis = {"time": iso(), "run": os.environ.get("GITHUB_RUN_ID", "local"), "summary": ranked.get("summary", ""),
                 "google_trends": gt[:20], "youtube_trending": yp[:20], "candidates": cands, "made": kind}
-    pick = next((c for c in cands if c.get("best_format") == kind and c.get("risk") != "high"
-                 and c["topic"] not in recent), None) \
-        or next((c for c in cands if c.get("risk") != "high" and c["topic"] not in recent), None)
+    titles = [t["title"].lower().strip() for t in gt + yp]
+
+    def grounded(c):
+        tr = (c.get("trend") or "").lower().strip()
+        return bool(tr) and any(tr == t or tr in t or t in tr for t in titles)
+
+    for c in cands:
+        c["from_trends"] = grounded(c)
+    dropped = [c["topic"] for c in cands if not c["from_trends"]]
+    if dropped:
+        log("analyse", f"Dropped {len(dropped)} ideas that were not in the trend data", "warn", ideas=dropped)
+    valid = [c for c in cands if c["from_trends"] and c.get("risk") != "high" and c["topic"] not in recent]
+    order = [c for c in valid if c.get("best_format") == kind] + [c for c in valid if c.get("best_format") != kind]
+    pick, facts = None, ""
+    for c in order[:4]:
+        log("analyse", f"Checking \"{c['topic']}\" (score {c.get('score')}, trend: {c.get('trend')})")
+        facts = ai.research(ctl, c["topic"], c.get("angle", ""), trends.google_news, query=c.get("trend"))
+        if facts:
+            pick = c
+            break
+        log("research", f"No recent news found for \"{c.get('trend')}\", trying the next idea", "warn")
     if not pick:
         analysis["chosen"] = None
         save("trends.json", analysis)
-        log("analyse", "No safe, fresh topic this hour", "warn")
+        log("analyse", "No trend with verifiable facts this hour. Will try again next cycle.", "warn")
         return
     analysis["chosen"] = pick["topic"]
     save("trends.json", analysis)
     log("analyse", f"Chose \"{pick['topic']}\" for a {kind} video (score {pick.get('score')})",
         why=pick.get("why"), audience=pick.get("audience"))
-
-    facts = ai.research(ctl, pick["topic"], pick.get("angle", ""), trends.google_news)
-    if facts:
-        log("research", "Fact sheet ready for the script", facts=facts[:800])
+    log("research", "Fact sheet ready for the script", facts=facts[:800])
     script = ai.write_script(ctl, pick, kind, facts)
     log("script", f"Script ready: {len(script.get('scenes', []))} scenes", title=script.get("title_youtube"))
 

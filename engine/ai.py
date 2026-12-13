@@ -95,23 +95,24 @@ faceless explainer/facts video made from stock footage + voice-over. Prefer topi
 searchable and still fresh for 1-3 days. For each give a unique angle we can make in 1-10 minutes.
 
 Return JSON: {{"summary": "2 sentences on what is trending and why",
-"candidates": [{{"topic": "...", "angle": "the specific video idea", "best_format": "short" or "long",
+"candidates": [{{"trend": "the EXACT title copied from one of the two lists above", "topic": "...", "angle": "the specific video idea", "best_format": "short" or "long",
 "score": 0-100 (expected views), "audience": "who will watch and roughly how big",
 "signals": "which trend data supports it", "why": "one sentence", "risk": "low|medium|high"}}]}}
-Sort by score, highest first."""
+Every candidate MUST be one of the trends in the two lists above: copy its title exactly into "trend".
+Never invent a topic that is not in the lists. Sort by score, highest first."""
     return gemini(prompt, ctl.get("gemini_model"), step="analyse")
 
 
-def research(ctl, topic, angle, news_fn=None):
+def research(ctl, topic, angle, news_fn=None, query=None):
     prompt = f"""Today, research this trending topic for a short factual video: "{topic}" (angle: {angle}).
 Region of viewers: {ctl['region']}. Give 8-15 bullet points of accurate, current facts, numbers and context,
 and say clearly what is confirmed vs. unconfirmed. Plain text, English."""
-    if not ctl.get("skip_grounding"):
+    if ctl.get("skip_grounding") is False:
         try:
             return gemini(prompt, ctl.get("gemini_model"), json_mode=False, search=True, step="research", tries=1)
         except Exception as e:
             log("research", f"Gemini web search not available on the free tier right now ({str(e)[:80]}). Using Google News instead.", "warn")
-    news = news_fn(topic, ctl["region"]) if news_fn else []
+    news = news_fn(query or topic, ctl["region"]) if news_fn else []
     if not news:
         return ""
     return "Latest news headlines and snippets (treat as the only reliable recent facts):\n" + "\n".join(
