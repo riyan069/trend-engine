@@ -88,7 +88,21 @@ def do_uploads(ctl, videos, yt, h):
     due = [v for v in videos.values()
            if v["status"] == "approved"
            or (v["status"] == "ready" and (parse_iso(v.get("post_at", "")) or now) <= now)]
+    existing = {}
+    if due and yt and h["youtube"] and ctl["platforms"].get("youtube"):
+        try:
+            existing = upload.youtube_recent_titles(yt)
+        except Exception as e:
+            log("upload", f"Could not check existing uploads: {e}", "warn")
     for v in due:
+        same = existing.get(upload.youtube_title(v)) if not v.get("yt_id") else None
+        if same:
+            v["yt_id"] = same
+            log("upload", f"Already on the channel (https://youtu.be/{same}), not uploading again")
+            if not (ctl["platforms"].get("facebook") and h["facebook"] and not v.get("fb_id")):
+                v["status"] = "posted"
+                v["posted"] = iso()
+                continue
         try:
             file = fetch_asset(v["asset"])
         except Exception as e:

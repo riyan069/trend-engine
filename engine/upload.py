@@ -20,9 +20,7 @@ def youtube_client():
 
 def youtube_upload(yt, v, file, thumb, privacy):
     from googleapiclient.http import MediaFileUpload
-    title = v["title_youtube"]
-    if v["type"] == "short" and "#short" not in title.lower():
-        title = (title[:90] + " #Shorts")
+    title = youtube_title(v)
     desc = v["description"] + "\n\n" + " ".join(v.get("hashtags", []))
     if v.get("ai_images"):
         desc += "\n\nVisuals are AI-generated illustrations."
@@ -97,6 +95,23 @@ def _insert(yt, body, file):
     while res is None:
         _, res = req.next_chunk()
     return res
+
+
+def youtube_recent_titles(yt):
+    """Titles of the channel's latest 50 uploads -> video id. Used to never upload the same video twice."""
+    ch = yt.channels().list(part="contentDetails", mine=True).execute()
+    use("yt_units", 1)
+    uploads = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    res = yt.playlistItems().list(part="snippet", playlistId=uploads, maxResults=50).execute()
+    use("yt_units", 1)
+    return {it["snippet"]["title"].strip(): it["snippet"]["resourceId"]["videoId"] for it in res.get("items", [])}
+
+
+def youtube_title(v):
+    title = v["title_youtube"]
+    if v["type"] == "short" and "#short" not in title.lower():
+        title = title[:90] + " #Shorts"
+    return title[:100].strip()
 
 
 def youtube_stats(yt, ids):
