@@ -58,6 +58,55 @@
   "asset": "20261213-1618-5183.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261213-1618-5183.mp4",
   "thumb": "data/thumbs/20261213-1618-5183.jpg",
+  "status": "rejected"
+ },
+ "20261213-1802-e89c": {
+  "id": "20261213-1802-e89c",
+  "type": "short",
+  "created": "2026-12-13T18:03:07+00:00",
+  "topic": "Nicolas Jackson: The Most Polarizing Striker in the Premier League",
+  "angle": "From streets of Senegal to Chelsea's primary number 9: Analyzing Nicolas Jackson's chaotic mix of incredible talent and unbelievable misses.",
+  "score": 88,
+  "why": "Chelsea and Premier League banter content drives high engagement and comment debates among young Bangladeshi football viewers.",
+  "audience": "English Premier League and Chelsea fans in Bangladesh aged 16-35 (500K+ reach)",
+  "title_youtube": "Nicolas Jackson কি ফ্লপ নাকি সুপারস্টার? চেলসির সবচেয়ে বিতর্কিত স্ট্রাইকার!",
+  "title_facebook": "Nicolas Jackson: অবিশ্বাস্য প্রতিভা নাকি শুধুই ভুলের রাজা?",
+  "description": "একই ম্যাচে দুর্দান্ত স্কিল, আবার অবিশ্বাস্য মিস! নিকোলাস জ্যাকসন কেন ফুটবলের সবচেয়ে আলোচিত নাম?\n\nসেনেগালের ধূলিমাখা মাঠ থেকে লন্ডনের বড় মঞ্চে তার আগমন এবং ফিনিশিংয়ের অদ্ভুত বৈপরীত্যের এক টানটান গল্প।\n\nফুটবলের এমন রোমাঞ্চকর সব বিশ্লেষণের জন্য এখনই সাবস্ক্রাইব করুন!",
+  "facebook_caption": "কখনও দুর্দান্ত গোল, আবার কখনও সহজ সুযোগ মিস! নিকোলাস জ্যাকসন আসলে কেমন স্ট্রাইকার? তিনি কি পারবেন ভবিষ্যতে বিশ্বসেরা হতে? আপনার মতামত জানান!",
+  "tags": [
+   "Nicolas Jackson",
+   "Chelsea",
+   "Premier League",
+   "Football Bangla",
+   "Senegal Football",
+   "Chelsea striker",
+   "Bangla Football Analysis",
+   "প্রিমিয়ার লিগ",
+   "ফুটবল খবর",
+   "চেলসি"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#NicolasJackson",
+   "#ChelseaFC",
+   "#PremierLeague",
+   "#FootballBangla"
+  ],
+  "thumbnail_text": "প্রতিভা নাকি ভুল?",
+  "category_id": "17",
+  "narration": "একই ম্যাচে অবিশ্বাস্য গোল, আবার সহজ সুযোগ নষ্ট! তিনি কি আসল তারকা, নাকি শুধুই হতাশা? সেনেগালের ধূলিময় রাস্তা থেকে লন্ডনের আলো ঝলমলে প্রিমিয়ার লিগ—নিকোলাস জ্যাকসনের উত্থান যেন এক রূপকথা। লন্ডনের শীর্ষ ক্লাবে নয় নম্বর জার্সির চাপ নিয়ে তিনি মাঠে নামেন অবিশ্বাস্য গতি আর প্রেসিং নিয়ে। ক্ষিপ্র ড্রিবলিং আর অনবদ্য মুভমেন্ট দিয়ে প্রতিপক্ষের শক্তিশালী ডিফেন্স মুহূর্তেই তছনছ করে দেন তিনি। কিন্তু পরক্ষণেই সহজতম সুযোগ পেয়েও অদ্ভুত ভুলে বল বাইরে পাঠিয়ে সমর্থকদের হতাশায় ভাসান! এই তীব্র বৈপরীত্যই জ্যাকসনকে বানিয়ে তুলেছে প্রিমিয়ার লিগের সবচেয়ে বিতর্কিত ও আলোচিত স্ট্রাইকার। জ্যাকসন কি একদিন বিশ্বসেরা ফিনিশার হতে পারবেন? কমেন্টে আপনার মতামত জানান আর ফলো করে পাশে থাকুন!",
+  "seconds": 47.4,
+  "credits": [
+   "Coverr-Free-Footage (Pixabay)",
+   "ImagesInMotion (Pixabay)",
+   "Matthias_Groeneveld (Pixabay)",
+   "Muhsaleh (Pixabay)",
+   "ahrr_791 (Pixabay)",
+   "fokus_media (Pixabay)"
+  ],
+  "asset": "20261213-1802-e89c.mp4",
+  "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261213-1802-e89c.mp4",
+  "thumb": "data/thumbs/20261213-1802-e89c.jpg",
   "status": "waiting"
  }
 }

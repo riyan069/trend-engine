@@ -8,16 +8,25 @@
    "pixabay_calls": 21,
    "runs": 1,
    "minutes": 9.71
+  },
+  "2026-12-14": {
+   "gemini_calls": 4,
+   "gemini_in": 1730,
+   "gemini_out": 4278,
+   "tts_chars": 656,
+   "pixabay_calls": 7,
+   "runs": 1,
+   "minutes": 5.11
   }
  },
  "totals": {
-  "gemini_calls": 6,
-  "gemini_in": 1464,
-  "gemini_out": 5122,
-  "tts_chars": 3900,
-  "pixabay_calls": 21,
-  "runs": 1,
-  "minutes": 9.71
+  "gemini_calls": 10,
+  "gemini_in": 3194,
+  "gemini_out": 9400,
+  "tts_chars": 4556,
+  "pixabay_calls": 28,
+  "runs": 2,
+  "minutes": 14.82
  },
  "limits": {
   "gemini_calls": 250,

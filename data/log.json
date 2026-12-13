@@ -164,5 +164,153 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-13T17:58:01+00:00",
+  "run": "49143713254",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (manual run, approval mode)"
+ },
+ {
+  "t": "2026-12-13T17:58:01+00:00",
+  "run": "49143713254",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: youtube, facebook"
+ },
+ {
+  "t": "2026-12-13T17:58:01+00:00",
+  "run": "49143713254",
+  "step": "approve",
+  "level": "info",
+  "msg": "You rejected: বাংলাদেশ বনাম দক্ষিণ আফ্রিকা: টি-টোয়েন্টিতে প্রোটিয়ারা কেন সবচেয়ে কঠিন?"
+ },
+ {
+  "t": "2026-12-13T17:58:02+00:00",
+  "run": "49143713254",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-13T17:58:02+00:00",
+  "run": "49143713254",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "parma vs fiorentina (2,000+)",
+    "real sociedad vs getafe (1,000+)",
+    "bundesliga (500+)",
+    "sunderland a.f.c. vs nottingham forest standings (500+)",
+    "বাংলাদেশ বনাম দক্ষিণ আফ্রিকা (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-13T17:59:08+00:00",
+  "run": "49143713254",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-13T18:00:36+00:00",
+  "run": "49143713254",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 1081 tokens in, 1365 out"
+ },
+ {
+  "t": "2026-12-13T18:00:36+00:00",
+  "run": "49143713254",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Nicolas Jackson: The Most Polarizing Striker in the Premier League\" for a short video (score 88)",
+  "detail": {
+   "why": "Chelsea and Premier League banter content drives high engagement and comment debates among young Bangladeshi football viewers.",
+   "audience": "English Premier League and Chelsea fans in Bangladesh aged 16-35 (500K+ reach)"
+  }
+ },
+ {
+  "t": "2026-12-13T18:00:36+00:00",
+  "run": "49143713254",
+  "step": "research",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-13T18:00:36+00:00",
+  "run": "49143713254",
+  "step": "research",
+  "level": "warn",
+  "msg": "Gemini web search not available on the free tier right now (Gemini error 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded y). Using Google News instead."
+ },
+ {
+  "t": "2026-12-13T18:00:37+00:00",
+  "run": "49143713254",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 0 recent news articles about the topic",
+  "detail": {
+   "headlines": []
+  }
+ },
+ {
+  "t": "2026-12-13T18:02:05+00:00",
+  "run": "49143713254",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 649 tokens in, 769 out"
+ },
+ {
+  "t": "2026-12-13T18:02:05+00:00",
+  "run": "49143713254",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 7 scenes",
+  "detail": {
+   "title": "Nicolas Jackson কি ফ্লপ নাকি সুপারস্টার? চেলসির সবচেয়ে বিতর্কিত স্ট্রাইকার!"
+  }
+ },
+ {
+  "t": "2026-12-13T18:02:31+00:00",
+  "run": "49143713254",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/7 ready (34s so far)"
+ },
+ {
+  "t": "2026-12-13T18:02:43+00:00",
+  "run": "49143713254",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 7/7 ready (47s so far)"
+ },
+ {
+  "t": "2026-12-13T18:03:04+00:00",
+  "run": "49143713254",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 47 seconds, 28.4 MB"
+ },
+ {
+  "t": "2026-12-13T18:03:07+00:00",
+  "run": "49143713254",
+  "step": "plan",
+  "level": "info",
+  "msg": "Waiting for your approval in the dashboard"
+ },
+ {
+  "t": "2026-12-13T18:03:07+00:00",
+  "run": "49143713254",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
