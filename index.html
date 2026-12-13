@@ -83,6 +83,7 @@ td img{width:64px;border-radius:6px;display:block}
 .banner{background:var(--accs);border-radius:12px;padding:14px 16px}
 .empty{color:var(--soft);padding:16px 0}
 .free{font:700 28px "Red Hat Display",sans-serif;color:var(--ok)}
+#toast.err{background:#b00038;cursor:pointer}
 #toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--band);color:#fff;padding:12px 18px;border-radius:10px;font-weight:600;display:none;z-index:9;max-width:90vw}
 a{color:var(--acc)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--soft)}.stack td:empty{display:none}}
@@ -186,7 +187,7 @@ $('#s-language').addEventListener('change',e=>fillVoices(e.target.value));
 $('#repo').textContent=REPO||'not detected';
 $('#guide').href=REPO?`https://github.com/${REPO}/blob/main/SETUP.md`:'#';
 
-function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',3500)}
+function toast(t,err){const e=$('#toast');e.textContent=t+(err?'  (tap to close)':'');e.classList.toggle('err',!!err);e.style.display='block';clearTimeout(toast.t);if(!err)toast.t=setTimeout(()=>e.style.display='none',4000);if(err)console.error('[dashboard]',t)}
 async function api(p,o={}){
   const h={'Accept':'application/vnd.github+json',...(o.headers||{})};if(KEY)h.Authorization='Bearer '+KEY;
   const r=await fetch('https://api.github.com/repos/'+REPO+p,{...o,headers:h});
@@ -203,12 +204,16 @@ const b64e=s=>btoa(String.fromCharCode(...new TextEncoder().encode(s)));
 const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
 async function editControl(fn,msg){
   if(!KEY){toast('Add your GitHub key in Setup first');location.hash='setup';throw new Error('no key')}
-  for(let i=0;i<3;i++){
-    const j=await (await api('/contents/control.json?ref=main&t='+Date.now())).json();
+  let last='';
+  for(let i=0;i<4;i++){
+    // read the file at the exact latest commit, so the version we change is never stale
+    const head=await (await api('/commits/main?t='+Date.now(),{headers:{Accept:'application/vnd.github.sha'}})).text();
+    const j=await (await api('/contents/control.json?ref='+head.trim())).json();
     const c=JSON.parse(b64d(j.content));fn(c);
     try{await api('/contents/control.json',{method:'PUT',body:JSON.stringify({message:msg,content:b64e(JSON.stringify(c,null,1)+'\n'),sha:j.sha,branch:'main'})});D.ctl=c;return c}
-    catch(e){if(!String(e.message).startsWith('409'))throw e}
+    catch(e){last=e.message;if(!/^(409|422)/.test(last))throw e;await new Promise(r=>setTimeout(r,1500*(i+1)))}
   }
+  throw new Error('GitHub kept reporting a conflict ('+last.slice(0,80)+'). Wait a minute and try again.');
 }
 const dispatch=()=>api('/actions/workflows/engine.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});
 const ago=t=>{if(!t)return 'never';const m=Math.round((Date.now()-new Date(t))/60000);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
@@ -249,7 +254,7 @@ $('#queuelist').addEventListener('click',async e=>{
   b.disabled=true;
   try{await editControl(c=>{c.decisions=c.decisions||{};c.decisions[id]=d},`${d.action} ${id}`);toast(d.action==='approve'?'Approved. It will post within the hour.':'Rejected.');
     if(d.action==='approve')dispatch().catch(()=>{});renderQueue()}
-  catch(err){b.disabled=false;if(err.message!=='no key')toast('Could not save: '+err.message)}
+  catch(err){b.disabled=false;if(err.message!=='no key')toast('Could not save: '+err.message,1)}
 });
 function renderAnalysis(){
   const t=D.trends||{};
@@ -300,19 +305,20 @@ $('#power').addEventListener('click',async()=>{
   const on=!D.ctl.running;$('#power').disabled=true;
   try{await editControl(c=>c.running=on,on?'Start engine':'Stop engine');
     if(on){await api('/actions/workflows/engine.yml/enable',{method:'PUT'}).catch(()=>{});await dispatch();toast('Started. The first cycle is running now.')}else toast('Stopped. No more videos will be made.');
-    renderTop()}catch(e){if(e.message!=='no key')toast('Could not change: '+e.message)}
+    renderTop()}catch(e){if(e.message!=='no key')toast('Could not change: '+e.message,1)}
   $('#power').disabled=false;
 });
-$('#runnow').addEventListener('click',async()=>{try{if(!KEY){toast('Add your GitHub key in Setup first');return}await dispatch();toast('A cycle is starting. Watch Live activity.');setTimeout(renderRuns,4000)}catch(e){toast('Could not start: '+e.message)}});
-for(const m of ['approval','auto'])$('#m-'+m).addEventListener('click',async()=>{try{await editControl(c=>c.mode=m,'Mode '+m);renderTop();toast(m==='auto'?'Auto mode: videos post by themselves at your posting hours.':'Approval mode: you approve every video.')}catch(e){if(e.message!=='no key')toast('Could not change: '+e.message)}});
+$('#runnow').addEventListener('click',async()=>{try{if(!KEY){toast('Add your GitHub key in Setup first');return}await dispatch();toast('A cycle is starting. Watch Live activity.');setTimeout(renderRuns,4000)}catch(e){toast('Could not start: '+e.message,1)}});
+for(const m of ['approval','auto'])$('#m-'+m).addEventListener('click',async()=>{try{await editControl(c=>c.mode=m,'Mode '+m);renderTop();toast(m==='auto'?'Auto mode: videos post by themselves at your posting hours.':'Approval mode: you approve every video.')}catch(e){if(e.message!=='no key')toast('Could not change: '+e.message,1)}});
 $('#sf').addEventListener('submit',async e=>{e.preventDefault();
   try{await editControl(c=>{c.region=$('#s-region').value;c.language=$('#s-language').value;c.voice=$('#s-voice').value;c.shorts_per_day=+$('#s-shorts').value;c.long_per_day=+$('#s-long').value;c.long_minutes=+$('#s-min').value;
     c.post_hours=$('#s-hours').value.split(',').map(x=>parseInt(x)).filter(x=>x>=0&&x<24);c.timezone=$('#s-tz').value.trim()||'UTC';c.max_waiting=+$('#s-wait').value||6;
     c.platforms={youtube:$('#s-yt').value==='1',facebook:$('#s-fb').value==='1'};c.youtube_privacy=$('#s-priv').value;c.voice_engine=$('#s-vengine').value;c.gemini_voice=$('#s-gvoice').value;c.visual_style=$('#s-visual').value;c.avoid=$('#s-avoid').value},'Update settings');toast('Settings saved.')}
-  catch(err){if(err.message!=='no key')toast('Could not save: '+err.message)}});
+  catch(err){if(err.message!=='no key')toast('Could not save: '+err.message,1)}});
 $('#kf').addEventListener('submit',e=>{e.preventDefault();KEY=$('#key').value.trim();ls('te-key',KEY||null);$('#key').value='';toast('Key saved on this device.');load()});
 $('#forget').addEventListener('click',()=>{KEY='';ls('te-key',null);toast('Key removed.');render()});
 $('#lvl').addEventListener('change',renderLog);
+$('#toast').addEventListener('click',()=>$('#toast').style.display='none');
 load();const timer=setInterval(load,45000);
 }
 </script>
