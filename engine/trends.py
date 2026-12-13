@@ -1,0 +1,62 @@
+"""Trend sources: Google Trends (RSS) and YouTube trending (Data API)."""
+import re
+import xml.etree.ElementTree as ET
+import requests
+
+from .util import log, use, now_utc, parse_iso
+
+NS = {"ht": "https://trends.google.com/trending/rss"}
+
+
+def _num(s):
+    s = (s or "").replace(",", "").replace("+", "").strip().upper()
+    m = re.match(r"([\d.]+)\s*([KM]?)", s)
+    if not m:
+        return 0
+    n = float(m.group(1))
+    return int(n * {"K": 1e3, "M": 1e6}.get(m.group(2), 1))
+
+
+def google_trends(geo):
+    url = f"https://trends.google.com/trending/rss?geo={geo}"
+    try:
+        r = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+        r.raise_for_status()
+        root = ET.fromstring(r.content)
+    except Exception as e:
+        log("trends", f"Google Trends unavailable for {geo}: {e}", "warn")
+        return []
+    out = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        traffic = it.findtext("ht:approx_traffic", namespaces=NS)
+        news = [n.findtext("ht:news_item_title", namespaces=NS) for n in it.findall("ht:news_item", NS)]
+        out.append({"title": title, "searches": _num(traffic), "news": [x for x in news if x][:2]})
+    out.sort(key=lambda x: x["searches"], reverse=True)
+    log("trends", f"Google Trends {geo}: {len(out)} rising searches",
+        top=[f'{x["title"]} ({x["searches"]:,}+)' for x in out[:5]])
+    return out
+
+
+def youtube_popular(yt, region):
+    if not yt:
+        return []
+    try:
+        res = yt.videos().list(part="snippet,statistics", chart="mostPopular",
+                               regionCode=region, maxResults=50).execute()
+        use("yt_units", 1)
+    except Exception as e:
+        log("trends", f"YouTube trending unavailable: {e}", "warn")
+        return []
+    out = []
+    now = now_utc()
+    for v in res.get("items", []):
+        views = int(v.get("statistics", {}).get("viewCount", 0))
+        pub = parse_iso(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
+        hours = max(1, (now - pub).total_seconds() / 3600) if pub else 24
+        out.append({"title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"],
+                    "views": views, "views_per_hour": int(views / hours)})
+    out.sort(key=lambda x: x["views_per_hour"], reverse=True)
+    log("trends", f"YouTube trending {region}: {len(out)} videos",
+        top=[f'{x["title"][:60]} ({x["views_per_hour"]:,}/h)' for x in out[:5]])
+    return out

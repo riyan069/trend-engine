@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trend engine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef1f7,#070f26);--panel:light-dark(#fff,#0f1b3d);--ink:light-dark(#0b1630,#e8ecf6);--soft:light-dark(#56607a,#9aa6c4);--line:light-dark(#d9deea,#22305a);--band:#0b1f4b;--acc:#e0115f;--accs:light-dark(#fde6ef,#3a0f25);--ok:#12a150;--warn:#d98a00}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0}
+html{scroll-padding-top:64px}
+header{background:var(--band);color:#fff;padding:22px 16px 26px}
+.wrap{max-width:1240px;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+h1{font-size:clamp(30px,5vw,44px)}
+#state{margin:6px 0 0;color:#c9d3ee}
+.pill{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:#fff}
+.dot{width:12px;height:12px;border-radius:50%;background:#8893b0}
+.on .dot{background:#2ee07a;box-shadow:0 0 0 4px #2ee07a33}
+.ctrls{display:flex;flex-wrap:wrap;gap:10px}
+button{font:600 16px "Red Hat Text",sans-serif;min-height:44px;border-radius:10px;border:0;cursor:pointer;padding:0 18px}
+button:disabled{opacity:.55;cursor:not-allowed}
+.big{background:var(--acc);color:#fff;font-size:18px;padding:0 26px}
+.ghost{background:transparent;color:#fff;border:1.5px solid #ffffff88}
+.btn{background:var(--band);color:#fff}
+.out{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.rej{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+.seg{display:inline-flex;border:1.5px solid #ffffff88;border-radius:10px;overflow:hidden}
+.seg button{border-radius:0;background:transparent;color:#fff}
+.seg button[aria-pressed=true]{background:#fff;color:var(--band)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+nav{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 8px}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:14px 12px;font-weight:600;font-size:15px}
+nav a:hover{color:var(--acc)}
+main{padding:20px 16px 60px;display:grid;gap:20px}
+section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+section>h2{font-size:24px;margin-bottom:4px}
+.sub{color:var(--soft);font-size:14px;margin:0 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.kpi b{display:block;font:700 34px/1.1 "Red Hat Display",sans-serif}
+.kpi span{color:var(--soft);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card video,.card img.ph{width:100%;background:#000;max-height:420px;object-fit:contain;display:block}
+.card .b{padding:14px;display:grid;gap:10px}
+label{display:grid;gap:5px;font-weight:600;font-size:14px}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px;width:100%}
+textarea{min-height:90px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row>*{flex:1}
+.meta{font-size:14px;color:var(--soft)}
+.tag{display:inline-block;background:var(--accs);color:var(--ink);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center}
+.bar .tr{grid-column:1/-1;height:10px;background:var(--bg);border-radius:99px;overflow:hidden}
+.bar .tr i{display:block;height:100%;background:var(--band);border-radius:99px}
+:root:not([data-theme=light]) .bar .tr i{background:light-dark(var(--band),#6d8ef0)}
+.bar.pick .tr i{background:var(--acc)}
+.bar small{color:var(--soft);grid-column:1/-1;font-size:13px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+ol,ul{margin:0;padding-inline-start:20px}
+li{margin:3px 0}
+#log{display:grid;gap:2px;max-height:560px;overflow:auto;font-size:14px}
+.ev{display:grid;grid-template-columns:70px minmax(0,1fr);gap:10px;padding:7px 4px;border-bottom:1px solid var(--line)}
+.ev time{color:var(--soft);font-variant-numeric:tabular-nums}
+.ev b{font-weight:600;margin-inline-end:6px}
+.ev.warn b{color:var(--warn)}.ev.error b{color:var(--acc)}
+.ev details{color:var(--soft);font-size:13px}
+.ev pre{white-space:pre-wrap;margin:4px 0 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:start;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:13px;color:var(--soft);font-weight:600}
+td img{width:64px;border-radius:6px;display:block}
+.scroll{overflow-x:auto}
+.ok{color:var(--ok);font-weight:600}.no{color:var(--acc);font-weight:600}
+.banner{background:var(--accs);border-radius:12px;padding:14px 16px}
+.empty{color:var(--soft);padding:16px 0}
+.free{font:700 28px "Red Hat Display",sans-serif;color:var(--ok)}
+#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--band);color:#fff;padding:12px 18px;border-radius:10px;font-weight:600;display:none;z-index:9;max-width:90vw}
+a{color:var(--acc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--soft)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div class="wrap top">
+<div>
+<h1>Trend engine</h1>
+<div class="pill" id="pill"><span class="dot"></span><span id="pilltext">Loading…</span></div>
+<p id="state"></p>
+</div>
+<div class="ctrls">
+<button class="big" id="power" disabled>Start</button>
+<button class="ghost" id="runnow" disabled>Run one cycle now</button>
+<div class="seg" role="group" aria-label="Posting mode"><button id="m-approval" aria-pressed="true">Approval</button><button id="m-auto" aria-pressed="false">Auto</button></div>
+</div>
+</div></header>
+<nav><div class="wrap">
+<a href="#queue">Approve</a><a href="#analysis">Trend analysis</a><a href="#credits">Credits used</a><a href="#activity">Live activity</a><a href="#library">Videos</a><a href="#settings">Settings</a><a href="#setup">Setup</a>
+</div></nav>
+<main class="wrap">
+<div id="nokey" class="banner" hidden>To start, stop or approve from this page, add your GitHub key in <a href="#setup">Setup</a>. Until then the page is read-only.</div>
+<div class="kpis" id="kpis"></div>
+
+<section id="queue"><h2>Waiting for your approval</h2>
+<p class="sub">Watch each video, fix the title if you like, then approve. Approved videos are posted in the next cycle (within an hour). In Auto mode, videos skip this step.</p>
+<div class="grid" id="queuelist"></div></section>
+
+<section id="analysis"><h2>Latest trend analysis</h2>
+<p class="sub" id="ansub"></p>
+<div class="two">
+<div><h3 style="font-size:18px;margin-bottom:10px">Ideas ranked by expected views</h3><div class="bars" id="cands"></div></div>
+<div><h3 style="font-size:18px;margin-bottom:10px">Raw signals</h3>
+<p class="meta" style="margin:0 0 6px">Google searches rising now</p><ol id="gt"></ol>
+<p class="meta" style="margin:14px 0 6px">Fastest YouTube trending videos (views per hour)</p><ol id="yp"></ol></div>
+</div></section>
+
+<section id="credits"><h2>Credits and usage</h2>
+<p class="sub">Everything runs on free tiers. Bars show today's use against each free daily limit.</p>
+<div class="two"><div class="bars" id="usebars"></div>
+<div><p class="meta" style="margin:0">Money spent</p><div class="free">$0.00</div>
+<div class="scroll"><table id="usetable"></table></div></div></div></section>
+
+<section id="activity"><h2>Live activity</h2>
+<div class="row" style="margin-bottom:10px"><select id="lvl" aria-label="Filter"><option value="">Everything</option><option value="warn">Warnings and errors</option><option value="error">Errors only</option></select><div id="runs" class="meta" style="flex:2"></div></div>
+<div id="log"></div></section>
+
+<section id="library"><h2>All videos</h2><div class="scroll"><table class="stack" id="lib"></table></div></section>
+
+<section id="settings"><h2>Settings</h2>
+<p class="sub">Saved to the engine; used from the next cycle.</p>
+<form id="sf" style="display:grid;gap:14px">
+<div class="row"><label>Country to follow trends in<select id="s-region"></select></label>
+<label>Video language<select id="s-language"></select></label>
+<label>Voice<select id="s-voice"></select></label></div>
+<div class="row"><label>Shorts / Reels per day<input id="s-shorts" type="number" min="0" max="5"></label>
+<label>Long videos per day<input id="s-long" type="number" min="0" max="3"></label>
+<label>Long video length (minutes)<input id="s-min" type="number" min="2" max="15"></label></div>
+<div class="row"><label>Posting hours (Auto mode)<input id="s-hours" placeholder="9, 13, 18, 21"></label>
+<label>Time zone<input id="s-tz" placeholder="Asia/Dhaka"></label>
+<label>Max videos waiting<input id="s-wait" type="number" min="1" max="20"></label></div>
+<div class="row"><label>Post to YouTube<select id="s-yt"><option value="1">Yes</option><option value="0">No</option></select></label>
+<label>Post to Facebook<select id="s-fb"><option value="1">Yes</option><option value="0">No</option></select></label>
+<label>YouTube visibility<select id="s-priv"><option>public</option><option>unlisted</option><option>private</option></select></label></div>
+<label>Topics to avoid<input id="s-avoid"></label>
+<div><button class="btn" type="submit" id="ssave">Save settings</button></div>
+</form>
+<p class="meta">YouTube allows about 6 uploads a day on a free project. More than 5 videos a day is not recommended.</p></section>
+
+<section id="setup"><h2>Setup</h2>
+<p class="sub">Keys are kept safely in GitHub secrets. See the step-by-step guide in <a id="guide" href="#">SETUP.md</a>.</p>
+<div class="scroll"><table id="health"></table></div>
+<form id="kf" style="display:grid;gap:10px;margin-top:16px">
+<label>Your GitHub key (fine-grained token with Contents and Actions: read and write, for this repository only)<input id="key" type="password" autocomplete="off"></label>
+<div class="row"><button class="btn" type="submit">Save key on this device</button><button class="out" type="button" id="forget">Forget key</button></div>
+<p class="meta">Stored only in this browser. Repository: <b id="repo"></b></p>
+</form></section>
+</main>
+<div id="toast" role="status"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Number(n||0).toLocaleString();
+const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){return null}};
+const host=location.hostname,path=location.pathname.split('/').filter(Boolean);
+let REPO=ls('te-repo')||(host.endsWith('.github.io')?host.split('.')[0]+'/'+(path[0]||''):'');
+let KEY=ls('te-key')||'';
+let D={ctl:{},videos:{},trends:{},usage:{days:{}},log:[],health:{},status:{}};
+const VOICES={Bangla:['bn-BD-NabanitaNeural','bn-BD-PradeepNeural','bn-IN-TanishaaNeural','bn-IN-BashkarNeural'],English:['en-US-AndrewNeural','en-US-AvaNeural','en-GB-RyanNeural','en-IN-NeerjaNeural'],Hindi:['hi-IN-SwaraNeural','hi-IN-MadhurNeural'],Urdu:['ur-PK-UzmaNeural','ur-PK-AsadNeural'],Arabic:['ar-SA-HamedNeural','ar-SA-ZariyahNeural'],Spanish:['es-MX-JorgeNeural','es-ES-ElviraNeural']};
+const REGIONS={BD:'Bangladesh',IN:'India',PK:'Pakistan',US:'United States',GB:'United Kingdom',AE:'UAE',SA:'Saudi Arabia',MY:'Malaysia',CA:'Canada',AU:'Australia'};
+$('#s-region').innerHTML=Object.entries(REGIONS).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+$('#s-language').innerHTML=Object.keys(VOICES).map(k=>`<option>${k}</option>`).join('');
+const fillVoices=(l,v)=>{$('#s-voice').innerHTML=(VOICES[l]||[]).map(x=>`<option${x===v?' selected':''}>${x}</option>`).join('')};
+$('#s-language').addEventListener('change',e=>fillVoices(e.target.value));
+$('#repo').textContent=REPO||'not detected';
+$('#guide').href=REPO?`https://github.com/${REPO}/blob/main/SETUP.md`:'#';
+
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',3500)}
+async function api(p,o={}){
+  const h={'Accept':'application/vnd.github+json',...(o.headers||{})};if(KEY)h.Authorization='Bearer '+KEY;
+  const r=await fetch('https://api.github.com/repos/'+REPO+p,{...o,headers:h});
+  if(!r.ok&&r.status!==204)throw new Error(r.status+' '+(await r.text()).slice(0,140));
+  return r.status===204?null:r;
+}
+async function read(file,def){
+  try{
+    if(KEY&&REPO){const r=await api('/contents/'+file+'?ref=main&t='+Date.now(),{headers:{Accept:'application/vnd.github.raw+json'}});return JSON.parse(await r.text())}
+    const r=await fetch(file+'?t='+Date.now());if(!r.ok)return def;return await r.json();
+  }catch(e){return def}
+}
+const b64e=s=>btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
+async function editControl(fn,msg){
+  if(!KEY){toast('Add your GitHub key in Setup first');location.hash='setup';throw new Error('no key')}
+  for(let i=0;i<3;i++){
+    const j=await (await api('/contents/control.json?ref=main&t='+Date.now())).json();
+    const c=JSON.parse(b64d(j.content));fn(c);
+    try{await api('/contents/control.json',{method:'PUT',body:JSON.stringify({message:msg,content:b64e(JSON.stringify(c,null,1)+'\n'),sha:j.sha,branch:'main'})});D.ctl=c;return c}
+    catch(e){if(!String(e.message).startsWith('409'))throw e}
+  }
+}
+const dispatch=()=>api('/actions/workflows/engine.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});
+const ago=t=>{if(!t)return 'never';const m=Math.round((Date.now()-new Date(t))/60000);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
+const localDay=d=>{const x=new Date(d);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')};
+
+function renderTop(){
+  const c=D.ctl,on=!!c.running;
+  $('#pill').classList.toggle('on',on);$('#pilltext').textContent=on?'Running 24/7':'Stopped';
+  const nxt=new Date();nxt.setMinutes(17,0,0);if(nxt<new Date())nxt.setHours(nxt.getHours()+1);
+  $('#state').textContent=`Last cycle ${ago(D.status.last_run)}`+(on?` · next cycle around ${nxt.toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})}`:' · press Start to begin');
+  $('#power').textContent=on?'Stop':'Start';$('#power').disabled=!REPO;$('#runnow').disabled=!REPO;
+  $('#m-approval').setAttribute('aria-pressed',c.mode!=='auto');$('#m-auto').setAttribute('aria-pressed',c.mode==='auto');
+  $('#nokey').hidden=!!KEY;
+  const vids=Object.values(D.videos),today=localDay(Date.now());
+  const made=vids.filter(v=>localDay(v.created)===today).length,target=(+c.shorts_per_day||0)+(+c.long_per_day||0);
+  const views=vids.reduce((a,v)=>a+(v.stats?.total_views||0),0);
+  const k=[[made+' / '+target,'videos made today'],[vids.filter(v=>v.status==='posted').length,'videos posted'],[fmt(views),'total views tracked'],[vids.filter(v=>v.status==='waiting').length,'waiting for you']];
+  $('#kpis').innerHTML=k.map(([a,b])=>`<div class="kpi"><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('');
+}
+function renderQueue(){
+  const dec=D.ctl.decisions||{};
+  const q=Object.values(D.videos).filter(v=>['waiting','approved','ready'].includes(v.status)).sort((a,b)=>b.created.localeCompare(a.created));
+  $('#queuelist').innerHTML=q.length?q.map(v=>{const d=dec[v.id]||{};const st=v.status==='ready'?`Auto-posting ${ago(v.post_at).replace(' ago','')==='just now'?'soon':'at '+new Date(v.post_at).toLocaleString()}`:v.status==='approved'||d.action==='approve'?'Approved: posts in the next cycle':d.action==='reject'?'Rejected: removed in the next cycle':'';
+  return `<article class="card" data-id="${esc(v.id)}"><video controls preload="none" playsinline poster="${esc(v.thumb)}" src="${esc(v.url)}"></video>
+  <div class="b"><div><span class="tag">${v.type==='short'?'Short / Reel':'Long video'}</span> <span class="meta">${Math.round(v.seconds||0)}s · score ${esc(v.score)} · ${esc(ago(v.created))}</span></div>
+  <div class="meta"><b>${esc(v.topic)}</b>: ${esc(v.why)}</div>
+  <label>YouTube title<input data-f="title_youtube" value="${esc(d.title_youtube||v.title_youtube)}" maxlength="100"></label>
+  <label>Facebook title<input data-f="title_facebook" value="${esc(d.title_facebook||v.title_facebook)}" maxlength="250"></label>
+  <details><summary>Description, caption and script</summary><label>YouTube description<textarea data-f="description">${esc(d.description||v.description)}</textarea></label><label>Facebook caption<textarea data-f="facebook_caption">${esc(d.facebook_caption||v.facebook_caption)}</textarea></label><p class="meta">${esc((v.hashtags||[]).join(' '))}</p><p class="meta">${esc(v.narration)}</p></details>
+  ${st?`<p class="tag">${esc(st)}</p>`:`<div class="row"><button class="btn" data-a="approve">Approve and post</button><button class="rej" data-a="reject">Reject</button></div>`}
+  <a class="meta" href="${esc(v.url)}">Download video</a></div></article>`}).join(''):'<p class="empty">Nothing waiting. New videos appear here as the engine makes them.</p>';
+}
+$('#queuelist').addEventListener('click',async e=>{
+  const b=e.target.closest('[data-a]');if(!b)return;const card=b.closest('[data-id]'),id=card.dataset.id;
+  const d={action:b.dataset.a};card.querySelectorAll('[data-f]').forEach(i=>d[i.dataset.f]=i.value);
+  b.disabled=true;
+  try{await editControl(c=>{c.decisions=c.decisions||{};c.decisions[id]=d},`${d.action} ${id}`);toast(d.action==='approve'?'Approved. It will post within the hour.':'Rejected.');
+    if(d.action==='approve')dispatch().catch(()=>{});renderQueue()}
+  catch(err){b.disabled=false;if(err.message!=='no key')toast('Could not save: '+err.message)}
+});
+function renderAnalysis(){
+  const t=D.trends||{};
+  $('#ansub').textContent=t.time?`${ago(t.time)} · ${t.summary||''}`:'No analysis yet. It appears after the first cycle that makes a video.';
+  const c=t.candidates||[];
+  $('#cands').innerHTML=c.length?c.map(x=>`<div class="bar${x.topic===t.chosen?' pick':''}"><span><b>${esc(x.topic)}</b>${x.topic===t.chosen?' <span class="tag">chosen</span>':''} <span class="meta">${esc(x.best_format)} · risk ${esc(x.risk)}</span></span><b>${esc(x.score)}</b><div class="tr"><i style="width:${Math.max(2,Math.min(100,+x.score||0))}%"></i></div><small>${esc(x.angle)} · ${esc(x.audience)} · ${esc(x.signals)}</small></div>`).join(''):'<p class="empty">Waiting for the first analysis.</p>';
+  $('#gt').innerHTML=(t.google_trends||[]).slice(0,10).map(x=>`<li>${esc(x.title)} <span class="meta">${fmt(x.searches)}+ searches</span></li>`).join('')||'<li class="meta">None yet</li>';
+  $('#yp').innerHTML=(t.youtube_trending||[]).slice(0,10).map(x=>`<li>${esc(x.title)} <span class="meta">${fmt(x.views_per_hour)}/h</span></li>`).join('')||'<li class="meta">Needs the YouTube connection</li>';
+}
+function renderUsage(){
+  const u=D.usage||{days:{}},days=Object.keys(u.days||{}).sort(),today=u.days[localDay(Date.now())]||u.days[days.at(-1)]||{};
+  const L=u.limits||{gemini_calls:250,yt_units:10000,pexels_calls:4800,fb_calls:4800};
+  const rows=[['AI requests (Gemini)','gemini_calls',L.gemini_calls],['AI tokens read','gemini_in'],['AI tokens written','gemini_out'],['YouTube API units','yt_units',L.yt_units],['Stock footage requests','pexels_calls',L.pexels_calls],['Voice characters','tts_chars'],['Facebook API calls','fb_calls',L.fb_calls],['Cloud minutes','minutes'],['Engine cycles','runs']];
+  $('#usebars').innerHTML=rows.map(([n,k,l])=>{const v=today[k]||0;return `<div class="bar"><span>${n}</span><b>${fmt(v)}${l?' / '+fmt(l):''}</b>${l?`<div class="tr"><i style="width:${Math.min(100,v/l*100)}%"></i></div>`:''}</div>`}).join('');
+  const last=days.slice(-7).reverse();
+  $('#usetable').innerHTML=`<tr><th>Day</th><th>AI tokens</th><th>Minutes</th><th>YT units</th></tr>`+last.map(d=>{const x=u.days[d];return `<tr><td>${esc(d.slice(5))}</td><td>${fmt((x.gemini_in||0)+(x.gemini_out||0))}</td><td>${fmt(x.minutes)}</td><td>${fmt(x.yt_units)}</td></tr>`}).join('')+`<tr><td><b>All time</b></td><td><b>${fmt((u.totals?.gemini_in||0)+(u.totals?.gemini_out||0))}</b></td><td><b>${fmt(u.totals?.minutes)}</b></td><td><b>${fmt(u.totals?.yt_units)}</b></td></tr>`;
+}
+function renderLog(){
+  const f=$('#lvl').value,ev=(D.log||[]).filter(e=>!f||(f==='warn'?e.level!=='info':e.level==='error')).slice(-200).reverse();
+  $('#log').innerHTML=ev.length?ev.map(e=>`<div class="ev ${esc(e.level)}"><time title="${esc(e.t)}">${esc(new Date(e.t).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}))}</time><div><b>${esc(e.step)}</b>${esc(e.msg)}${e.detail?`<details><summary>details</summary><pre>${esc(JSON.stringify(e.detail,null,1))}</pre></details>`:''}</div></div>`).join(''):'<p class="empty">No activity yet.</p>';
+}
+async function renderRuns(){
+  try{const j=await (await api('/actions/runs?per_page=4')).json();
+    $('#runs').innerHTML='Cloud cycles: '+j.workflow_runs.map(r=>`<a href="${esc(r.html_url)}">${esc(r.status==='completed'?r.conclusion:r.status)} ${esc(ago(r.created_at))}</a>`).join(' · ')}catch(e){}
+}
+function renderLib(){
+  const v=Object.values(D.videos).sort((a,b)=>b.created.localeCompare(a.created));
+  $('#lib').innerHTML=`<thead><tr><th></th><th>Title</th><th>Status</th><th>Views</th><th>Links</th></tr></thead><tbody>`+(v.length?v.map(x=>`<tr><td><img src="${esc(x.thumb)}" alt=""></td><td><b>${esc(x.title_youtube)}</b><div class="meta">${x.type==='short'?'Short':'Long'} · ${esc(ago(x.created))}</div></td><td>${esc(x.status)}${x.errors?`<div class="meta">${esc(x.errors.at(-1))}</div>`:''}</td><td>${fmt(x.stats?.total_views)}${x.stats?` <span class="meta">(YT ${fmt(x.stats.yt_views)} · FB ${fmt(x.stats.fb_views)})</span>`:''}</td><td>${x.yt_id?`<a href="https://youtu.be/${esc(x.yt_id)}">YouTube</a> `:''}${x.fb_id?`<a href="https://www.facebook.com/${esc(x.fb_id)}">Facebook</a> `:''}<a href="${esc(x.url)}">File</a></td></tr>`).join(''):'<tr><td colspan="5" class="empty">No videos yet.</td></tr>')+'</tbody>';
+}
+function renderSettings(){
+  if(document.activeElement?.closest('#sf'))return;const c=D.ctl;
+  $('#s-region').value=c.region||'BD';$('#s-language').value=c.language||'Bangla';fillVoices($('#s-language').value,c.voice);
+  $('#s-shorts').value=c.shorts_per_day??3;$('#s-long').value=c.long_per_day??1;$('#s-min').value=c.long_minutes??6;
+  $('#s-hours').value=(c.post_hours||[]).join(', ');$('#s-tz').value=c.timezone||'';$('#s-wait').value=c.max_waiting??6;
+  $('#s-yt').value=c.platforms?.youtube===false?'0':'1';$('#s-fb').value=c.platforms?.facebook===false?'0':'1';$('#s-priv').value=c.youtube_privacy||'public';$('#s-avoid').value=c.avoid||'';
+}
+function renderHealth(){
+  const h=D.health||{},r=[['Google Gemini (AI writing)',h.gemini],['Pexels (stock footage)',h.pexels],['YouTube connection',h.youtube],['Facebook Page connection',h.facebook],['GitHub key on this device',!!KEY]];
+  $('#health').innerHTML=r.map(([n,v])=>`<tr><td>${n}</td><td class="${v?'ok':'no'}">${v?'Connected':(h.checked||n.startsWith('GitHub')?'Missing':'Checked after the first cycle')}</td></tr>`).join('');
+}
+function render(){renderTop();renderQueue();renderAnalysis();renderUsage();renderLog();renderLib();renderSettings();renderHealth()}
+async function load(){
+  if(!REPO){render();return}
+  const [ctl,videos,trends,usage,log,health,status]=await Promise.all([read('control.json',{}),read('data/videos.json',{}),read('data/trends.json',{}),read('data/usage.json',{days:{}}),read('data/log.json',[]),read('data/health.json',{}),read('data/status.json',{})]);
+  D={ctl,videos,trends,usage,log,health,status};render();renderRuns();
+}
+$('#power').addEventListener('click',async()=>{
+  const on=!D.ctl.running;$('#power').disabled=true;
+  try{await editControl(c=>c.running=on,on?'Start engine':'Stop engine');
+    if(on){await api('/actions/workflows/engine.yml/enable',{method:'PUT'}).catch(()=>{});await dispatch();toast('Started. The first cycle is running now.')}else toast('Stopped. No more videos will be made.');
+    renderTop()}catch(e){if(e.message!=='no key')toast('Could not change: '+e.message)}
+  $('#power').disabled=false;
+});
+$('#runnow').addEventListener('click',async()=>{try{if(!KEY){toast('Add your GitHub key in Setup first');return}await dispatch();toast('A cycle is starting. Watch Live activity.');setTimeout(renderRuns,4000)}catch(e){toast('Could not start: '+e.message)}});
+for(const m of ['approval','auto'])$('#m-'+m).addEventListener('click',async()=>{try{await editControl(c=>c.mode=m,'Mode '+m);renderTop();toast(m==='auto'?'Auto mode: videos post by themselves at your posting hours.':'Approval mode: you approve every video.')}catch(e){if(e.message!=='no key')toast('Could not change: '+e.message)}});
+$('#sf').addEventListener('submit',async e=>{e.preventDefault();
+  try{await editControl(c=>{c.region=$('#s-region').value;c.language=$('#s-language').value;c.voice=$('#s-voice').value;c.shorts_per_day=+$('#s-shorts').value;c.long_per_day=+$('#s-long').value;c.long_minutes=+$('#s-min').value;
+    c.post_hours=$('#s-hours').value.split(',').map(x=>parseInt(x)).filter(x=>x>=0&&x<24);c.timezone=$('#s-tz').value.trim()||'UTC';c.max_waiting=+$('#s-wait').value||6;
+    c.platforms={youtube:$('#s-yt').value==='1',facebook:$('#s-fb').value==='1'};c.youtube_privacy=$('#s-priv').value;c.avoid=$('#s-avoid').value},'Update settings');toast('Settings saved.')}
+  catch(err){if(err.message!=='no key')toast('Could not save: '+err.message)}});
+$('#kf').addEventListener('submit',e=>{e.preventDefault();KEY=$('#key').value.trim();ls('te-key',KEY||null);$('#key').value='';toast('Key saved on this device.');load()});
+$('#forget').addEventListener('click',()=>{KEY='';ls('te-key',null);toast('Key removed.');render()});
+$('#lvl').addEventListener('change',renderLog);
+load();const timer=setInterval(load,45000);
+}
+</script>
+</body>
+</html>

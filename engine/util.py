@@ -1,0 +1,133 @@
+"""Shared helpers: state files, control settings, logging and usage (credits) tracking."""
+import json
+import os
+import time
+import datetime as dt
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+WORK = ROOT / "work"
+DATA.mkdir(exist_ok=True)
+(DATA / "thumbs").mkdir(exist_ok=True)
+WORK.mkdir(exist_ok=True)
+
+RUN_ID = os.environ.get("GITHUB_RUN_ID", "local")
+STARTED = time.time()
+
+DEFAULT_CONTROL = {
+    "running": False,
+    "mode": "approval",
+    "region": "BD",
+    "language": "Bangla",
+    "voice": "bn-BD-NabanitaNeural",
+    "shorts_per_day": 3,
+    "long_per_day": 1,
+    "long_minutes": 6,
+    "post_hours": [9, 13, 18, 21],
+    "timezone": "Asia/Dhaka",
+    "platforms": {"youtube": True, "facebook": True},
+    "youtube_privacy": "public",
+    "avoid": "",
+    "max_waiting": 6,
+    "gemini_model": "gemini-flash-latest",
+    "facebook_api_version": "v23.0",
+    "decisions": {},
+}
+
+
+def load(name, default):
+    p = DATA / name
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def save(name, obj):
+    p = DATA / name
+    p.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def control():
+    try:
+        c = json.loads((ROOT / "control.json").read_text(encoding="utf-8"))
+    except Exception:
+        c = {}
+    out = dict(DEFAULT_CONTROL)
+    out.update(c)
+    return out
+
+
+def tz(ctl):
+    try:
+        return ZoneInfo(ctl.get("timezone") or "UTC")
+    except Exception:
+        return ZoneInfo("UTC")
+
+
+def now_utc():
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def iso(d=None):
+    return (d or now_utc()).isoformat(timespec="seconds")
+
+
+def parse_iso(s):
+    try:
+        return dt.datetime.fromisoformat(s)
+    except Exception:
+        return None
+
+
+# ---------- live log ----------
+_events = []
+
+
+def log(step, msg, level="info", **detail):
+    ev = {"t": iso(), "run": RUN_ID, "step": step, "level": level, "msg": msg}
+    if detail:
+        ev["detail"] = detail
+    _events.append(ev)
+    line = f"[{level.upper():5}] {step}: {msg}" + (f" {detail}" if detail else "")
+    try:
+        print(line, flush=True)
+    except UnicodeEncodeError:
+        print(line.encode("ascii", "replace").decode(), flush=True)
+
+
+def flush_log():
+    old = load("log.json", [])
+    save("log.json", (old + _events)[-1000:])
+
+
+# ---------- usage / credits ----------
+FREE_LIMITS = {
+    "gemini_calls": 250,      # typical free-tier requests per day for Flash models
+    "yt_units": 10000,        # YouTube Data API daily quota
+    "pexels_calls": 4800,     # 200 per hour
+    "tts_chars": None,        # Edge voices: no published limit
+    "fb_calls": 4800,         # Graph API: ~200 per user per hour
+}
+_usage = {}
+
+
+def use(key, n=1):
+    _usage[key] = _usage.get(key, 0) + n
+
+
+def flush_usage(ctl):
+    u = load("usage.json", {"days": {}, "totals": {}})
+    day = now_utc().astimezone(tz(ctl)).date().isoformat()
+    d = u["days"].setdefault(day, {})
+    _usage["runs"] = 1
+    _usage["minutes"] = round((time.time() - STARTED) / 60, 2)
+    for k, v in _usage.items():
+        d[k] = round(d.get(k, 0) + v, 2)
+        u["totals"][k] = round(u["totals"].get(k, 0) + v, 2)
+    u["days"] = dict(sorted(u["days"].items())[-60:])
+    u["limits"] = FREE_LIMITS
+    u["cost_usd"] = 0
+    save("usage.json", u)

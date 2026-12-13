@@ -1,0 +1,299 @@
+"""One engine cycle. GitHub Actions runs this every hour, 24/7.
+
+1. Apply your dashboard decisions (approve / reject / edits)
+2. Upload videos that are approved (or due, in auto mode)
+3. Learn: refresh views of posted videos
+4. If more videos are due today: analyse trends -> research -> script -> render -> queue
+"""
+import datetime as dt
+import os
+import shutil
+import subprocess
+import traceback
+import uuid
+
+from . import ai, trends, upload, video
+from .util import (DATA, ROOT, control, flush_log, flush_usage, iso, load, log, now_utc,
+                   parse_iso, save, tz)
+
+REPO = os.environ.get("GITHUB_REPOSITORY", "")
+RELEASE = "videos"
+
+
+def gh(*args):
+    p = subprocess.run(["gh", *args], capture_output=True, text=True)
+    if p.returncode != 0:
+        raise RuntimeError(p.stderr.strip()[-400:])
+    return p.stdout
+
+
+def asset_url(name):
+    return f"https://github.com/{REPO}/releases/download/{RELEASE}/{name}"
+
+
+def ensure_release():
+    try:
+        gh("release", "view", RELEASE)
+    except RuntimeError:
+        gh("release", "create", RELEASE, "--title", "Generated videos",
+           "--notes", "Videos made by the engine. The dashboard plays them from here.")
+
+
+def fetch_asset(name):
+    dest = ROOT / "work" / "dl"
+    dest.mkdir(parents=True, exist_ok=True)
+    gh("release", "download", RELEASE, "-p", name, "-D", str(dest), "--clobber")
+    return dest / name
+
+
+def health(ctl):
+    h = {
+        "gemini": bool(os.environ.get("GEMINI_API_KEY")),
+        "pexels": bool(os.environ.get("PEXELS_API_KEY")),
+        "youtube": all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")),
+        "facebook": all(os.environ.get(k) for k in ("FB_PAGE_ID", "FB_PAGE_TOKEN")),
+        "checked": iso(),
+    }
+    save("health.json", h)
+    missing = [k for k in ("gemini", "pexels", "youtube", "facebook") if not h[k]]
+    if missing:
+        log("setup", "Missing secrets: " + ", ".join(missing), "warn")
+    return h
+
+
+# ---------- 1 + 2: decisions and uploads ----------
+def apply_decisions(ctl, videos):
+    for vid_id, d in (ctl.get("decisions") or {}).items():
+        v = videos.get(vid_id)
+        if not v or v["status"] != "waiting":
+            continue
+        for k in ("title_youtube", "title_facebook", "description", "facebook_caption"):
+            if d.get(k):
+                v[k] = d[k]
+        if d.get("action") == "approve":
+            v["status"] = "approved"
+            log("approve", f"You approved: {v['title_youtube']}")
+        elif d.get("action") == "reject":
+            v["status"] = "rejected"
+            log("approve", f"You rejected: {v['title_youtube']}")
+            try:
+                gh("release", "delete-asset", RELEASE, v["asset"], "-y")
+            except Exception:
+                pass
+
+
+def do_uploads(ctl, videos, yt, h):
+    now = now_utc()
+    due = [v for v in videos.values()
+           if v["status"] == "approved"
+           or (v["status"] == "ready" and (parse_iso(v.get("post_at", "")) or now) <= now)]
+    for v in due:
+        try:
+            file = fetch_asset(v["asset"])
+        except Exception as e:
+            log("upload", f"Could not fetch video file for {v['id']}: {e}", "error")
+            continue
+        thumb = None
+        try:
+            thumb = fetch_asset(v["asset"].replace(".mp4", "_thumb.jpg"))
+        except Exception:
+            pass
+        ok = False
+        if ctl["platforms"].get("youtube") and h["youtube"] and not v.get("yt_id"):
+            try:
+                v["yt_id"] = upload.youtube_upload(yt, v, file, thumb, ctl.get("youtube_privacy", "public"))
+                ok = True
+            except Exception as e:
+                v.setdefault("errors", []).append(f"YouTube: {e}")
+                log("upload", f"YouTube upload failed: {e}", "error")
+        if ctl["platforms"].get("facebook") and h["facebook"] and not v.get("fb_id"):
+            try:
+                v["fb_id"] = upload.facebook_upload(v, file, ctl.get("facebook_api_version", "v23.0"))
+                ok = True
+            except Exception as e:
+                v.setdefault("errors", []).append(f"Facebook: {e}")
+                log("upload", f"Facebook upload failed: {e}", "error")
+        if ok or v.get("yt_id") or v.get("fb_id"):
+            v["status"] = "posted"
+            v["posted"] = iso()
+        else:
+            v["upload_attempts"] = v.get("upload_attempts", 0) + 1
+            if v["upload_attempts"] >= 3:
+                v["status"] = "failed"
+                log("upload", f"Gave up uploading {v['id']} after 3 tries", "error")
+
+
+# ---------- 3: learn ----------
+def refresh_stats(ctl, videos, yt, h):
+    now = now_utc()
+    posted = [v for v in videos.values() if v["status"] == "posted"
+              and now - (parse_iso(v.get("posted", "")) or now) < dt.timedelta(days=14)
+              and now - (parse_iso((v.get("stats") or {}).get("checked", "")) or now - dt.timedelta(days=1)) > dt.timedelta(hours=3)]
+    if not posted:
+        return
+    yts = {}
+    if yt and h["youtube"]:
+        try:
+            yts = upload.youtube_stats(yt, [v["yt_id"] for v in posted if v.get("yt_id")])
+        except Exception as e:
+            log("learn", f"YouTube stats failed: {e}", "warn")
+    for v in posted:
+        s = v.setdefault("stats", {})
+        if v.get("yt_id") in yts:
+            s.update({f"yt_{k}": n for k, n in yts[v["yt_id"]].items()})
+        if v.get("fb_id") and h["facebook"]:
+            fv = upload.facebook_views(v["fb_id"], ctl.get("facebook_api_version", "v23.0"))
+            if fv is not None:
+                s["fb_views"] = fv
+        s["total_views"] = s.get("yt_views", 0) + s.get("fb_views", 0)
+        s["checked"] = iso()
+        hist = s.setdefault("history", [])
+        hist.append([iso(), s["total_views"]])
+        s["history"] = hist[-60:]
+    total = sum(v.get("stats", {}).get("total_views", 0) for v in posted)
+    log("learn", f"Updated views for {len(posted)} recent videos: {total:,} views in total")
+
+
+# ---------- 4: generate ----------
+def next_job(ctl, videos):
+    zone = tz(ctl)
+    local = now_utc().astimezone(zone)
+    today = [v for v in videos.values() if parse_iso(v["created"]).astimezone(zone).date() == local.date()]
+    waiting = [v for v in videos.values() if v["status"] in ("waiting", "ready", "approved")]
+    if len(waiting) >= int(ctl.get("max_waiting", 6)):
+        log("plan", f"{len(waiting)} videos are already waiting to be posted, not making more yet")
+        return None
+    shorts = sum(1 for v in today if v["type"] == "short")
+    longs = sum(1 for v in today if v["type"] == "long")
+    want_s, want_l = int(ctl.get("shorts_per_day", 3)), int(ctl.get("long_per_day", 1))
+    total = want_s + want_l
+    if shorts + longs >= total:
+        log("plan", f"Today's target reached ({shorts} shorts, {longs} long). Next videos tomorrow.")
+        return None
+    gap = max(1.0, 18.0 / max(total, 1))
+    last = max((parse_iso(v["created"]) for v in videos.values()), default=None)
+    if last and now_utc() - last < dt.timedelta(hours=gap) and not os.environ.get("FORCE") == "true":
+        log("plan", f"Last video was made under {gap:.0f}h ago, spacing them out through the day")
+        return None
+    if longs < want_l and (local.hour >= 8 or shorts >= want_s):
+        return "long"
+    return "short" if shorts < want_s else "long"
+
+
+def post_time(ctl, videos):
+    zone = tz(ctl)
+    local = now_utc().astimezone(zone)
+    taken = {v.get("post_at") for v in videos.values() if v.get("post_at")}
+    for add in range(0, 3):
+        day = local.date() + dt.timedelta(days=add)
+        for hr in sorted(ctl.get("post_hours") or [18]):
+            t = dt.datetime(day.year, day.month, day.day, int(hr), tzinfo=zone)
+            if t > local and iso(t.astimezone(dt.timezone.utc)) not in taken:
+                return iso(t.astimezone(dt.timezone.utc))
+    return iso()
+
+
+def generate(ctl, videos, yt, kind):
+    recent = [v["topic"] for v in sorted(videos.values(), key=lambda v: v["created"])[-40:]]
+    log("analyse", "Scanning trends", region=ctl["region"])
+    gt = trends.google_trends(ctl["region"])
+    yp = trends.youtube_popular(yt, ctl["region"])
+    if not gt and not yp:
+        raise RuntimeError("No trend data available this hour")
+    ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent)
+    cands = ranked.get("candidates", [])
+    analysis = {"time": iso(), "run": os.environ.get("GITHUB_RUN_ID", "local"), "summary": ranked.get("summary", ""),
+                "google_trends": gt[:20], "youtube_trending": yp[:20], "candidates": cands, "made": kind}
+    pick = next((c for c in cands if c.get("best_format") == kind and c.get("risk") != "high"
+                 and c["topic"] not in recent), None) \
+        or next((c for c in cands if c.get("risk") != "high" and c["topic"] not in recent), None)
+    if not pick:
+        analysis["chosen"] = None
+        save("trends.json", analysis)
+        log("analyse", "No safe, fresh topic this hour", "warn")
+        return
+    analysis["chosen"] = pick["topic"]
+    save("trends.json", analysis)
+    log("analyse", f"Chose \"{pick['topic']}\" for a {kind} video (score {pick.get('score')})",
+        why=pick.get("why"), audience=pick.get("audience"))
+
+    facts = ai.research(ctl, pick["topic"], pick.get("angle", ""))
+    if facts:
+        log("research", "Collected fresh facts from the web", facts=facts[:600])
+    script = ai.write_script(ctl, pick, kind, facts)
+    log("script", f"Script ready: {len(script.get('scenes', []))} scenes", title=script.get("title_youtube"))
+
+    vid_id = now_utc().strftime("%Y%m%d-%H%M") + "-" + uuid.uuid4().hex[:4]
+    out = video.make_video(vid_id, kind, script, ctl["voice"], ctl["language"])
+    ensure_release()
+    name = f"{vid_id}.mp4"
+    tname = f"{vid_id}_thumb.jpg"
+    shutil.copy(out["thumb"], out["file"].parent / tname)
+    gh("release", "upload", RELEASE, str(out["file"]), str(out["file"].parent / tname), "--clobber")
+    shutil.copy(out["thumb_small"], DATA / "thumbs" / f"{vid_id}.jpg")
+
+    v = {
+        "id": vid_id, "type": kind, "created": iso(), "topic": pick["topic"], "angle": pick.get("angle"),
+        "score": pick.get("score"), "why": pick.get("why"), "audience": pick.get("audience"),
+        "title_youtube": script.get("title_youtube", pick["topic"]),
+        "title_facebook": script.get("title_facebook") or script.get("title_youtube", pick["topic"]),
+        "description": script.get("description", ""), "facebook_caption": script.get("facebook_caption", ""),
+        "tags": script.get("tags", []), "hashtags": script.get("hashtags", []),
+        "thumbnail_text": script.get("thumbnail_text", ""), "category_id": script.get("category_id", "24"),
+        "narration": " ".join(s.get("narration", "") for s in script.get("scenes", [])),
+        "seconds": out["seconds"], "credits": out["credits"], "asset": name,
+        "url": asset_url(name), "thumb": f"data/thumbs/{vid_id}.jpg",
+    }
+    if ctl.get("mode") == "auto":
+        v["status"] = "ready"
+        v["post_at"] = post_time(ctl, videos)
+        log("plan", f"Auto mode: will post at {v['post_at']}")
+    else:
+        v["status"] = "waiting"
+        log("plan", "Waiting for your approval in the dashboard")
+    videos[vid_id] = v
+
+
+def prune(videos):
+    keep = dict(sorted(videos.items())[-300:])
+    names = {f"{k}.jpg" for k in keep}
+    for p in (DATA / "thumbs").glob("*.jpg"):
+        if p.name not in names:
+            p.unlink()
+    return keep
+
+
+def main():
+    ctl = control()
+    log("start", f"Engine cycle started ({'running' if ctl['running'] else 'manual run'}, {ctl['mode']} mode)")
+    h = health(ctl)
+    videos = load("videos.json", {})
+    yt = None
+    try:
+        yt = upload.youtube_client() if h["youtube"] else None
+    except Exception as e:
+        log("setup", f"YouTube login failed: {e}", "error")
+    try:
+        apply_decisions(ctl, videos)
+        do_uploads(ctl, videos, yt, h)
+        refresh_stats(ctl, videos, yt, h)
+        if not (h["gemini"] and h["pexels"]):
+            log("plan", "Add the Gemini and Pexels keys to start making videos", "warn")
+        else:
+            kind = next_job(ctl, videos)
+            if kind:
+                generate(ctl, videos, yt, kind)
+                if ctl.get("mode") == "auto":
+                    do_uploads(ctl, videos, yt, h)
+    except Exception as e:
+        log("error", f"{type(e).__name__}: {e}", "error", trace=traceback.format_exc()[-1500:])
+    finally:
+        save("videos.json", prune(videos))
+        log("end", "Cycle finished")
+        flush_log()
+        flush_usage(ctl)
+        save("status.json", {"last_run": iso(), "run": os.environ.get("GITHUB_RUN_ID", "local")})
+
+
+if __name__ == "__main__":
+    main()
