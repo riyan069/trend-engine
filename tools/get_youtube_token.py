@@ -19,6 +19,15 @@ flow = InstalledAppFlow.from_client_secrets_file(path, SCOPES)
 creds = flow.run_local_server(port=0, prompt="consent", access_type="offline")
 info = json.load(open(path))
 info = info.get("installed") or info.get("web")
+try:
+    from googleapiclient.discovery import build
+    me = build("youtube", "v3", credentials=creds, cache_discovery=False).channels().list(part="snippet", mine=True).execute()
+    for ch in me.get("items", []):
+        print(f"Connected channel: {ch['snippet']['title']} (https://www.youtube.com/channel/{ch['id']})", file=sys.stderr)
+    if not me.get("items"):
+        print("Connected account has NO YouTube channel. Log in again and pick the channel.", file=sys.stderr)
+except Exception as e:
+    print(f"Could not read channel name: {e}", file=sys.stderr)
 print("\nSave these as GitHub secrets (Settings > Secrets and variables > Actions):\n")
 print("YT_CLIENT_ID     =", info["client_id"])
 print("YT_CLIENT_SECRET =", info["client_secret"])
