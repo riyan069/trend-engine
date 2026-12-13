@@ -1,6 +1,6 @@
 {
  "running": false,
- "mode": "approval",
+ "mode": "auto",
  "region": "BD",
  "language": "Bangla",
  "voice": "bn-BD-NabanitaNeural",
