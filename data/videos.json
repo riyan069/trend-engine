@@ -107,7 +107,7 @@
   "asset": "20261213-1802-e89c.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261213-1802-e89c.mp4",
   "thumb": "data/thumbs/20261213-1802-e89c.jpg",
-  "status": "waiting"
+  "status": "rejected"
  },
  "20261213-1929-0b6c": {
   "id": "20261213-1929-0b6c",
@@ -150,6 +150,65 @@
   "asset": "20261213-1929-0b6c.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261213-1929-0b6c.mp4",
   "thumb": "data/thumbs/20261213-1929-0b6c.jpg",
+  "status": "posted",
+  "yt_id": "Uanz8MsLbw4",
+  "posted": "2026-12-13T20:09:55+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-13T20:09:55+00:00",
+   "history": [
+    [
+     "2026-12-13T20:09:55+00:00",
+     0
+    ]
+   ]
+  }
+ },
+ "20261213-2010-ecb5": {
+  "id": "20261213-2010-ecb5",
+  "type": "short",
+  "created": "2026-12-13T20:11:53+00:00",
+  "topic": "Shah Rukh Khan Cinema",
+  "angle": "Inside the gritty underworld universe of SRK's upcoming film 'King' and how it is redefining action cinema.",
+  "score": 87,
+  "why": "Shah Rukh Khan content generates instant high click-through rates across both Facebook and YouTube in Bangladesh.",
+  "audience": "Massive pan-demographic SRK fanbase and commercial action cinema enthusiasts across Bangladesh.",
+  "title_youtube": "শাহরুখের কিং কি অ্যাকশন সিনেমা বদলে দিচ্ছে? জানুন আসল রহস্য",
+  "title_facebook": "শাহরুখ খানের নতুন সিনেমা কিং এবং আন্ডারওয়ার্ল্ড অ্যাকশনের নতুন যুগ!",
+  "description": "শাহরুখ খানের নতুন সিনেমা কিং কি অ্যাকশন সিনেমার সংজ্ঞা বদলে দেবে?\nজানুন কেন এই অন্ধকার জগতের গল্প পুরো বলিউডকে কাঁপিয়ে দিতে প্রস্তুত।\n\nবলিউড তারকা এবার পর্দায় হাজির হচ্ছেন একেবারেই অন্যরকম এক ধূসর ও নির্মম গ্যাংস্টার চরিত্রে। আন্তর্জাতিক মানের স্টান্ট আর কাঁচা মারপিটের মাধ্যমে তৈরি হচ্ছে এক নতুন ইতিহাস।\n\nপ্রতিদিনের সিনেমা আপডেটের জন্য সাবস্ক্রাইব করুন।",
+  "facebook_caption": "শাহরুখ খানের আসন্ন সিনেমা কিং নিয়ে ভক্তদের উন্মাদনা তুঙ্গে! অন্ধকার অপরাধ জগৎ আর বাস্তবসম্মত অ্যাকশনের এই মেলবন্ধন কতটা রোমাঞ্চকর হতে চলেছে? আপনার কী মনে হয়, কমেন্টে জানান!",
+  "tags": [
+   "Shah Rukh Khan",
+   "King Movie",
+   "SRK King",
+   "Shahrukh Khan new film",
+   "শাহরুখ খান",
+   "কিং সিনেমা",
+   "বলিউড অ্যাকশন",
+   "Bollywood action",
+   "SRK upcoming movie",
+   "Hindi cinema",
+   "Bangla movie review"
+  ],
+  "hashtags": [
+   "#শাহরুখখান",
+   "#KingMovie",
+   "#SRK",
+   "#shorts",
+   "#Bollywood"
+  ],
+  "thumbnail_text": "ভয়ংকর গ্যাংস্টার কিং",
+  "category_id": "24",
+  "narration": "শাহরুখ খান কি এবার পর্দায় সবচেয়ে ভয়ংকর গ্যাংস্টার রূপে ফিরছেন? আসছে নতুন ছবি কিং, যেখানে রোমান্স ভুলে তাকে দেখা যাবে অপরাধ জগতের এক নিষ্ঠুর নিয়ন্ত্রক হিসেবে। বলিউড অ্যাকশন ধারাকে সম্পূর্ণ নতুন মাত্রা দিতে তৈরি হচ্ছে এর প্রতিটি রোমহর্ষক দৃশ্য। এখানে কোনো বাড়াবাড়ি নাটকীয়তা নয়, বরং থাকছে কাঁচা এবং আন্তর্জাতিক মানের বাস্তবসম্মত মারপিট। নিয়ন আলো আর মাফিয়া মহলের অন্ধকার রাজনীতি পর্দায় আনবে এক দমবন্ধ করা অভিজ্ঞতা। ইতিবাচক নায়কের খোলস ভেঙে এক ধূসর চরিত্রে রাজত্ব করতে চলেছেন এই মহাতারকা। আপনার মতে, এই সিনেমা কি অ্যাকশনের সংজ্ঞা বদলে দেবে? কমেন্টে জানান এবং ফলো করতে ভুলবেন না!",
+  "seconds": 44.8,
+  "credits": [],
+  "ai_images": 7,
+  "asset": "20261213-2010-ecb5.mp4",
+  "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261213-2010-ecb5.mp4",
+  "thumb": "data/thumbs/20261213-2010-ecb5.jpg",
   "status": "waiting"
  }
 }

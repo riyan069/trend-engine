@@ -478,5 +478,199 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-13T20:09:51+00:00",
+  "run": "49157740024",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (manual run, approval mode)"
+ },
+ {
+  "t": "2026-12-13T20:09:51+00:00",
+  "run": "49157740024",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-13T20:09:51+00:00",
+  "run": "49157740024",
+  "step": "approve",
+  "level": "info",
+  "msg": "You rejected: Nicolas Jackson কি ফ্লপ নাকি সুপারস্টার? চেলসির সবচেয়ে বিতর্কিত স্ট্রাইকার!"
+ },
+ {
+  "t": "2026-12-13T20:09:52+00:00",
+  "run": "49157740024",
+  "step": "approve",
+  "level": "info",
+  "msg": "You approved: গডজিলা ও কং-এর নতুন শত্রু কে? Godzilla x Kong Supernova!"
+ },
+ {
+  "t": "2026-12-13T20:09:55+00:00",
+  "run": "49157740024",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/Uanz8MsLbw4 (public)"
+ },
+ {
+  "t": "2026-12-13T20:09:55+00:00",
+  "run": "49157740024",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-13T20:09:55+00:00",
+  "run": "49157740024",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-13T20:09:56+00:00",
+  "run": "49157740024",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "palace vs man utd (10,000+)",
+    "hoffenheim vs bayern munich standings (5,000+)",
+    "real sociedad vs getafe (2,000+)",
+    "napoli vs milan (1,000+)",
+    "werder vs leverkusen (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-13T20:09:56+00:00",
+  "run": "49157740024",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,435,560/h)",
+    "GTA 6 Without Breaking Any Laws! (321,414/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (265,035/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (147,828/h)",
+    "WE BOUGHT OUR FIRST HOUSE | GTA 6 GAMEPLAY #10 (111,125/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-13T20:10:21+00:00",
+  "run": "49157740024",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2961 tokens in, 1418 out"
+ },
+ {
+  "t": "2026-12-13T20:10:21+00:00",
+  "run": "49157740024",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Shah Rukh Khan Cinema\" (score 87, trend: Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar)"
+ },
+ {
+  "t": "2026-12-13T20:10:21+00:00",
+  "run": "49157740024",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 8 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "The Weeknd, Michael McDonald, Justice “My Only Vice” & “Starting From Zero” GTAVI - The Game Awards - Dosya Haber",
+    "Resident Evil Requiem - Echoes of Spencer - Reveal Trailer - Dosya Haber",
+    "Eetha takes over Mirchi Top 20 with three songs on this week's chart - mirchi.in",
+    "Chess: SINDAROV v. GUKESH! Must Win Or It's Over! Salesforce FIDE World Championship 2026 Game 13 - Dosya Haber",
+    "The Best Game Awards 2026 Trailers - Dosya Haber"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-13T20:10:21+00:00",
+  "run": "49157740024",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Shah Rukh Khan Cinema\" for a short video (score 87)",
+  "detail": {
+   "why": "Shah Rukh Khan content generates instant high click-through rates across both Facebook and YouTube in Bangladesh.",
+   "audience": "Massive pan-demographic SRK fanbase and commercial action cinema enthusiasts across Bangladesh."
+  }
+ },
+ {
+  "t": "2026-12-13T20:10:21+00:00",
+  "run": "49157740024",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- The Weeknd, Michael McDonald, Justice “My Only Vice” & “Starting From Zero” GTAVI - The Game Awards - Dosya Haber (Dosya Haber, Fri, 11 Dec 2026)\n- Resident Evil Requiem - Echoes of Spencer - Reveal Trailer - Dosya Haber (Dosya Haber, Fri, 11 Dec 2026)\n- Eetha takes over Mirchi Top 20 with three songs on this week's chart - mirchi.in (mirchi.in, Sun, 13 Dec 2026)\n- Chess: SINDAROV v. GUKESH! Must Win Or It's Over! Salesforce FIDE World Championship 2026 Game 13 - Dosya Haber (Dosya Haber, Thu, 10 Dec 2026)\n- The Best Game Awards 2026 Trailers - Dosya Haber (Dosya Haber, Fri, 11 Dec 2026)\n- Knights of the Old Republic Remake™ | Announcement Trailer - Dosya Haber (Dosya Haber, Fri, 11 Dec 2026)\n- Help Hay Day Com"
+  }
+ },
+ {
+  "t": "2026-12-13T20:10:47+00:00",
+  "run": "49157740024",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 1234 tokens in, 1052 out"
+ },
+ {
+  "t": "2026-12-13T20:10:47+00:00",
+  "run": "49157740024",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 7 scenes",
+  "detail": {
+   "title": "শাহরুখের কিং কি অ্যাকশন সিনেমা বদলে দিচ্ছে? জানুন আসল রহস্য"
+  }
+ },
+ {
+  "t": "2026-12-13T20:11:06+00:00",
+  "run": "49157740024",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-13T20:11:31+00:00",
+  "run": "49157740024",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/7 ready (33s so far, 5 AI pictures)"
+ },
+ {
+  "t": "2026-12-13T20:11:40+00:00",
+  "run": "49157740024",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 7/7 ready (45s so far, 7 AI pictures)"
+ },
+ {
+  "t": "2026-12-13T20:11:51+00:00",
+  "run": "49157740024",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 45 seconds, 5.1 MB"
+ },
+ {
+  "t": "2026-12-13T20:11:53+00:00",
+  "run": "49157740024",
+  "step": "plan",
+  "level": "info",
+  "msg": "Waiting for your approval in the dashboard"
+ },
+ {
+  "t": "2026-12-13T20:11:53+00:00",
+  "run": "49157740024",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
