@@ -149,8 +149,20 @@ Return JSON:
 "category_id": "YouTube category id number as string, e.g. 24 Entertainment, 25 News, 27 Education, 28 Science & Tech, 17 Sports",
 "broll": "2-3 word ENGLISH stock search for the whole topic, very common subject (e.g. cricket stadium)",
 "scenes": [{{"narration": "1-2 sentences spoken in this scene",
+  "image_prompt": "detailed ENGLISH description of ONE picture that shows exactly what this sentence says: subject, action, setting, mood, camera angle",
   "visual": "2-3 word ENGLISH stock footage query of a literal, common, filmable subject",
   "visual_backup": "1-2 word simpler ENGLISH query"}}]}}
+
+Picture rules: each scene gets an AI-generated picture from "image_prompt", so it must show exactly what that
+scene's sentence is about, with concrete details (who/what, doing what, where). Never ask for text, logos, or the face
+of a real, identifiable person: show them from behind, as a silhouette, or show the setting, crowd, objects or symbols
+instead (e.g. "a cricket batsman in a green jersey seen from behind, hitting the ball in a packed night stadium").
+Keep the same visual world across scenes (same team colours, same place).
+
+Voice rules: the narration is read by a text-to-speech voice. Write it to be SPOKEN: short natural sentences, everyday
+conversational words, no symbols, no abbreviations, no emojis, no brackets, numbers written so they read naturally.
+When the language is not English, write English names and words in that language's script so they are pronounced
+correctly (e.g. Bangla: "Chelsea" -> "চেলসি", "T20" -> "টি-টোয়েন্টি", "YouTube" -> "ইউটিউব").
 
 Stock footage rules: footage comes from free stock libraries that only have generic clips. Never use names of
 people, teams, nicknames, brands or places in visual queries. Describe what the camera literally sees,

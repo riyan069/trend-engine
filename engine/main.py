@@ -50,6 +50,7 @@ def health(ctl):
     h = {
         "gemini": bool(os.environ.get("GEMINI_API_KEY")),
         "footage": bool(os.environ.get("PIXABAY_API_KEY") or os.environ.get("PEXELS_API_KEY")),
+        "images": bool(os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN")),
         "youtube": all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")),
         "facebook": all(os.environ.get(k) for k in ("FB_PAGE_ID", "FB_PAGE_TOKEN")),
         "checked": iso(),
@@ -239,7 +240,7 @@ def generate(ctl, videos, yt, kind):
     log("script", f"Script ready: {len(script.get('scenes', []))} scenes", title=script.get("title_youtube"))
 
     vid_id = now_utc().strftime("%Y%m%d-%H%M") + "-" + uuid.uuid4().hex[:4]
-    out = video.make_video(vid_id, kind, script, ctl["voice"], ctl["language"])
+    out = video.make_video(vid_id, kind, script, ctl)
     ensure_release()
     name = f"{vid_id}.mp4"
     tname = f"{vid_id}_thumb.jpg"
@@ -256,7 +257,7 @@ def generate(ctl, videos, yt, kind):
         "tags": script.get("tags", []), "hashtags": script.get("hashtags", []),
         "thumbnail_text": script.get("thumbnail_text", ""), "category_id": script.get("category_id", "24"),
         "narration": " ".join(s.get("narration", "") for s in script.get("scenes", [])),
-        "seconds": out["seconds"], "credits": out["credits"], "asset": name,
+        "seconds": out["seconds"], "credits": out["credits"], "ai_images": out.get("ai_images", 0), "asset": name,
         "url": asset_url(name), "thumb": f"data/thumbs/{vid_id}.jpg",
     }
     if ctl.get("mode") == "auto":

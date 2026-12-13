@@ -25,6 +25,8 @@ def youtube_upload(yt, v, file, thumb, privacy):
     if v["type"] == "short" and "#short" not in title.lower():
         title = (title[:90] + " #Shorts")
     desc = v["description"] + "\n\n" + " ".join(v.get("hashtags", []))
+    if v.get("ai_images"):
+        desc += "\n\nVisuals are AI-generated illustrations."
     if v.get("credits"):
         desc += "\n\nStock footage: " + ", ".join(v["credits"][:8])
     body = {
@@ -32,11 +34,15 @@ def youtube_upload(yt, v, file, thumb, privacy):
                     "categoryId": str(v.get("category_id") or "24")},
         "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False},
     }
-    req = yt.videos().insert(part="snippet,status", body=body,
-                             media_body=MediaFileUpload(str(file), chunksize=8 << 20, resumable=True))
-    res = None
-    while res is None:
-        _, res = req.next_chunk()
+    if v.get("ai_images"):
+        body["status"]["containsSyntheticMedia"] = True   # YouTube's "altered or synthetic content" label
+    try:
+        res = _insert(yt, body, file)
+    except Exception as e:
+        if "containsSyntheticMedia" not in str(e):
+            raise
+        body["status"].pop("containsSyntheticMedia", None)
+        res = _insert(yt, body, file)
     use("yt_units", 1600)
     vid = res["id"]
     log("upload", f"YouTube upload done: https://youtu.be/{vid} ({res['status']['privacyStatus']})")
@@ -47,6 +53,16 @@ def youtube_upload(yt, v, file, thumb, privacy):
         except Exception as e:
             log("upload", f"Custom thumbnail not set (verify your channel by phone to allow it): {e}", "warn")
     return vid
+
+
+def _insert(yt, body, file):
+    from googleapiclient.http import MediaFileUpload
+    req = yt.videos().insert(part="snippet,status", body=body,
+                             media_body=MediaFileUpload(str(file), chunksize=8 << 20, resumable=True))
+    res = None
+    while res is None:
+        _, res = req.next_chunk()
+    return res
 
 
 def youtube_stats(yt, ids):

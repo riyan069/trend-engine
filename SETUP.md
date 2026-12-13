@@ -25,6 +25,18 @@ After that the engine runs in the cloud 24/7. You control it from the dashboard 
 4. Optional: if Pexels starts giving out keys again (https://www.pexels.com/api/), you can also add `PEXELS_API_KEY`
    for more vertical footage. The engine uses whichever keys it finds.
 
+## 3b. Free AI pictures (Cloudflare Workers AI)
+Each scene gets an AI picture that shows what the voice is saying. Cloudflare gives about 100 free pictures a day, with no card.
+1. Sign up at https://dash.cloudflare.com/sign-up and verify your email.
+2. Copy your **Account ID**: on the dashboard home page, open the menu next to your account name and click
+   *Copy account ID*. It is also in the address bar after `dash.cloudflare.com/`.
+3. Open https://dash.cloudflare.com/profile/api-tokens and choose **Create Token**. Use the **Workers AI** template
+   (or *Create Custom Token* with *Account → Workers AI → Read* and *Edit*), then *Continue to summary* and *Create Token*. Copy the token.
+4. Add two GitHub secrets: `CF_ACCOUNT_ID` and `CF_API_TOKEN`.
+
+Without these, the engine uses a slower free picture service (one picture every 45 seconds, sometimes busy),
+then stock video.
+
 ## 4. Connect YouTube
 1. Go to https://console.cloud.google.com/ and create a project, for example "trend engine".
 2. Open **APIs & Services → Library**, search for **YouTube Data API v3** and click *Enable*.

@@ -1,5 +1,4 @@
-"""Make a video: Edge TTS voice-over + Pixabay/Pexels stock footage + burned-in captions, rendered with ffmpeg."""
-import asyncio
+"""Make a video: natural AI voice + AI pictures matched to each sentence (stock video as backup) + captions, via ffmpeg."""
 import json
 import os
 import random
@@ -9,9 +8,10 @@ import time
 from pathlib import Path
 
 import requests
-import edge_tts
 
+from .images import scene_image
 from .util import log, use, WORK
+from .voice import make_voice
 
 SIZES = {"short": (1080, 1920), "long": (1920, 1080)}
 BENGALI = re.compile(r"[ঀ-৿]")
@@ -27,34 +27,6 @@ def run(cmd):
 def duration(path):
     out = run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", str(path)])
     return float(json.loads(out)["format"]["duration"])
-
-
-# ---------- voice ----------
-async def _tts(text, voice, mp3):
-    try:
-        com = edge_tts.Communicate(text, voice, boundary="WordBoundary")
-    except TypeError:
-        com = edge_tts.Communicate(text, voice)
-    words = []
-    with open(mp3, "wb") as f:
-        async for ch in com.stream():
-            if ch["type"] == "audio":
-                f.write(ch["data"])
-            elif ch["type"] in ("WordBoundary", "SentenceBoundary"):
-                words.append({"start": ch["offset"] / 1e7, "end": (ch["offset"] + ch["duration"]) / 1e7,
-                              "text": ch["text"], "kind": ch["type"]})
-    return words
-
-
-def tts(text, voice, mp3):
-    use("tts_chars", len(text))
-    for attempt in range(3):
-        try:
-            return asyncio.run(_tts(text, voice, mp3))
-        except Exception as e:
-            log("voice", f"Voice attempt {attempt + 1} failed: {e}", "warn")
-            time.sleep(5 * (attempt + 1))
-    raise RuntimeError("Voice generation failed 3 times")
 
 
 # ---------- stock footage ----------
@@ -174,8 +146,8 @@ def _clean(t):
 def ass_header(kind, font, size=None, align=None, margin=None):
     w, h = SIZES[kind]
     size = size or (82 if kind == "short" else 58)
-    align = align or (5 if kind == "short" else 2)
-    margin = margin if margin is not None else (0 if kind == "short" else 70)
+    align = align or 2
+    margin = margin if margin is not None else (400 if kind == "short" else 70)
     return f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {w}
@@ -204,11 +176,15 @@ def caption_lines(scenes, kind):
                 end = words[i + per]["start"] if i + per < len(words) else sc["dur"]
                 lines.append((sc["offset"] + g[0]["start"], sc["offset"] + end, " ".join(w["text"] for w in g)))
         else:
+            # no word timing (natural AI voice): time each caption by its share of the characters
             toks = sc["narration"].split()
-            chunks = [toks[i:i + per] for i in range(0, len(toks), per)] or [[]]
-            step = sc["dur"] / len(chunks)
-            for i, c in enumerate(chunks):
-                lines.append((sc["offset"] + i * step, sc["offset"] + (i + 1) * step, " ".join(c)))
+            chunks = [" ".join(toks[i:i + per]) for i in range(0, len(toks), per)] or [""]
+            weights = [len(c) + 2 for c in chunks]
+            t = sc["offset"]
+            for c, wgt in zip(chunks, weights):
+                step = sc["dur"] * wgt / sum(weights)
+                lines.append((t, t + step, c))
+                t += step
     return lines
 
 
@@ -225,37 +201,82 @@ def _esc_filter_path(p):
 
 
 # ---------- render ----------
-def make_video(vid_id, kind, script, voice, language):
+def _dims(path):
+    p = run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+             "-of", "csv=p=0", str(path)])
+    w, h = p.strip().split(",")[:2]
+    return int(w), int(h)
+
+
+def still_to_clip(img, dur, kind, out, i):
+    """Turn one picture into a moving shot (slow zoom or pan) of exactly `dur` seconds."""
+    w, h = SIZES[kind]
+    frames = max(2, int(round(dur * 30)))
+    iw, ih = _dims(img)
+    comp = out.with_suffix(".png")
+    if abs(iw / ih - w / h) > 0.12:
+        # different shape: picture in the middle over a blurred copy of itself
+        run(["ffmpeg", "-y", "-i", str(img), "-filter_complex",
+             f"[0:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},boxblur=28:4,eq=brightness=-0.12[bg];"
+             f"[0:v]scale={w}:{h}:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2",
+             "-frames:v", "1", str(comp)])
+    else:
+        run(["ffmpeg", "-y", "-i", str(img), "-vf", f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}",
+             "-frames:v", "1", str(comp)])
+    moves = [
+        ("min(1+0.12*on/{f},1.12)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),          # zoom in
+        ("1.12-0.12*on/{f}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),                 # zoom out
+        ("1.10", "(iw-iw/zoom)*on/{f}", "ih/2-(ih/zoom/2)"),                         # pan right
+        ("1.10", "(iw-iw/zoom)*(1-on/{f})", "ih/2-(ih/zoom/2)"),                     # pan left
+    ]
+    z, x, y = (m.format(f=frames) for m in moves[i % len(moves)])
+    run(["ffmpeg", "-y", "-i", str(comp), "-vf",
+         f"scale={w * 2}:{h * 2},zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={w}x{h}:fps=30,format=yuv420p",
+         "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", str(out)])
+
+
+def make_video(vid_id, kind, script, ctl):
     d = WORK / vid_id
     d.mkdir(parents=True, exist_ok=True)
     w, h = SIZES[kind]
+    language = ctl.get("language", "Bangla")
     font = "Noto Sans Bengali" if (BENGALI.search(json.dumps(script, ensure_ascii=False)) or language.lower().startswith("bang")) else "Noto Sans"
-    scenes, used, credits = [], set(), []
+    items = [sc for sc in script["scenes"] if sc.get("narration", "").strip()]
+    if not items:
+        raise RuntimeError("Script had no scenes")
+    voices = make_voice([sc["narration"].strip() for sc in items], ctl, d)
+    style = ctl.get("visual_style", "ai")
+    scenes, used, credits, ai_count = [], set(), [], 0
     offset = 0.0
-    total = len(script["scenes"])
-    for i, sc in enumerate(script["scenes"]):
-        text = sc["narration"].strip()
-        if not text:
-            continue
-        mp3 = d / f"a{i:02d}.mp3"
-        words = tts(text, voice, mp3)
-        dur = duration(mp3)
-        queries = [sc.get("visual"), sc.get("visual_backup"), script.get("broll")]
-        clip = stock_clip(queries, kind, d / f"raw{i:02d}.mp4", used)
+    total = len(items)
+    for i, (sc, vo) in enumerate(zip(items, voices)):
+        dur = duration(vo["audio"])
         seg = d / f"v{i:02d}.mp4"
-        vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps=30,setsar=1"
-        if clip:
-            credits.append(clip["credit"])
-            run(["ffmpeg", "-y", "-stream_loop", "-1", "-i", str(clip["file"]), "-t", f"{dur:.3f}", "-vf", vf,
-                 "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", str(seg)])
-        else:
-            log("footage", f"No matching stock clip for '{sc.get('visual')}', using a colour background", "warn")
-            run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c=0x0b1f4b:s={w}x{h}:r=30", "-t", f"{dur:.3f}",
-                 "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(seg)])
-        scenes.append({"offset": offset, "dur": dur, "narration": text, "words": words, "audio": mp3, "video": seg})
+        done = False
+        if style == "ai":
+            img = d / f"img{i:02d}.jpg"
+            src = scene_image(sc.get("image_prompt") or sc.get("visual") or script.get("broll", ""), kind, img, ctl)
+            if src:
+                still_to_clip(img, dur, kind, seg, i)
+                ai_count += 1
+                done = True
+        if not done:
+            queries = [sc.get("visual"), sc.get("visual_backup"), script.get("broll")]
+            clip = stock_clip(queries, kind, d / f"raw{i:02d}.mp4", used)
+            vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps=30,setsar=1"
+            if clip:
+                credits.append(clip["credit"])
+                run(["ffmpeg", "-y", "-stream_loop", "-1", "-i", str(clip["file"]), "-t", f"{dur:.3f}", "-vf", vf,
+                     "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", str(seg)])
+            else:
+                log("footage", f"No picture or clip for scene {i + 1}, using a colour background", "warn")
+                run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c=0x0b1f4b:s={w}x{h}:r=30", "-t", f"{dur:.3f}",
+                     "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(seg)])
+        scenes.append({"offset": offset, "dur": dur, "narration": sc["narration"].strip(), "words": vo["words"],
+                       "audio": vo["audio"], "video": seg})
         offset += dur
         if (i + 1) % 5 == 0 or i + 1 == total:
-            log("render", f"Scene {i + 1}/{total} ready ({offset:.0f}s so far)")
+            log("render", f"Scene {i + 1}/{total} ready ({offset:.0f}s so far, {ai_count} AI pictures)")
 
     if not scenes:
         raise RuntimeError("Script had no scenes")
@@ -284,4 +305,4 @@ def make_video(vid_id, kind, script, voice, language):
     run(["ffmpeg", "-y", "-i", str(thumb), "-vf", "scale=360:-2", "-q:v", "5", str(small)])
     log("render", f"Video rendered: {offset:.0f} seconds, {out.stat().st_size / 1e6:.1f} MB")
     return {"file": out, "thumb": thumb, "thumb_small": small, "seconds": round(offset, 1),
-            "credits": sorted(set(credits))}
+            "credits": sorted(set(credits)), "ai_images": ai_count}

@@ -22,6 +22,9 @@ DEFAULT_CONTROL = {
     "region": "BD",
     "language": "Bangla",
     "voice": "bn-BD-NabanitaNeural",
+    "voice_engine": "gemini",
+    "gemini_voice": "Puck",
+    "visual_style": "ai",
     "shorts_per_day": 3,
     "long_per_day": 1,
     "long_minutes": 6,
@@ -109,6 +112,7 @@ FREE_LIMITS = {
     "yt_units": 10000,        # YouTube Data API daily quota
     "pexels_calls": 4800,     # 200 per hour
     "pixabay_calls": 2400,    # 100 per minute; kept conservative
+    "cf_images": 100,         # Cloudflare Workers AI: 10,000 free neurons/day, about 100 pictures
     "tts_chars": None,        # Edge voices: no published limit
     "fb_calls": 4800,         # Graph API: ~200 per user per hour
 }
