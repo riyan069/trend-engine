@@ -901,5 +901,192 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-13T20:51:44+00:00",
+  "run": "49162224414",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (manual run, approval mode)"
+ },
+ {
+  "t": "2026-12-13T20:51:44+00:00",
+  "run": "49162224414",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-13T20:51:44+00:00",
+  "run": "49162224414",
+  "step": "approve",
+  "level": "info",
+  "msg": "You approved: শাহরুখের কিং কি অ্যাকশন সিনেমা বদলে দিচ্ছে? জানুন আসল রহস্য"
+ },
+ {
+  "t": "2026-12-13T20:51:47+00:00",
+  "run": "49162224414",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/Tsy82sbx6pg (public)"
+ },
+ {
+  "t": "2026-12-13T20:51:47+00:00",
+  "run": "49162224414",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-13T20:51:47+00:00",
+  "run": "49162224414",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-13T20:51:47+00:00",
+  "run": "49162224414",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "palace vs man utd (10,000+)",
+    "hoffenheim vs bayern munich standings (5,000+)",
+    "werder vs leverkusen (2,000+)",
+    "napoli vs milan (1,000+)",
+    "usa vs jamaica (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-13T20:51:47+00:00",
+  "run": "49162224414",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,424,228/h)",
+    "GTA 6 Without Breaking Any Laws! (320,538/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (264,512/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (147,650/h)",
+    "WE BOUGHT OUR FIRST HOUSE | GTA 6 GAMEPLAY #10 (110,410/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-13T20:51:58+00:00",
+  "run": "49162224414",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 3003 tokens in, 1386 out"
+ },
+ {
+  "t": "2026-12-13T20:51:58+00:00",
+  "run": "49162224414",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Manchester United's Modern Crisis and Rebuild\" (score 88, trend: palace vs man utd)"
+ },
+ {
+  "t": "2026-12-13T20:51:58+00:00",
+  "run": "49162224414",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Confirmed lineups for Crystal Palace vs Manchester United today in 2026-27 Premier League on December 13 - Bolavip US",
+    "Crystal Palace vs. Man Utd Predictions: Red Devils Fighting to Escape Relegation Zone - Sports Illustrated",
+    "Crystal Palace vs Manchester United Predictions: A must-win for both - Goal.com",
+    "How to Watch Crystal Palace vs. Manchester United for Free? Start Time, Live Streaming Online & TV Channels - Athlon Sports",
+    "Crystal Palace vs Manchester United: LIVE Match Day Hub - Yahoo Sports"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-13T20:51:58+00:00",
+  "run": "49162224414",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Manchester United's Modern Crisis and Rebuild\" for a short video (score 88)",
+  "detail": {
+   "why": "Manchester United has one of the largest active sports fanbases in Bangladesh, driving immediate search clicks.",
+   "audience": "Bangladeshi football fans and Premier League followers (massive football fanbase, 500k+ reach)."
+  }
+ },
+ {
+  "t": "2026-12-13T20:51:58+00:00",
+  "run": "49162224414",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Confirmed lineups for Crystal Palace vs Manchester United today in 2026-27 Premier League on December 13 - Bolavip US (Bolavip US, Sun, 13 Dec 2026)\n- Crystal Palace vs. Man Utd Predictions: Red Devils Fighting to Escape Relegation Zone - Sports Illustrated (Sports Illustrated, Sun, 13 Dec 2026)\n- Crystal Palace vs Manchester United Predictions: A must-win for both - Goal.com (Goal.com, Sun, 13 Dec 2026)\n- How to Watch Crystal Palace vs. Manchester United for Free? Start Time, Live Streaming Online & TV Channels - Athlon Sports (Athlon Sports, Sun, 13 Dec 2026)\n- Crystal Palace vs Manchester United: LIVE Match Day Hub - Yahoo Sports (Yahoo Sports, Sun, 13 Dec 2026)\n- Crystal Palace vs Man Utd predictions: Chris"
+  }
+ },
+ {
+  "t": "2026-12-13T20:52:15+00:00",
+  "run": "49162224414",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2284 tokens in, 1227 out"
+ },
+ {
+  "t": "2026-12-13T20:52:15+00:00",
+  "run": "49162224414",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 7 scenes",
+  "detail": {
+   "title": "Man United কেন ক্রিস্টাল প্যালেসের কাছে হারে?"
+  }
+ },
+ {
+  "t": "2026-12-13T20:52:32+00:00",
+  "run": "49162224414",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-13T20:53:00+00:00",
+  "run": "49162224414",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/7 ready (35s so far, 5 AI pictures)"
+ },
+ {
+  "t": "2026-12-13T20:53:11+00:00",
+  "run": "49162224414",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 7/7 ready (50s so far, 7 AI pictures)"
+ },
+ {
+  "t": "2026-12-13T20:53:27+00:00",
+  "run": "49162224414",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 50 seconds, 6.6 MB"
+ },
+ {
+  "t": "2026-12-13T20:53:28+00:00",
+  "run": "49162224414",
+  "step": "plan",
+  "level": "info",
+  "msg": "Waiting for your approval in the dashboard"
+ },
+ {
+  "t": "2026-12-13T20:53:28+00:00",
+  "run": "49162224414",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
