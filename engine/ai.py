@@ -69,11 +69,24 @@ RULES = """Hard rules:
 - Skip tragedies involving real victims, elections and partisan politics, and anything in the avoid list."""
 
 
-def rank_trends(ctl, gtrends, ytpop, history, recent_topics):
-    perf = sorted([v for v in history if v.get("stats")],
-                  key=lambda v: v["stats"].get("total_views", 0), reverse=True)
-    best = [f'{v["topic"]} ({v["type"]}): {v["stats"].get("total_views", 0)} views' for v in perf[:5]]
-    worst = [f'{v["topic"]} ({v["type"]}): {v["stats"].get("total_views", 0)} views' for v in perf[-5:]] if len(perf) > 5 else []
+def score(v):
+    """How well one of our videos did: views, plus extra weight for likes and comments (engagement)."""
+    s = v.get("stats") or {}
+    return s.get("total_views", 0) + 20 * s.get("yt_likes", 0) + 60 * s.get("yt_comments", 0)
+
+
+def _perf_line(v):
+    s = v["stats"]
+    views = max(s.get("total_views", 0), 1)
+    return (f'{v["topic"]} ({v["type"]}): {s.get("total_views", 0)} views, {s.get("yt_likes", 0)} likes, '
+            f'{s.get("yt_comments", 0)} comments ({1000 * (s.get("yt_likes", 0) + s.get("yt_comments", 0)) / views:.0f} '
+            f'engagements per 1000 views)')
+
+
+def rank_trends(ctl, gtrends, ytpop, history, recent_topics, feedback=None):
+    perf = sorted([v for v in history if v.get("stats")], key=score, reverse=True)
+    best = [_perf_line(v) for v in perf[:5]]
+    worst = [_perf_line(v) for v in perf[-5:]] if len(perf) > 5 else []
     prompt = f"""You are a viral content strategist for a faceless YouTube + Facebook channel.
 Region: {ctl['region']}. Language of the videos: {ctl['language']}.
 Avoid list: {ctl.get('avoid') or 'none'}.
@@ -81,11 +94,15 @@ Avoid list: {ctl.get('avoid') or 'none'}.
 Google Trends searches right now (title | approx searches | related news):
 {json.dumps(gtrends[:25], ensure_ascii=False)}
 
-YouTube trending videos right now (title | views | views per hour since upload):
+YouTube trending videos right now (title | views | views per hour since upload | likes and comments per 1000 views):
 {json.dumps(ytpop[:30], ensure_ascii=False)}
 
-Our past videos that performed best: {best or 'no data yet'}
+Our past videos that performed best (views AND engagement): {best or 'no data yet'}
 Our past videos that performed worst: {worst or 'no data yet'}
+What our viewers say in the comments: {(feedback or {}).get('summary') or 'no comments yet'}
+Topics our viewers asked for: {(feedback or {}).get('requests') or 'none yet'}
+Learn from all of this: favour topics and formats like our winners, the topics viewers ask for, and trending
+videos with high engagement (likes and comments per 1000 views show a passionate audience), avoid what flopped.
 Topics we already covered recently (do not repeat): {recent_topics or 'none'}
 
 {RULES}
@@ -119,7 +136,7 @@ and say clearly what is confirmed vs. unconfirmed. Plain text, English."""
         f"- {n['title']} ({n['source']}, {n['date']})" + (f": {n['snippet']}" if n.get("snippet") else "") for n in news)
 
 
-def write_script(ctl, cand, kind, facts):
+def write_script(ctl, cand, kind, facts, learn=""):
     if kind == "short":
         length = "35-55 seconds when spoken (about 90-130 words total), 6-9 scenes"
     else:
@@ -134,6 +151,8 @@ Facts you may use (use ONLY these for specific claims; do not invent numbers):
 {facts or 'No fresh research available: stick to widely known, timeless facts.'}
 
 {RULES}
+
+{learn}
 
 GROWTH RULES (views, watch time, likes, comments, subscribers):
 - Retention: the first sentence is the hook. It must create curiosity or promise a payoff in under 3 seconds
@@ -208,3 +227,21 @@ people, teams, nicknames, brands or places in visual queries. Describe what the 
 e.g. "cricket stadium crowd", "cricket ball bat", "football players running", "phone screen typing",
 "city traffic night", "rain window". Keep every visual matching the topic's real-world setting (no snow for a cricket match)."""
     return gemini(prompt, ctl.get("gemini_model"), step="script")
+
+
+def read_comments(ctl, comments, own_titles):
+    """Understand what viewers say, and write a reply to each comment worth answering (one AI call)."""
+    prompt = f"""You run the YouTube channel that made these videos: {own_titles}.
+Channel language: {ctl['language']}. Below are new viewer comments on our videos (id | video | text | likes).
+
+{json.dumps([{k: c[k] for k in ("id", "video_title", "text", "likes")} for c in comments], ensure_ascii=False)}
+
+1) Summarise what viewers like, dislike, correct or ask for (2-4 short sentences, English), and list topics they request.
+2) Write a reply from the channel to each comment worth answering:
+- warm, human, short (max 200 characters), in the same language and style as the commenter (Bangla, English or Banglish)
+- thank them, answer their question correctly if you are sure, or invite their opinion; vary the wording, never copy-paste
+- if they correct a mistake, thank them and admit it politely; never argue
+- never include links, never beg for subscribes, never promise things, no hashtags, at most one emoji
+- reply "" (skip) to spam, links, self-promotion, hate, insults, politics, sexual content, or comments you cannot understand
+Return JSON: {{"summary": "...", "requests": ["topic", ...], "replies": [{{"id": "comment id", "reply": "text or empty"}}]}}"""
+    return gemini(prompt, ctl.get("gemini_model"), step="comments")

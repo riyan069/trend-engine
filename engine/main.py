@@ -14,7 +14,7 @@ import uuid
 
 from . import ai, trends, upload, video
 from .util import (DATA, ROOT, control, flush_log, flush_usage, iso, load, log, now_utc,
-                   parse_iso, save, tz)
+                   parse_iso, save, tz, yt_units_left)
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 RELEASE = "videos"
@@ -117,6 +117,7 @@ def do_uploads(ctl, videos, yt, h):
         if ctl["platforms"].get("youtube") and h["youtube"] and not v.get("yt_id"):
             try:
                 v["yt_id"] = upload.youtube_upload(yt, v, file, thumb, ctl.get("youtube_privacy", "public"))
+                v["related"] = related_video(v, videos)
                 upload.youtube_extras(yt, v, ctl)
                 ok = True
             except Exception as e:
@@ -168,6 +169,103 @@ def refresh_stats(ctl, videos, yt, h):
         s["history"] = hist[-60:]
     total = sum(v.get("stats", {}).get("total_views", 0) for v in posted)
     log("learn", f"Updated views for {len(posted)} recent videos: {total:,} views in total")
+
+
+def related_video(v, videos):
+    """Our best earlier video on the same kind of topic, linked in the first comment so viewers keep watching."""
+    same = [o for o in videos.values() if o.get("yt_id") and o["status"] == "posted" and o["id"] != v["id"]]
+    pick = sorted(same, key=lambda o: (o.get("playlist") == v.get("playlist"), ai.score(o), o.get("posted", "")),
+                  reverse=True)
+    return {"title": pick[0]["title_youtube"], "yt_id": pick[0]["yt_id"]} if pick else None
+
+
+def learn_notes(videos, ytpop, feedback):
+    """What the script writer should learn from: our winners, what viewers say, and high-engagement trending titles."""
+    ours = sorted([v for v in videos.values() if v.get("stats")], key=ai.score, reverse=True)[:3]
+    hot = sorted(ytpop, key=lambda x: x.get("likes_per_1000_views", 0) + 3 * x.get("comments_per_1000_views", 0),
+                 reverse=True)[:6]
+    lines = ["LEARN FROM WHAT WORKS (use the style, never copy titles or content):"]
+    if ours:
+        lines.append("- Our best videos (title -> views): " + "; ".join(
+            f'"{v["title_youtube"]}" -> {v["stats"].get("total_views", 0)}' for v in ours))
+    if hot:
+        lines.append("- Trending titles with the most engaged audiences: " + "; ".join(f'"{x["title"][:80]}"' for x in hot))
+    if feedback.get("summary"):
+        lines.append(f"- What our viewers say: {feedback['summary']}")
+    return "\n".join(lines) if len(lines) > 1 else ""
+
+
+def engage(ctl, videos, yt, h):
+    """Read comments on our videos, learn from them, and reply to viewers (within a safe daily limit)."""
+    if not (yt and h["youtube"] and h["gemini"]) or not ctl.get("reply_comments", True):
+        return
+    fb = load("feedback.json", {})
+    now = now_utc()
+    if now - (parse_iso(fb.get("checked", "")) or now - dt.timedelta(days=1)) < dt.timedelta(hours=2):
+        return
+    recent = sorted([v for v in videos.values() if v.get("yt_id") and v["status"] == "posted"
+                     and now - (parse_iso(v.get("posted", "")) or now) < dt.timedelta(days=21)],
+                    key=lambda v: v.get("posted", ""), reverse=True)[:8]
+    if not recent:
+        return
+    try:
+        if not fb.get("channel_id"):
+            fb["channel_id"] = upload.youtube_channel_id(yt)
+        found = []
+        for v in recent:
+            for c in upload.youtube_comments(yt, v["yt_id"], fb["channel_id"]):
+                c["video_title"] = v["title_youtube"][:80]
+                found.append(c)
+    except Exception as e:
+        log("comments", f"Could not read comments: {str(e)[:150]}", "warn")
+        return
+    fb["checked"] = iso()
+    replied = fb.setdefault("replied", {})
+    new = [c for c in found if not c["ours"] and not c["answered"] and c["id"] not in replied]
+    fb["total_comments"] = sum(1 for c in found if not c["ours"])
+    if not new:
+        save("feedback.json", fb)
+        log("comments", f"No new viewer comments ({fb['total_comments']} on recent videos)")
+        return
+    new.sort(key=lambda c: c["likes"], reverse=True)
+    try:
+        res = ai.read_comments(ctl, new[:40], [v["title_youtube"] for v in recent])
+    except Exception as e:
+        log("comments", f"Could not understand comments: {str(e)[:150]}", "warn")
+        save("feedback.json", fb)
+        return
+    fb["summary"] = res.get("summary") or fb.get("summary", "")
+    fb["requests"] = (res.get("requests") or [])[:10]
+    log("comments", f"Read {len(new)} new viewer comments", summary=fb["summary"], requests=fb["requests"])
+    # replies: daily cap, per-cycle cap, and never eat into the units needed for today's uploads
+    today = now.date().isoformat()
+    done_today = sum(1 for d in replied.values() if d.startswith(today))
+    cap = int(ctl.get("replies_per_day", 15))
+    waiting = sum(1 for v in videos.values() if v["status"] in ("ready", "approved", "waiting"))
+    budget = yt_units_left() - 1750 * max(1, waiting) - 200
+    texts = {r.get("id"): (r.get("reply") or "").strip() for r in res.get("replies", [])}
+    sent = 0
+    for c in new:
+        reply = texts.get(c["id"], "")
+        if not reply:
+            replied[c["id"]] = "skip " + today
+            continue
+        if done_today + sent >= cap or sent >= 6 or budget < 50:
+            break
+        try:
+            upload.youtube_reply(yt, c["id"], reply)
+            replied[c["id"]] = iso()
+            sent += 1
+            budget -= 50
+            log("comments", f"Replied to {c['author']}", comment=c["text"][:150], reply=reply)
+        except Exception as e:
+            log("comments", f"Reply failed: {str(e)[:150]}", "warn")
+            break
+    fb["replied"] = dict(sorted(replied.items(), key=lambda kv: kv[1])[-2000:])
+    fb["replies_total"] = fb.get("replies_total", 0) + sent
+    save("feedback.json", fb)
+    if sent:
+        log("comments", f"Replied to {sent} viewers ({done_today + sent}/{cap} today)")
 
 
 # ---------- 4: generate ----------
@@ -223,7 +321,8 @@ def generate(ctl, videos, yt, kind):
     yp = trends.youtube_popular(yt, ctl["region"])
     if not gt and not yp:
         raise RuntimeError("No trend data available this hour")
-    ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent)
+    feedback = load("feedback.json", {})
+    ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback)
     cands = ranked.get("candidates", [])
     analysis = {"time": iso(), "run": os.environ.get("GITHUB_RUN_ID", "local"), "summary": ranked.get("summary", ""),
                 "google_trends": gt[:20], "youtube_trending": yp[:20], "candidates": cands, "made": kind}
@@ -258,7 +357,7 @@ def generate(ctl, videos, yt, kind):
     log("analyse", f"Chose \"{pick['topic']}\" for a {kind} video (score {pick.get('score')})",
         why=pick.get("why"), audience=pick.get("audience"))
     log("research", "Fact sheet ready for the script", facts=facts[:800])
-    script = ai.write_script(ctl, pick, kind, facts)
+    script = ai.write_script(ctl, pick, kind, facts, learn_notes(videos, yp, feedback))
     log("script", f"Script ready: {len(script.get('scenes', []))} scenes", title=script.get("title_youtube"))
 
     vid_id = now_utc().strftime("%Y%m%d-%H%M") + "-" + uuid.uuid4().hex[:4]
@@ -343,6 +442,7 @@ def main():
         apply_decisions(ctl, videos)
         do_uploads(ctl, videos, yt, h)
         refresh_stats(ctl, videos, yt, h)
+        engage(ctl, videos, yt, h)
         if not (h["gemini"] and h["footage"]):
             log("plan", "Add the Gemini key and a Pixabay (or Pexels) key to start making videos", "warn")
         else:

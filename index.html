@@ -104,7 +104,7 @@ a{color:var(--acc)}
 </div>
 </div></header>
 <nav><div class="wrap">
-<a href="#queue">Approve</a><a href="#analysis">Trend analysis</a><a href="#credits">Credits used</a><a href="#activity">Live activity</a><a href="#library">Videos</a><a href="#settings">Settings</a><a href="#setup">Setup</a>
+<a href="#queue">Approve</a><a href="#analysis">Trend analysis</a><a href="#viewers">Viewers</a><a href="#credits">Credits used</a><a href="#activity">Live activity</a><a href="#library">Videos</a><a href="#settings">Settings</a><a href="#setup">Setup</a>
 </div></nav>
 <main class="wrap">
 <div id="nokey" class="banner" hidden>To start, stop or approve from this page, add your GitHub key in <a href="#setup">Setup</a>. Until then the page is read-only.</div>
@@ -123,6 +123,9 @@ a{color:var(--acc)}
 <p class="meta" style="margin:14px 0 6px">Fastest YouTube trending videos (views per hour)</p><ol id="yp"></ol></div>
 </div></section>
 
+<section id="viewers"><h2>What viewers say</h2>
+<p class="muted">The engine reads comments on your recent videos every 2 hours, learns from them for the next videos, and replies to viewers (up to 15 a day, never using YouTube units needed for uploads).</p>
+<div id="fb"></div></section>
 <section id="credits"><h2>Credits and usage</h2>
 <p class="sub">Everything runs on free tiers. Bars show today's use against each free daily limit.</p>
 <div class="two"><div class="bars" id="usebars"></div>
@@ -281,8 +284,8 @@ function renderAnalysis(){
 function renderUsage(){
   const u=D.usage&&D.usage.days?D.usage:{days:{}},days=Object.keys(u.days).sort(),today=u.days[localDay(Date.now())]||u.days[days.at(-1)]||{};
   const L=u.limits||{gemini_calls:250,yt_units:10000,pexels_calls:4800,fb_calls:4800};
-  const rows=[['AI requests (Gemini)','gemini_calls',L.gemini_calls],['AI tokens read','gemini_in'],['AI tokens written','gemini_out'],['YouTube API units','yt_units',L.yt_units],['Stock footage requests (Pixabay)','pixabay_calls',L.pixabay_calls||2400],['Stock footage requests (Pexels)','pexels_calls',L.pexels_calls],['Natural AI voice requests','gemini_tts_calls'],['AI pictures (Cloudflare)','cf_images',L.cf_images||100],['AI pictures (backup service)','pollinations_calls'],['Voice characters','tts_chars'],['Facebook API calls','fb_calls',L.fb_calls],['Cloud minutes','minutes'],['Engine cycles','runs']];
-  $('#usebars').innerHTML=rows.map(([n,k,l])=>{const v=today[k]||0;return `<div class="bar"><span>${n}</span><b>${fmt(v)}${l?' / '+fmt(l):''}</b>${l?`<div class="tr"><i style="width:${Math.min(100,v/l*100)}%"></i></div>`:''}</div>`}).join('');
+  const rows=[['AI requests (Gemini)','gemini_calls',L.gemini_calls],['AI tokens read','gemini_in'],['AI tokens written','gemini_out'],['YouTube API units (since the 2 PM reset)','yt_quota',L.yt_units],['Stock footage requests (Pixabay)','pixabay_calls',L.pixabay_calls||2400],['Stock footage requests (Pexels)','pexels_calls',L.pexels_calls],['Natural AI voice requests','gemini_tts_calls'],['AI pictures (Cloudflare)','cf_images',L.cf_images||100],['AI pictures (backup service)','pollinations_calls'],['Voice characters','tts_chars'],['Facebook API calls','fb_calls',L.fb_calls],['Cloud minutes','minutes'],['Engine cycles','runs']];
+  $('#usebars').innerHTML=rows.map(([n,k,l])=>{const v=k==='yt_quota'?(u.yt_quota?.units||0):(today[k]||0);return `<div class="bar"><span>${n}</span><b>${fmt(v)}${l?' / '+fmt(l):''}</b>${l?`<div class="tr"><i style="width:${Math.min(100,v/l*100)}%"></i></div>`:''}</div>`}).join('');
   const last=days.slice(-7).reverse();
   $('#usetable').innerHTML=`<tr><th>Day</th><th>AI tokens</th><th>Minutes</th><th>YT units</th></tr>`+last.map(d=>{const x=u.days[d];return `<tr><td>${esc(d.slice(5))}</td><td>${fmt((x.gemini_in||0)+(x.gemini_out||0))}</td><td>${fmt(x.minutes)}</td><td>${fmt(x.yt_units)}</td></tr>`}).join('')+`<tr><td><b>All time</b></td><td><b>${fmt((u.totals?.gemini_in||0)+(u.totals?.gemini_out||0))}</b></td><td><b>${fmt(u.totals?.minutes)}</b></td><td><b>${fmt(u.totals?.yt_units)}</b></td></tr>`;
 }
@@ -309,15 +312,24 @@ function renderHealth(){
   const h=D.health||{},r=[['Google Gemini (AI writing)',h.gemini],['AI pictures (Cloudflare)',h.images],['Stock footage (Pixabay or Pexels)',h.footage],['YouTube connection',h.youtube],['Facebook Page connection',h.facebook],['GitHub key on this device',!!KEY]];
   $('#health').innerHTML=r.map(([n,v])=>`<tr><td>${n}</td><td class="${v?'ok':'no'}">${v?'Connected':(h.checked||n.startsWith('GitHub')?'Missing':'Checked after the first cycle')}</td></tr>`).join('');
 }
-function render(){renderTop();renderQueue();renderAnalysis();renderUsage();renderLog();renderLib();renderSettings();renderHealth()}
+function renderViewers(){
+  const f=D.feedback||{},reps=(D.log||[]).filter(e=>e.step==='comments'&&e.detail&&e.detail.reply).slice(-8).reverse();
+  $('#fb').innerHTML=!f.checked?'<p class="muted">No comments read yet. This starts once your posted videos get comments.</p>':
+   `<div class="kpis"><div class="kpi"><b>${fmt(f.total_comments||0)}</b><span>comments on recent videos</span></div><div class="kpi"><b>${fmt(f.replies_total||0)}</b><span>replies sent by the engine</span></div></div>`+
+   (f.summary?`<h3>Summary</h3><p>${esc(f.summary)}</p>`:'')+
+   (f.requests&&f.requests.length?`<h3>Viewers asked for</h3><p>${f.requests.map(esc).join(' · ')}</p>`:'')+
+   (reps.length?`<h3>Latest replies</h3>`+reps.map(e=>`<div class="bar"><span>“${esc(e.detail.comment||'')}”</span><b>↳ ${esc(e.detail.reply)}</b></div>`).join(''):'')+
+   `<p class="muted">Last checked ${esc(ago(f.checked))}</p>`;
+}
+function render(){renderTop();renderQueue();renderAnalysis();renderViewers();renderUsage();renderLog();renderLib();renderSettings();renderHealth()}
 async function load(){
   if(!REPO){render();return}
   if(load.busy||SAVING||document.hidden)return;load.busy=true;
   try{await loadInner()}finally{load.busy=false}
 }
 async function loadInner(){
-  const [ctl,videos,trends,usage,log,health,status]=await Promise.all([read('control.json',{}),read('data/videos.json',{}),read('data/trends.json',{}),read('data/usage.json',{days:{}}),read('data/log.json',[]),read('data/health.json',{}),read('data/status.json',{})]);
-  D={ctl,videos,trends,usage,log,health,status};render();renderRuns();
+  const [ctl,videos,trends,usage,log,health,status,feedback]=await Promise.all([read('control.json',{}),read('data/videos.json',{}),read('data/trends.json',{}),read('data/usage.json',{days:{}}),read('data/log.json',[]),read('data/health.json',{}),read('data/status.json',{}),read('data/feedback.json',{})]);
+  D={ctl,videos,trends,usage,log,health,status,feedback};render();renderRuns();
 }
 $('#power').addEventListener('click',async()=>{
   if(!D||!D.ctl){toast('Still loading your data. Wait a few seconds and tap again.',1);return}

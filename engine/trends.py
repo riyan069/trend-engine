@@ -54,8 +54,12 @@ def youtube_popular(yt, region):
         views = int(v.get("statistics", {}).get("viewCount", 0))
         pub = parse_iso(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
         hours = max(1, (now - pub).total_seconds() / 3600) if pub else 24
+        st = v.get("statistics", {})
+        likes, comments = int(st.get("likeCount", 0)), int(st.get("commentCount", 0))
         out.append({"title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"],
-                    "views": views, "views_per_hour": int(views / hours)})
+                    "views": views, "views_per_hour": int(views / hours),
+                    "likes_per_1000_views": round(1000 * likes / max(views, 1), 1),
+                    "comments_per_1000_views": round(1000 * comments / max(views, 1), 1)})
     out.sort(key=lambda x: x["views_per_hour"], reverse=True)
     log("trends", f"YouTube trending {region}: {len(out)} videos",
         top=[f'{x["title"][:60]} ({x["views_per_hour"]:,}/h)' for x in out[:5]])

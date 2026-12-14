@@ -123,6 +123,18 @@ def use(key, n=1):
     _usage[key] = _usage.get(key, 0) + n
 
 
+def yt_quota_day():
+    """YouTube resets the daily API allowance at midnight Pacific time (2 PM in Dhaka)."""
+    return now_utc().astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
+
+
+def yt_units_left():
+    """YouTube API units still free until the next reset, counting this cycle's use so far."""
+    q = load("usage.json", {}).get("yt_quota") or {}
+    used = (q.get("units", 0) if q.get("day") == yt_quota_day() else 0) + _usage.get("yt_units", 0)
+    return FREE_LIMITS["yt_units"] - used
+
+
 def flush_usage(ctl):
     u = load("usage.json", {"days": {}, "totals": {}})
     day = now_utc().astimezone(tz(ctl)).date().isoformat()
@@ -132,6 +144,11 @@ def flush_usage(ctl):
     for k, v in _usage.items():
         d[k] = round(d.get(k, 0) + v, 2)
         u["totals"][k] = round(u["totals"].get(k, 0) + v, 2)
+    q = u.get("yt_quota") or {}
+    if q.get("day") != yt_quota_day():
+        q = {"day": yt_quota_day(), "units": 0}
+    q["units"] = q.get("units", 0) + _usage.get("yt_units", 0)
+    u["yt_quota"] = q
     u["days"] = dict(sorted(u["days"].items())[-60:])
     u["limits"] = FREE_LIMITS
     u["cost_usd"] = 0

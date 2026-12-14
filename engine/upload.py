@@ -79,12 +79,43 @@ def youtube_extras(yt, v, ctl):
             log("upload", f"Playlist add skipped: {str(e)[:140]}", "warn")
     if v.get("comment") and ctl.get("post_comment", True):
         try:
+            text = v["comment"][:350]
+            if v.get("related"):
+                text += f"\n\n▶️ {v['related']['title'][:90]}: https://youtu.be/{v['related']['yt_id']}"
             yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": v["yt_id"], "topLevelComment": {
-                "snippet": {"textOriginal": v["comment"][:500]}}}}).execute()
+                "snippet": {"textOriginal": text}}}}).execute()
             use("yt_units", 50)
             log("upload", "Posted the first comment. Pin it in YouTube Studio for more replies.")
         except Exception as e:
             log("upload", f"First comment skipped: {str(e)[:140]}", "warn")
+
+
+def youtube_channel_id(yt):
+    res = yt.channels().list(part="id", mine=True).execute()
+    use("yt_units", 1)
+    return (res.get("items") or [{}])[0].get("id", "")
+
+
+def youtube_comments(yt, video_id, own_channel):
+    """Newest viewer comments on one of our videos (1 unit). Marks the ones we already answered."""
+    res = yt.commentThreads().list(part="snippet,replies", videoId=video_id, maxResults=50,
+                                   order="time", textFormat="plainText").execute()
+    use("yt_units", 1)
+    out = []
+    for it in res.get("items", []):
+        top = it["snippet"]["topLevelComment"]["snippet"]
+        author = (top.get("authorChannelId") or {}).get("value", "")
+        replies = (it.get("replies") or {}).get("comments", [])
+        answered = any((r["snippet"].get("authorChannelId") or {}).get("value") == own_channel for r in replies)
+        out.append({"id": it["snippet"]["topLevelComment"]["id"], "video": video_id, "text": top.get("textDisplay", "")[:400],
+                    "author": top.get("authorDisplayName", ""), "likes": top.get("likeCount", 0),
+                    "published": top.get("publishedAt", ""), "ours": author == own_channel, "answered": answered})
+    return out
+
+
+def youtube_reply(yt, parent_id, text):
+    yt.comments().insert(part="snippet", body={"snippet": {"parentId": parent_id, "textOriginal": text[:500]}}).execute()
+    use("yt_units", 50)
 
 
 def _insert(yt, body, file):
