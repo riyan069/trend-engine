@@ -172,7 +172,9 @@ a{color:var(--acc)}
 </main>
 <div id="toast" role="status"></div>
 <script>
-const VERSION='v6';
+const VERSION='v7';
+let CLOCK=0;const NOW=()=>Date.now()+CLOCK;  // server time, so a wrong computer clock does not matter
+fetch(location.pathname,{method:'HEAD',cache:'no-store'}).then(r=>{const d=Date.parse(r.headers.get('date'));if(d&&Math.abs(d-Date.now())>120000){CLOCK=d-Date.now();if(typeof render==='function')render()}}).catch(()=>{});
 window.addEventListener('error',e=>{try{toast('Page error: '+e.message,1)}catch(_){}});
 window.addEventListener('unhandledrejection',e=>{try{toast('Error: '+((e.reason&&e.reason.message)||e.reason),1)}catch(_){}});
 document.addEventListener('pointerdown',e=>{const box=document.querySelector('.ctrls');if(!box)return;const r=box.getBoundingClientRect();
@@ -222,7 +224,7 @@ async function editControlInner(fn,msg){
   let last='';
   for(let i=0;i<4;i++){
     // read the file at the exact latest commit, so the version we change is never stale
-    const head=await (await api('/commits/main?t='+Date.now(),{headers:{Accept:'application/vnd.github.sha'}})).text();
+    const head=await (await api('/commits/main?t='+NOW(),{headers:{Accept:'application/vnd.github.sha'}})).text();
     const j=await (await api('/contents/control.json?ref='+head.trim())).json();
     const c=JSON.parse(b64d(j.content));fn(c);
     try{await api('/contents/control.json',{method:'PUT',body:JSON.stringify({message:msg,content:b64e(JSON.stringify(c,null,1)+'\n'),sha:j.sha,branch:'main'})});D.ctl=c;return c}
@@ -231,19 +233,18 @@ async function editControlInner(fn,msg){
   throw new Error('GitHub kept reporting a conflict ('+last.slice(0,80)+'). Wait a minute and try again.');
 }
 const dispatch=()=>api('/actions/workflows/engine.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});
-const ago=t=>{if(!t)return 'never';const m=Math.round((Date.now()-new Date(t))/60000);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
+const ago=t=>{if(!t)return 'never';const m=Math.round((NOW()-new Date(t))/60000);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
 const localDay=d=>{const x=new Date(d);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')};
 
 function renderTop(){
   const c=D.ctl,on=!!c.running;
   $('#pill').classList.toggle('on',on);$('#pilltext').textContent=on?'Running 24/7':'Stopped';
-  const nxt=new Date();nxt.setMinutes(17,0,0);if(nxt<new Date())nxt.setHours(nxt.getHours()+1);
-  $('#state').textContent=`Last cycle ${ago(D.status.last_run)}`+(on?` · next cycle around ${nxt.toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})}`:' · press Start to begin');
+  $('#state').textContent=`Last cycle ${ago(D.status.last_run)}`+(on?' · the engine checks again within about 30 minutes':' · press Start to begin');
   $('#power').textContent=on?'Stop':'Start';$('#power').disabled=!REPO;$('#runnow').disabled=!REPO;
   $('#m-approval').setAttribute('aria-pressed',c.mode!=='auto');$('#m-auto').setAttribute('aria-pressed',c.mode==='auto');
   $('#nokey').hidden=!!KEY;
-  const vids=Object.values(D.videos),today=localDay(Date.now());
-  const pacDay=t=>new Date(t).toLocaleDateString('en-CA',{timeZone:'America/Los_Angeles'}),todays=vids.filter(v=>pacDay(v.created)===pacDay(Date.now())),target=(+c.shorts_per_day||0)+(+c.long_per_day||0);
+  const vids=Object.values(D.videos),today=localDay(NOW());
+  const pacDay=t=>new Date(t).toLocaleDateString('en-CA',{timeZone:'America/Los_Angeles'}),todays=vids.filter(v=>pacDay(v.created)===pacDay(NOW())),target=(+c.shorts_per_day||0)+(+c.long_per_day||0);
   const made=todays.filter(v=>!['rejected','failed'].includes(v.status)).length,rej=todays.filter(v=>v.status==='rejected').length;
   const views=vids.reduce((a,v)=>a+(v.stats?.total_views||0),0);
   const k=[[made+' / '+target,'videos since 2 PM reset'+(rej?' ('+rej+' rejected, being replaced)':'')],[vids.filter(v=>v.status==='posted').length,'videos posted'],[fmt(views),'total views tracked'],[vids.filter(v=>v.status==='waiting').length,'waiting for you']];
@@ -282,7 +283,7 @@ function renderAnalysis(){
   $('#yp').innerHTML=(t.youtube_trending||[]).slice(0,10).map(x=>`<li>${esc(x.title)} <span class="meta">${fmt(x.views_per_hour)}/h</span></li>`).join('')||'<li class="meta">Needs the YouTube connection</li>';
 }
 function renderUsage(){
-  const u=D.usage&&D.usage.days?D.usage:{days:{}},days=Object.keys(u.days).sort(),today=u.days[localDay(Date.now())]||u.days[days.at(-1)]||{};
+  const u=D.usage&&D.usage.days?D.usage:{days:{}},days=Object.keys(u.days).sort(),today=u.days[localDay(NOW())]||u.days[days.at(-1)]||{};
   const L=u.limits||{gemini_calls:250,yt_units:10000,pexels_calls:4800,fb_calls:4800};
   const rows=[['AI requests (Gemini)','gemini_calls',L.gemini_calls],['AI tokens read','gemini_in'],['AI tokens written','gemini_out'],['YouTube API units (since the 2 PM reset)','yt_quota',L.yt_units],['Stock footage requests (Pixabay)','pixabay_calls',L.pixabay_calls||2400],['Stock footage requests (Pexels)','pexels_calls',L.pexels_calls],['Natural AI voice requests','gemini_tts_calls'],['AI pictures (Cloudflare)','cf_images',L.cf_images||100],['AI pictures (backup service)','pollinations_calls'],['Voice characters','tts_chars'],['Facebook API calls','fb_calls',L.fb_calls],['Cloud minutes','minutes'],['Engine cycles','runs']];
   $('#usebars').innerHTML=rows.map(([n,k,l])=>{const v=k==='yt_quota'?(u.yt_quota?.units||0):(today[k]||0);return `<div class="bar"><span>${n}</span><b>${fmt(v)}${l?' / '+fmt(l):''}</b>${l?`<div class="tr"><i style="width:${Math.min(100,v/l*100)}%"></i></div>`:''}</div>`}).join('');
