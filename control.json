@@ -4,14 +4,16 @@
  "region": "BD",
  "language": "Bangla",
  "voice": "bn-BD-NabanitaNeural",
- "shorts_per_day": 3,
+ "shorts_per_day": 5,
  "long_per_day": 1,
  "long_minutes": 6,
  "post_hours": [
-  9,
-  13,
-  18,
-  21
+  8,
+  11,
+  14,
+  17,
+  20,
+  23
  ],
  "timezone": "Asia/Dhaka",
  "platforms": {
@@ -20,7 +22,7 @@
  },
  "youtube_privacy": "public",
  "avoid": "politics, elections, religion debates",
- "max_waiting": 6,
+ "max_waiting": 8,
  "gemini_model": "gemini-flash-latest",
  "facebook_api_version": "v23.0",
  "decisions": {},
