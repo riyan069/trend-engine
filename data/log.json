@@ -3828,5 +3828,219 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-14T23:18:29+00:00",
+  "run": "49417886591",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-14T23:18:29+00:00",
+  "run": "49417886591",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-14T23:18:29+00:00",
+  "run": "49417886591",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-14T23:18:30+00:00",
+  "run": "49417886591",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "hull vs spurs (2,000+)",
+    "juventus vs monza (2,000+)",
+    "dubai capitals vs abu dhabi knight riders standings (2,000+)",
+    "benfica vs braga (1,000+)",
+    "espanyol vs celta (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T23:18:30+00:00",
+  "run": "49417886591",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,095,591/h)",
+    "GTA 6 Without Breaking Any Laws! (288,964/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (237,258/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (174,278/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (140,603/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T23:19:32+00:00",
+  "run": "49417886591",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4695 tokens in, 1557 out"
+ },
+ {
+  "t": "2026-12-14T23:19:32+00:00",
+  "run": "49417886591",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Shakib Khan's upcoming mega-budget action projects Rajjyo and Khalnayak\" (score 88, trend: কেমন হলো খলনায়ক টিজার? & শাকিবের রাজ্য মুভি Promo? | Khalnayak Teaser & Rajjyo Promo Review)"
+ },
+ {
+  "t": "2026-12-14T23:19:32+00:00",
+  "run": "49417886591",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 0 recent news articles about the topic",
+  "detail": {
+   "headlines": []
+  }
+ },
+ {
+  "t": "2026-12-14T23:19:32+00:00",
+  "run": "49417886591",
+  "step": "research",
+  "level": "warn",
+  "msg": "No recent news found for \"কেমন হলো খলনায়ক টিজার? & শাকিবের রাজ্য মুভি Promo? | Khalnayak Teaser & Rajjyo Promo Review\", trying the next idea"
+ },
+ {
+  "t": "2026-12-14T23:19:32+00:00",
+  "run": "49417886591",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"The rise of hyper-localized Bangladeshi simulation games\" (score 85, trend: Driving A Sobji Truck From Rangpur To Dhaka | Bangladeshi Truck Simulator Game)"
+ },
+ {
+  "t": "2026-12-14T23:19:33+00:00",
+  "run": "49417886591",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 0 recent news articles about the topic",
+  "detail": {
+   "headlines": []
+  }
+ },
+ {
+  "t": "2026-12-14T23:19:33+00:00",
+  "run": "49417886591",
+  "step": "research",
+  "level": "warn",
+  "msg": "No recent news found for \"Driving A Sobji Truck From Rangpur To Dhaka | Bangladeshi Truck Simulator Game\", trying the next idea"
+ },
+ {
+  "t": "2026-12-14T23:19:33+00:00",
+  "run": "49417886591",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"ILT20 2026 playoff race and explosive power hitting\" (score 82, trend: dubai capitals vs abu dhabi knight riders standings)"
+ },
+ {
+  "t": "2026-12-14T23:19:33+00:00",
+  "run": "49417886591",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Finn Allen’s century fires Knight Riders into maiden ILT20 Qualifier 1 - Arab News",
+    "MI Emirates Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+    "ILT20: Shadab Khan, Shimron Hetmyer power Desert Vipers to 35-run win over Gulf Giants - Yahoo Sports",
+    "ADKR vs DV, 27th Match, International League T20 2026 - Commentary - Cricbuzz",
+    "ILT20: Dubai Capitals seal Playoff spot as Phil Salt steals the show against MI Emirates - The Times of India"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T23:19:33+00:00",
+  "run": "49417886591",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"ILT20 2026 playoff race and explosive power hitting\" for a short video (score 82)",
+  "detail": {
+   "why": "Cricket franchise tournament updates always generate quick, predictable search surges among sports-loving Bengali viewers.",
+   "audience": "South Asian cricket fans who follow international T20 franchise leagues and explosive batting records."
+  }
+ },
+ {
+  "t": "2026-12-14T23:19:33+00:00",
+  "run": "49417886591",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Finn Allen’s century fires Knight Riders into maiden ILT20 Qualifier 1 - Arab News (Arab News, Mon, 14 Dec 2026)\n- MI Emirates Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Mon, 14 Dec 2026)\n- ILT20: Shadab Khan, Shimron Hetmyer power Desert Vipers to 35-run win over Gulf Giants - Yahoo Sports (Yahoo Sports, Mon, 14 Dec 2026)\n- ADKR vs DV, 27th Match, International League T20 2026 - Commentary - Cricbuzz (Cricbuzz, Sun, 13 Dec 2026)\n- ILT20: Dubai Capitals seal Playoff spot as Phil Salt steals the show against MI Emirates - The Times of India (The Times of India, Sun, 13 Dec 2026)\n- Replay: Abu Dhabi Knight Riders vs Desert Vipers | ILT20 2026 - Cricbuzz (Cricbuzz, Sat, 12 Dec 2026"
+  }
+ },
+ {
+  "t": "2026-12-14T23:20:15+00:00",
+  "run": "49417886591",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2677 tokens in, 1331 out"
+ },
+ {
+  "t": "2026-12-14T23:20:15+00:00",
+  "run": "49417886591",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "ILT20 2026 Finn Allen এর সেঞ্চুরি ঝড় 😱"
+  }
+ },
+ {
+  "t": "2026-12-14T23:20:34+00:00",
+  "run": "49417886591",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-14T23:20:53+00:00",
+  "run": "49417886591",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (35s so far, 3 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T23:20:58+00:00",
+  "run": "49417886591",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (43s so far, 3 real photos, 3 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T23:21:09+00:00",
+  "run": "49417886591",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 43 seconds, 8.3 MB"
+ },
+ {
+  "t": "2026-12-14T23:21:11+00:00",
+  "run": "49417886591",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-15T05:00:00+00:00"
+ },
+ {
+  "t": "2026-12-14T23:21:11+00:00",
+  "run": "49417886591",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
