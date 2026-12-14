@@ -767,12 +767,72 @@
   "asset": "20261214-1509-af6d.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261214-1509-af6d.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261214-1509-af6d_thumb.jpg",
-  "status": "ready",
+  "status": "failed",
   "post_at": "2026-12-14T16:00:00+00:00",
   "errors": [
    "YouTube: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
+   "YouTube: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
    "YouTube: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
   ],
-  "upload_attempts": 2
+  "upload_attempts": 3
+ },
+ "20261214-1656-2fec": {
+  "id": "20261214-1656-2fec",
+  "type": "short",
+  "created": "2026-12-14T16:58:51+00:00",
+  "topic": "Sudden winter temperature drop across Bengal",
+  "angle": "Why temperatures suddenly plunge by 5 degrees within 24 hours: the atmospheric science behind Bengal's sudden winter cold waves and fog blankets.",
+  "score": 88,
+  "why": "Seasonal weather curiosity is universally relatable and guarantees immediate high viewer retention when presented with crisp scientific visuals.",
+  "audience": "Broad general audience in Bangladesh and West Bengal planning daily routines, massive seasonal reach (500k+ potential)",
+  "title_youtube": "Bengal Winter হঠাৎ ঘন কুয়াশা ও শৈত্যপ্রবাহের কারণ",
+  "title_facebook": "বাংলায় হঠাৎ হাড়কাঁপানো শীত আর ঘন কুয়াশার আসল বিজ্ঞান কী?",
+  "description": "Winter Cold Wave বা শীতের তীব্র পতন কেন ঘটে বাংলায়? জানুন হঠাৎ তাপমাত্রা কমার বৈজ্ঞানিক কারণ।\n\nঅসময়ের বৃষ্টি, আকাশে ঘন কুয়াশার আস্তরণ এবং উত্তরের হিমেল বাতাসের কারণে বাংলায় তাপমাত্রা দ্রুত হ্রাস পায়। জানুন আবহাওয়ার পরিবর্তনের পেছনের আসল বিজ্ঞান।\n\n🔔 প্রতিদিনের ট্রেন্ড আপডেট পেতে সাবস্ক্রাইব করুন: https://www.youtube.com/@trendbanglabd?sub_confirmation=1\n\n▶️ আরও দেখুন:\nMCU Doctor Doom কেন ক্যাংকে সরাল? 😱: https://youtu.be/_GlHlVZUoTo\nSuckerfish কেন শীতলক্ষ্যা নদীর আতঙ্ক?: https://youtu.be/2u-AEeWbcI4",
+  "facebook_caption": "হঠাৎ করেই ভরদুপুরে অন্ধকার, অসময়ের বৃষ্টি আর তারপর তীব্র কুয়াশা! কেন ২৪ ঘণ্টার মধ্যে তাপমাত্রা এতটা কমে যায়? আপনার এলাকায় এখন ঠান্ডা কেমন? কমেন্টে জানান!",
+  "title_options": [
+   "Bengal Winter হঠাৎ ঘন কুয়াশা ও শৈত্যপ্রবাহের কারণ",
+   "২৪ ঘণ্টায় কেন কমে যায় শীতের তাপমাত্রা?",
+   "Winter Cold Wave বাংলায় হঠাৎ এত শীত কেন?"
+  ],
+  "hook_text": "হঠাৎ কেন হাড়কাঁপানো শীত?",
+  "comment": "আপনার এলাকায় এখন কি কুয়াশা বেশি নাকি ঠান্ডা? কমেন্টে লিখে জানান!",
+  "playlist": "news",
+  "tags": [
+   "Bengal Winter",
+   "winter cold wave",
+   "winter weather update",
+   "bangladesh weather update",
+   "kolkata winter weather",
+   "কুয়াশা ও শীত",
+   "শৈত্যপ্রবাহ",
+   "আবহাওয়ার খবর",
+   "bangla weather news",
+   "atmospheric science bangla",
+   "fog weather bangla",
+   "dhaka winter rain",
+   "weather science"
+  ],
+  "hashtags": [
+   "#BengalWinter",
+   "#WeatherScience",
+   "#Shorts"
+  ],
+  "thumbnail_text": "শীতের আসল রহস্য!",
+  "category_id": "28",
+  "narration": "বাংলায় হঠাৎ একদিনের ব্যবধানে হাড়কাঁপানো শীত কেন শুরু হয়? সম্প্রতি ভরদুপুরেই ঢাকা শহরে রাতের অন্ধকার নেমে আসে এবং সাতটি বিভাগে বৃষ্টি শুরু হয়। কিন্তু এই অসময়ের বৃষ্টির পেছনে আসল বিজ্ঞানটি কী? দক্ষিণবঙ্গের দশটি জেলা সহ বিস্তীর্ণ এলাকায় জলীয় বাষ্পের ধাক্কায় তৈরি হয় ঘন কুয়াশার ভারী স্তর। কুয়াশার কারণে সূর্যের তাপ মাটিতে পৌঁছাতে পারে না, ফলে দিনেই তাপমাত্রা দ্রুত নেমে যায়। বৃষ্টি থামতেই উত্তুরে শীতল বাতাস কোনো বাধা ছাড়াই সরাসরি প্রবেশ করে শুরু করে তীব্র শৈত্যপ্রবাহ। আপনার এলাকায় এখন কি কুয়াশা বেশি নাকি ঠান্ডা? কমেন্টে জানান, আর আবহাওয়ার বিজ্ঞান জানতে সাবস্ক্রাইব করুন।",
+  "seconds": 39.7,
+  "credits": [
+   "Dhaka City 3.jpg by Tanmoyswa, CC BY-SA 4.0 (Wikimedia Commons)",
+   "Dhaka skyline at golden hour 07.jpg by Wasiul Bahar, CC BY-SA 4.0 (Wikimedia Commons)",
+   "Bay of bengal chennai.jpg by Missb7, CC BY-SA 4.0 (Wikimedia Commons)",
+   "Kolkata Municipal Corporation building.jpg by Aranya Kar, CC BY-SA 4.0 (Wikimedia Commons)"
+  ],
+  "ai_images": 3,
+  "real_photos": 4,
+  "asset": "20261214-1656-2fec.mp4",
+  "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261214-1656-2fec.mp4",
+  "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261214-1656-2fec_thumb.jpg",
+  "status": "ready",
+  "post_at": "2026-12-14T17:00:00+00:00"
  }
 }

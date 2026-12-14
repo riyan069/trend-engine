@@ -2936,5 +2936,206 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-14T16:50:45+00:00",
+  "run": "49339852706",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-14T16:50:45+00:00",
+  "run": "49339852706",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-14T16:50:49+00:00",
+  "run": "49339852706",
+  "step": "upload",
+  "level": "error",
+  "msg": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+ },
+ {
+  "t": "2026-12-14T16:50:49+00:00",
+  "run": "49339852706",
+  "step": "upload",
+  "level": "error",
+  "msg": "Gave up uploading 20261214-1509-af6d after 3 tries"
+ },
+ {
+  "t": "2026-12-14T16:50:49+00:00",
+  "run": "49339852706",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-14T16:50:50+00:00",
+  "run": "49339852706",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "আগামীকালের আবহাওয়া (2,000+)",
+    "ভারতীয় পাসপোর্ট (2,000+)",
+    "south africa vs bangladesh cricket match (500+)",
+    "cyclone kaani (200+)",
+    "faf du plessis (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T16:50:50+00:00",
+  "run": "49339852706",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,161,180/h)",
+    "GTA 6 Without Breaking Any Laws! (295,631/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (246,764/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (192,304/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (142,119/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T16:50:54+00:00",
+  "run": "49339852706",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-14T16:51:14+00:00",
+  "run": "49339852706",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-14T16:55:48+00:00",
+  "run": "49339852706",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4489 tokens in, 1462 out"
+ },
+ {
+  "t": "2026-12-14T16:55:48+00:00",
+  "run": "49339852706",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Sudden winter temperature drop across Bengal\" (score 88, trend: আগামীকালের আবহাওয়া)"
+ },
+ {
+  "t": "2026-12-14T16:55:48+00:00",
+  "run": "49339852706",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "বৃষ্টি কত দিন থাকবে জানালো আবহাওয়া অফিস - এখন টিভি",
+    "আজ রাত ও আগামীকালের (১৩ ডিসেম্বর, ২০২৬) আবহাওয়ার পূর্বাভাস: উত্তরে শীতল আবহাওয়া, সন্ধ্যায় দক্ষিণে বজ্রসহ বৃষ্টি। - Vietnam.vn",
+    "দুপুরে ঢাকায় হঠাৎ কেন রাতের অন্ধকার? কারণ জানালো আবহাওয়া অফিস - এখন টিভি",
+    "ঢাকাসহ যেসব এলাকায় ভারি বৃষ্টির পূর্বাভাস আবহাওয়া অধিদপ্তরের - এখন টিভি",
+    "ভরদুপুরেই সন্ধ্যা নেমে এলো ব্যস্ত নগরী ঢাকায় - Business Bangladesh"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T16:55:48+00:00",
+  "run": "49339852706",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Sudden winter temperature drop across Bengal\" for a short video (score 88)",
+  "detail": {
+   "why": "Seasonal weather curiosity is universally relatable and guarantees immediate high viewer retention when presented with crisp scientific visuals.",
+   "audience": "Broad general audience in Bangladesh and West Bengal planning daily routines, massive seasonal reach (500k+ potential)"
+  }
+ },
+ {
+  "t": "2026-12-14T16:55:48+00:00",
+  "run": "49339852706",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- বৃষ্টি কত দিন থাকবে জানালো আবহাওয়া অফিস - এখন টিভি (এখন টিভি, Sun, 13 Dec 2026)\n- আজ রাত ও আগামীকালের (১৩ ডিসেম্বর, ২০২৬) আবহাওয়ার পূর্বাভাস: উত্তরে শীতল আবহাওয়া, সন্ধ্যায় দক্ষিণে বজ্রসহ বৃষ্টি। - Vietnam.vn (Vietnam.vn, Sat, 12 Dec 2026)\n- দুপুরে ঢাকায় হঠাৎ কেন রাতের অন্ধকার? কারণ জানালো আবহাওয়া অফিস - এখন টিভি (এখন টিভি, Sun, 13 Dec 2026)\n- ঢাকাসহ যেসব এলাকায় ভারি বৃষ্টির পূর্বাভাস আবহাওয়া অধিদপ্তরের - এখন টিভি (এখন টিভি, Sat, 12 Dec 2026)\n- ভরদুপুরেই সন্ধ্যা নেমে এলো ব্যস্ত নগরী ঢাকায় - Business Bangladesh (Business Bangladesh, Sun, 13 Dec 2026)\n- আগামীকাল আবহাওয়া কেমন থাকবে, বাড়বে কি কুয়াশা ও শীত? - 24updatenews (24updatenews, Mon, 14 Dec 2026)\n- দক্ষিণবঙ্গের ১০ জেলায় বজ্রবিদ্যুৎ সহ বৃষ্টির ভ্র"
+  }
+ },
+ {
+  "t": "2026-12-14T16:56:11+00:00",
+  "run": "49339852706",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2595 tokens in, 1279 out"
+ },
+ {
+  "t": "2026-12-14T16:56:11+00:00",
+  "run": "49339852706",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 7 scenes",
+  "detail": {
+   "title": "Bengal Winter হঠাৎ ঘন কুয়াশা ও শৈত্যপ্রবাহের কারণ"
+  }
+ },
+ {
+  "t": "2026-12-14T16:56:38+00:00",
+  "run": "49339852706",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-14T16:56:54+00:00",
+  "run": "49339852706",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up, using the backup picture service for the rest of this cycle"
+ },
+ {
+  "t": "2026-12-14T16:57:00+00:00",
+  "run": "49339852706",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/7 ready (26s so far, 4 real photos, 1 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T16:58:37+00:00",
+  "run": "49339852706",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 7/7 ready (40s so far, 4 real photos, 3 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T16:58:49+00:00",
+  "run": "49339852706",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 40 seconds, 7.5 MB"
+ },
+ {
+  "t": "2026-12-14T16:58:51+00:00",
+  "run": "49339852706",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-14T17:00:00+00:00"
+ },
+ {
+  "t": "2026-12-14T16:58:51+00:00",
+  "run": "49339852706",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
