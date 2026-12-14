@@ -2186,5 +2186,47 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-14T13:28:16+00:00",
+  "run": "49297141893",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-14T13:28:16+00:00",
+  "run": "49297141893",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-14T13:28:17+00:00",
+  "run": "49297141893",
+  "step": "comments",
+  "level": "warn",
+  "msg": "\"ACC Crisis: পাকিস্তান কি এশিয়া কাপ বয়কট করছে? মহসিন নাকভির\" is no longer on YouTube (deleted?), marked as removed"
+ },
+ {
+  "t": "2026-12-14T13:28:17+00:00",
+  "run": "49297141893",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-14T13:28:17+00:00",
+  "run": "49297141893",
+  "step": "plan",
+  "level": "info",
+  "msg": "Last video was made under 0.8h ago, spacing them out (3 still to make today)"
+ },
+ {
+  "t": "2026-12-14T13:28:17+00:00",
+  "run": "49297141893",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
