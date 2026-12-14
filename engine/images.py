@@ -19,6 +19,11 @@ UA = {"User-Agent": "TrendEngineVideoMaker/1.0 (automated; python-requests)"}
 FREE_LICENCE = re.compile(r"^(cc0|public domain|pd\b|pd-|cc[ -]by(-sa)?[ -]?\d|attribution)", re.I)
 SKIP_WORDS = re.compile(r"logo|map|flag|coat of arms|emblem|diagram|chart|graph|signature|icon|seal|svg|locator|"
                         r"poster|cover|screenshot|scan|document|blank", re.I)
+# never show politicians, officials or political events, even in a sports or business story
+POLITICAL = re.compile(r"minister|president|prime|parliament|\bmp\b|senator|governor|ambassador|secretary|chairman|"
+                       r"diplomat|embassy|consulate|summit|election|campaign|rally|protest|party|government|ministry|"
+                       r"official visit|meets with|meeting of|bilateral|mou\b|signing|press information|state visit|"
+                       r"white house|army chief|general\b|military|cabinet|mayor|council of ministers", re.I)
 _last_poll = [0.0]
 _last_commons = [0.0]
 _cf_done = [False]   # Cloudflare's daily allowance ran out during this cycle: stop asking
@@ -124,7 +129,10 @@ def commons_photo(query, path, kind, used):
         w, h = info.get("width", 0), info.get("height", 0)
         if title in used or not FREE_LICENCE.search(lic) or "trademark" in restr.lower():
             continue
+        desc = _plain((meta.get("ImageDescription") or {}).get("value", ""))[:400]
         if info.get("mime") not in ("image/jpeg", "image/png", "image/webp") or SKIP_WORDS.search(title):
+            continue
+        if POLITICAL.search(title) or POLITICAL.search(desc) or POLITICAL.search(_plain((meta.get("Artist") or {}).get("value", ""))):
             continue
         if min(w, h) < 480 or max(w, h) / max(1, min(w, h)) > 2.4:
             continue

@@ -7,6 +7,7 @@
 """
 import datetime as dt
 import os
+import re
 import shutil
 import subprocess
 import traceback
@@ -379,6 +380,12 @@ def generate(ctl, videos, yt, kind):
     dropped = [c["topic"] for c in cands if not c["from_trends"]]
     if dropped:
         log("analyse", f"Dropped {len(dropped)} ideas that were not in the trend data", "warn", ideas=dropped)
+    political = re.compile(r"politic|minister|election|parliament|government|president|prime minister|party|protest|"
+                           r"boycott|diplomat|sanction|war\b|army|military|নির্বাচন|রাজনীতি|মন্ত্রী|সরকার|সংসদ|দল\b", re.I)
+    for c in cands:
+        if political.search(" ".join(str(c.get(k, "")) for k in ("trend", "topic", "angle", "why"))):
+            c["risk"] = "high"
+            c["skipped"] = "political"
     valid = [c for c in cands if c["from_trends"] and c.get("risk") != "high" and c["topic"] not in recent]
     order = [c for c in valid if c.get("best_format") == kind] + [c for c in valid if c.get("best_format") != kind]
     pick, facts = None, ""

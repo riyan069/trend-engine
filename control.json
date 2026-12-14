@@ -21,7 +21,7 @@
   "facebook": true
  },
  "youtube_privacy": "public",
- "avoid": "politics, elections, religion debates",
+ "avoid": "politics, politicians, ministers, governments, elections, protests, wars, country-vs-country disputes and boycotts, religion debates",
  "max_waiting": 8,
  "gemini_model": "gemini-flash-latest",
  "facebook_api_version": "v23.0",

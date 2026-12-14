@@ -76,7 +76,12 @@ RULES = """Hard rules:
 - Use only the TOPIC of a trend. Never copy, re-upload or describe someone else's video as your own.
 - Be factually accurate. If facts are uncertain, say so in the script or choose another topic.
 - Family-friendly. No hate, no harassment, no medical or financial claims, no fake news, no misleading clickbait.
-- Skip tragedies involving real victims, elections and partisan politics, and anything in the avoid list."""
+- Skip tragedies involving real victims and anything in the avoid list.
+- NO POLITICS AT ALL: no politicians, ministers, MPs, governments, parliaments, parties, elections, protests,
+  diplomacy, wars, sanctions or country-vs-country disputes, even when they appear inside a sports, business or
+  entertainment story (e.g. a cricket board run by a minister, a boycott between countries). If a trend is mostly
+  about such people or disputes, do not pick it. Prefer sport on the field, films, music, tech, science, gadgets,
+  games, nature, food, travel, records, history curiosities and amazing facts."""
 
 
 def score(v):
@@ -211,7 +216,7 @@ Return JSON:
 "broll": "2-3 word ENGLISH stock search for the whole topic, very common subject (e.g. cricket stadium)",
 "scenes": [{{"narration": "1-2 sentences spoken in this scene",
   "chapter": "{'empty string' if kind == 'short' else '2-4 word section title on the FIRST scene of each section, otherwise empty string'}",
-  "photo_query": "ENGLISH Wikimedia Commons search for a REAL photo of the exact named person, place, team, film, building, animal or object this scene is about (e.g. 'Shah Rukh Khan', 'Old Trafford', 'Bangladesh national cricket team', 'Padma Bridge'); 1-5 words, proper names only; empty string if the scene has no specific real subject",
+  "photo_query": "ENGLISH Wikimedia Commons search for a REAL photo of the exact named person (never a politician or official), place, team, film, building, animal or object this scene is about (e.g. 'Shah Rukh Khan', 'Old Trafford', 'Bangladesh national cricket team', 'Padma Bridge'); 1-5 words, proper names only; empty string if the scene has no specific real subject",
   "on_screen": "1-5 word key fact shown BIG on screen in the narration language, ideally a number, score, date, amount or name (e.g. '৩ গোলে জয়', '১০০ কোটি টাকা', '১৯৫৪ সাল'); empty string if nothing stands out",
   "image_prompt": "detailed ENGLISH description of ONE realistic photo that shows exactly what this sentence says: subject, action, setting, era, mood, camera angle",
   "visual": "2-3 word ENGLISH stock footage query of a literal, common, filmable subject",
