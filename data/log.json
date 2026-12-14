@@ -2763,5 +2763,178 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-14T16:23:09+00:00",
+  "run": "49333912301",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-14T16:23:09+00:00",
+  "run": "49333912301",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-14T16:23:11+00:00",
+  "run": "49333912301",
+  "step": "upload",
+  "level": "error",
+  "msg": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+ },
+ {
+  "t": "2026-12-14T16:23:11+00:00",
+  "run": "49333912301",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-14T16:23:11+00:00",
+  "run": "49333912301",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-14T16:23:11+00:00",
+  "run": "49333912301",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "south africa vs bangladesh cricket match (10,000+)",
+    "আগামীকালের আবহাওয়া (2,000+)",
+    "ভারতীয় পাসপোর্ট (1,000+)",
+    "cyclone kaani (200+)",
+    "faf du plessis (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T16:23:12+00:00",
+  "run": "49333912301",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,166,073/h)",
+    "GTA 6 Without Breaking Any Laws! (296,070/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (247,405/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (192,349/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (142,194/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T16:23:13+00:00",
+  "run": "49333912301",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-14T16:23:38+00:00",
+  "run": "49333912301",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-14T16:28:38+00:00",
+  "run": "49333912301",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4571 tokens in, 1479 out"
+ },
+ {
+  "t": "2026-12-14T16:28:38+00:00",
+  "run": "49333912301",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"The Science Behind Sudden Winter Cold Waves in Bengal\" (score 88, trend: আগামীকালের আবহাওয়া)"
+ },
+ {
+  "t": "2026-12-14T16:28:38+00:00",
+  "run": "49333912301",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "ঠান্ডায় কাঁপবে রাজ্যের একাধিক জেলা, কলকাতায় কত? আগামীকালের আবহাওয়া - India Hood",
+    "বৃষ্টি কত দিন থাকবে জানালো আবহাওয়া অফিস - এখন টিভি",
+    "আজ রাত ও আগামীকালের (১৩ ডিসেম্বর, ২০২৬) আবহাওয়ার পূর্বাভাস: উত্তরে শীতল আবহাওয়া, সন্ধ্যায় দক্ষিণে বজ্রসহ বৃষ্টি। - Vietnam.vn",
+    "দক্ষিণবঙ্গের ১০ জেলায় বজ্রবিদ্যুৎ সহ বৃষ্টির ভ্রুকুটি, সঙ্গে ঘন কুয়াশা! আগামীকালের আবহাওয়া - India Hood",
+    "দুপুরে ঢাকায় হঠাৎ কেন রাতের অন্ধকার? কারণ জানালো আবহাওয়া অফিস - এখন টিভি"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T16:28:38+00:00",
+  "run": "49333912301",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"The Science Behind Sudden Winter Cold Waves in Bengal\" for a short video (score 88)",
+  "detail": {
+   "why": "Seasonal weather curiosity appeals universally to all demographics without any risk of controversy.",
+   "audience": "Broad general audience across Bangladesh and West Bengal (millions of daily viewers)"
+  }
+ },
+ {
+  "t": "2026-12-14T16:28:38+00:00",
+  "run": "49333912301",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ঠান্ডায় কাঁপবে রাজ্যের একাধিক জেলা, কলকাতায় কত? আগামীকালের আবহাওয়া - India Hood (India Hood, Mon, 14 Dec 2026)\n- বৃষ্টি কত দিন থাকবে জানালো আবহাওয়া অফিস - এখন টিভি (এখন টিভি, Sun, 13 Dec 2026)\n- আজ রাত ও আগামীকালের (১৩ ডিসেম্বর, ২০২৬) আবহাওয়ার পূর্বাভাস: উত্তরে শীতল আবহাওয়া, সন্ধ্যায় দক্ষিণে বজ্রসহ বৃষ্টি। - Vietnam.vn (Vietnam.vn, Sat, 12 Dec 2026)\n- দক্ষিণবঙ্গের ১০ জেলায় বজ্রবিদ্যুৎ সহ বৃষ্টির ভ্রুকুটি, সঙ্গে ঘন কুয়াশা! আগামীকালের আবহাওয়া - India Hood (India Hood, Sat, 12 Dec 2026)\n- দুপুরে ঢাকায় হঠাৎ কেন রাতের অন্ধকার? কারণ জানালো আবহাওয়া অফিস - এখন টিভি (এখন টিভি, Sun, 13 Dec 2026)\n- ৬ ডিগ্রি কমতে পারে তাপমাত্রা, ঘূর্ণাবর্তের জেরে বৃষ্টি দক্ষিণবঙ্গের ৪ জেলায়, আজকের আবহাওয়া - India Hood (India "
+  }
+ },
+ {
+  "t": "2026-12-14T16:28:44+00:00",
+  "run": "49333912301",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-14T16:29:04+00:00",
+  "run": "49333912301",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-14T16:29:45+00:00",
+  "run": "49333912301",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-14T16:29:45+00:00",
+  "run": "49333912301",
+  "step": "error",
+  "level": "error",
+  "msg": "RuntimeError: Gemini unavailable: model gemini-2.5-flash not found",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 500, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 409, in generate\n    script = ai.write_script(ctl, pick, kind, facts, learn_notes(videos, yp, feedback))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 244, in write_script\n    return gemini(prompt, ctl.get(\"gemini_model\"), step=\"script\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 61, in gemini\n    raise RuntimeError(f\"Gemini unavailable: {last}\")\nRuntimeError: Gemini unavailable: model gemini-2.5-flash not found\n"
+  }
+ },
+ {
+  "t": "2026-12-14T16:29:45+00:00",
+  "run": "49333912301",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]

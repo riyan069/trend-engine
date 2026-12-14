@@ -623,12 +623,16 @@
   "stats": {
    "yt_views": 0,
    "yt_likes": 0,
-   "yt_comments": 0,
+   "yt_comments": 1,
    "total_views": 0,
-   "checked": "2026-12-14T13:07:27+00:00",
+   "checked": "2026-12-14T16:23:11+00:00",
    "history": [
     [
      "2026-12-14T13:07:27+00:00",
+     0
+    ],
+    [
+     "2026-12-14T16:23:11+00:00",
      0
     ]
    ]
@@ -766,8 +770,9 @@
   "status": "ready",
   "post_at": "2026-12-14T16:00:00+00:00",
   "errors": [
+   "YouTube: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
    "YouTube: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
   ],
-  "upload_attempts": 1
+  "upload_attempts": 2
  }
 }
