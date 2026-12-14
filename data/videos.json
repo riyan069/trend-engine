@@ -833,6 +833,10 @@
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261214-1656-2fec.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261214-1656-2fec_thumb.jpg",
   "status": "ready",
-  "post_at": "2026-12-14T17:00:00+00:00"
+  "post_at": "2026-12-14T17:00:00+00:00",
+  "errors": [
+   "YouTube: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+  ],
+  "upload_attempts": 1
  }
 }
