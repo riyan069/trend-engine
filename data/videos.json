@@ -592,7 +592,26 @@
   "asset": "20261214-1238-0eaa.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261214-1238-0eaa.mp4",
   "thumb": "data/thumbs/20261214-1238-0eaa.jpg",
-  "status": "ready",
-  "post_at": "2026-12-14T13:00:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-14T13:00:00+00:00",
+  "yt_id": "2u-AEeWbcI4",
+  "related": {
+   "title": "Man United কেন ক্রিস্টাল প্যালেসের কাছে হারে?",
+   "yt_id": "CsQBm_tD15E"
+  },
+  "posted": "2026-12-14T13:07:27+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-14T13:07:27+00:00",
+   "history": [
+    [
+     "2026-12-14T13:07:27+00:00",
+     0
+    ]
+   ]
+  }
  }
 }
