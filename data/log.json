@@ -2401,5 +2401,61 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-14T14:19:53+00:00",
+  "run": "49307320118",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-14T14:19:53+00:00",
+  "run": "49307320118",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-14T14:19:57+00:00",
+  "run": "49307320118",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/_GlHlVZUoTo (public)"
+ },
+ {
+  "t": "2026-12-14T14:19:58+00:00",
+  "run": "49307320118",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'entertainment'"
+ },
+ {
+  "t": "2026-12-14T14:19:58+00:00",
+  "run": "49307320118",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-14T14:19:59+00:00",
+  "run": "49307320118",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 4 views in total"
+ },
+ {
+  "t": "2026-12-14T14:19:59+00:00",
+  "run": "49307320118",
+  "step": "plan",
+  "level": "info",
+  "msg": "Last video was made under 0.8h ago, spacing them out (2 still to make today)"
+ },
+ {
+  "t": "2026-12-14T14:19:59+00:00",
+  "run": "49307320118",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
