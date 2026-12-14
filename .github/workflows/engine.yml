@@ -3,10 +3,16 @@ name: engine
 on:
   schedule:
     - cron: "7,37 * * * *"   # twice an hour, 24/7 (the engine itself spaces videos out)
-  workflow_dispatch:        # "Run now" button in the dashboard
+  workflow_dispatch:        # "Run now" button in the dashboard, and the engine waking itself
+    inputs:
+      chain:
+        description: "Started by the engine itself (keeps it running 24/7)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: engine
@@ -24,7 +30,7 @@ jobs:
       - name: Is the engine switched on?
         id: gate
         env:
-          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && !inputs.chain }}
         run: |
           python3 -c "import json,os;c=json.load(open('control.json'));print('go='+('1' if c.get('running') or os.environ['FORCE']=='true' else '0'))" >> "$GITHUB_OUTPUT"
 
@@ -47,7 +53,7 @@ jobs:
       - name: Run one cycle
         if: steps.gate.outputs.go == '1'
         env:
-          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && !inputs.chain }}
           GH_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
@@ -75,3 +81,21 @@ jobs:
             sleep $((i * 5))
           done
           exit 1
+
+      # GitHub's own timer is unreliable on new accounts, so the engine wakes itself:
+      # wait, then start the next cycle, unless you pressed Stop or another cycle is already queued.
+      - name: Wake the next cycle
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 1200
+          running=$(curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" \
+            "https://api.github.com/repos/${{ github.repository }}/contents/control.json?ref=main" \
+            | python3 -c "import json,sys;print('1' if json.load(sys.stdin).get('running') else '0')")
+          if [ "$running" != "1" ]; then echo "Engine is stopped, not waking another cycle"; exit 0; fi
+          others=$(gh run list -R "${{ github.repository }}" --workflow engine.yml --limit 20 --json status,databaseId \
+            -q '[.[] | select(.status != "completed" and .databaseId != ${{ github.run_id }})] | length')
+          if [ "$others" != "0" ]; then echo "Another cycle is already waiting, it will carry on"; exit 0; fi
+          gh workflow run engine.yml -R "${{ github.repository }}" --ref main -f chain=true
+          echo "Next cycle started"
