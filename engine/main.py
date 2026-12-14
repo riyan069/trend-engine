@@ -130,7 +130,11 @@ def do_uploads(ctl, videos, yt, h):
             try:
                 v["yt_id"] = upload.youtube_upload(yt, v, file, thumb, ctl.get("youtube_privacy", "public"))
                 v["related"] = related_video(v, videos)
-                upload.youtube_extras(yt, v, ctl)
+                others = sum(1 for o in videos.values() if o is not v and o["status"] in ("ready", "approved"))
+                if yt_units_left() - 1600 * others >= 120:
+                    upload.youtube_extras(yt, v, ctl)
+                else:
+                    log("upload", "Skipped playlist and first comment to keep YouTube units for the next uploads")
                 ok = True
             except Exception as e:
                 v.setdefault("errors", []).append(f"YouTube: {e}")
@@ -309,6 +313,8 @@ def next_job(ctl, videos):
     pnow = now_utc().astimezone(pac)
     hours_left = max(0.5, 23.5 - pnow.hour - pnow.minute / 60)   # until YouTube's next reset
     gap = min(max(1.0, 18.0 / max(total, 1)), max(0.75, hours_left / max(1, total - shorts - longs)))
+    if boost_today(ctl):
+        gap = float(ctl["boost"].get("gap_hours", 0.75))
     last = max((parse_iso(v["created"]) for v in videos.values()), default=None)
     if last and now_utc() - last < dt.timedelta(hours=gap) and not os.environ.get("FORCE") == "true":
         log("plan", f"Last video was made under {gap:.1f}h ago, spacing them out ({total - shorts - longs} still to make today)")
@@ -318,6 +324,12 @@ def next_job(ctl, videos):
     return "short" if shorts < want_s else "long"
 
 
+def boost_today(ctl):
+    """A one-day boost from control.json: {"date": "YYYY-MM-DD", "post_hours": [...], "gap_hours": 0.75}."""
+    b = ctl.get("boost") or {}
+    return b.get("date") == now_utc().astimezone(tz(ctl)).date().isoformat()
+
+
 def post_time(ctl, videos):
     zone = tz(ctl)
     local = now_utc().astimezone(zone)
@@ -325,7 +337,9 @@ def post_time(ctl, videos):
              if v.get("post_at") and v["status"] not in ("rejected", "failed")}   # a rejected video frees its slot
     for add in range(0, 3):
         day = local.date() + dt.timedelta(days=add)
-        for hr in sorted(ctl.get("post_hours") or [18]):
+        b = ctl.get("boost") or {}
+        hours = b.get("post_hours") if b.get("date") == day.isoformat() and b.get("post_hours") else ctl.get("post_hours")
+        for hr in sorted(hours or [18]):
             t = dt.datetime(day.year, day.month, day.day, int(hr), tzinfo=zone)
             if t > local and iso(t.astimezone(dt.timezone.utc)) not in taken:
                 return iso(t.astimezone(dt.timezone.utc))
