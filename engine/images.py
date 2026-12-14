@@ -20,18 +20,21 @@ FREE_LICENCE = re.compile(r"^(cc0|public domain|pd\b|pd-|cc[ -]by(-sa)?[ -]?\d|a
 SKIP_WORDS = re.compile(r"logo|map|flag|coat of arms|emblem|diagram|chart|graph|signature|icon|seal|svg|locator|"
                         r"poster|cover|screenshot|scan|document|blank", re.I)
 _last_poll = [0.0]
+_last_commons = [0.0]
+_cf_done = [False]   # Cloudflare's daily allowance ran out during this cycle: stop asking
 
 
 def cloudflare_image(prompt, path, model):
     acct, tok = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
-    if not (acct and tok):
+    if not (acct and tok) or _cf_done[0]:
         return False
     r = requests.post(f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{model}",
                       headers={"Authorization": f"Bearer {tok}"},
                       json={"prompt": prompt[:2000], "steps": 6}, timeout=120)
     use("cf_images")
-    if r.status_code == 429:
-        raise RuntimeError("Cloudflare free daily image allowance used up")
+    if r.status_code == 429 or "neurons" in r.text.lower() and not r.ok:
+        _cf_done[0] = True
+        raise RuntimeError("Cloudflare free daily image allowance used up, using the backup picture service for the rest of this cycle")
     ctype = r.headers.get("content-type", "")
     if r.ok and ctype.startswith("image/"):
         data = r.content
@@ -101,7 +104,7 @@ def commons_photo(query, path, kind, used):
             r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
                 "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 20,
                 "gsrsearch": f"{query} filetype:bitmap", "prop": "imageinfo",
-                "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600})
+                "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1280})   # a standard thumbnail size
             use("commons_calls")
             j = r.json()
             if "query" in j or "batchcomplete" in j and "error" not in j:
@@ -134,13 +137,26 @@ def commons_photo(query, path, kind, used):
     if not best or best[0] < 1:   # needs at least one query word in the file name
         return None
     _, title, info, lic, meta = best
-    try:
-        img = requests.get(info.get("thumburl") or info["url"], headers=UA, timeout=60)
-        img.raise_for_status()
-        Path(path).write_bytes(img.content)
-    except Exception as e:
-        log("images", f"Could not download photo {title}: {str(e)[:100]}", "warn")
+    img = None
+    for attempt in range(4):
+        wait = 1.5 - (time.time() - _last_commons[0])     # be gentle with Wikimedia: about one download a second
+        if wait > 0:
+            time.sleep(wait)
+        _last_commons[0] = time.time()
+        try:
+            img = requests.get(info.get("thumburl") or info["url"], headers=UA, timeout=60)
+            if img.status_code == 429:
+                time.sleep(int(img.headers.get("Retry-After", 0) or 0) or 8 * (attempt + 1))
+                continue
+            img.raise_for_status()
+            break
+        except Exception as e:
+            log("images", f"Could not download photo {title}: {str(e)[:100]}", "warn")
+            return None
+    if img is None or img.status_code != 200:
+        log("images", f"Wikimedia is busy, skipped photo {title}", "warn")
         return None
+    Path(path).write_bytes(img.content)
     used.add(title)
     artist = _plain((meta.get("Artist") or {}).get("value", ""))[:60] or "unknown"
     return f"{title.replace('File:', '')[:60]} by {artist}, {lic} (Wikimedia Commons)"
