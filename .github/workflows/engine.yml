@@ -27,12 +27,22 @@ jobs:
         with:
           ref: main   # always the latest state, never the state from when this run was queued
 
+      - name: Get private settings and data
+        env:
+          DATA_TOKEN: ${{ secrets.DATA_TOKEN }}
+        run: |
+          if [ -n "$DATA_TOKEN" ]; then
+            git clone -q "https://x-access-token:${DATA_TOKEN}@github.com/${{ github.repository_owner }}/trend-data.git" private \
+              && echo "DATA_DIR=$PWD/private" >> "$GITHUB_ENV" && echo "Using the private data repository" \
+              || echo "::warning::Could not open the private data repository, using this one"
+          fi
+
       - name: Is the engine switched on?
         id: gate
         env:
           FORCE: ${{ github.event_name == 'workflow_dispatch' && !inputs.chain }}
         run: |
-          python3 -c "import json,os;c=json.load(open('control.json'));print('go='+('1' if c.get('running') or os.environ['FORCE']=='true' else '0'))" >> "$GITHUB_OUTPUT"
+          python3 -c "import json,os;c=json.load(open(os.path.join(os.environ.get('DATA_DIR','.'),'control.json')));print('go='+('1' if c.get('running') or os.environ['FORCE']=='true' else '0'))" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@v5
         if: steps.gate.outputs.go == '1'
@@ -71,6 +81,7 @@ jobs:
       - name: Save results for the dashboard
         if: always() && steps.gate.outputs.go == '1'
         run: |
+          if [ -n "$DATA_DIR" ]; then cd "$DATA_DIR"; fi
           git config user.name "trend-engine"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
@@ -88,13 +99,15 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
+          DATA_TOKEN: ${{ secrets.DATA_TOKEN }}
         run: |
           queued() { gh run list -R "${{ github.repository }}" --workflow engine.yml --limit 20 --json status,databaseId \
             -q '[.[] | select(.status != "completed" and .databaseId != ${{ github.run_id }})] | length'; }
           if [ "$(queued)" != "0" ]; then echo "Another cycle is already waiting, it will carry on now"; exit 0; fi
           sleep 1200
-          running=$(curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" \
-            "https://api.github.com/repos/${{ github.repository }}/contents/control.json?ref=main" \
+          if [ -n "$DATA_DIR" ]; then tok="$DATA_TOKEN"; repo="${{ github.repository_owner }}/trend-data"; else tok="$GH_TOKEN"; repo="${{ github.repository }}"; fi
+          running=$(curl -fsSL -H "Authorization: Bearer $tok" -H "Accept: application/vnd.github.raw+json" \
+            "https://api.github.com/repos/$repo/contents/control.json" \
             | python3 -c "import json,sys;print('1' if json.load(sys.stdin).get('running') else '0')")
           if [ "$running" != "1" ]; then echo "Engine is stopped, not waking another cycle"; exit 0; fi
           if [ "$(queued)" != "0" ]; then echo "Another cycle is already waiting, it will carry on"; exit 0; fi

@@ -431,7 +431,7 @@ def generate(ctl, videos, yt, kind):
         "thumbnail_text": script.get("thumbnail_text", ""), "category_id": script.get("category_id", "24"),
         "narration": " ".join(s.get("narration", "") for s in script.get("scenes", [])),
         "seconds": out["seconds"], "credits": out["credits"], "ai_images": out.get("ai_images", 0), "real_photos": out.get("real_photos", 0), "asset": name,
-        "url": asset_url(name), "thumb": f"data/thumbs/{vid_id}.jpg",
+        "url": asset_url(name), "thumb": asset_url(tname),
     }
     if ctl.get("mode") == "auto":
         v["status"] = "ready"

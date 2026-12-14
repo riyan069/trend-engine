@@ -172,7 +172,7 @@ a{color:var(--acc)}
 </main>
 <div id="toast" role="status"></div>
 <script>
-const VERSION='v7';
+const VERSION='v8';
 let CLOCK=0;const NOW=()=>Date.now()+CLOCK;  // server time, so a wrong computer clock does not matter
 fetch(location.pathname,{method:'HEAD',cache:'no-store'}).then(r=>{const d=Date.parse(r.headers.get('date'));if(d&&Math.abs(d-Date.now())>120000){CLOCK=d-Date.now();if(typeof render==='function')render()}}).catch(()=>{});
 window.addEventListener('error',e=>{try{toast('Page error: '+e.message,1)}catch(_){}});
@@ -187,7 +187,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmt=n=>Number(n||0).toLocaleString();
 const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){return null}};
 const host=location.hostname,path=location.pathname.split('/').filter(Boolean);
-let REPO=ls('te-repo')||(host.endsWith('.github.io')?host.split('.')[0]+'/'+(path[0]||''):'');
+let REPO=ls('te-repo')||(host.endsWith('.github.io')?host.split('.')[0]+'/'+(path[0]||''):'riyan069/trend-engine');
+let DREPO=REPO;  // where settings and data live: a private "trend-data" repository when it exists
 let KEY=ls('te-key')||'';
 let D={ctl:{},videos:{},trends:{},usage:{days:{}},log:[],health:{},status:{}};
 const VOICES={Bangla:['bn-BD-NabanitaNeural','bn-BD-PradeepNeural','bn-IN-TanishaaNeural','bn-IN-BashkarNeural'],English:['en-US-AndrewNeural','en-US-AvaNeural','en-GB-RyanNeural','en-IN-NeerjaNeural'],Hindi:['hi-IN-SwaraNeural','hi-IN-MadhurNeural'],Urdu:['ur-PK-UzmaNeural','ur-PK-AsadNeural'],Arabic:['ar-SA-HamedNeural','ar-SA-ZariyahNeural'],Spanish:['es-MX-JorgeNeural','es-ES-ElviraNeural']};
@@ -202,13 +203,14 @@ $('#guide').href=REPO?`https://github.com/${REPO}/blob/main/SETUP.md`:'#';
 function toast(t,err){const e=$('#toast');e.textContent=t+(err?'  (tap to close)':'');e.classList.toggle('err',!!err);e.style.display='block';clearTimeout(toast.t);if(!err)toast.t=setTimeout(()=>e.style.display='none',4000);if(err)console.error('[dashboard]',t)}
 async function api(p,o={}){
   const h={'Accept':'application/vnd.github+json',...(o.headers||{})};if(KEY)h.Authorization='Bearer '+KEY;
-  const r=await fetch('https://api.github.com/repos/'+REPO+p,{...o,headers:h});
+  const r=await fetch('https://api.github.com/repos/'+(o.repo||REPO)+p,{...o,headers:h});
   if(!r.ok&&r.status!==204)throw new Error(r.status+' '+(await r.text()).slice(0,140));
   return r.status===204?null:r;
 }
 async function read(file,def){
   try{
-    if(KEY&&REPO){const r=await api('/contents/'+file+'?ref=main',{cache:'no-cache',headers:{Accept:'application/vnd.github.raw+json'}});return JSON.parse(await r.text())}
+    if(KEY&&REPO){const r=await api('/contents/'+file,{repo:DREPO,cache:'no-cache',headers:{Accept:'application/vnd.github.raw+json'}});return JSON.parse(await r.text())}
+    if(DREPO!==REPO||!host.endsWith('.github.io'))return def;   // private data: nothing to show without the key
     const r=await fetch(file,{cache:'no-cache'});if(!r.ok)return def;return await r.json();
   }catch(e){return def}
 }
@@ -224,10 +226,10 @@ async function editControlInner(fn,msg){
   let last='';
   for(let i=0;i<4;i++){
     // read the file at the exact latest commit, so the version we change is never stale
-    const head=await (await api('/commits/main?t='+NOW(),{headers:{Accept:'application/vnd.github.sha'}})).text();
-    const j=await (await api('/contents/control.json?ref='+head.trim())).json();
+    const head=await (await api('/commits/HEAD?t='+NOW(),{repo:DREPO,headers:{Accept:'application/vnd.github.sha'}})).text();
+    const j=await (await api('/contents/control.json?ref='+head.trim(),{repo:DREPO})).json();
     const c=JSON.parse(b64d(j.content));fn(c);
-    try{await api('/contents/control.json',{method:'PUT',body:JSON.stringify({message:msg,content:b64e(JSON.stringify(c,null,1)+'\n'),sha:j.sha,branch:'main'})});D.ctl=c;return c}
+    try{await api('/contents/control.json',{repo:DREPO,method:'PUT',body:JSON.stringify({message:msg,content:b64e(JSON.stringify(c,null,1)+'\n'),sha:j.sha})});D.ctl=c;return c}
     catch(e){last=e.message;if(!/^(409|422)/.test(last))throw e;await new Promise(r=>setTimeout(r,1500*(i+1)))}
   }
   throw new Error('GitHub kept reporting a conflict ('+last.slice(0,80)+'). Wait a minute and try again.');
@@ -329,6 +331,8 @@ async function load(){
   try{await loadInner()}finally{load.busy=false}
 }
 async function loadInner(){
+  if(KEY&&!loadInner.probed){loadInner.probed=true;const owner=REPO.split('/')[0];
+    try{await api('/contents/control.json',{repo:owner+'/trend-data',cache:'no-cache'});DREPO=owner+'/trend-data'}catch(e){}}
   const [ctl,videos,trends,usage,log,health,status,feedback]=await Promise.all([read('control.json',{}),read('data/videos.json',{}),read('data/trends.json',{}),read('data/usage.json',{days:{}}),read('data/log.json',[]),read('data/health.json',{}),read('data/status.json',{}),read('data/feedback.json',{})]);
   D={ctl,videos,trends,usage,log,health,status,feedback};render();renderRuns();
 }

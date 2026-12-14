@@ -7,7 +7,9 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data"
+# settings and data live in a private repository when DATA_DIR points at its checkout, else in this one
+DATA_ROOT = Path(os.environ["DATA_DIR"]).resolve() if os.environ.get("DATA_DIR") else ROOT
+DATA = DATA_ROOT / "data"
 WORK = ROOT / "work"
 DATA.mkdir(exist_ok=True)
 (DATA / "thumbs").mkdir(exist_ok=True)
@@ -55,7 +57,7 @@ def save(name, obj):
 
 def control():
     try:
-        c = json.loads((ROOT / "control.json").read_text(encoding="utf-8"))
+        c = json.loads((DATA_ROOT / "control.json").read_text(encoding="utf-8"))
     except Exception:
         c = {}
     out = dict(DEFAULT_CONTROL)
