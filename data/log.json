@@ -2485,5 +2485,206 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-14T15:01:30+00:00",
+  "run": "49316125190",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-14T15:01:30+00:00",
+  "run": "49316125190",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-14T15:01:30+00:00",
+  "run": "49316125190",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-14T15:01:30+00:00",
+  "run": "49316125190",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "south africa vs bangladesh t20 match (100,000+)",
+    "কুয়াশা (1,000+)",
+    "ভারতীয় পাসপোর্ট (200+)",
+    "বাংলাদেশ ছাত্রলীগ (200+)",
+    "19 (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T15:01:31+00:00",
+  "run": "49316125190",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,180,945/h)",
+    "GTA 6 Without Breaking Any Laws! (297,557/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (249,707/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (194,925/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (142,466/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T15:01:33+00:00",
+  "run": "49316125190",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-14T15:01:57+00:00",
+  "run": "49316125190",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-14T15:03:46+00:00",
+  "run": "49316125190",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4491 tokens in, 1554 out"
+ },
+ {
+  "t": "2026-12-14T15:03:46+00:00",
+  "run": "49316125190",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"GTA 6 realism, advanced NPC behavior, and physics systems\" (score 92, trend: GTA 6 Without Breaking Any Laws!)"
+ },
+ {
+  "t": "2026-12-14T15:03:47+00:00",
+  "run": "49316125190",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "GTA 6 Players Discover You Can Use Actual Poop To Rob Stores Without Attracting Cops - ScreenRant",
+    "I Love That GTA 6 Feels Nothing Like Grand Theft Auto 5 - IGN",
+    "‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review - Forbes",
+    "GTA 6 Leonida Crime System: 35 Crimes Tested vs Florida Law - destroy all fanboys!",
+    "GTA 6: How To Earn Moses's Ultimate Street Racing Car - HotCars"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T15:03:47+00:00",
+  "run": "49316125190",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"GTA 6 realism, advanced NPC behavior, and physics systems\" for a short video (score 92)",
+  "detail": {
+   "why": "Gaming explainers featuring GTA 6 draw massive organic curiosity and high click-through rates among Bangladeshi youth.",
+   "audience": "Gamers and tech-savvy youth in Bangladesh (3M-5M potential viewers)"
+  }
+ },
+ {
+  "t": "2026-12-14T15:03:47+00:00",
+  "run": "49316125190",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- GTA 6 Players Discover You Can Use Actual Poop To Rob Stores Without Attracting Cops - ScreenRant (ScreenRant, Mon, 14 Dec 2026)\n- I Love That GTA 6 Feels Nothing Like Grand Theft Auto 5 - IGN (IGN, Sat, 12 Dec 2026)\n- ‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review - Forbes (Forbes, Sat, 12 Dec 2026)\n- GTA 6 Leonida Crime System: 35 Crimes Tested vs Florida Law - destroy all fanboys! (destroy all fanboys!, Sat, 12 Dec 2026)\n- GTA 6: How To Earn Moses's Ultimate Street Racing Car - HotCars (HotCars, Sat, 12 Dec 2026)\n- Top 5 Side Missions You Shouldn’t Miss In GTA 6 - GameSpot (GameSpot, Fri, 11 Dec 2026)\n- From Keith Richards to Cool Dog: Some of GTA 6’s biggest cameos are hiding in plain "
+  }
+ },
+ {
+  "t": "2026-12-14T15:03:50+00:00",
+  "run": "49316125190",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-14T15:05:46+00:00",
+  "run": "49316125190",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-14T15:09:55+00:00",
+  "run": "49316125190",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2604 tokens in, 1386 out"
+ },
+ {
+  "t": "2026-12-14T15:09:55+00:00",
+  "run": "49316125190",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 7 scenes",
+  "detail": {
+   "title": "GTA 6 ওপেন ওয়ার্ল্ড কেন এত জীবন্ত? 🤯"
+  }
+ },
+ {
+  "t": "2026-12-14T15:10:36+00:00",
+  "run": "49316125190",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-14T15:10:36+00:00",
+  "run": "49316125190",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up, using the backup picture service for the rest of this cycle"
+ },
+ {
+  "t": "2026-12-14T15:17:37+00:00",
+  "run": "49316125190",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/7 ready (38s so far, 0 real photos, 5 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T15:20:41+00:00",
+  "run": "49316125190",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 7/7 ready (52s so far, 0 real photos, 7 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T15:20:52+00:00",
+  "run": "49316125190",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 52 seconds, 5.9 MB"
+ },
+ {
+  "t": "2026-12-14T15:20:54+00:00",
+  "run": "49316125190",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-14T16:00:00+00:00"
+ },
+ {
+  "t": "2026-12-14T15:20:54+00:00",
+  "run": "49316125190",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
