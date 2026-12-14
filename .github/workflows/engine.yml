@@ -89,13 +89,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          queued() { gh run list -R "${{ github.repository }}" --workflow engine.yml --limit 20 --json status,databaseId \
+            -q '[.[] | select(.status != "completed" and .databaseId != ${{ github.run_id }})] | length'; }
+          if [ "$(queued)" != "0" ]; then echo "Another cycle is already waiting, it will carry on now"; exit 0; fi
           sleep 1200
           running=$(curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" \
             "https://api.github.com/repos/${{ github.repository }}/contents/control.json?ref=main" \
             | python3 -c "import json,sys;print('1' if json.load(sys.stdin).get('running') else '0')")
           if [ "$running" != "1" ]; then echo "Engine is stopped, not waking another cycle"; exit 0; fi
-          others=$(gh run list -R "${{ github.repository }}" --workflow engine.yml --limit 20 --json status,databaseId \
-            -q '[.[] | select(.status != "completed" and .databaseId != ${{ github.run_id }})] | length')
-          if [ "$others" != "0" ]; then echo "Another cycle is already waiting, it will carry on"; exit 0; fi
+          if [ "$(queued)" != "0" ]; then echo "Another cycle is already waiting, it will carry on"; exit 0; fi
           gh workflow run engine.yml -R "${{ github.repository }}" --ref main -f chain=true
           echo "Next cycle started"
