@@ -73,8 +73,14 @@ def apply_decisions(ctl, videos):
             if d.get(k):
                 v[k] = d[k]
         if d.get("action") == "approve":
-            v["status"] = "approved"
-            log("approve", f"You approved: {v['title_youtube']}")
+            if ctl.get("approved_post", "schedule") == "now":
+                v["status"] = "approved"
+                log("approve", f"You approved: {v['title_youtube']}")
+            else:
+                v["status"] = "ready"
+                v["post_at"] = post_time(ctl, videos)
+                log("approve", f"You approved: {v['title_youtube']}. It will post at the next free posting time",
+                    post_at=v["post_at"])
         elif d.get("action") == "reject":
             v["status"] = "rejected"
             log("approve", f"You rejected: {v['title_youtube']}")
@@ -95,7 +101,12 @@ def do_uploads(ctl, videos, yt, h):
             existing = upload.youtube_recent_titles(yt)
         except Exception as e:
             log("upload", f"Could not check existing uploads: {e}", "warn")
+    scheduled_done = 0
+    due.sort(key=lambda v: v.get("post_at") or "")
     for v in due:
+        if v["status"] == "ready" and scheduled_done >= 1:
+            log("upload", "Another scheduled video is due too: it will post in the next cycle, so they are not all at once")
+            break
         same = existing.get(upload.youtube_title(v)) if not v.get("yt_id") else None
         if same:
             v["yt_id"] = same
@@ -132,6 +143,8 @@ def do_uploads(ctl, videos, yt, h):
                 v.setdefault("errors", []).append(f"Facebook: {e}")
                 log("upload", f"Facebook upload failed: {e}", "error")
         if ok or v.get("yt_id") or v.get("fb_id"):
+            if ok and v["status"] == "ready":
+                scheduled_done += 1
             v["status"] = "posted"
             v["posted"] = iso()
         else:

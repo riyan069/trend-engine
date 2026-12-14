@@ -111,7 +111,7 @@ a{color:var(--acc)}
 <div class="kpis" id="kpis"></div>
 
 <section id="queue"><h2>Waiting for your approval</h2>
-<p class="sub">Watch each video, fix the title if you like, then approve. Approved videos are posted in the next cycle (within an hour). In Auto mode, videos skip this step.</p>
+<p class="sub">Watch each video, fix the title if you like, then approve. Approved videos post at the next free posting time from Settings. In Auto mode, videos skip this step.</p>
 <div class="grid" id="queuelist"></div></section>
 
 <section id="analysis"><h2>Latest trend analysis</h2>
@@ -269,7 +269,7 @@ $('#queuelist').addEventListener('click',async e=>{
   const d={action:b.dataset.a};card.querySelectorAll('[data-f]').forEach(i=>d[i.dataset.f]=i.value);
   b.disabled=true;
   const v0=D.videos[id]||{};for(const k of Object.keys(d))if(k!=='action'&&d[k]===v0[k])delete d[k];
-  try{await editControl(c=>{const old=c.decisions||{};c.decisions={};for(const k in old)if(D.videos[k]&&D.videos[k].status==='waiting')c.decisions[k]=old[k];c.decisions[id]=d},`${d.action} ${id}`);toast(d.action==='approve'?'Approved. It will post within the hour.':'Rejected.');
+  try{await editControl(c=>{const old=c.decisions||{};c.decisions={};for(const k in old)if(D.videos[k]&&D.videos[k].status==='waiting')c.decisions[k]=old[k];c.decisions[id]=d},`${d.action} ${id}`);toast(d.action==='approve'?'Approved. It will post at the next free posting time.':'Rejected. A replacement will be made.');
     if(d.action==='approve')dispatch().catch(()=>{});renderQueue()}
   catch(err){b.disabled=false;if(err.message!=='no key')toast('Could not save: '+err.message,1)}
 });
