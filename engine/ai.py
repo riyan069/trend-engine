@@ -22,8 +22,16 @@ def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, st
     models = list(dict.fromkeys([model, "gemini-flash-latest", "gemini-2.5-flash"]))
     last = None
     for m in models:
+        r = None
         for attempt in range(tries):
-            r = requests.post(API.format(m=m), params={"key": key}, json=body, timeout=180)
+            try:
+                r = requests.post(API.format(m=m), params={"key": key}, json=body, timeout=360)
+            except requests.exceptions.RequestException as e:   # slow or dropped connection: retry
+                r = None
+                last = f"{type(e).__name__}"
+                log(step, f"Gemini took too long ({last}), trying again", "warn")
+                time.sleep(10)
+                continue
             use("gemini_calls")
             if r.status_code == 429 or r.status_code >= 500:
                 last = f"{r.status_code} {r.text[:200]}"
@@ -32,6 +40,8 @@ def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, st
                     time.sleep(20 * (attempt + 1))
                 continue
             break
+        if r is None or r.status_code == 429 or r.status_code >= 500:
+            continue   # next model
         if r.status_code == 404:
             last = f"model {m} not found"
             continue

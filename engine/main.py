@@ -229,14 +229,24 @@ def engage(ctl, videos, yt, h):
     try:
         if not fb.get("channel_id"):
             fb["channel_id"] = upload.youtube_channel_id(yt)
-        found = []
-        for v in recent:
+    except Exception as e:
+        log("comments", f"Could not read the channel: {str(e)[:150]}", "warn")
+        return
+    found = []
+    for v in recent:
+        try:
             for c in upload.youtube_comments(yt, v["yt_id"], fb["channel_id"]):
                 c["video_title"] = v["title_youtube"][:80]
                 found.append(c)
-    except Exception as e:
-        log("comments", f"Could not read comments: {str(e)[:150]}", "warn")
-        return
+        except Exception as e:
+            msg = str(e)
+            if "404" in msg or "videoNotFound" in msg:
+                v["status"] = "removed"
+                log("comments", f"\"{v['title_youtube'][:60]}\" is no longer on YouTube (deleted?), marked as removed", "warn")
+            elif "403" in msg:
+                log("comments", f"Comments are turned off on \"{v['title_youtube'][:60]}\"", "warn")
+            else:
+                log("comments", f"Could not read comments on one video: {msg[:120]}", "warn")
     fb["checked"] = iso()
     replied = fb.setdefault("replied", {})
     new = [c for c in found if not c["ours"] and not c["answered"] and c["id"] not in replied]
