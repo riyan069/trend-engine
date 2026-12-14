@@ -1546,5 +1546,325 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-14T11:18:04+00:00",
+  "run": "49269739717",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-14T11:18:04+00:00",
+  "run": "49269739717",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-14T11:18:08+00:00",
+  "run": "49269739717",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/Kdi0ZgWZxOY (public)"
+ },
+ {
+  "t": "2026-12-14T11:18:09+00:00",
+  "run": "49269739717",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'tech'"
+ },
+ {
+  "t": "2026-12-14T11:18:09+00:00",
+  "run": "49269739717",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-14T11:18:09+00:00",
+  "run": "49269739717",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 3 views in total"
+ },
+ {
+  "t": "2026-12-14T11:18:10+00:00",
+  "run": "49269739717",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-14T11:18:10+00:00",
+  "run": "49269739717",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-14T11:18:11+00:00",
+  "run": "49269739717",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "facebook instagram outage (5,000+)",
+    "ক্রিকেট (500+)",
+    "আজকের আবহাওয়ার পূর্বাভাস (500+)",
+    "লামিনে ইয়ামাল (500+)",
+    "মাছ (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T11:18:11+00:00",
+  "run": "49269739717",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,223,463/h)",
+    "GTA 6 Without Breaking Any Laws! (301,891/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (255,710/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (202,108/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (143,386/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T11:19:15+00:00",
+  "run": "49269739717",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4073 tokens in, 1392 out"
+ },
+ {
+  "t": "2026-12-14T11:19:15+00:00",
+  "run": "49269739717",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"The escalating crisis inside the Asian Cricket Council (ACC) and Pakistan's exit threats\" (score 90, trend: ক্রিকেট)"
+ },
+ {
+  "t": "2026-12-14T11:19:16+00:00",
+  "run": "49269739717",
+  "step": "research",
+  "level": "warn",
+  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
+ },
+ {
+  "t": "2026-12-14T11:19:16+00:00",
+  "run": "49269739717",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "বাংলাদেশে এশিয়া কাপে কি খেলবে ভারত, অনিশ্চিত এসিসি প্রধান নাকভি - প্রথম আলো",
+    "লিস্ট ‘এ’ ক্রিকেটে সর্বকনিষ্ঠ অধিনায়কের বিশ্বরেকর্ড বৈভব সূর্যবংশীর - NewsNow24",
+    "গম্ভীর-বির্তকের জেরে বিসিসিআইয়ের কঠোর নির্দেশনা, ভারতীয় ক্রিকেট দলে আসছে নতুন নীতিমালা - বাংলার আলো নিউজ",
+    "ভারতীয় ক্রিকেট দলে ঠান্ডা লড়াই - SAMAKAL",
+    "ক্রিকেট মাঠে  মুখোমুখি দুই নায়িকা, দর্শনা ভার্সেস ইশা | #shorts #Zee24Ghanta \n\n#Zee24Ghanta #LatestNews #darshanabanik #IshaaSaha - Facebook"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T11:19:16+00:00",
+  "run": "49269739717",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"The escalating crisis inside the Asian Cricket Council (ACC) and Pakistan's exit threats\" for a long video (score 90)",
+  "detail": {
+   "why": "Cricket administrative drama in the subcontinent reliably generates high watch time and intense viewer debates.",
+   "audience": "Mainstream sports enthusiasts across Bangladesh and South Asia."
+  }
+ },
+ {
+  "t": "2026-12-14T11:19:16+00:00",
+  "run": "49269739717",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- বাংলাদেশে এশিয়া কাপে কি খেলবে ভারত, অনিশ্চিত এসিসি প্রধান নাকভি - প্রথম আলো (প্রথম আলো, Mon, 14 Dec 2026)\n- লিস্ট ‘এ’ ক্রিকেটে সর্বকনিষ্ঠ অধিনায়কের বিশ্বরেকর্ড বৈভব সূর্যবংশীর - NewsNow24 (NewsNow24, Mon, 14 Dec 2026)\n- গম্ভীর-বির্তকের জেরে বিসিসিআইয়ের কঠোর নির্দেশনা, ভারতীয় ক্রিকেট দলে আসছে নতুন নীতিমালা - বাংলার আলো নিউজ (বাংলার আলো নিউজ, Mon, 14 Dec 2026)\n- ভারতীয় ক্রিকেট দলে ঠান্ডা লড়াই - SAMAKAL (SAMAKAL, Mon, 14 Dec 2026)\n- ক্রিকেট মাঠে  মুখোমুখি দুই নায়িকা, দর্শনা ভার্সেস ইশা | #shorts #Zee24Ghanta \n\n#Zee24Ghanta #LatestNews #darshanabanik #IshaaSaha - Facebook (Facebook, Sun, 13 Dec 2026): ক্রিকেট মাঠে মুখোমুখি দুই নায়িকা, দর্শনা ভার্সেস ইশা | #shorts #Zee24Ghanta #Zee24Ghanta #LatestNews #darsha"
+  }
+ },
+ {
+  "t": "2026-12-14T11:20:16+00:00",
+  "run": "49269739717",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2604 tokens in, 3647 out"
+ },
+ {
+  "t": "2026-12-14T11:20:16+00:00",
+  "run": "49269739717",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 22 scenes",
+  "detail": {
+   "title": "ACC Crisis: পাকিস্তান কি এশিয়া কাপ বয়কট করছে? মহসিন নাকভির হুঁশিয়ারি!"
+  }
+ },
+ {
+  "t": "2026-12-14T11:21:13+00:00",
+  "run": "49269739717",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-14T11:23:39+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
+ },
+ {
+  "t": "2026-12-14T11:24:11+00:00",
+  "run": "49269739717",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/22 ready (76s so far, 4 real photos, 1 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T11:24:11+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
+ },
+ {
+  "t": "2026-12-14T11:24:57+00:00",
+  "run": "49269739717",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 10/22 ready (140s so far, 8 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T11:24:58+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download photo File:Board-of-Control-For-Cricket-In-India.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-14T11:24:58+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
+ },
+ {
+  "t": "2026-12-14T11:25:23+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
+ },
+ {
+  "t": "2026-12-14T11:26:13+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
+ },
+ {
+  "t": "2026-12-14T11:26:52+00:00",
+  "run": "49269739717",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 15/22 ready (193s so far, 10 real photos, 5 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T11:26:52+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
+ },
+ {
+  "t": "2026-12-14T11:27:39+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download photo File:Sri Lanka Cricket Team Practicing.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-14T11:27:39+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
+ },
+ {
+  "t": "2026-12-14T11:28:29+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download photo File:Board-of-Control-For-Cricket-In-India.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-14T11:28:29+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
+ },
+ {
+  "t": "2026-12-14T11:29:13+00:00",
+  "run": "49269739717",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 20/22 ready (253s so far, 12 real photos, 8 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T11:29:13+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
+ },
+ {
+  "t": "2026-12-14T11:29:55+00:00",
+  "run": "49269739717",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
+ },
+ {
+  "t": "2026-12-14T11:30:41+00:00",
+  "run": "49269739717",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 22/22 ready (279s so far, 12 real photos, 10 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T11:31:46+00:00",
+  "run": "49269739717",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 279 seconds, 45.6 MB"
+ },
+ {
+  "t": "2026-12-14T11:31:49+00:00",
+  "run": "49269739717",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-14T12:00:00+00:00"
+ },
+ {
+  "t": "2026-12-14T11:31:49+00:00",
+  "run": "49269739717",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
