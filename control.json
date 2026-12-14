@@ -33,5 +33,18 @@
   "tech": "PLafuLGSAXtZA",
   "news": "PLbIra88dSMB8"
  },
- "post_comment": true
+ "post_comment": true,
+ "boost": {
+  "date": "2026-12-14",
+  "post_hours": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "gap_hours": 0.75
+ }
 }
