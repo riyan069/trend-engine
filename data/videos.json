@@ -155,15 +155,19 @@
   "yt_id": "BYPxls6J78Y",
   "posted": "2026-12-13T20:21:15+00:00",
   "stats": {
-   "yt_views": 0,
+   "yt_views": 17,
    "yt_likes": 0,
    "yt_comments": 0,
-   "total_views": 0,
-   "checked": "2026-12-13T20:21:15+00:00",
+   "total_views": 17,
+   "checked": "2026-12-14T09:19:34+00:00",
    "history": [
     [
      "2026-12-13T20:21:15+00:00",
      0
+    ],
+    [
+     "2026-12-14T09:19:34+00:00",
+     17
     ]
    ]
   }
@@ -218,10 +222,14 @@
    "yt_likes": 0,
    "yt_comments": 0,
    "total_views": 0,
-   "checked": "2026-12-13T20:51:47+00:00",
+   "checked": "2026-12-14T09:19:34+00:00",
    "history": [
     [
      "2026-12-13T20:51:47+00:00",
+     0
+    ],
+    [
+     "2026-12-14T09:19:34+00:00",
      0
     ]
    ]
@@ -280,10 +288,14 @@
    "yt_likes": 0,
    "yt_comments": 0,
    "total_views": 0,
-   "checked": "2026-12-13T21:00:19+00:00",
+   "checked": "2026-12-14T09:19:34+00:00",
    "history": [
     [
      "2026-12-13T21:00:19+00:00",
+     0
+    ],
+    [
+     "2026-12-14T09:19:34+00:00",
      0
     ]
    ]
@@ -343,17 +355,79 @@
   "yt_id": "CsQBm_tD15E",
   "posted": "2026-12-13T21:00:19+00:00",
   "stats": {
-   "yt_views": 0,
+   "yt_views": 4,
    "yt_likes": 0,
-   "yt_comments": 0,
-   "total_views": 0,
-   "checked": "2026-12-13T21:00:19+00:00",
+   "yt_comments": 1,
+   "total_views": 4,
+   "checked": "2026-12-14T09:19:34+00:00",
    "history": [
     [
      "2026-12-13T21:00:19+00:00",
      0
+    ],
+    [
+     "2026-12-14T09:19:34+00:00",
+     4
     ]
    ]
   }
+ },
+ "20261214-0924-c88c": {
+  "id": "20261214-0924-c88c",
+  "type": "short",
+  "created": "2026-12-14T09:32:05+00:00",
+  "topic": "Why Global Social Media Networks Suddenly Crash",
+  "angle": "A fast-paced tech explainer detailing how massive Meta server outages happen (DNS failures, BGP routing errors, and data center glitches) and how the internet reacts.",
+  "score": 92,
+  "why": "Meta outages directly disrupt millions of Bangladeshi users instantly, guaranteeing high search volume and click-through rates.",
+  "audience": "Broad general audience, daily Facebook and Instagram users in Bangladesh (15-40 years old, millions of active daily users).",
+  "title_youtube": "Meta Outage কেন হয়? সার্ভার ক্র্যাশের কারণ",
+  "title_facebook": "হঠাৎ ফেসবুক-ইনস্টাগ্রাম ডাউন হলে আসল কারণ কী? জানুন সহজ টেক ব্যাখ্যা",
+  "description": "Meta Outage কেন ঘটে আর কীভাবে চোখের পলকে বিশ্বজুড়ে ইন্টারনেট থমকে যায়? সার্ভার ক্র্যাশ এবং বিজিপি রাউটিংয়ের জটিল টেকনিক্যাল রহস্য জানুন সহজ বাংলায়।\n\nফেসবুক, হোয়াটসঅ্যাপ এবং ইনস্টাগ্রাম একসঙ্গে বিভ্রাটে পড়ার পেছনে ভেতরের কারণগুলো বিস্তারিত ব্যাখ্যা করা হয়েছে এই ভিডিওতে।\n\n🔔 প্রতিদিনের ট্রেন্ড আপডেট পেতে সাবস্ক্রাইব করুন: https://www.youtube.com/@trendbanglabd?sub_confirmation=1\n\n▶️ আরও দেখুন:\nMan United কেন ক্রিস্টাল প্যালেসের কাছে হারে?: https://youtu.be/CsQBm_tD15E\nLove & War পেছনের অজানা গল্প: বানসালির মহাকাব্যিক সিনেমা: https://youtu.be/cy1mbl8xnJg",
+  "facebook_caption": "হঠাৎ ফেসবুক, ইনস্টাগ্রাম বা হোয়াটসঅ্যাপ বন্ধ হয়ে গেলে আপনি কী করেন? মেটার এই বিশাল বিভ্রাটের ভেতরের টেকনিক্যাল কারণটি জেনে নিন। আপনার প্রিয় মেসেজিং অ্যাপ কোনটি?",
+  "title_options": [
+   "Meta Outage কেন হয়? সার্ভার ক্র্যাশের কারণ",
+   "Meta Outage এর আসল টেক রহস্য জানুন",
+   "ফেসবুক ইনস্টাগ্রাম হঠাৎ ডাউন হয় কেন?"
+  ],
+  "hook_text": "ফেসবুক ক্র্যাশ করে কেন?",
+  "comment": "সার্ভার ডাউন হলে আপনি প্রথমে কী ভাবেন, ওয়াইফাই নষ্ট নাকি অ্যাপে সমস্যা? কমেন্টে জানান!",
+  "playlist": "tech",
+  "tags": [
+   "Meta Outage",
+   "Facebook Down",
+   "Instagram Down",
+   "WhatsApp Outage",
+   "মেটা ডাউন",
+   "ফেসবুক ডাউন",
+   "হোয়াটসঅ্যাপ ডাউন",
+   "টেক নিউজ",
+   "DNS failure",
+   "BGP routing",
+   "server crash",
+   "tech explainer bangla",
+   "Meta servers",
+   "internet outage"
+  ],
+  "hashtags": [
+   "#MetaOutage",
+   "#TechBangla",
+   "#Shorts"
+  ],
+  "thumbnail_text": "সার্ভার ক্র্যাশ কেন?",
+  "category_id": "28",
+  "narration": "হঠাৎ দেখলেন আপনার ফেসবুক, ইনস্টাগ্রাম বা হোয়াটসঅ্যাপ একদম বন্ধ, মেসেজ যাচ্ছে না! চৌদ্দই ডিসেম্বর বিশ্বজুড়ে ঠিক এমন বিভ্রাটেই বিপাকে পড়েন কোটি কোটি মানুষ। কিন্তু বিলিয়ন ডলারের এই মেটা সার্ভারগুলো হঠাৎ কেন এমন মুখ থুবড়ে পড়ে? এর মূল কারণ প্রায়ই লুকিয়ে থাকে বিজিপি বা বর্ডার গেটওয়ে প্রোটোকল আর ডিএনএস ত্রুটিতে। সহজ কথায়, ইন্টারনেটের গ্লোবাল ম্যাপ থেকে মেটার ডাটা সেন্টারের পথ নির্দেশিকা যদি উধাও হয়ে যায়, তবে সমস্ত ট্র্যাফিক দিক হারিয়ে ফেলে। আর ব্যবহারকারীরা ভাবতে থাকেন ওয়াইফাই নষ্ট! প্রকৌশলীরা সিস্টেম ঠিক করলেও ভয় থেকেই যায়। অ্যাপ ডাউন হলে আপনি সবার আগে কোথায় যান? কমেন্টে জানান আর প্রতিদিনের টেক আপডেটের জন্য সাবস্ক্রাইব করুন।",
+  "seconds": 45.0,
+  "credits": [
+   "Meta Platforms Headquarters Menlo Park California.jpg by LPS.1, CC0 (Wikimedia Commons)",
+   "Wikimedia Tampa fall 2007 farm.jpg by meta:User:Midom, CC BY 2.0 (Wikimedia Commons)"
+  ],
+  "ai_images": 5,
+  "real_photos": 2,
+  "asset": "20261214-0924-c88c.mp4",
+  "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261214-0924-c88c.mp4",
+  "thumb": "data/thumbs/20261214-0924-c88c.jpg",
+  "status": "ready",
+  "post_at": "2026-12-14T11:00:00+00:00"
  }
 }
