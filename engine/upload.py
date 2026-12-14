@@ -23,9 +23,9 @@ def youtube_upload(yt, v, file, thumb, privacy):
     title = youtube_title(v)
     desc = v["description"] + "\n\n" + " ".join(v.get("hashtags", []))
     if v.get("ai_images"):
-        desc += "\n\nVisuals are AI-generated illustrations."
+        desc += "\n\nSome visuals are AI-generated illustrations."
     if v.get("credits"):
-        desc += "\n\nStock footage: " + ", ".join(v["credits"][:8])
+        desc += "\n\nPhoto credits (free licences): " + "; ".join(v["credits"][:15])
     body = {
         "snippet": {"title": title[:100], "description": desc[:4900], "tags": fit_tags(v.get("tags", [])),
                     "categoryId": str(v.get("category_id") or "24")},

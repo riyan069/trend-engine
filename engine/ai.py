@@ -138,10 +138,17 @@ Facts you may use (use ONLY these for specific claims; do not invent numbers):
 GROWTH RULES (views, watch time, likes, comments, subscribers):
 - Retention: the first sentence is the hook. It must create curiosity or promise a payoff in under 3 seconds
   (a surprising fact, a bold question, or "what nobody tells you about..."). No greetings, no "hello friends",
-  no channel intro. Every 2-3 sentences add a new surprising detail. Save the most interesting fact for the end.
+  no channel intro.
+- Story shape: hook (open a question the viewer needs answered) -> one line of context -> 3-6 escalating facts,
+  each more surprising than the last, with real names, places, dates and NUMBERS from the facts above -> the
+  twist or big reveal that answers the hook -> ending. Every 2-3 sentences add a "re-hook" that pulls the viewer
+  forward (e.g. "but the real shock comes next", "and this is where it gets strange"), said naturally in the language.
+- Make it personal: talk to the viewer ("you"), connect the topic to their life, feelings or country.
+- Concrete beats vague: "3 goals in 9 minutes" beats "a great performance". Never pad, never repeat.
 - {'Short: make the last sentence flow naturally back into the first, so the video loops.' if kind == 'short' else 'Long video: split into 4-6 sections, each opening with a mini-hook. Tease what is coming next.'}
-- Ending: one question viewers can answer in a word or two (easy to comment), then a short natural call to like and
-  subscribe for daily trend updates. No begging, no fake urgency, no "comment 1 if" bait.
+- Ending: one question viewers can answer in a word or two (easy to comment), then one short natural line that
+  makes them want MORE from the channel (e.g. "there is an even crazier story like this on our channel" / "follow
+  for the next part"), and a call to subscribe for daily trend updates. No begging, no fake urgency, no "comment 1 if" bait.
 
 TITLE RULES: honest curiosity plus a clear subject. The main search keyword (as people actually type it, often in
 English, e.g. "Godzilla x Kong", "BAN vs SA") within the first 4 words. {'Under 55 characters' if kind == 'short' else '50-70 characters'}.
@@ -175,12 +182,18 @@ Return JSON:
 "broll": "2-3 word ENGLISH stock search for the whole topic, very common subject (e.g. cricket stadium)",
 "scenes": [{{"narration": "1-2 sentences spoken in this scene",
   "chapter": "{'empty string' if kind == 'short' else '2-4 word section title on the FIRST scene of each section, otherwise empty string'}",
-  "image_prompt": "detailed ENGLISH description of ONE picture that shows exactly what this sentence says: subject, action, setting, mood, camera angle",
+  "photo_query": "ENGLISH Wikimedia Commons search for a REAL photo of the exact named person, place, team, film, building, animal or object this scene is about (e.g. 'Shah Rukh Khan', 'Old Trafford', 'Bangladesh national cricket team', 'Padma Bridge'); 1-5 words, proper names only; empty string if the scene has no specific real subject",
+  "on_screen": "1-5 word key fact shown BIG on screen in the narration language, ideally a number, score, date, amount or name (e.g. '৩ গোলে জয়', '১০০ কোটি টাকা', '১৯৫৪ সাল'); empty string if nothing stands out",
+  "image_prompt": "detailed ENGLISH description of ONE realistic photo that shows exactly what this sentence says: subject, action, setting, era, mood, camera angle",
   "visual": "2-3 word ENGLISH stock footage query of a literal, common, filmable subject",
   "visual_backup": "1-2 word simpler ENGLISH query"}}]}}
 
-Picture rules: each scene gets an AI-generated picture from "image_prompt", so it must show exactly what that
-scene's sentence is about, with concrete details (who/what, doing what, where). Never ask for text, logos, or the face
+Picture rules: a scene with "photo_query" shows a REAL free-licensed photo of that subject when one exists, so
+give a photo_query on every scene that mentions a specific real person, team, place, film, product or event
+(usually at least half the scenes; vary them so the same subject is not shown again and again). Otherwise, and as a
+backup, the scene gets an AI picture from "image_prompt", so it must show exactly what that scene's sentence is
+about, with concrete, realistic details (who/what, doing what, where, which era).
+"on_screen": give one on at least half the scenes, always when the sentence has a number; keep them short and punchy. Never ask for text, logos, or the face
 of a real, identifiable person: show them from behind, as a silhouette, or show the setting, crowd, objects or symbols
 instead (e.g. "a cricket batsman in a green jersey seen from behind, hitting the ball in a packed night stadium").
 Keep the same visual world across scenes (same team colours, same place).

@@ -276,7 +276,7 @@ def generate(ctl, videos, yt, kind):
         "tags": script.get("tags", []), "hashtags": script.get("hashtags", []),
         "thumbnail_text": script.get("thumbnail_text", ""), "category_id": script.get("category_id", "24"),
         "narration": " ".join(s.get("narration", "") for s in script.get("scenes", [])),
-        "seconds": out["seconds"], "credits": out["credits"], "ai_images": out.get("ai_images", 0), "asset": name,
+        "seconds": out["seconds"], "credits": out["credits"], "ai_images": out.get("ai_images", 0), "real_photos": out.get("real_photos", 0), "asset": name,
         "url": asset_url(name), "thumb": f"data/thumbs/{vid_id}.jpg",
     }
     if ctl.get("mode") == "auto":

@@ -9,7 +9,7 @@ from pathlib import Path
 
 import requests
 
-from .images import scene_image
+from .images import scene_image, commons_photo
 from .util import log, use, WORK
 from .voice import make_voice
 
@@ -160,6 +160,7 @@ Style: Default,{font},{size},&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,
 Style: Hot,{font},{size},&H0000E6FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,{align},70,70,{margin},1
 Style: Hook,{font},{int(size * 1.15)},&H00FFFFFF,&H000000FF,&H005F11E0,&H005F11E0,-1,0,0,0,100,100,0,0,3,18,0,8,80,80,{230 if kind == "short" else 70},1
 Style: Sub,{font},{int(size * 0.95)},&H00FFFFFF,&H000000FF,&H000000CC,&H000000CC,-1,0,0,0,100,100,0,0,3,16,0,8,80,80,{230 if kind == "short" else 70},1
+Style: Fact,{font},{int(size * 1.2)},&H0000E6FF,&H000000FF,&H30101010,&H30101010,-1,0,0,0,100,100,0,0,3,20,0,8,80,80,{560 if kind == "short" else 90},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -190,8 +191,16 @@ def caption_lines(scenes, kind):
     return lines
 
 
-def write_ass(path, kind, font, lines, hook="", total=0, sub_text=""):
+POP = r"{\fad(60,140)\fscx70\fscy70\t(0,170,\fscx112\fscy112)\t(170,280,\fscx100\fscy100)}"
+
+
+def write_ass(path, kind, font, lines, hook="", total=0, sub_text="", facts=()):
     out = [ass_header(kind, font)]
+    for a, b, t in facts:
+        if hook:
+            a = max(a, 3.3)
+        if t and b - a >= 0.8:
+            out.append(f"Dialogue: 2,{_ts(a)},{_ts(b)},Fact,,0,0,0,,{POP}{_clean(t)}")
     if hook:
         out.append(f"Dialogue: 1,{_ts(0)},{_ts(min(3.2, total))},Hook,,0,0,0,,{_clean(hook)}")
     if sub_text and total > 12:
@@ -224,16 +233,19 @@ def still_to_clip(img, dur, kind, out, i):
         # different shape: picture in the middle over a blurred copy of itself
         run(["ffmpeg", "-y", "-i", str(img), "-filter_complex",
              f"[0:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},boxblur=28:4,eq=brightness=-0.12[bg];"
-             f"[0:v]scale={w}:{h}:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2",
+             + (f"[0:v]scale=-2:{int(h * 0.56)},crop='min(iw,{w})':ih[fg];" if (h > w and iw > ih)   # wide photo in a Short: show it big
+                else f"[0:v]scale={w}:{h}:force_original_aspect_ratio=decrease[fg];")
+             + "[bg][fg]overlay=(W-w)/2:(H-h)/2",
              "-frames:v", "1", str(comp)])
     else:
         run(["ffmpeg", "-y", "-i", str(img), "-vf", f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}",
              "-frames:v", "1", str(comp)])
     moves = [
-        ("min(1+0.12*on/{f},1.12)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),          # zoom in
-        ("1.12-0.12*on/{f}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),                 # zoom out
-        ("1.10", "(iw-iw/zoom)*on/{f}", "ih/2-(ih/zoom/2)"),                         # pan right
-        ("1.10", "(iw-iw/zoom)*(1-on/{f})", "ih/2-(ih/zoom/2)"),                     # pan left
+        ("min(1+0.20*on/{f},1.20)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),          # zoom in
+        ("1.20-0.20*on/{f}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),                 # zoom out
+        ("1.16", "(iw-iw/zoom)*on/{f}", "ih/2-(ih/zoom/2)"),                         # pan right
+        ("min(1.05+0.15*on/{f},1.20)", "iw/2-(iw/zoom/2)", "(ih-ih/zoom)*0.3"),       # zoom in, upper part (faces)
+        ("1.16", "(iw-iw/zoom)*(1-on/{f})", "ih/2-(ih/zoom/2)"),                     # pan left
     ]
     z, x, y = (m.format(f=frames) for m in moves[i % len(moves)])
     run(["ffmpeg", "-y", "-i", str(comp), "-vf",
@@ -252,15 +264,22 @@ def make_video(vid_id, kind, script, ctl):
         raise RuntimeError("Script had no scenes")
     voices = make_voice([sc["narration"].strip() for sc in items], ctl, d)
     style = ctl.get("visual_style", "ai")
-    scenes, used, credits, ai_count = [], set(), [], 0
+    scenes, used, credits, ai_count, real_count, photos_used = [], set(), [], 0, 0, set()
     offset = 0.0
     total = len(items)
     for i, (sc, vo) in enumerate(zip(items, voices)):
         dur = duration(vo["audio"])
         seg = d / f"v{i:02d}.mp4"
         done = False
-        if style == "ai":
-            img = d / f"img{i:02d}.jpg"
+        img = d / f"img{i:02d}.jpg"
+        if style == "ai" and (sc.get("photo_query") or "").strip():
+            credit = commons_photo(sc["photo_query"], img, kind, photos_used)
+            if credit:
+                still_to_clip(img, dur, kind, seg, i)
+                credits.append(credit)
+                real_count += 1
+                done = True
+        if style == "ai" and not done:
             src = scene_image(sc.get("image_prompt") or sc.get("visual") or script.get("broll", ""), kind, img, ctl)
             if src:
                 still_to_clip(img, dur, kind, seg, i)
@@ -279,10 +298,11 @@ def make_video(vid_id, kind, script, ctl):
                 run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c=0x0b1f4b:s={w}x{h}:r=30", "-t", f"{dur:.3f}",
                      "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(seg)])
         scenes.append({"offset": offset, "dur": dur, "narration": sc["narration"].strip(), "words": vo["words"],
+                       "fact": (sc.get("on_screen") or "").strip(),
                        "audio": vo["audio"], "video": seg, "chapter": (sc.get("chapter") or "").strip()})
         offset += dur
         if (i + 1) % 5 == 0 or i + 1 == total:
-            log("render", f"Scene {i + 1}/{total} ready ({offset:.0f}s so far, {ai_count} AI pictures)")
+            log("render", f"Scene {i + 1}/{total} ready ({offset:.0f}s so far, {real_count} real photos, {ai_count} AI pictures)")
 
     if not scenes:
         raise RuntimeError("Script had no scenes")
@@ -292,10 +312,18 @@ def make_video(vid_id, kind, script, ctl):
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(d / "a.txt"), "-c:a", "aac", "-b:a", "160k", str(d / "audio.m4a")])
     sub_text = ctl.get("subscribe_text") or ("সাবস্ক্রাইব করুন 🔔" if font == "Noto Sans Bengali" else "Subscribe for more")
     write_ass(d / "subs.ass", kind, font, caption_lines(scenes, kind), script.get("hook_text", ""), offset,
-              sub_text.replace("🔔", "").strip())
+              sub_text.replace("🔔", "").strip(),
+              [(s["offset"] + 0.15, s["offset"] + min(s["dur"], 3.6), s["fact"]) for s in scenes if s["fact"]])
     out = d / f"{vid_id}.mp4"
+    vf = f"[0:v]ass={_esc_filter_path(d / 'subs.ass')}[s]"
+    if kind == "short":
+        # thin progress bar along the top: viewers see how little is left, so they stay to the end
+        vf += (f";color=c=0xFFD400:s={w}x12:r=30:d={offset:.2f}[bar];"
+               f"[s][bar]overlay=x='-w+w*t/{offset:.2f}':y=0:eof_action=pass[v]")
+    else:
+        vf += ";[s]null[v]"
     run(["ffmpeg", "-y", "-i", str(d / "video.mp4"), "-i", str(d / "audio.m4a"),
-         "-vf", f"ass={_esc_filter_path(d / 'subs.ass')}", "-map", "0:v", "-map", "1:a",
+         "-filter_complex", vf, "-map", "[v]", "-map", "1:a",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)])
 
@@ -313,5 +341,5 @@ def make_video(vid_id, kind, script, ctl):
     run(["ffmpeg", "-y", "-i", str(thumb), "-vf", "scale=360:-2", "-q:v", "5", str(small)])
     log("render", f"Video rendered: {offset:.0f} seconds, {out.stat().st_size / 1e6:.1f} MB")
     return {"file": out, "thumb": thumb, "thumb_small": small, "seconds": round(offset, 1),
-            "credits": sorted(set(credits)), "ai_images": ai_count,
+            "credits": list(dict.fromkeys(credits)), "ai_images": ai_count, "real_photos": real_count,
             "chapters": [(round(sc["offset"]), sc["chapter"]) for sc in scenes if sc["chapter"]]}

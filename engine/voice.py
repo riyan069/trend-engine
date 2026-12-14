@@ -117,8 +117,11 @@ def _chunks(texts, limit=1400):
 def gemini_voice(texts, ctl, d):
     voice = ctl.get("gemini_voice") or "Puck"
     style = ctl.get("voice_style") or (
-        "Read this aloud as a warm, energetic, confident YouTube presenter. Natural pace, clear pronunciation, "
-        "real emotion, like talking to a friend. Pause briefly at each blank line.")
+        "Read this aloud as a gripping, high-energy YouTube storyteller who is genuinely excited to share it. "
+        "Grab attention on the first line. Build suspense just before each surprising fact, then reveal it with punch; "
+        "stress the key names and numbers; lower your voice for mysteries and lift it for shocks. Vary pace and pitch, "
+        "keep it natural and human, never robotic, never shouting, clear pronunciation, like telling a friend something "
+        "amazing. Pause briefly at each blank line.")
     files = [None] * len(texts)
     for n, idx in enumerate(_chunks(texts)):
         part = [texts[i] for i in idx]

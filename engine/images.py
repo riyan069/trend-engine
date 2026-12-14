@@ -1,16 +1,24 @@
-"""AI pictures for each scene: Cloudflare Workers AI (free daily allowance) first, Pollinations as a backup."""
+"""Pictures for each scene.
+Real photos of the actual person/place/thing come from Wikimedia Commons (free licences only, photographer credited).
+Otherwise an AI picture: Cloudflare Workers AI (free daily allowance) first, Pollinations as a backup."""
 import base64
 import os
 import re
 import time
 import urllib.parse
+from pathlib import Path
 
 import requests
 
 from .util import log, use
 
-STYLE = ("photorealistic cinematic photo, natural light, sharp focus, rich color, high detail, "
+STYLE = ("award-winning documentary photograph, ultra realistic, real people and real places, 35mm lens, "
+         "dramatic natural light, shallow depth of field, rich true-to-life colour, high detail, "
          "no text, no letters, no watermark, no logos")
+UA = {"User-Agent": "TrendEngineVideoMaker/1.0 (automated; python-requests)"}
+FREE_LICENCE = re.compile(r"^(cc0|public domain|pd\b|pd-|cc[ -]by(-sa)?[ -]?\d|attribution)", re.I)
+SKIP_WORDS = re.compile(r"logo|map|flag|coat of arms|emblem|diagram|chart|graph|signature|icon|seal|svg|locator|"
+                        r"poster|cover|screenshot|scan|document|blank", re.I)
 _last_poll = [0.0]
 
 
@@ -76,3 +84,63 @@ def scene_image(prompt, kind, path, ctl):
         except Exception as e:
             log("images", f"{name} picture failed: {str(e)[:150]}", "warn")
     return None
+
+
+def _plain(html):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html or "")).strip()
+
+
+def commons_photo(query, path, kind, used):
+    """A real, freely licensed photo from Wikimedia Commons that matches `query`.
+    Returns a credit line, or None when nothing suitable is found."""
+    if not query or not query.strip():
+        return None
+    pages = {}
+    for attempt in range(3):
+        try:
+            r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
+                "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 20,
+                "gsrsearch": f"{query} filetype:bitmap", "prop": "imageinfo",
+                "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600})
+            use("commons_calls")
+            j = r.json()
+            if "query" in j or "batchcomplete" in j and "error" not in j:
+                pages = (j.get("query") or {}).get("pages", {})
+                break
+        except Exception as e:
+            log("images", f"Photo search failed for '{query}': {str(e)[:100]}", "warn")
+        time.sleep(3 * (attempt + 1))
+    words = [w for w in re.findall(r"\w+", query.lower()) if len(w) > 2]
+    best = None
+    for pg in sorted(pages.values(), key=lambda p: p.get("index", 99)):
+        title = pg.get("title", "")
+        info = (pg.get("imageinfo") or [{}])[0]
+        meta = info.get("extmetadata", {})
+        lic = (meta.get("LicenseShortName") or {}).get("value", "")
+        restr = (meta.get("Restrictions") or {}).get("value", "")
+        w, h = info.get("width", 0), info.get("height", 0)
+        if title in used or not FREE_LICENCE.search(lic) or "trademark" in restr.lower():
+            continue
+        if info.get("mime") not in ("image/jpeg", "image/png", "image/webp") or SKIP_WORDS.search(title):
+            continue
+        if min(w, h) < 480 or max(w, h) / max(1, min(w, h)) > 2.4:
+            continue
+        name = title.lower()
+        score = sum(2 for wd in words if wd in name) + min(w * h, 12e6) / 4e6 - pg.get("index", 20) * 0.1
+        if kind == "short" and h > w:
+            score += 1
+        if not best or score > best[0]:
+            best = (score, title, info, lic, meta)
+    if not best or best[0] < 1:   # needs at least one query word in the file name
+        return None
+    _, title, info, lic, meta = best
+    try:
+        img = requests.get(info.get("thumburl") or info["url"], headers=UA, timeout=60)
+        img.raise_for_status()
+        Path(path).write_bytes(img.content)
+    except Exception as e:
+        log("images", f"Could not download photo {title}: {str(e)[:100]}", "warn")
+        return None
+    used.add(title)
+    artist = _plain((meta.get("Artist") or {}).get("value", ""))[:60] or "unknown"
+    return f"{title.replace('File:', '')[:60]} by {artist}, {lic} (Wikimedia Commons)"
