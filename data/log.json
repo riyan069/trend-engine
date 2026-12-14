@@ -1950,5 +1950,185 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-14T12:34:08+00:00",
+  "run": "49287183183",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-14T12:34:08+00:00",
+  "run": "49287183183",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-14T12:34:08+00:00",
+  "run": "49287183183",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 21 views in total"
+ },
+ {
+  "t": "2026-12-14T12:34:08+00:00",
+  "run": "49287183183",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-14T12:34:09+00:00",
+  "run": "49287183183",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "ক্রিকেট (1,000+)",
+    "actor lee majors (500+)",
+    "৫ জানুয়ারি (500+)",
+    "মাছ (500+)",
+    "ভরি (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T12:34:09+00:00",
+  "run": "49287183183",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,208,680/h)",
+    "GTA 6 Without Breaking Any Laws! (300,360/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (253,625/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (200,403/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (143,069/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T12:36:37+00:00",
+  "run": "49287183183",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4463 tokens in, 1534 out"
+ },
+ {
+  "t": "2026-12-14T12:36:37+00:00",
+  "run": "49287183183",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"The invasion of Suckerfish (সাকার মাছ) in Bangladeshi rivers\" (score 92, trend: মাছ)"
+ },
+ {
+  "t": "2026-12-14T12:36:38+00:00",
+  "run": "49287183183",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 12 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "8 fishermen go missing while fishing in Bay of Bengal - Daily Observer",
+    "Daily Newspaper in Bangladesh || Most Popular Online Newportal in Bangladesh - Daily Observer",
+    "সপ্তম শ্রেণিতে শখে শুরু, স্নাতকে উঠতেই মাসে ১০ লাখ টাকার ব্যবসা - প্রথম আলো",
+    "বাড়ির উঠানেই মাছের খামার বায়োফ্লকে স্বাবলম্বী শিক্ষক - karatoa.com.bd",
+    "শীতলক্ষ্যায় জাল ফেললেই সাকার মাছ, হুমকিতে দেশীয় মাছ - citizensvoicebd.com"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T12:36:38+00:00",
+  "run": "49287183183",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"The invasion of Suckerfish (সাকার মাছ) in Bangladeshi rivers\" for a short video (score 92)",
+  "detail": {
+   "why": "Local river stories and bizarre ecological phenomenons consistently trigger high organic shares across Bengali Facebook and YouTube Shorts.",
+   "audience": "Broad mainstream Bangladeshi audience interested in nature, local news, and river ecology (1M+ potential)."
+  }
+ },
+ {
+  "t": "2026-12-14T12:36:38+00:00",
+  "run": "49287183183",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- 8 fishermen go missing while fishing in Bay of Bengal - Daily Observer (Daily Observer, Fri, 11 Dec 2026)\n- Daily Newspaper in Bangladesh || Most Popular Online Newportal in Bangladesh - Daily Observer (Daily Observer, Mon, 14 Dec 2026)\n- সপ্তম শ্রেণিতে শখে শুরু, স্নাতকে উঠতেই মাসে ১০ লাখ টাকার ব্যবসা - প্রথম আলো (প্রথম আলো, Mon, 14 Dec 2026)\n- বাড়ির উঠানেই মাছের খামার বায়োফ্লকে স্বাবলম্বী শিক্ষক - karatoa.com.bd (karatoa.com.bd, Mon, 14 Dec 2026)\n- শীতলক্ষ্যায় জাল ফেললেই সাকার মাছ, হুমকিতে দেশীয় মাছ - citizensvoicebd.com (citizensvoicebd.com, Mon, 14 Dec 2026)\n- বাড়িন উঠানে বায়োফ্লক পদ্ধতিতে মাছ চাষে স্বাবলম্বী কুড়িগ্রামের মুমিন - কালবেলা (কালবেলা, Mon, 14 Dec 2026)\n- শীতলক্ষ্যায় দেশি মাছের আকাল, জেলেদ"
+  }
+ },
+ {
+  "t": "2026-12-14T12:38:16+00:00",
+  "run": "49287183183",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2721 tokens in, 1350 out"
+ },
+ {
+  "t": "2026-12-14T12:38:16+00:00",
+  "run": "49287183183",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 7 scenes",
+  "detail": {
+   "title": "Suckerfish কেন শীতলক্ষ্যা নদীর আতঙ্ক?"
+  }
+ },
+ {
+  "t": "2026-12-14T12:39:29+00:00",
+  "run": "49287183183",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-14T12:39:39+00:00",
+  "run": "49287183183",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up, using the backup picture service for the rest of this cycle"
+ },
+ {
+  "t": "2026-12-14T12:42:48+00:00",
+  "run": "49287183183",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/7 ready (32s so far, 3 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T12:46:39+00:00",
+  "run": "49287183183",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 7/7 ready (51s so far, 3 real photos, 4 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T12:46:51+00:00",
+  "run": "49287183183",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 51 seconds, 7.5 MB"
+ },
+ {
+  "t": "2026-12-14T12:46:54+00:00",
+  "run": "49287183183",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-14T13:00:00+00:00"
+ },
+ {
+  "t": "2026-12-14T12:46:54+00:00",
+  "run": "49287183183",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
