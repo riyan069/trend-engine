@@ -11,6 +11,7 @@ import shutil
 import subprocess
 import traceback
 import uuid
+from zoneinfo import ZoneInfo
 
 from . import ai, trends, upload, video
 from .util import (DATA, ROOT, control, flush_log, flush_usage, iso, load, log, now_utc,
@@ -272,8 +273,12 @@ def engage(ctl, videos, yt, h):
 def next_job(ctl, videos):
     zone = tz(ctl)
     local = now_utc().astimezone(zone)
-    today = [v for v in videos.values() if parse_iso(v["created"]).astimezone(zone).date() == local.date()
-             and v["status"] not in ("rejected", "failed")]
+    # the engine's "day" is YouTube's upload-allowance day (it resets at midnight Pacific = 2 PM in Dhaka),
+    # so every reset's full allowance gets used
+    pac = ZoneInfo("America/Los_Angeles")
+    yday = now_utc().astimezone(pac).date()
+    in_day = lambda v: parse_iso(v["created"]).astimezone(pac).date() == yday
+    today = [v for v in videos.values() if in_day(v) and v["status"] not in ("rejected", "failed")]
     waiting = [v for v in videos.values() if v["status"] in ("waiting", "ready", "approved")]
     if len(waiting) >= int(ctl.get("max_waiting", 6)):
         log("plan", f"{len(waiting)} videos are already waiting to be posted, not making more yet")
@@ -283,13 +288,13 @@ def next_job(ctl, videos):
     want_s, want_l = int(ctl.get("shorts_per_day", 3)), int(ctl.get("long_per_day", 1))
     total = want_s + want_l
     if shorts + longs >= total:
-        rej = sum(1 for v in videos.values() if v["status"] == "rejected"
-                  and parse_iso(v["created"]).astimezone(zone).date() == local.date())
+        rej = sum(1 for v in videos.values() if v["status"] == "rejected" and in_day(v))
         log("plan", f"Today's target reached ({shorts} shorts, {longs} long"
-                    + (f"; {rej} rejected ones were already replaced" if rej else "") + "). Next videos tomorrow.")
+                    + (f"; {rej} rejected ones were already replaced" if rej else "") + "). Next videos after YouTube's daily reset.")
         return None
     # spread videos over the day, but squeeze the spacing when rejected videos need replacing late in the day
-    hours_left = max(0.5, 23.5 - local.hour - local.minute / 60)
+    pnow = now_utc().astimezone(pac)
+    hours_left = max(0.5, 23.5 - pnow.hour - pnow.minute / 60)   # until YouTube's next reset
     gap = min(max(1.0, 18.0 / max(total, 1)), max(0.75, hours_left / max(1, total - shorts - longs)))
     last = max((parse_iso(v["created"]) for v in videos.values()), default=None)
     if last and now_utc() - last < dt.timedelta(hours=gap) and not os.environ.get("FORCE") == "true":
