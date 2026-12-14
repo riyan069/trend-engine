@@ -3417,5 +3417,192 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-14T20:05:32+00:00",
+  "run": "49380385229",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-14T20:05:32+00:00",
+  "run": "49380385229",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-14T20:05:34+00:00",
+  "run": "49380385229",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-14T20:05:34+00:00",
+  "run": "49380385229",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-14T20:05:34+00:00",
+  "run": "49380385229",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "dubai capitals vs abu dhabi knight riders standings (2,000+)",
+    "ইন্ডিয়ান প্রিমিয়ার লিগ (1,000+)",
+    "hull vs spurs (1,000+)",
+    "juventus vs monza (1,000+)",
+    "espanyol vs celta (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T20:05:34+00:00",
+  "run": "49380385229",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,127,801/h)",
+    "GTA 6 Without Breaking Any Laws! (292,303/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (242,053/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (185,859/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (141,494/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T20:07:13+00:00",
+  "run": "49380385229",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4647 tokens in, 1459 out"
+ },
+ {
+  "t": "2026-12-14T20:07:13+00:00",
+  "run": "49380385229",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Faf du Plessis' incredible longevity and 13,000 T20 runs milestone\" (score 88, trend: dubai capitals vs abu dhabi knight riders standings)"
+ },
+ {
+  "t": "2026-12-14T20:07:13+00:00",
+  "run": "49380385229",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Abu Dhabi Knight Riders vs Dubai Capitals ILT20 2026 Match 30, Dream 11 Prediction Fantasy Cricket - BDCricTime",
+    "ILT20: Shadab Khan, Shimron Hetmyer power Desert Vipers to 35-run win over Gulf Giants - Yahoo Sports",
+    "MI Emirates Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+    "ADKR vs DV, 27th Match, International League T20 2026 - Commentary - Cricbuzz",
+    "Replay: Abu Dhabi Knight Riders vs Desert Vipers | ILT20 2026 - Cricbuzz"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-14T20:07:13+00:00",
+  "run": "49380385229",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Faf du Plessis' incredible longevity and 13,000 T20 runs milestone\" for a short video (score 88)",
+  "detail": {
+   "why": "Cricket milestone explainers in short format produce immediate virality and high watch time in Bangladesh.",
+   "audience": "Cricket lovers in Bangladesh who follow franchise T20s, fitness enthusiasts (approx. 2M+ potential reach)"
+  }
+ },
+ {
+  "t": "2026-12-14T20:07:13+00:00",
+  "run": "49380385229",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Abu Dhabi Knight Riders vs Dubai Capitals ILT20 2026 Match 30, Dream 11 Prediction Fantasy Cricket - BDCricTime (BDCricTime, Mon, 14 Dec 2026)\n- ILT20: Shadab Khan, Shimron Hetmyer power Desert Vipers to 35-run win over Gulf Giants - Yahoo Sports (Yahoo Sports, Mon, 14 Dec 2026)\n- MI Emirates Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Mon, 14 Dec 2026)\n- ADKR vs DV, 27th Match, International League T20 2026 - Commentary - Cricbuzz (Cricbuzz, Sun, 13 Dec 2026)\n- Replay: Abu Dhabi Knight Riders vs Desert Vipers | ILT20 2026 - Cricbuzz (Cricbuzz, Sat, 12 Dec 2026)\n- ADKR vs DCP, 30th Match, International League T20 2026 - Live Stream - Cricbuzz (Cricbuzz, Mon, 14 Dec 2026)\n- ILT20:"
+  }
+ },
+ {
+  "t": "2026-12-14T20:07:14+00:00",
+  "run": "49380385229",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-14T20:08:43+00:00",
+  "run": "49380385229",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2725 tokens in, 1247 out"
+ },
+ {
+  "t": "2026-12-14T20:08:43+00:00",
+  "run": "49380385229",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "Faf du Plessis ৪০ বছরে ১৩০০০ রান! ফিটনেসের রহস্য কী?"
+  }
+ },
+ {
+  "t": "2026-12-14T20:09:03+00:00",
+  "run": "49380385229",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-14T20:09:07+00:00",
+  "run": "49380385229",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up, using the backup picture service for the rest of this cycle"
+ },
+ {
+  "t": "2026-12-14T20:11:34+00:00",
+  "run": "49380385229",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (36s so far, 1 real photos, 4 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T20:12:20+00:00",
+  "run": "49380385229",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (43s so far, 1 real photos, 5 AI pictures)"
+ },
+ {
+  "t": "2026-12-14T20:12:37+00:00",
+  "run": "49380385229",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 43 seconds, 5.5 MB"
+ },
+ {
+  "t": "2026-12-14T20:12:41+00:00",
+  "run": "49380385229",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-15T02:00:00+00:00"
+ },
+ {
+  "t": "2026-12-14T20:12:41+00:00",
+  "run": "49380385229",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
