@@ -240,9 +240,10 @@ function renderTop(){
   $('#m-approval').setAttribute('aria-pressed',c.mode!=='auto');$('#m-auto').setAttribute('aria-pressed',c.mode==='auto');
   $('#nokey').hidden=!!KEY;
   const vids=Object.values(D.videos),today=localDay(Date.now());
-  const made=vids.filter(v=>localDay(v.created)===today).length,target=(+c.shorts_per_day||0)+(+c.long_per_day||0);
+  const todays=vids.filter(v=>localDay(v.created)===today),target=(+c.shorts_per_day||0)+(+c.long_per_day||0);
+  const made=todays.filter(v=>!['rejected','failed'].includes(v.status)).length,rej=todays.filter(v=>v.status==='rejected').length;
   const views=vids.reduce((a,v)=>a+(v.stats?.total_views||0),0);
-  const k=[[made+' / '+target,'videos made today'],[vids.filter(v=>v.status==='posted').length,'videos posted'],[fmt(views),'total views tracked'],[vids.filter(v=>v.status==='waiting').length,'waiting for you']];
+  const k=[[made+' / '+target,'videos made today'+(rej?' ('+rej+' rejected, being replaced)':'')],[vids.filter(v=>v.status==='posted').length,'videos posted'],[fmt(views),'total views tracked'],[vids.filter(v=>v.status==='waiting').length,'waiting for you']];
   $('#kpis').innerHTML=k.map(([a,b])=>`<div class="kpi"><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('');
 }
 function renderQueue(){

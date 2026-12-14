@@ -185,12 +185,17 @@ def next_job(ctl, videos):
     want_s, want_l = int(ctl.get("shorts_per_day", 3)), int(ctl.get("long_per_day", 1))
     total = want_s + want_l
     if shorts + longs >= total:
-        log("plan", f"Today's target reached ({shorts} shorts, {longs} long). Next videos tomorrow.")
+        rej = sum(1 for v in videos.values() if v["status"] == "rejected"
+                  and parse_iso(v["created"]).astimezone(zone).date() == local.date())
+        log("plan", f"Today's target reached ({shorts} shorts, {longs} long"
+                    + (f"; {rej} rejected ones were already replaced" if rej else "") + "). Next videos tomorrow.")
         return None
-    gap = max(1.0, 18.0 / max(total, 1))
+    # spread videos over the day, but squeeze the spacing when rejected videos need replacing late in the day
+    hours_left = max(0.5, 23.5 - local.hour - local.minute / 60)
+    gap = min(max(1.0, 18.0 / max(total, 1)), max(0.75, hours_left / max(1, total - shorts - longs)))
     last = max((parse_iso(v["created"]) for v in videos.values()), default=None)
     if last and now_utc() - last < dt.timedelta(hours=gap) and not os.environ.get("FORCE") == "true":
-        log("plan", f"Last video was made under {gap:.0f}h ago, spacing them out through the day")
+        log("plan", f"Last video was made under {gap:.1f}h ago, spacing them out ({total - shorts - longs} still to make today)")
         return None
     if longs < want_l and (local.hour >= 8 or shorts >= want_s):
         return "long"
@@ -200,7 +205,8 @@ def next_job(ctl, videos):
 def post_time(ctl, videos):
     zone = tz(ctl)
     local = now_utc().astimezone(zone)
-    taken = {v.get("post_at") for v in videos.values() if v.get("post_at")}
+    taken = {v.get("post_at") for v in videos.values()
+             if v.get("post_at") and v["status"] not in ("rejected", "failed")}   # a rejected video frees its slot
     for add in range(0, 3):
         day = local.date() + dt.timedelta(days=add)
         for hr in sorted(ctl.get("post_hours") or [18]):
