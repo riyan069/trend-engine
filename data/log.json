@@ -6235,5 +6235,99 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-15T16:35:37+00:00",
+  "run": "49591124259",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-15T16:35:37+00:00",
+  "run": "49591124259",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-15T16:35:37+00:00",
+  "run": "49591124259",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-15T16:35:37+00:00",
+  "run": "49591124259",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "প্রতিমন্ত্রী (2,000+)",
+    "al-hazem vs al qadsiah (1,000+)",
+    "শাবনূর (500+)",
+    "skydive chatgpt (500+)",
+    "new nissan skyline gtr (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T16:35:38+00:00",
+  "run": "49591124259",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (4,219,257/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (992,165/h)",
+    "GTA 6 Without Breaking Any Laws! (271,491/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (214,207/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (137,218/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T16:41:38+00:00",
+  "run": "49591124259",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-15T16:41:48+00:00",
+  "run": "49591124259",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-15T16:42:28+00:00",
+  "run": "49591124259",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-15T16:42:28+00:00",
+  "run": "49591124259",
+  "step": "error",
+  "level": "error",
+  "msg": "RuntimeError: Gemini unavailable: model gemini-2.5-flash not found",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 500, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 368, in generate\n    ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 135, in rank_trends\n    return gemini(prompt, ctl.get(\"gemini_model\"), step=\"analyse\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 61, in gemini\n    raise RuntimeError(f\"Gemini unavailable: {last}\")\nRuntimeError: Gemini unavailable: model gemini-2.5-flash not found\n"
+  }
+ },
+ {
+  "t": "2026-12-15T16:42:28+00:00",
+  "run": "49591124259",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
