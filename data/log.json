@@ -6329,5 +6329,185 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-15T17:03:06+00:00",
+  "run": "49597168294",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-15T17:03:06+00:00",
+  "run": "49597168294",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-15T17:03:06+00:00",
+  "run": "49597168294",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 33 views in total"
+ },
+ {
+  "t": "2026-12-15T17:03:06+00:00",
+  "run": "49597168294",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-15T17:03:07+00:00",
+  "run": "49597168294",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "শাবনূর (1,000+)",
+    "skydive chatgpt (500+)",
+    "al-ahli vs al-ettifaq (200+)",
+    "new nissan skyline gtr (200+)",
+    "manchester united f.c. (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T17:03:07+00:00",
+  "run": "49597168294",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (5,203,143/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (988,821/h)",
+    "GTA 6 Without Breaking Any Laws! (271,109/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (213,690/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (136,739/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T17:05:32+00:00",
+  "run": "49597168294",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4547 tokens in, 1449 out"
+ },
+ {
+  "t": "2026-12-15T17:05:32+00:00",
+  "run": "49597168294",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"OpenAI's Voice-Controlled PC Automation\" (score 92, trend: skydive chatgpt)"
+ },
+ {
+  "t": "2026-12-15T17:05:33+00:00",
+  "run": "49597168294",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 14 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac - SiliconANGLE",
+    "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT - MacRumors",
+    "ChatGPT Skydive: Why Millions Can’t Access It Yet - Newsweek",
+    "OpenAI claims ChatGPT will use your computer faster than you can with Skydive - The Verge",
+    "My first day with Skydive — and the future of computing - Axios"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T17:05:33+00:00",
+  "run": "49597168294",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"OpenAI's Voice-Controlled PC Automation\" for a short video (score 92)",
+  "detail": {
+   "why": "AI productivity updates consistently generate high watch time and organic sharing among tech-curious youth.",
+   "audience": "Tech enthusiasts, students, and freelancers in Bangladesh looking for AI automation tips (approx. 200k-500k addressable)"
+  }
+ },
+ {
+  "t": "2026-12-15T17:05:33+00:00",
+  "run": "49597168294",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac - SiliconANGLE (SiliconANGLE, Mon, 14 Dec 2026)\n- OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT - MacRumors (MacRumors, Tue, 15 Dec 2026)\n- ChatGPT Skydive: Why Millions Can’t Access It Yet - Newsweek (Newsweek, Tue, 15 Dec 2026)\n- OpenAI claims ChatGPT will use your computer faster than you can with Skydive - The Verge (The Verge, Mon, 14 Dec 2026)\n- My first day with Skydive — and the future of computing - Axios (Axios, Tue, 15 Dec 2026)\n- OpenAI’s Skydive brings voice-driven computer control to ChatGPT - Help Net Security (Help Net Security, Tue, 15 Dec 2026)\n- Skydive: ChatGPT will now control your computer just by a"
+  }
+ },
+ {
+  "t": "2026-12-15T17:05:33+00:00",
+  "run": "49597168294",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-15T17:08:06+00:00",
+  "run": "49597168294",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2677 tokens in, 1184 out"
+ },
+ {
+  "t": "2026-12-15T17:08:06+00:00",
+  "run": "49597168294",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "OpenAI Skydive দিয়ে কথা বললেই চলবে কম্পিউটার!"
+  }
+ },
+ {
+  "t": "2026-12-15T17:08:43+00:00",
+  "run": "49597168294",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-15T17:10:21+00:00",
+  "run": "49597168294",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (34s so far, 1 real photos, 4 AI pictures)"
+ },
+ {
+  "t": "2026-12-15T17:10:26+00:00",
+  "run": "49597168294",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (41s so far, 1 real photos, 5 AI pictures)"
+ },
+ {
+  "t": "2026-12-15T17:10:40+00:00",
+  "run": "49597168294",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 41 seconds, 4.9 MB"
+ },
+ {
+  "t": "2026-12-15T17:10:42+00:00",
+  "run": "49597168294",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-16T02:00:00+00:00"
+ },
+ {
+  "t": "2026-12-15T17:10:42+00:00",
+  "run": "49597168294",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
