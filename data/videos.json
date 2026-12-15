@@ -1220,7 +1220,26 @@
   "asset": "20261215-0816-c150.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261215-0816-c150.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261215-0816-c150_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-15T11:00:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-15T11:00:00+00:00",
+  "yt_id": "K6NzkExlEXc",
+  "related": {
+   "title": "MCU Doctor Doom কেন ক্যাংকে সরাল? 😱",
+   "yt_id": "_GlHlVZUoTo"
+  },
+  "posted": "2026-12-15T11:10:34+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-15T11:10:34+00:00",
+   "history": [
+    [
+     "2026-12-15T11:10:34+00:00",
+     0
+    ]
+   ]
+  }
  }
 }
