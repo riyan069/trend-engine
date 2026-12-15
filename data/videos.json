@@ -705,7 +705,7 @@
    "yt_likes": 0,
    "yt_comments": 1,
    "total_views": 5,
-   "checked": "2026-12-15T01:58:03+00:00",
+   "checked": "2026-12-15T05:05:48+00:00",
    "history": [
     [
      "2026-12-14T13:07:27+00:00",
@@ -725,6 +725,10 @@
     ],
     [
      "2026-12-15T01:58:03+00:00",
+     5
+    ],
+    [
+     "2026-12-15T05:05:48+00:00",
      5
     ]
    ]
@@ -1079,7 +1083,26 @@
   "asset": "20261214-2320-3028.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261214-2320-3028.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261214-2320-3028_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-15T05:00:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-15T05:00:00+00:00",
+  "yt_id": "KF6GqF-BLpM",
+  "related": {
+   "title": "Man United কেন ক্রিস্টাল প্যালেসের কাছে হারে?",
+   "yt_id": "CsQBm_tD15E"
+  },
+  "posted": "2026-12-15T05:05:48+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-15T05:05:48+00:00",
+   "history": [
+    [
+     "2026-12-15T05:05:48+00:00",
+     0
+    ]
+   ]
+  }
  }
 }
