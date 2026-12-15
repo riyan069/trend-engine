@@ -4840,5 +4840,195 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-15T08:10:52+00:00",
+  "run": "49494749252",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-15T08:10:52+00:00",
+  "run": "49494749252",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-15T08:10:53+00:00",
+  "run": "49494749252",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 8 views in total"
+ },
+ {
+  "t": "2026-12-15T08:10:53+00:00",
+  "run": "49494749252",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-15T08:10:53+00:00",
+  "run": "49494749252",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "sydney sixers vs brisbane heat match scorecard (500+)",
+    "নাহিদ ইসলাম (500+)",
+    "ইশরাক হোসেন (500+)",
+    "king (200+)",
+    "tin (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T08:10:53+00:00",
+  "run": "49494749252",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,015,947/h)",
+    "GTA 6 Without Breaking Any Laws! (279,686/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (224,722/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (148,891/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (138,136/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T08:15:25+00:00",
+  "run": "49494749252",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4612 tokens in, 1529 out"
+ },
+ {
+  "t": "2026-12-15T08:15:25+00:00",
+  "run": "49494749252",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"The global psychology behind Roblox monster survival mini-games\" (score 69, trend: Survive The Giant WORM - Roblox)"
+ },
+ {
+  "t": "2026-12-15T08:15:26+00:00",
+  "run": "49494749252",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 1 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Roblox Game Codes [December 13, 2026] - Sportskeeda"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T08:15:26+00:00",
+  "run": "49494749252",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"The global psychology behind Roblox monster survival mini-games\" for a long video (score 69)",
+  "detail": {
+   "why": "Explaining gaming mechanics and viral game design gives educational value while tapping into trending keywords.",
+   "audience": "Gen-Z and young gamers, casual gaming culture fans (500K-1M reach)"
+  }
+ },
+ {
+  "t": "2026-12-15T08:15:26+00:00",
+  "run": "49494749252",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Roblox Game Codes [December 13, 2026] - Sportskeeda (Sportskeeda, Mon, 14 Dec 2026)"
+  }
+ },
+ {
+  "t": "2026-12-15T08:16:41+00:00",
+  "run": "49494749252",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2266 tokens in, 3495 out"
+ },
+ {
+  "t": "2026-12-15T08:16:41+00:00",
+  "run": "49494749252",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 21 scenes",
+  "detail": {
+   "title": "Roblox Monster Games কেন এত জনপ্রিয়? মনস্তত্ত্বের আসল রহস্য 😱"
+  }
+ },
+ {
+  "t": "2026-12-15T08:19:06+00:00",
+  "run": "49494749252",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-15T08:22:03+00:00",
+  "run": "49494749252",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/21 ready (69s so far, 0 real photos, 5 AI pictures)"
+ },
+ {
+  "t": "2026-12-15T08:22:35+00:00",
+  "run": "49494749252",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 10/21 ready (126s so far, 0 real photos, 10 AI pictures)"
+ },
+ {
+  "t": "2026-12-15T08:23:06+00:00",
+  "run": "49494749252",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 15/21 ready (178s so far, 0 real photos, 15 AI pictures)"
+ },
+ {
+  "t": "2026-12-15T08:23:35+00:00",
+  "run": "49494749252",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 20/21 ready (223s so far, 0 real photos, 20 AI pictures)"
+ },
+ {
+  "t": "2026-12-15T08:23:43+00:00",
+  "run": "49494749252",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 21/21 ready (235s so far, 0 real photos, 21 AI pictures)"
+ },
+ {
+  "t": "2026-12-15T08:24:58+00:00",
+  "run": "49494749252",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 235 seconds, 29.4 MB"
+ },
+ {
+  "t": "2026-12-15T08:25:00+00:00",
+  "run": "49494749252",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-15T11:00:00+00:00"
+ },
+ {
+  "t": "2026-12-15T08:25:00+00:00",
+  "run": "49494749252",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
