@@ -5932,5 +5932,113 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-15T15:22:01+00:00",
+  "run": "49574740641",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-15T15:22:01+00:00",
+  "run": "49574740641",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-15T15:22:02+00:00",
+  "run": "49574740641",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 8 views in total"
+ },
+ {
+  "t": "2026-12-15T15:22:03+00:00",
+  "run": "49574740641",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-15T15:22:03+00:00",
+  "run": "49574740641",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-15T15:22:03+00:00",
+  "run": "49574740641",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "al-hazem vs al qadsiah (1,000+)",
+    "প্রতিমন্ত্রী (1,000+)",
+    "bd back (500+)",
+    "সেনাপ্রধান (500+)",
+    "১৬ ডিসেম্বর (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T15:22:04+00:00",
+  "run": "49574740641",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (4,348,783/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,001,438/h)",
+    "GTA 6 Without Breaking Any Laws! (272,602/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (215,650/h)",
+    "KING Trailer Review | Yogi Bolta Hai (144,198/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T15:22:20+00:00",
+  "run": "49574740641",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-15T15:23:04+00:00",
+  "run": "49574740641",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-15T15:25:03+00:00",
+  "run": "49574740641",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-15T15:25:04+00:00",
+  "run": "49574740641",
+  "step": "error",
+  "level": "error",
+  "msg": "RuntimeError: Gemini unavailable: model gemini-2.5-flash not found",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 500, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 368, in generate\n    ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 135, in rank_trends\n    return gemini(prompt, ctl.get(\"gemini_model\"), step=\"analyse\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 61, in gemini\n    raise RuntimeError(f\"Gemini unavailable: {last}\")\nRuntimeError: Gemini unavailable: model gemini-2.5-flash not found\n"
+  }
+ },
+ {
+  "t": "2026-12-15T15:25:04+00:00",
+  "run": "49574740641",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
