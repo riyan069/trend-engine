@@ -5065,5 +5065,40 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-15T09:06:20+00:00",
+  "run": "49504013728",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-15T09:06:20+00:00",
+  "run": "49504013728",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-15T09:06:21+00:00",
+  "run": "49504013728",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-15T09:06:21+00:00",
+  "run": "49504013728",
+  "step": "plan",
+  "level": "info",
+  "msg": "Last video was made under 3.0h ago, spacing them out (5 still to make today)"
+ },
+ {
+  "t": "2026-12-15T09:06:21+00:00",
+  "run": "49504013728",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
