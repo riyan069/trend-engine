@@ -5310,5 +5310,164 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-15T11:31:07+00:00",
+  "run": "49529960123",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-15T11:31:07+00:00",
+  "run": "49529960123",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-15T11:31:07+00:00",
+  "run": "49529960123",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 16 views in total"
+ },
+ {
+  "t": "2026-12-15T11:31:07+00:00",
+  "run": "49529960123",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-15T11:31:07+00:00",
+  "run": "49529960123",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "new zealand bangladesh women t20i (5,000+)",
+    "jack edwards (2,000+)",
+    "meta instagram facebook whatsapp outage (1,000+)",
+    "বুদ্ধিজীবী (500+)",
+    "বাংলাদেশ ছাত্রলীগ (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T11:31:07+00:00",
+  "run": "49529960123",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (3,837,295/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (999,129/h)",
+    "GTA 6 Without Breaking Any Laws! (276,258/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (220,343/h)",
+    "KING Trailer • Reaction (155,258/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T11:35:56+00:00",
+  "run": "49529960123",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-15T11:41:46+00:00",
+  "run": "49529960123",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4567 tokens in, 1391 out"
+ },
+ {
+  "t": "2026-12-15T11:41:46+00:00",
+  "run": "49529960123",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Bangladesh Women's Cricket & International Tour Challenges\" (score 92, trend: new zealand bangladesh women t20i)"
+ },
+ {
+  "t": "2026-12-15T11:41:47+00:00",
+  "run": "49529960123",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 14 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "New Zealand Women Complete 3-0 T20I Sweep Over Bangladesh With 60-Run Win - 懂球帝",
+    "Bangladesh women suffer T20 clean sweep against New Zealand - New Age BD",
+    "New Zealand skipper regains top ranking for T20I all-rounders - ICC",
+    "Bangladesh women’s team suffers whitewash, courtesy of New Zealand - Daily Observer",
+    "Bangladesh Women tour of New Zealand: Sharp and Halliday shine as White Ferns complete T20I series sweep - Cricket World"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-15T11:41:47+00:00",
+  "run": "49529960123",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Bangladesh Women's Cricket & International Tour Challenges\" for a short video (score 92)",
+  "detail": {
+   "why": "Direct local sporting relevance gives instant discoverability among Bangladeshi viewers.",
+   "audience": "Bangladeshi cricket fans, sports enthusiasts, estimated 500k-1M reach"
+  }
+ },
+ {
+  "t": "2026-12-15T11:41:47+00:00",
+  "run": "49529960123",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- New Zealand Women Complete 3-0 T20I Sweep Over Bangladesh With 60-Run Win - 懂球帝 (懂球帝, Tue, 15 Dec 2026)\n- Bangladesh women suffer T20 clean sweep against New Zealand - New Age BD (New Age BD, Tue, 15 Dec 2026)\n- New Zealand skipper regains top ranking for T20I all-rounders - ICC (ICC, Tue, 15 Dec 2026)\n- Bangladesh women’s team suffers whitewash, courtesy of New Zealand - Daily Observer (Daily Observer, Tue, 15 Dec 2026)\n- Bangladesh Women tour of New Zealand: Sharp and Halliday shine as White Ferns complete T20I series sweep - Cricket World (Cricket World, Tue, 15 Dec 2026)\n- Cricket Coverage - NZ-W vs BAN-W, 3rd T20I Analysis - Cricinfo (Cricinfo, Tue, 15 Dec 2026)\n- Live cricket on TV and streaming today | T"
+  }
+ },
+ {
+  "t": "2026-12-15T11:41:58+00:00",
+  "run": "49529960123",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-15T11:48:18+00:00",
+  "run": "49529960123",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-15T11:48:35+00:00",
+  "run": "49529960123",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-15T11:48:35+00:00",
+  "run": "49529960123",
+  "step": "error",
+  "level": "error",
+  "msg": "RuntimeError: Gemini unavailable: model gemini-2.5-flash not found",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 500, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 409, in generate\n    script = ai.write_script(ctl, pick, kind, facts, learn_notes(videos, yp, feedback))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 244, in write_script\n    return gemini(prompt, ctl.get(\"gemini_model\"), step=\"script\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 61, in gemini\n    raise RuntimeError(f\"Gemini unavailable: {last}\")\nRuntimeError: Gemini unavailable: model gemini-2.5-flash not found\n"
+  }
+ },
+ {
+  "t": "2026-12-15T11:48:35+00:00",
+  "run": "49529960123",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
