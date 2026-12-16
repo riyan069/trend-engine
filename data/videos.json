@@ -2106,7 +2106,7 @@
   "asset": "20261216-1120-ff0b.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261216-1120-ff0b.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261216-1120-ff0b_thumb.jpg",
-  "status": "posted",
+  "status": "removed",
   "post_at": "2026-12-16T11:00:00+00:00",
   "yt_id": "nEeN0arSkw4",
   "related": {
@@ -2126,6 +2126,7 @@
      1
     ]
    ]
-  }
+  },
+  "note": "Deleted by the owner on 2026-12-16 ~17:55 Dhaka: broken sound track (voice only in scene 1, 85-minute audio). Replaced."
  }
 }
