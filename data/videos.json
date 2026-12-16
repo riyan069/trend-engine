@@ -1627,15 +1627,19 @@
   },
   "posted": "2026-12-16T02:08:41+00:00",
   "stats": {
-   "yt_views": 0,
-   "yt_likes": 0,
-   "yt_comments": 0,
-   "total_views": 0,
-   "checked": "2026-12-16T02:08:41+00:00",
+   "yt_views": 4,
+   "yt_likes": 1,
+   "yt_comments": 1,
+   "total_views": 4,
+   "checked": "2026-12-16T05:18:24+00:00",
    "history": [
     [
      "2026-12-16T02:08:41+00:00",
      0
+    ],
+    [
+     "2026-12-16T05:18:24+00:00",
+     4
     ]
    ]
   }
@@ -1694,8 +1698,27 @@
   "asset": "20261215-2031-4796.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261215-2031-4796.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261215-2031-4796_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-16T05:00:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-16T05:00:00+00:00",
+  "yt_id": "CkGPyYjwOpU",
+  "related": {
+   "title": "MCU Doctor Doom কেন ক্যাংকে সরাল? 😱",
+   "yt_id": "_GlHlVZUoTo"
+  },
+  "posted": "2026-12-16T05:18:24+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-16T05:18:24+00:00",
+   "history": [
+    [
+     "2026-12-16T05:18:24+00:00",
+     0
+    ]
+   ]
+  }
  },
  "20261215-2340-b30f": {
   "id": "20261215-2340-b30f",

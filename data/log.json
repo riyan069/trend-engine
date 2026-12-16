@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-13T16:21:58+00:00",
-  "run": "49132646314",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 21/21 ready (269s so far)"
- },
- {
-  "t": "2026-12-13T16:23:29+00:00",
-  "run": "49132646314",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 269 seconds, 124.4 MB"
- },
- {
-  "t": "2026-12-13T16:23:36+00:00",
-  "run": "49132646314",
-  "step": "plan",
-  "level": "info",
-  "msg": "Waiting for your approval in the dashboard"
- },
- {
-  "t": "2026-12-13T16:23:36+00:00",
-  "run": "49132646314",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-13T17:58:01+00:00",
-  "run": "49143713254",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (manual run, approval mode)"
- },
- {
-  "t": "2026-12-13T17:58:01+00:00",
-  "run": "49143713254",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: youtube, facebook"
- },
- {
-  "t": "2026-12-13T17:58:01+00:00",
-  "run": "49143713254",
-  "step": "approve",
-  "level": "info",
-  "msg": "You rejected: বাংলাদেশ বনাম দক্ষিণ আফ্রিকা: টি-টোয়েন্টিতে প্রোটিয়ারা কেন সবচেয়ে কঠিন?"
- },
- {
   "t": "2026-12-13T17:58:02+00:00",
   "run": "49143713254",
   "step": "analyse",
@@ -7951,6 +7902,55 @@
  {
   "t": "2026-12-16T04:57:46+00:00",
   "run": "49722383174",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T05:18:20+00:00",
+  "run": "49725249307",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T05:18:20+00:00",
+  "run": "49725249307",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T05:18:24+00:00",
+  "run": "49725249307",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/CkGPyYjwOpU (public)"
+ },
+ {
+  "t": "2026-12-16T05:18:24+00:00",
+  "run": "49725249307",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-16T05:18:24+00:00",
+  "run": "49725249307",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 4 views in total"
+ },
+ {
+  "t": "2026-12-16T05:18:24+00:00",
+  "run": "49725249307",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T05:18:24+00:00",
+  "run": "49725249307",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
