@@ -1,72 +1,5 @@
 [
  {
-  "t": "2026-12-13T20:51:47+00:00",
-  "run": "49162224414",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,424,228/h)",
-    "GTA 6 Without Breaking Any Laws! (320,538/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (264,512/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (147,650/h)",
-    "WE BOUGHT OUR FIRST HOUSE | GTA 6 GAMEPLAY #10 (110,410/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T20:51:58+00:00",
-  "run": "49162224414",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 3003 tokens in, 1386 out"
- },
- {
-  "t": "2026-12-13T20:51:58+00:00",
-  "run": "49162224414",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Manchester United's Modern Crisis and Rebuild\" (score 88, trend: palace vs man utd)"
- },
- {
-  "t": "2026-12-13T20:51:58+00:00",
-  "run": "49162224414",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Confirmed lineups for Crystal Palace vs Manchester United today in 2026-27 Premier League on December 13 - Bolavip US",
-    "Crystal Palace vs. Man Utd Predictions: Red Devils Fighting to Escape Relegation Zone - Sports Illustrated",
-    "Crystal Palace vs Manchester United Predictions: A must-win for both - Goal.com",
-    "How to Watch Crystal Palace vs. Manchester United for Free? Start Time, Live Streaming Online & TV Channels - Athlon Sports",
-    "Crystal Palace vs Manchester United: LIVE Match Day Hub - Yahoo Sports"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T20:51:58+00:00",
-  "run": "49162224414",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Manchester United's Modern Crisis and Rebuild\" for a short video (score 88)",
-  "detail": {
-   "why": "Manchester United has one of the largest active sports fanbases in Bangladesh, driving immediate search clicks.",
-   "audience": "Bangladeshi football fans and Premier League followers (massive football fanbase, 500k+ reach)."
-  }
- },
- {
-  "t": "2026-12-13T20:51:58+00:00",
-  "run": "49162224414",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Confirmed lineups for Crystal Palace vs Manchester United today in 2026-27 Premier League on December 13 - Bolavip US (Bolavip US, Sun, 13 Dec 2026)\n- Crystal Palace vs. Man Utd Predictions: Red Devils Fighting to Escape Relegation Zone - Sports Illustrated (Sports Illustrated, Sun, 13 Dec 2026)\n- Crystal Palace vs Manchester United Predictions: A must-win for both - Goal.com (Goal.com, Sun, 13 Dec 2026)\n- How to Watch Crystal Palace vs. Manchester United for Free? Start Time, Live Streaming Online & TV Channels - Athlon Sports (Athlon Sports, Sun, 13 Dec 2026)\n- Crystal Palace vs Manchester United: LIVE Match Day Hub - Yahoo Sports (Yahoo Sports, Sun, 13 Dec 2026)\n- Crystal Palace vs Man Utd predictions: Chris"
-  }
- },
- {
   "t": "2026-12-13T20:52:15+00:00",
   "run": "49162224414",
   "step": "script",
@@ -7861,6 +7794,57 @@
  {
   "t": "2026-12-16T09:59:28+00:00",
   "run": "49769664809",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T10:20:06+00:00",
+  "run": "49773587992",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T10:20:06+00:00",
+  "run": "49773587992",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T10:20:06+00:00",
+  "run": "49773587992",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 11 views in total"
+ },
+ {
+  "t": "2026-12-16T10:20:07+00:00",
+  "run": "49773587992",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 4 videos, 27 views, 2 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "channel page": 11,
+    "Shorts feed": 7,
+    "other YouTube pages": 5,
+    "links outside YouTube": 4,
+    "direct or unknown": 0
+   }
+  }
+ },
+ {
+  "t": "2026-12-16T10:20:07+00:00",
+  "run": "49773587992",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 23:00. The short video for it will be made from 21:50, so its topic is fresh (5 still to make today)"
+ },
+ {
+  "t": "2026-12-16T10:20:07+00:00",
+  "run": "49773587992",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
