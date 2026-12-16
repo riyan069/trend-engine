@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-14T11:31:46+00:00",
-  "run": "49269739717",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 279 seconds, 45.6 MB"
- },
- {
-  "t": "2026-12-14T11:31:49+00:00",
-  "run": "49269739717",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-14T12:00:00+00:00"
- },
- {
-  "t": "2026-12-14T11:31:49+00:00",
-  "run": "49269739717",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T11:52:43+00:00",
-  "run": "49279817840",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T11:52:43+00:00",
-  "run": "49279817840",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2026-12-14T11:52:43+00:00",
   "run": "49279817840",
   "step": "plan",
@@ -7934,6 +7899,50 @@
  {
   "t": "2026-12-16T12:44:24+00:00",
   "run": "49799463113",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T13:05:16+00:00",
+  "run": "49803302935",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T13:05:16+00:00",
+  "run": "49803302935",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T13:05:16+00:00",
+  "run": "49803302935",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "adelaide strikers vs sydney thunder standings (2,000+)",
+    "tarique rahman (2,000+)",
+    "নাহিদ রানা (500+)",
+    "kl rahul (500+)",
+    "বিমানবন্দর (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T13:05:16+00:00",
+  "run": "49803302935",
+  "step": "plan",
+  "level": "info",
+  "msg": "Fast mode: next short video from 19:53 (5 still to make before the 2 PM reset, one every 1.5 h)"
+ },
+ {
+  "t": "2026-12-16T13:05:16+00:00",
+  "run": "49803302935",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
