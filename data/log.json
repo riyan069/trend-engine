@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-15T11:41:47+00:00",
-  "run": "49529960123",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- New Zealand Women Complete 3-0 T20I Sweep Over Bangladesh With 60-Run Win - 懂球帝 (懂球帝, Tue, 15 Dec 2026)\n- Bangladesh women suffer T20 clean sweep against New Zealand - New Age BD (New Age BD, Tue, 15 Dec 2026)\n- New Zealand skipper regains top ranking for T20I all-rounders - ICC (ICC, Tue, 15 Dec 2026)\n- Bangladesh women’s team suffers whitewash, courtesy of New Zealand - Daily Observer (Daily Observer, Tue, 15 Dec 2026)\n- Bangladesh Women tour of New Zealand: Sharp and Halliday shine as White Ferns complete T20I series sweep - Cricket World (Cricket World, Tue, 15 Dec 2026)\n- Cricket Coverage - NZ-W vs BAN-W, 3rd T20I Analysis - Cricinfo (Cricinfo, Tue, 15 Dec 2026)\n- Live cricket on TV and streaming today | T"
-  }
- },
- {
-  "t": "2026-12-15T11:41:58+00:00",
-  "run": "49529960123",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-15T11:48:18+00:00",
-  "run": "49529960123",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini took too long (ReadTimeout), trying again"
- },
- {
-  "t": "2026-12-15T11:48:35+00:00",
-  "run": "49529960123",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-15T11:48:35+00:00",
   "run": "49529960123",
   "step": "error",
@@ -8216,6 +8185,34 @@
  {
   "t": "2026-12-16T23:48:17+00:00",
   "run": "49935076397",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T23:56:58+00:00",
+  "run": "49936446586",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T23:56:58+00:00",
+  "run": "49936446586",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T23:56:58+00:00",
+  "run": "49936446586",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T23:56:58+00:00",
+  "run": "49936446586",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
