@@ -1,50 +1,5 @@
 [
  {
-  "t": "2026-12-13T18:02:05+00:00",
-  "run": "49143713254",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 7 scenes",
-  "detail": {
-   "title": "Nicolas Jackson কি ফ্লপ নাকি সুপারস্টার? চেলসির সবচেয়ে বিতর্কিত স্ট্রাইকার!"
-  }
- },
- {
-  "t": "2026-12-13T18:02:31+00:00",
-  "run": "49143713254",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/7 ready (34s so far)"
- },
- {
-  "t": "2026-12-13T18:02:43+00:00",
-  "run": "49143713254",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 7/7 ready (47s so far)"
- },
- {
-  "t": "2026-12-13T18:03:04+00:00",
-  "run": "49143713254",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 47 seconds, 28.4 MB"
- },
- {
-  "t": "2026-12-13T18:03:07+00:00",
-  "run": "49143713254",
-  "step": "plan",
-  "level": "info",
-  "msg": "Waiting for your approval in the dashboard"
- },
- {
-  "t": "2026-12-13T18:03:07+00:00",
-  "run": "49143713254",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-13T19:27:09+00:00",
   "run": "49153238080",
   "step": "start",
@@ -7932,6 +7887,48 @@
  {
   "t": "2026-12-16T05:59:33+00:00",
   "run": "49730869303",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T06:20:04+00:00",
+  "run": "49733858043",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T06:20:04+00:00",
+  "run": "49733858043",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T06:20:04+00:00",
+  "run": "49733858043",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 37 views in total"
+ },
+ {
+  "t": "2026-12-16T06:20:06+00:00",
+  "run": "49733858043",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-16T06:20:06+00:00",
+  "run": "49733858043",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T06:20:06+00:00",
+  "run": "49733858043",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
