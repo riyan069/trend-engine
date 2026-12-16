@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-13T19:27:09+00:00",
-  "run": "49153238080",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (manual run, approval mode)"
- },
- {
-  "t": "2026-12-13T19:27:09+00:00",
-  "run": "49153238080",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-13T19:27:09+00:00",
-  "run": "49153238080",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-13T19:27:09+00:00",
-  "run": "49153238080",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "palace vs man utd (5,000+)",
-    "hoffenheim vs bayern munich standings (2,000+)",
-    "real sociedad vs getafe (2,000+)",
-    "napoli vs milan (500+)",
-    "জুনিয়র বৃত্তি পরীক্ষার গণিত প্রশ্ন (500+)"
-   ]
-  }
- },
- {
   "t": "2026-12-13T19:27:10+00:00",
   "run": "49153238080",
   "step": "trends",
@@ -7929,6 +7889,34 @@
  {
   "t": "2026-12-16T06:20:06+00:00",
   "run": "49733858043",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T06:40:52+00:00",
+  "run": "49736861383",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T06:40:52+00:00",
+  "run": "49736861383",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T06:40:52+00:00",
+  "run": "49736861383",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T06:40:52+00:00",
+  "run": "49736861383",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
