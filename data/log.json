@@ -1,137 +1,5 @@
 [
  {
-  "t": "2026-12-13T19:30:37+00:00",
-  "run": "49153238080",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-13T20:09:51+00:00",
-  "run": "49157740024",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (manual run, approval mode)"
- },
- {
-  "t": "2026-12-13T20:09:51+00:00",
-  "run": "49157740024",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-13T20:09:51+00:00",
-  "run": "49157740024",
-  "step": "approve",
-  "level": "info",
-  "msg": "You rejected: Nicolas Jackson কি ফ্লপ নাকি সুপারস্টার? চেলসির সবচেয়ে বিতর্কিত স্ট্রাইকার!"
- },
- {
-  "t": "2026-12-13T20:09:52+00:00",
-  "run": "49157740024",
-  "step": "approve",
-  "level": "info",
-  "msg": "You approved: গডজিলা ও কং-এর নতুন শত্রু কে? Godzilla x Kong Supernova!"
- },
- {
-  "t": "2026-12-13T20:09:55+00:00",
-  "run": "49157740024",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/Uanz8MsLbw4 (public)"
- },
- {
-  "t": "2026-12-13T20:09:55+00:00",
-  "run": "49157740024",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2026-12-13T20:09:55+00:00",
-  "run": "49157740024",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-13T20:09:56+00:00",
-  "run": "49157740024",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "palace vs man utd (10,000+)",
-    "hoffenheim vs bayern munich standings (5,000+)",
-    "real sociedad vs getafe (2,000+)",
-    "napoli vs milan (1,000+)",
-    "werder vs leverkusen (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T20:09:56+00:00",
-  "run": "49157740024",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,435,560/h)",
-    "GTA 6 Without Breaking Any Laws! (321,414/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (265,035/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (147,828/h)",
-    "WE BOUGHT OUR FIRST HOUSE | GTA 6 GAMEPLAY #10 (111,125/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T20:10:21+00:00",
-  "run": "49157740024",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2961 tokens in, 1418 out"
- },
- {
-  "t": "2026-12-13T20:10:21+00:00",
-  "run": "49157740024",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Shah Rukh Khan Cinema\" (score 87, trend: Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar)"
- },
- {
-  "t": "2026-12-13T20:10:21+00:00",
-  "run": "49157740024",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 8 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "The Weeknd, Michael McDonald, Justice “My Only Vice” & “Starting From Zero” GTAVI - The Game Awards - Dosya Haber",
-    "Resident Evil Requiem - Echoes of Spencer - Reveal Trailer - Dosya Haber",
-    "Eetha takes over Mirchi Top 20 with three songs on this week's chart - mirchi.in",
-    "Chess: SINDAROV v. GUKESH! Must Win Or It's Over! Salesforce FIDE World Championship 2026 Game 13 - Dosya Haber",
-    "The Best Game Awards 2026 Trailers - Dosya Haber"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T20:10:21+00:00",
-  "run": "49157740024",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Shah Rukh Khan Cinema\" for a short video (score 87)",
-  "detail": {
-   "why": "Shah Rukh Khan content generates instant high click-through rates across both Facebook and YouTube in Bangladesh.",
-   "audience": "Massive pan-demographic SRK fanbase and commercial action cinema enthusiasts across Bangladesh."
-  }
- },
- {
   "t": "2026-12-13T20:10:21+00:00",
   "run": "49157740024",
   "step": "research",
@@ -7889,6 +7757,128 @@
  {
   "t": "2026-12-16T07:42:53+00:00",
   "run": "49746180235",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T08:03:27+00:00",
+  "run": "49749382039",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T08:03:27+00:00",
+  "run": "49749382039",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T08:03:31+00:00",
+  "run": "49749382039",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/sv20DneVDsI (public)"
+ },
+ {
+  "t": "2026-12-16T08:03:31+00:00",
+  "run": "49749382039",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-16T08:03:32+00:00",
+  "run": "49749382039",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-16T08:03:32+00:00",
+  "run": "49749382039",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 5 recent videos: 50 views in total"
+ },
+ {
+  "t": "2026-12-16T08:03:32+00:00",
+  "run": "49749382039",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-16T08:03:32+00:00",
+  "run": "49749382039",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "india vs south africa (1,000+)",
+    "ipl auction (1,000+)",
+    "ঋণ (200+)",
+    "13 (200+)",
+    "বাংলাদেশ বিমান বাহিনী (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T08:03:32+00:00",
+  "run": "49749382039",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (3,102,813/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (887,979/h)",
+    "GTA 6 Without Breaking Any Laws! (258,209/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (197,064/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (132,792/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T08:03:34+00:00",
+  "run": "49749382039",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T08:03:57+00:00",
+  "run": "49749382039",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T08:04:41+00:00",
+  "run": "49749382039",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T08:04:41+00:00",
+  "run": "49749382039",
+  "step": "error",
+  "level": "error",
+  "msg": "RuntimeError: Gemini unavailable: model gemini-2.5-flash not found",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 500, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 368, in generate\n    ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 135, in rank_trends\n    return gemini(prompt, ctl.get(\"gemini_model\"), step=\"analyse\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 61, in gemini\n    raise RuntimeError(f\"Gemini unavailable: {last}\")\nRuntimeError: Gemini unavailable: model gemini-2.5-flash not found\n"
+  }
+ },
+ {
+  "t": "2026-12-16T08:04:41+00:00",
+  "run": "49749382039",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"

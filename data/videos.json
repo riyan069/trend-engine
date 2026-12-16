@@ -274,11 +274,11 @@
   "yt_id": "AYgOE6x509U",
   "posted": "2026-12-13T20:51:47+00:00",
   "stats": {
-   "yt_views": 6,
-   "yt_likes": 1,
+   "yt_views": 7,
+   "yt_likes": 2,
    "yt_comments": 0,
-   "total_views": 6,
-   "checked": "2026-12-16T04:57:46+00:00",
+   "total_views": 7,
+   "checked": "2026-12-16T08:03:32+00:00",
    "history": [
     [
      "2026-12-14T11:18:09+00:00",
@@ -335,6 +335,10 @@
     [
      "2026-12-16T04:57:46+00:00",
      6
+    ],
+    [
+     "2026-12-16T08:03:32+00:00",
+     7
     ]
    ]
   }
@@ -388,11 +392,11 @@
   "yt_id": "vyR6dzjXsdk",
   "posted": "2026-12-13T21:00:15+00:00",
   "stats": {
-   "yt_views": 9,
-   "yt_likes": 1,
+   "yt_views": 11,
+   "yt_likes": 2,
    "yt_comments": 0,
-   "total_views": 9,
-   "checked": "2026-12-16T04:57:46+00:00",
+   "total_views": 11,
+   "checked": "2026-12-16T08:03:32+00:00",
    "history": [
     [
      "2026-12-14T11:18:09+00:00",
@@ -449,6 +453,10 @@
     [
      "2026-12-16T04:57:46+00:00",
      9
+    ],
+    [
+     "2026-12-16T08:03:32+00:00",
+     11
     ]
    ]
   }
@@ -644,11 +652,11 @@
   },
   "posted": "2026-12-14T11:18:09+00:00",
   "stats": {
-   "yt_views": 9,
-   "yt_likes": 1,
+   "yt_views": 10,
+   "yt_likes": 2,
    "yt_comments": 1,
-   "total_views": 9,
-   "checked": "2026-12-16T04:57:46+00:00",
+   "total_views": 10,
+   "checked": "2026-12-16T08:03:32+00:00",
    "history": [
     [
      "2026-12-14T11:18:09+00:00",
@@ -705,6 +713,10 @@
     [
      "2026-12-16T04:57:46+00:00",
      9
+    ],
+    [
+     "2026-12-16T08:03:32+00:00",
+     10
     ]
    ]
   }
@@ -990,11 +1002,11 @@
   },
   "posted": "2026-12-14T14:19:58+00:00",
   "stats": {
-   "yt_views": 21,
-   "yt_likes": 1,
+   "yt_views": 22,
+   "yt_likes": 2,
    "yt_comments": 1,
-   "total_views": 21,
-   "checked": "2026-12-16T04:57:46+00:00",
+   "total_views": 22,
+   "checked": "2026-12-16T08:03:32+00:00",
    "history": [
     [
      "2026-12-14T14:19:59+00:00",
@@ -1047,6 +1059,10 @@
     [
      "2026-12-16T04:57:46+00:00",
      21
+    ],
+    [
+     "2026-12-16T08:03:32+00:00",
+     22
     ]
    ]
   }
@@ -1802,8 +1818,27 @@
   "asset": "20261215-2340-b30f.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261215-2340-b30f.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261215-2340-b30f_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-16T08:00:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-16T08:00:00+00:00",
+  "yt_id": "sv20DneVDsI",
+  "related": {
+   "title": "Man United কেন ক্রিস্টাল প্যালেসের কাছে হারে?",
+   "yt_id": "CsQBm_tD15E"
+  },
+  "posted": "2026-12-16T08:03:32+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-16T08:03:32+00:00",
+   "history": [
+    [
+     "2026-12-16T08:03:32+00:00",
+     0
+    ]
+   ]
+  }
  },
  "20261216-0252-8eeb": {
   "id": "20261216-0252-8eeb",
