@@ -1,46 +1,5 @@
 [
  {
-  "t": "2026-12-15T11:41:46+00:00",
-  "run": "49529960123",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4567 tokens in, 1391 out"
- },
- {
-  "t": "2026-12-15T11:41:46+00:00",
-  "run": "49529960123",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Bangladesh Women's Cricket & International Tour Challenges\" (score 92, trend: new zealand bangladesh women t20i)"
- },
- {
-  "t": "2026-12-15T11:41:47+00:00",
-  "run": "49529960123",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 14 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "New Zealand Women Complete 3-0 T20I Sweep Over Bangladesh With 60-Run Win - 懂球帝",
-    "Bangladesh women suffer T20 clean sweep against New Zealand - New Age BD",
-    "New Zealand skipper regains top ranking for T20I all-rounders - ICC",
-    "Bangladesh women’s team suffers whitewash, courtesy of New Zealand - Daily Observer",
-    "Bangladesh Women tour of New Zealand: Sharp and Halliday shine as White Ferns complete T20I series sweep - Cricket World"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T11:41:47+00:00",
-  "run": "49529960123",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Bangladesh Women's Cricket & International Tour Challenges\" for a short video (score 92)",
-  "detail": {
-   "why": "Direct local sporting relevance gives instant discoverability among Bangladeshi viewers.",
-   "audience": "Bangladeshi cricket fans, sports enthusiasts, estimated 500k-1M reach"
-  }
- },
- {
   "t": "2026-12-15T11:41:47+00:00",
   "run": "49529960123",
   "step": "research",
@@ -8229,6 +8188,34 @@
  {
   "t": "2026-12-16T23:39:41+00:00",
   "run": "49933598014",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T23:48:17+00:00",
+  "run": "49935076397",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T23:48:17+00:00",
+  "run": "49935076397",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T23:48:17+00:00",
+  "run": "49935076397",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T23:48:17+00:00",
+  "run": "49935076397",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
