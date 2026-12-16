@@ -1,17 +1,19 @@
 {
- "checked": "2026-12-16T16:34:47+00:00",
+ "checked": "2026-12-16T22:37:00+00:00",
  "traffic": {
-  "channel page": 11,
-  "Shorts feed": 7,
-  "other YouTube pages": 5,
+  "channel page": 31,
+  "Shorts feed": 16,
+  "other YouTube pages": 14,
   "links outside YouTube": 4,
+  "subscribers": 2,
+  "YouTube search": 2,
   "direct or unknown": 0
  },
  "totals": {
-  "views": 27,
-  "estimatedMinutesWatched": 2,
+  "views": 69,
+  "estimatedMinutesWatched": 9,
   "subscribersGained": 2,
   "subscribersLost": 0
  },
- "videos": 4
+ "videos": 9
 }

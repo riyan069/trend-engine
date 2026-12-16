@@ -246,11 +246,11 @@
      29
     ]
    ],
-   "yt_avg_pct": 41.0,
-   "yt_avg_sec": 20.0,
-   "yt_minutes": 1.0,
+   "yt_avg_pct": 51.9,
+   "yt_avg_sec": 26.0,
+   "yt_minutes": 2.0,
    "yt_subs": 2,
-   "yt_shares": 1
+   "yt_shares": 2
   }
  },
  "20261213-2010-ecb5": {
@@ -382,8 +382,8 @@
      7
     ]
    ],
-   "yt_avg_pct": 0.0,
-   "yt_avg_sec": 0.0,
+   "yt_avg_pct": 38.1,
+   "yt_avg_sec": 17.0,
    "yt_minutes": 0.0,
    "yt_subs": 0,
    "yt_shares": 0
@@ -521,8 +521,8 @@
      25
     ]
    ],
-   "yt_avg_pct": 0.7,
-   "yt_avg_sec": 1.0,
+   "yt_avg_pct": 1.0,
+   "yt_avg_sec": 2.0,
    "yt_minutes": 0.0,
    "yt_subs": 0,
    "yt_shares": 0
@@ -673,8 +673,8 @@
      9
     ]
    ],
-   "yt_avg_pct": 27.4,
-   "yt_avg_sec": 14.0,
+   "yt_avg_pct": 18.1,
+   "yt_avg_sec": 9.0,
    "yt_minutes": 0.0,
    "yt_subs": 0,
    "yt_shares": 0
@@ -826,7 +826,12 @@
      "2026-12-16T20:32:42+00:00",
      10
     ]
-   ]
+   ],
+   "yt_avg_pct": 23.7,
+   "yt_avg_sec": 10.0,
+   "yt_minutes": 0.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261214-1120-7e49": {
@@ -1063,7 +1068,12 @@
      "2026-12-16T22:01:11+00:00",
      11
     ]
-   ]
+   ],
+   "yt_avg_pct": 102.4,
+   "yt_avg_sec": 52.0,
+   "yt_minutes": 0.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261214-1352-6a81": {
@@ -1208,7 +1218,12 @@
      "2026-12-16T20:32:42+00:00",
      23
     ]
-   ]
+   ],
+   "yt_avg_pct": 26.5,
+   "yt_avg_sec": 11.0,
+   "yt_minutes": 0.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261214-1509-af6d": {
@@ -1460,7 +1475,12 @@
      "2026-12-16T19:39:16+00:00",
      11
     ]
-   ]
+   ],
+   "yt_avg_pct": 58.9,
+   "yt_avg_sec": 25.0,
+   "yt_minutes": 0.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261214-2320-3028": {
@@ -1590,7 +1610,12 @@
      "2026-12-16T22:01:11+00:00",
      14
     ]
-   ]
+   ],
+   "yt_avg_pct": 51.7,
+   "yt_avg_sec": 22.0,
+   "yt_minutes": 1.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261215-0816-c150": {
