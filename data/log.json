@@ -1,243 +1,5 @@
 [
  {
-  "t": "2026-12-14T09:19:34+00:00",
-  "run": "49252802800",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,246,913/h)",
-    "GTA 6 Without Breaking Any Laws! (304,328/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (258,766/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (203,343/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (143,860/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T09:21:23+00:00",
-  "run": "49252802800",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2973 tokens in, 1501 out"
- },
- {
-  "t": "2026-12-14T09:21:23+00:00",
-  "run": "49252802800",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Why Global Social Media Networks Suddenly Crash\" (score 92, trend: facebook instagram outage)"
- },
- {
-  "t": "2026-12-14T09:21:23+00:00",
-  "run": "49252802800",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users - Reuters",
-    "Meta outage disrupts Instagram, Facebook and WhatsApp - CNBC",
-    "Meta outage: Instagram, Facebook, and WhatsApp are reportedly down - Mashable",
-    "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world - The Guardian",
-    "Facebook and Instagram down as Meta hit by outages - KTLA"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T09:21:23+00:00",
-  "run": "49252802800",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Why Global Social Media Networks Suddenly Crash\" for a short video (score 92)",
-  "detail": {
-   "why": "Meta outages directly disrupt millions of Bangladeshi users instantly, guaranteeing high search volume and click-through rates.",
-   "audience": "Broad general audience, daily Facebook and Instagram users in Bangladesh (15-40 years old, millions of active daily users)."
-  }
- },
- {
-  "t": "2026-12-14T09:21:23+00:00",
-  "run": "49252802800",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users - Reuters (Reuters, Mon, 14 Dec 2026)\n- Meta outage disrupts Instagram, Facebook and WhatsApp - CNBC (CNBC, Mon, 14 Dec 2026)\n- Meta outage: Instagram, Facebook, and WhatsApp are reportedly down - Mashable (Mashable, Mon, 14 Dec 2026)\n- Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world - The Guardian (The Guardian, Mon, 14 Dec 2026)\n- Facebook and Instagram down as Meta hit by outages - KTLA (KTLA, Mon, 14 Dec 2026)\n- Meta's Instagram, Facebook and WhatsApp hit by global service outage - Fox Business (Fox Business, Mon, 14 Dec 2026)\n- Is Instagram Down? Is Facebook Down? The Latest on the Outa"
-  }
- },
- {
-  "t": "2026-12-14T09:21:28+00:00",
-  "run": "49252802800",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-14T09:21:52+00:00",
-  "run": "49252802800",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-14T09:24:45+00:00",
-  "run": "49252802800",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2664 tokens in, 1296 out"
- },
- {
-  "t": "2026-12-14T09:24:45+00:00",
-  "run": "49252802800",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 7 scenes",
-  "detail": {
-   "title": "Meta Outage কেন হয়? সার্ভার ক্র্যাশের কারণ"
-  }
- },
- {
-  "t": "2026-12-14T09:26:20+00:00",
-  "run": "49252802800",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-14T09:26:23+00:00",
-  "run": "49252802800",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
- },
- {
-  "t": "2026-12-14T09:26:33+00:00",
-  "run": "49252802800",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
- },
- {
-  "t": "2026-12-14T09:27:17+00:00",
-  "run": "49252802800",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
- },
- {
-  "t": "2026-12-14T09:28:48+00:00",
-  "run": "49252802800",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/7 ready (32s so far, 2 real photos, 3 AI pictures)"
- },
- {
-  "t": "2026-12-14T09:28:48+00:00",
-  "run": "49252802800",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
- },
- {
-  "t": "2026-12-14T09:29:34+00:00",
-  "run": "49252802800",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
- },
- {
-  "t": "2026-12-14T09:31:51+00:00",
-  "run": "49252802800",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 7/7 ready (45s so far, 2 real photos, 5 AI pictures)"
- },
- {
-  "t": "2026-12-14T09:32:02+00:00",
-  "run": "49252802800",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 45 seconds, 5.7 MB"
- },
- {
-  "t": "2026-12-14T09:32:05+00:00",
-  "run": "49252802800",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-14T11:00:00+00:00"
- },
- {
-  "t": "2026-12-14T09:32:05+00:00",
-  "run": "49252802800",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T10:54:11+00:00",
-  "run": "49269720976",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, approval mode)"
- },
- {
-  "t": "2026-12-14T10:54:11+00:00",
-  "run": "49269720976",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T10:54:12+00:00",
-  "run": "49269720976",
-  "step": "comments",
-  "level": "warn",
-  "msg": "Could not read comments: <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet%2Creplies&videoId=cy1mbl8xnJg&maxResults=50&order"
- },
- {
-  "t": "2026-12-14T10:54:12+00:00",
-  "run": "49269720976",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-14T10:54:13+00:00",
-  "run": "49269720976",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "facebook instagram outage (5,000+)",
-    "আজকের আবহাওয়ার পূর্বাভাস (1,000+)",
-    "ক্রিকেট (500+)",
-    "মাছ (200+)",
-    "14 (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T10:54:13+00:00",
-  "run": "49269720976",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,228,230/h)",
-    "GTA 6 Without Breaking Any Laws! (302,378/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (256,403/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (202,249/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (143,485/h)"
-   ]
-  }
- },
- {
   "t": "2026-12-14T10:54:33+00:00",
   "run": "49269720976",
   "step": "analyse",
@@ -7901,6 +7663,264 @@
  {
   "t": "2026-12-16T11:08:05+00:00",
   "run": "49778902886",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T11:09:44+00:00",
+  "run": "49782535369",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T11:09:44+00:00",
+  "run": "49782535369",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T11:09:44+00:00",
+  "run": "49782535369",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-16T11:09:44+00:00",
+  "run": "49782535369",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "india national cricket team vs sri lanka national cricket team (20,000+)",
+    "ফেরদৌস আহমেদ (1,000+)",
+    "dan lawrence (200+)",
+    "sonny baker (200+)",
+    "ind vs sri (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T11:09:45+00:00",
+  "run": "49782535369",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (2,838,311/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (870,167/h)",
+    "GTA 6 Without Breaking Any Laws! (255,585/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (193,912/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (132,159/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T11:09:45+00:00",
+  "run": "49782535369",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "india national cricket team vs sri lanka national cricket team": 10,
+    "ফেরদৌস আহমেদ": 10,
+    "dan lawrence": 10,
+    "sonny baker": 10,
+    "ind vs sri": 10,
+    "cameron bancroft": 10,
+    "sam konstas": 10,
+    "mark chapman": 10,
+    "ভারত বনাম শ্রীলঙ্কা": 10,
+    "apple ios 27.3": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-16T11:14:16+00:00",
+  "run": "49782535369",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 6151 tokens in, 1594 out"
+ },
+ {
+  "t": "2026-12-16T11:14:16+00:00",
+  "run": "49782535369",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Cameron Bancroft's long redemption journey after the Sandpapergate scandal\" (score 68, trend: cameron bancroft)"
+ },
+ {
+  "t": "2026-12-16T11:14:16+00:00",
+  "run": "49782535369",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Warner seeks psychological help to deal with 'Sandpapergate' flare-up - RFI",
+    "David Warner reignites issue with CA; talking to psychologist post Sandpapergate - The Indian Express",
+    "'X-factor' Kiwi boost to lead Thunder rebound in BBL|16 - cricket.com.au",
+    "David Warner explains relationship with Pat Cummins after sandpapergate revelations: ‘We’re mates’ - The Independent",
+    "Now playing with ‘freedom’, Bancroft’s set for a big BBL - The West Australian"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T11:14:16+00:00",
+  "run": "49782535369",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Cameron Bancroft's long redemption journey after the Sandpapergate scandal\" for a long video (score 68)",
+  "detail": {
+   "why": "Dramatic redemption narrative that offers deep emotional resonance and high watch time for a 3-5 minute explainer.",
+   "audience": "Serious cricket history fans and sports documentary lovers aged 20-40."
+  }
+ },
+ {
+  "t": "2026-12-16T11:14:16+00:00",
+  "run": "49782535369",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Warner seeks psychological help to deal with 'Sandpapergate' flare-up - RFI (RFI, Tue, 15 Dec 2026)\n- David Warner reignites issue with CA; talking to psychologist post Sandpapergate - The Indian Express (The Indian Express, Tue, 15 Dec 2026)\n- 'X-factor' Kiwi boost to lead Thunder rebound in BBL|16 - cricket.com.au (cricket.com.au, Tue, 15 Dec 2026)\n- David Warner explains relationship with Pat Cummins after sandpapergate revelations: ‘We’re mates’ - The Independent (The Independent, Tue, 15 Dec 2026)\n- Now playing with ‘freedom’, Bancroft’s set for a big BBL - The West Australian (The West Australian, Tue, 15 Dec 2026)\n- Warner says he and Cummins still 'mates' despite Sandpapergate fallout - The Straits Time"
+  }
+ },
+ {
+  "t": "2026-12-16T11:14:17+00:00",
+  "run": "49782535369",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "cameron bancroft",
+    "cameron bancroft batting",
+    "cameron bancroft interview",
+    "cameron bancroft sandpaper",
+    "cameron bancroft ball tampering interview",
+    "cameron bancroft now",
+    "cameron bancroft last match",
+    "cameron bancroft full statement",
+    "cameron bancroft after ball tampering",
+    "cameron bancroft bowling",
+    "cameron sentenced to 24 years"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T11:14:18+00:00",
+  "run": "49782535369",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T11:14:40+00:00",
+  "run": "49782535369",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T11:20:49+00:00",
+  "run": "49782535369",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 3895 tokens in, 2770 out"
+ },
+ {
+  "t": "2026-12-16T11:20:49+00:00",
+  "run": "49782535369",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 20 scenes",
+  "detail": {
+   "title": "Cameron Bancroft ball tampering কাণ্ডের পর কীভাবে ফিরে এলেন? 😱"
+  }
+ },
+ {
+  "t": "2026-12-16T11:21:29+00:00",
+  "run": "49782535369",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-16T11:22:20+00:00",
+  "run": "49782535369",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/20 ready (27s so far, 3 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T11:23:00+00:00",
+  "run": "49782535369",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 10/20 ready (61s so far, 6 real photos, 4 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T11:23:26+00:00",
+  "run": "49782535369",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 15/20 ready (89s so far, 7 real photos, 8 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T11:23:59+00:00",
+  "run": "49782535369",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 20/20 ready (124s so far, 7 real photos, 13 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T11:24:46+00:00",
+  "run": "49782535369",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 124 seconds, 19.0 MB"
+ },
+ {
+  "t": "2026-12-16T11:24:48+00:00",
+  "run": "49782535369",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-16T11:00:00+00:00"
+ },
+ {
+  "t": "2026-12-16T11:24:53+00:00",
+  "run": "49782535369",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/nEeN0arSkw4 (public)"
+ },
+ {
+  "t": "2026-12-16T11:24:56+00:00",
+  "run": "49782535369",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-16T11:24:57+00:00",
+  "run": "49782535369",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-16T11:24:57+00:00",
+  "run": "49782535369",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
