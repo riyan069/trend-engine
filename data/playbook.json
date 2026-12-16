@@ -1,0 +1,175 @@
+{
+ "checked": "2026-12-16T10:41:02+00:00",
+ "playbook": {
+  "summary": "Current virality in the region is dominated by high-arousal pop culture events (like the KING and Love & War hype), seasonal winter relatability, and rapid-fire visual curiosity clips under 35 seconds. Content thrives when it evokes intense immediate emotion—either sharp humor, shock at an impossible scenario, or aggressive nostalgia and fandom debates. Faceless channels succeed by taking trending entertainment or bizarre phenomena and repackaging them with punchy contrast hooks rather than textbook explanations.",
+  "title_formulas": [
+   "[নাম/চরিত্র] আসলে কী করেছিল যা দেখে সবাই চমকে গেল? 😱",
+   "সবাই ভেবেছিল [সাধারণ ঘটনা], কিন্তু আসল সত্যটা শুনলে মাথা ঘুরে যাবে! 🤯",
+   "শীতের এই [জিনিস/হ্যাক] না দেখলে চরম মিস! 🥶🔥",
+   "ভুল করেও এই [বিষয়/প্রাণী]-র সামনে যাবেন না! ⚠️",
+   "[মুভি/তারকা]-র এই ভয়ংকর দৃশ্যটি কেন ব্যান করা হয়েছিল? 🎬",
+   "সেই এক [পরিচিত চরিত্র/বন্ধু/আত্মীয়] যে সবসময় [অদ্ভুত কাজ] করে 😂",
+   "[নায়ক/দল] এই ম্যাচে যা করল, তা কেউ বিশ্বাস করতে পারছে না! 👀"
+  ],
+  "hook_patterns": [
+   "কন্ট্রাস্ট ও শক হুক: 'আপনি কি জানেন এই সাধারণ প্রাণীটি মাত্র ২ মিনিটে কী করতে পারে? উদাহরণ: শীতলক্ষ্যায় পাওয়া এই অদ্ভুত মাছটি আসলে যা খায়, শুনলে গা শিউরে উঠবে!'",
+   "পর্দাফাঁস বা সিক্রেট হুক: 'এই সিনেমার আসল সত্যটা ট্রেলারে গোপন রাখা হয়েছে! উদাহরণ: কিং ট্রেলারের ৩ নম্বর সেকেন্ডে এমন কী লুকানো ছিল যা ৯৯% মানুষ খেয়াল করেনি?'",
+   "চ্যালেঞ্জ বা প্রিডিকশন হুক: 'শেষ পর্যন্ত দেখুন, কারণ এর রেজাল্ট আপনি স্বপ্নেও ভাবেননি! উদাহরণ: মাত্র ১০ সেকেন্ডের এই ড্রয়িংটি ডক্টর ডুমের আসল রহস্য ফাঁস করে দিল!'",
+   "রিলেটেবল সিজনাল হুক: 'এই তীব্র শীতে এমন বিপদে আপনিও অন্তত একবার পড়েছেন! উদাহরণ: শীতে সকালে গোসল করতে গিয়ে এই ছেলেটির সাথে যা ঘটল!'",
+   "দ্বিমত ও বিতর্ক হুক: 'সবাই যা ভাবছে তা একদম ভুল! উদাহরণ: সবাই ভাবছে থ্যানোস সবচেয়ে ভয়ংকর, কিন্তু ডক্টর ডুম কমিক্সে যা ঘটিয়েছিল তা জানলে থ্যানোসকেও শিশু মনে হবে!'"
+  ],
+  "hot_topic_types": [
+   "বলিউড ও মেগা মুভি টিজার ডিকনস্ট্রাকশন ও হিডেন ডিটেইলস (SRK King, Love & War)",
+   "শীতকালীন হাইপার-রিলেটেবল লাইফ হ্যাক ও মজার কাণ্ড (Winter gadgets, winter bath/pitha)",
+   "মার্ভেল/ডিসি বা গডজিলা সিনেমা ইউনিভার্সের অন্ধকার সিক্রেট ও থিওরি",
+   "অবিশ্বাস্য ও ভয়ংকর বন্যপ্রাণী বা জলজ প্রাণীর অদ্ভুত ক্ষমতা",
+   "আন্তর্জাতিক ও স্থানীয় খেলাধুলার আইকনিক অ্যাগ্রেশন ও অপ্রত্যাশিত মুহূর্ত",
+   "স্মার্ট গ্যাজেট, অদ্ভুত উদ্ভাবন ও ফিউচারিস্টিক টেকনোলজি শোকেস",
+   "জনপ্রিয় অনলাইন গেম ও ট্রল অ্যানিমেশনের রহস্যময় মনস্তাত্ত্বিক গল্প"
+  ],
+  "best_short_seconds": 24,
+  "comment_triggers": [
+   "বিতর্ক উস্কে দেওয়া (যেমন: 'কমেন্টে জানান আপনি কার দলে: শাহরুখ নাকি রণবীর?')",
+   "ভিডিওর কোনো নির্দিষ্ট টাইমস্ট্যাম্প বা ছবিতে ভুল/লুকানো উপাদান খোঁজার চ্যালেঞ্জ দেওয়া",
+   "দর্শকের ব্যক্তিগত অভিজ্ঞতার সাথে সরাসরি রিলেট করে প্রশ্ন করা (যেমন: 'আপনার পরিবারেও কি এমন একজন আছে?')",
+   "জনপ্রিয় ভুল ধারণাকে চ্যালেঞ্জ করে দর্শকদের নিজস্ব মতামত জানাতে বাধ্য করা"
+  ],
+  "do": [
+   "ভিডিওর প্রথম ২ সেকেন্ডেই সবচেয়ে রুদ্ধশ্বাস ছবি ও ভয়েসওভার ড্রপ করে সরাসরি মূল দ্বন্দ্ব শুরু করুন",
+   "স্ক্রিনে বড় ও বোল্ড ফন্টে বাংলা কি-ওয়ার্ড এবং সাবটাইটেল হাইলাইট করুন যেন মিউট থাকলেও বোঝা যায়",
+   "ভিডিও দৈর্ঘ্য ২০ থেকে ৩০ সেকেন্ডের মধ্যে সীমাবদ্ধ রেখে লুপ ফরম্যাটে শেষ করুন যাতে অটো-রিপ্লে বাড়ে",
+   "ভয়েসওভারে সাধারণ বর্ণনার বদলে উচ্চ এনার্জি ও নাটকীয় মড্যুলেশন ব্যবহার করুন",
+   "ভিডিওর শেষে দর্শকদের দুই পক্ষের যেকোনো একটি বেছে নিয়ে কমেন্ট করতে বাধ্য করুন",
+   "ট্রেন্ডিং বলিউড, স্পোর্টস বা পপ-কালচার বিষয়গুলোকে প্রকাশের ২৪ ঘণ্টার মধ্যে ক্যাচ করুন"
+  ],
+  "avoid": [
+   "শিরোনামে 'কেন এত জনপ্রিয়?', 'পেছনের কারণ কি?' জাতীয় নিরস লেকচার বা প্রবন্ধধর্মী প্রশ্ন ব্যবহার করা",
+   "ভিডিওর শুরুতে ভূমিকা, চ্যানেল সাবস্ক্রাইব করার অনুরোধ বা ধীরগতির ভূমিকা দেওয়া",
+   "অল্প বা স্থির ভিজ্যুয়াল রেখে দীর্ঘ ৩-৪ সেকেন্ড একই ছবি স্ক্রিনে ধরে রাখা",
+   "কোনো ইমোশনাল পে-অফ বা চমক ছাড়া শুধুই উইকিপিডিয়ার তথ্য রিড-আউট করা"
+  ],
+  "our_gap": "আমাদের ভিডিওগুলো তথ্যবহুল স্কুল প্রবন্ধের মতো প্রশ্ন করে শুরু হয়, যেখানে ভাইরাল ভিডিওগুলো দর্শকের মগজে তীব্র কৌতূহল, বিতর্ক এবং প্রথম সেকেন্ডেই চোখের পলক না ফেলার মতো ভিজ্যুয়াল শক তৈরি করে।"
+ },
+ "top": [
+  {
+   "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+   "channel": "Red Chillies Entertainment",
+   "format": "long",
+   "seconds": 225,
+   "views": 80464836,
+   "views_per_hour": 2880942
+  },
+  {
+   "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
+   "channel": "Bhansali Music",
+   "format": "long",
+   "seconds": 213,
+   "views": 128472942,
+   "views_per_hour": 872880
+  },
+  {
+   "title": "FAIL!🤣😭 - Jasmin and James #blooper #funny #couple #shorts",
+   "channel": "Jasmin and James",
+   "format": "short",
+   "seconds": 23,
+   "views": 22951075,
+   "views_per_hour": 323965
+  },
+  {
+   "title": "Can you help this crocodile? 🎨🐊 #colors  #shorts",
+   "channel": "NurSure",
+   "format": "short",
+   "seconds": 46,
+   "views": 22542808,
+   "views_per_hour": 313780
+  },
+  {
+   "title": "Tiny Gentleman Walks Dog With Parents#Shorts #TinyGentleman #CuteToddler #FamilyNight #Viral",
+   "channel": "Betiful Kemro",
+   "format": "short",
+   "seconds": 17,
+   "views": 19608557,
+   "views_per_hour": 299171
+  },
+  {
+   "title": "Huss Huss Huss #husshusshuss #redred #kpop #cortis #dance #trending #tiktok #viral #shorts",
+   "channel": "王昀臻 臻臻 Vương Quân Trăn",
+   "format": "short",
+   "seconds": 11,
+   "views": 18669698,
+   "views_per_hour": 195718
+  },
+  {
+   "title": "শীতের পিঠা 🥟😋 #shorts #recipe #minivlog #vlog #viralvideo",
+   "channel": "Angel Megha",
+   "format": "short",
+   "seconds": 35,
+   "views": 4669235,
+   "views_per_hour": 193507
+  },
+  {
+   "title": "Electric truck #science #fun #shorts #entertainment",
+   "channel": "Vigyan Recharge",
+   "format": "short",
+   "seconds": 31,
+   "views": 5864856,
+   "views_per_hour": 180950
+  },
+  {
+   "title": "SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 - #dance #funny #couple #shorts",
+   "channel": "Jasmin Arndt",
+   "format": "short",
+   "seconds": 9,
+   "views": 11405265,
+   "views_per_hour": 177252
+  },
+  {
+   "title": "she had a period emergency on the plane. he wanted in. #shorts",
+   "channel": "Jeenie.Weenie",
+   "format": "short",
+   "seconds": 38,
+   "views": 7730616,
+   "views_per_hour": 173008
+  },
+  {
+   "title": "Blanka vs Ryu | Fight Scene #shorts #movie #film #moviescenes #actionmovies #moviemoments",
+   "channel": "HORRIFIC",
+   "format": "short",
+   "seconds": 180,
+   "views": 5591886,
+   "views_per_hour": 168521
+  },
+  {
+   "title": "Steph curry was different for this 🤯👀 #shorts",
+   "channel": "GOLD",
+   "format": "short",
+   "seconds": 24,
+   "views": 14690217,
+   "views_per_hour": 154642
+  },
+  {
+   "title": "FAIL!🤣😭 - Jasmin and James #blooper #funny #couple #shorts",
+   "channel": "Jasmin and James",
+   "format": "short",
+   "seconds": 11,
+   "views": 10820813,
+   "views_per_hour": 144906
+  },
+  {
+   "title": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
+   "channel": "T-Series",
+   "format": "short",
+   "seconds": 105,
+   "views": 59808207,
+   "views_per_hour": 132252
+  },
+  {
+   "title": "Ненавидели друг друга, но пришлось стать командой😳🤝🔥 #shorts #movie #edit #video",
+   "channel": "bazavibe",
+   "format": "short",
+   "seconds": 180,
+   "views": 5752643,
+   "views_per_hour": 131940
+  }
+ ]
+}
