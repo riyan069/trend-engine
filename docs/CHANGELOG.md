@@ -6,7 +6,7 @@ Every change to the engine, newest first, with what happened and why. Times are 
 **What went wrong:** the long video posted at 17:24 (https://youtu.be/nEeN0arSkw4) had the voice only in the first scene,
 and YouTube showed it as about 85 minutes long (picture 124 s, sound track "5115 s"). Cause: the first-word silence trim
 added earlier that day saved scene 1's voice as WAV while the other scenes were MP3. The joining step (ffmpeg concat
-demuxer) copied the first file's format onto all the others, so their timing broke. The owner deleted it at about 17:55, and it was marked `removed` so a proper replacement is made at once.
+demuxer) copied the first file's format onto all the others, so their timing broke. The owner deleted it at about 17:55, and it was marked `removed` so a proper replacement is made at once. Deleted (`removed`) videos no longer count toward the daily target, just like rejected ones.
 **Fixes:**
 - The voice clips are now joined by decoding each one into a single clean track (`join_audio`), whatever format each clip is in.
   The trimmed first clip keeps the same format as the others.

@@ -418,7 +418,7 @@ def next_job(ctl, videos):
     pac = ZoneInfo("America/Los_Angeles")
     yday = now_utc().astimezone(pac).date()
     in_day = lambda v: parse_iso(v["created"]).astimezone(pac).date() == yday
-    today = [v for v in videos.values() if in_day(v) and v["status"] not in ("rejected", "failed")]
+    today = [v for v in videos.values() if in_day(v) and v["status"] not in ("rejected", "failed", "removed")]
     waiting = [v for v in videos.values() if v["status"] in ("waiting", "ready", "approved")]
     if len(waiting) >= int(ctl.get("max_waiting", 6)):
         log("plan", f"{len(waiting)} videos are already waiting to be posted, not making more yet")
