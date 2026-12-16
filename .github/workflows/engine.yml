@@ -104,7 +104,11 @@ jobs:
           queued() { gh run list -R "${{ github.repository }}" --workflow engine.yml --limit 20 --json status,databaseId \
             -q '[.[] | select(.status != "completed" and .databaseId != ${{ github.run_id }})] | length'; }
           if [ "$(queued)" != "0" ]; then echo "Another cycle is already waiting, it will carry on now"; exit 0; fi
-          sleep 1200
+          # wait 20 minutes, but step aside at once if a cycle is started meanwhile (e.g. "Run one cycle now")
+          for i in $(seq 1 20); do
+            sleep 60
+            if [ "$(queued)" != "0" ]; then echo "A new cycle was started, it will carry on now"; exit 0; fi
+          done
           if [ -n "$DATA_DIR" ]; then tok="$DATA_TOKEN"; repo="${{ github.repository_owner }}/trend-data"; else tok="$GH_TOKEN"; repo="${{ github.repository }}"; fi
           running=$(curl -fsSL -H "Authorization: Bearer $tok" -H "Accept: application/vnd.github.raw+json" \
             "https://api.github.com/repos/$repo/contents/control.json" \

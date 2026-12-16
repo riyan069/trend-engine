@@ -3,6 +3,8 @@
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
 ## 2026-12-16: learning from viral videos, channel branding
+- **"Run one cycle now" starts within about a minute.** Before, a cycle started by hand could wait up to 20 minutes
+  behind the previous cycle's pause (seen at 16:25: the requested cycle waited until 16:41). The pause now checks every minute and steps aside.
 - **Viral playbook** (new, `update_playbook` in the engine): once a day it finds the most-viewed Bangla Shorts of the last
   4 days (YouTube search), plus trending videos in Bangladesh and their top comments. Gemini works out why they spread:
   title formulas, scroll-stopping hooks, hot topic types, the best Short length, what makes people comment, and
