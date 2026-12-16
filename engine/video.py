@@ -151,21 +151,54 @@ def pixabay_hits(query, kind):
     return sorted(hits, key=fit, reverse=True)
 
 
-def scene_clips(queries, kind, dur, d, i, used):
-    """Real moving footage for one scene: 1 clip per ~4.5 s (max 4), all different, matched to the sentence.
-    Returns the rendered scene parts, or [] when not enough footage was found."""
+def _about(hit):
+    """What a Pixabay clip shows: its tags plus the words in its page address (e.g. 'cricket-match-stadium')."""
+    slug = re.sub(r"[-_/]+", " ", re.sub(r"https?://[^/]+/videos/|\d+/?$", "", hit.get("pageURL", "")))
+    return f"{hit.get('tags', '')} | {slug.strip()}"
+
+
+def find_clips(ctl, topic, items, kind):
+    """Search footage for every scene, then let the AI approve only clips that truly match each sentence.
+    Returns {scene index: [approved hits, best first]}."""
+    cands, hits_by_id, sentences = {}, {}, {}
+    for i, sc in enumerate(items):
+        found = []
+        for q in [sc.get("clip_query"), sc.get("visual"), sc.get("visual_backup")]:
+            for hit in pixabay_hits(q, kind) if q else []:
+                if hit["id"] not in {x["id"] for x in found}:
+                    found.append(hit)
+            if len(found) >= 10:
+                break
+        found = found[:10]
+        if found:
+            cands[i] = [{"id": x["id"], "about": _about(x)[:160]} for x in found]
+            hits_by_id.update({x["id"]: x for x in found})
+            sentences[i] = sc.get("narration", "")
+    if not cands:
+        return {}
+    try:
+        from .ai import pick_clips
+        chosen = pick_clips(ctl, topic, sentences, cands)
+    except Exception as e:
+        log("footage", f"AI clip check unavailable ({str(e)[:100]}), using strict tag matching instead", "warn")
+        chosen = {}
+        for i, sc in enumerate(items):
+            words = [w for w in re.findall(r"[a-z]+", (sc.get("clip_query") or "").lower()) if len(w) > 2]
+            need = max(1, -(-len(words) * 2 // 3))
+            chosen[i] = [c["id"] for c in cands.get(i, [])
+                         if sum(w.rstrip("s") in _about(hits_by_id[c["id"]]).lower() for w in words) >= need]
+    out = {i: [hits_by_id[x] for x in ids if x in hits_by_id] for i, ids in chosen.items()}
+    log("footage", f"Matched video clips: {sum(1 for v in out.values() if v)} of {len(items)} scenes "
+                   f"have clips that really fit ({sum(len(c) for c in cands.values())} candidates checked)")
+    return out
+
+
+def scene_clips(approved, kind, dur, d, i, used):
+    """Real moving footage for one scene from the approved clips: 1 clip per ~4.5 s (max 4), all different.
+    Returns the rendered scene parts, or [] when there is no approved footage."""
     w, h = SIZES[kind]
     n = max(1, min(4, round(dur / 4.5)))
-    picks = []
-    for q in [x for x in queries if x]:
-        for hit in pixabay_hits(q, kind):
-            if ("pb", hit["id"]) in used or any(p["id"] == hit["id"] for p in picks):
-                continue
-            picks.append(hit)
-            if len(picks) >= n:
-                break
-        if len(picks) >= n:
-            break
+    picks = [x for x in approved if ("pb", x["id"]) not in used][:n]
     if not picks:
         return []
     parts, part_len = [], dur / len(picks)
@@ -395,6 +428,7 @@ def make_video(vid_id, kind, script, ctl):
     if not items:
         raise RuntimeError("Script had no scenes")
     voices = make_voice([sc["narration"].strip() for sc in items], ctl, d)
+    approved = find_clips(ctl, script.get("title_youtube") or script.get("broll", ""), items, kind)
     style = ctl.get("visual_style", "ai")
     scenes, used, credits, ai_count, real_count, photos_used, clip_count = [], set(), [], 0, 0, set(), 0
     offset = 0.0
@@ -415,10 +449,9 @@ def make_video(vid_id, kind, script, ctl):
         done = False
         img = d / f"img{i:02d}.jpg"
         want_photo = sc.get("visual_type") == "photo" and (sc.get("photo_query") or "").strip()
-        clip_q = [sc.get("clip_query"), sc.get("visual"), sc.get("visual_backup")]
 
         def try_clips():
-            parts = scene_clips(clip_q, kind, dur, d, i, used)
+            parts = scene_clips(approved.get(i, []), kind, dur, d, i, used)
             if parts:
                 join_parts(parts, seg)
             return bool(parts)
@@ -448,8 +481,7 @@ def make_video(vid_id, kind, script, ctl):
                 ai_count += 1
                 done = True
         if not done:
-            queries = [sc.get("visual"), sc.get("visual_backup"), script.get("broll")]
-            clip = stock_clip(queries, kind, d / f"raw{i:02d}.mp4", used)
+            clip = None     # unchecked stock footage is never used: better a plain background than an unrelated clip
             vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps=30,setsar=1"
             if clip:
                 credits.append(clip["credit"])

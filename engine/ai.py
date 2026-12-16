@@ -150,7 +150,9 @@ search suggestions), (b) a Bangla explanation is rare or missing, (c) there is a
 answer, and (d) the topic connects to Bangladesh or to things Bangladeshi youth love (cricket, football, Bangla and
 Indian films and stars, Hollywood blockbusters, gaming, phones and tech, amazing facts). Avoid topics that only a
 live stream, a trailer or a match highlight can satisfy (people want the clip, not an explainer). Prefer topics that are rising, broad,
-searchable and still fresh for 1-3 days. For each give a unique angle we can make in 1-10 minutes.
+searchable and still fresh for 1-3 days. BE FIRST: we post within minutes, so a brand-new trend that big channels
+have not covered yet (just appeared in Google Trends, few or no YouTube videos about it in the trending list) is worth
+more than an old one everybody already made videos about. For each give a unique angle we can make in 1-10 minutes.
 
 Return JSON: {{"summary": "2 sentences on what is trending and why",
 "candidates": [{{"trend": "the EXACT title copied from one of the two lists above", "topic": "...", "angle": "the specific video idea", "best_format": "short" or "long",
@@ -186,6 +188,24 @@ Return JSON: {{"summary": "3 sentences: what is going viral now and why",
 "do": ["5-8 concrete rules for our next videos"], "avoid": ["3-5 things that hurt us or that do not work"],
 "our_gap": "one sentence: the biggest difference between us and the viral videos"}}"""
     return gemini(prompt, ctl.get("gemini_model"), step="playbook")
+
+
+def pick_clips(ctl, topic, scenes, cands):
+    """The strict relevance check for stock video: for every scene, keep only the candidate clips that really show
+    what the sentence is about. scenes: {i: narration}; cands: {i: [{"id", "about"}]}. Returns {i: [ids]}."""
+    prompt = f"""Video topic: "{topic}". For each scene below you get its spoken sentence and candidate stock video
+clips (described by their tags and title words). Choose ONLY clips that clearly show the subject or action of that
+sentence, so a viewer instantly sees the connection (e.g. sentence about a cricket auction -> cricket or auction
+footage; NOT random sport, landscapes, offices or people unrelated to it). Wrong sport, wrong country look, unrelated
+place, or generic background = reject. It is fine and better to choose none than an unrelated clip. Order the chosen
+ids best first, at most 4 per scene.
+
+SCENES:
+{json.dumps({str(i): {"sentence": scenes[i], "candidates": cands.get(i, [])} for i in scenes}, ensure_ascii=False)}
+
+Return JSON: {{"<scene number>": [chosen clip ids], ...}} with every scene number present."""
+    res = gemini(prompt, ctl.get("gemini_model"), step="footage")
+    return {int(k): [int(x) for x in v if str(x).isdigit()] for k, v in (res or {}).items() if str(k).isdigit()}
 
 
 def research(ctl, topic, angle, news_fn=None, query=None):

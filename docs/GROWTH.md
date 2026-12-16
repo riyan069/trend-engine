@@ -45,9 +45,11 @@ Last updated: 2026-12-16.
 - Every 2 hours, it reads comments and replies to real viewers (up to 15 a day).
 - Every description has a subscribe link and links to recent videos. Videos are sorted into playlists.
 
-### Fresh timing (since 2026-12-16)
-- Each video is made **just before** its posting time (about 70 minutes before for a Short, 100 for a long video),
-  not hours early. The trend is still fresh when it goes live, and it posts within about 20 minutes of the slot.
+### Fast posting (since 2026-12-16 evening)
+- In Auto mode a video goes live the moment it is ready: no waiting for a posting time. The engine makes one every
+  0.75-1.5 hours (spread over the day's remaining allowance) and skips 01:00-07:00, when few people watch.
+- It prefers brand-new trends, to be first before bigger channels cover them.
+- Clips: moving footage for most scenes, each clip approved by the AI as really matching its sentence.
 - If YouTube's upload limit is reached, the finished video waits and is tried again 3 hours later, instead of being thrown away.
 
 ## What only you can do (each one helps a lot)

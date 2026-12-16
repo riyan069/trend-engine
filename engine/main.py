@@ -437,6 +437,31 @@ def next_job(ctl, videos):
         log("plan", "A finished video is waiting for YouTube's upload limit to reset, not making more yet")
         return None
     kind = "long" if longs < want_l and (local.hour >= 8 or shorts >= want_s) else ("short" if shorts < want_s else "long")
+    force = os.environ.get("FORCE") == "true"
+    if asap(ctl):
+        # fast mode: no fixed posting times. Make a video as soon as the spacing allows, and post it the moment it is
+        # ready, so we are early on fresh trends. Night hours are skipped (few viewers), and the day's videos are
+        # spread over the hours left until YouTube's daily reset.
+        q0, q1 = (ctl.get("quiet_hours") or [1, 7])[:2]
+        quiet = lambda t: q0 <= t.astimezone(zone).hour < q1
+        if quiet(now_utc()) and not force:
+            log("plan", f"Night hours ({q0}:00-{q1}:00), few viewers: next video after {q1}:00")
+            return None
+        reset = dt.datetime.combine(yday + dt.timedelta(days=1), dt.time(0), tzinfo=pac)
+        step, t, awake = dt.timedelta(minutes=10), now_utc(), 0
+        while t < reset:
+            awake += 0 if quiet(t) else 1
+            t += step
+        left = total - shorts - longs
+        gap = min(float(ctl.get("max_gap_hours", 1.5)), max(float(ctl.get("min_gap_hours", 0.75)), awake / 6 / left))
+        last = max((parse_iso(v["created"]) for v in videos.values()
+                    if v["status"] not in ("rejected", "failed", "removed")), default=None)
+        if last and now_utc() - last < dt.timedelta(hours=gap) and not force:
+            nxt = (last + dt.timedelta(hours=gap)).astimezone(zone)
+            log("plan", f"Fast mode: next {kind} video from {nxt:%H:%M} ({left} still to make before the 2 PM reset, "
+                        f"one every {gap:.1f} h)")
+            return None
+        return kind
     # just in time: make each video shortly before its posting time, so the trend is still fresh when it goes live
     slot = parse_iso(post_time(ctl, videos))
     lead = dt.timedelta(minutes=int(ctl.get("lead_minutes", 100 if kind == "long" else 70)))
@@ -449,6 +474,11 @@ def next_job(ctl, videos):
         log("plan", "A video was made in the last 35 minutes, waiting a little")
         return None
     return kind
+
+
+def asap(ctl):
+    """Auto mode posts each video the moment it is ready (default), unless "auto_posting" is "slots"."""
+    return ctl.get("mode") == "auto" and ctl.get("auto_posting", "asap") == "asap"
 
 
 def boost_today(ctl):
@@ -556,13 +586,14 @@ def generate(ctl, videos, yt, kind):
         "tags": script.get("tags", []), "hashtags": script.get("hashtags", []),
         "thumbnail_text": script.get("thumbnail_text", ""), "category_id": script.get("category_id", "24"),
         "narration": " ".join(s.get("narration", "") for s in script.get("scenes", [])),
-        "seconds": out["seconds"], "credits": out["credits"], "ai_images": out.get("ai_images", 0), "real_photos": out.get("real_photos", 0), "asset": name,
+        "seconds": out["seconds"], "credits": out["credits"], "ai_images": out.get("ai_images", 0), "real_photos": out.get("real_photos", 0), "video_clips": out.get("video_clips", 0), "asset": name,
         "url": asset_url(name), "thumb": asset_url(tname),
     }
     if ctl.get("mode") == "auto":
         v["status"] = "ready"
-        v["post_at"] = post_time(ctl, videos)
-        log("plan", f"Auto mode: will post at {v['post_at']}")
+        v["post_at"] = iso() if asap(ctl) else post_time(ctl, videos)
+        log("plan", "Auto mode: posting right now, while the trend is fresh" if asap(ctl)
+            else f"Auto mode: will post at {v['post_at']}")
     else:
         v["status"] = "waiting"
         v["planned_at"] = post_time(ctl, videos)

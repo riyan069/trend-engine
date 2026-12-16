@@ -2,6 +2,20 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16 ~19:30 Dhaka: post immediately, only matching clips
+**Owner's request:** in Auto mode, post as fast as possible, with no waiting for posting times, so we are early on new trends.
+Use the most related clips possible, never unrelated ones, and focus on quality.
+- **Fast mode** (Auto default, setting `auto_posting`: "asap"; "slots" restores fixed posting times): a video is posted the
+  moment it is ready. A new one is made as soon as the spacing allows: the day's remaining videos are spread over the hours
+  left until the 14:00 reset, at least 0.75 h and at most 1.5 h apart (`min_gap_hours`, `max_gap_hours`). Nothing is made
+  during night hours 01:00-07:00 Dhaka (`quiet_hours`), when few people watch. Approval mode still uses posting times.
+- **First mover:** the topic ranker now prefers brand-new trends that big channels have not covered yet.
+- **AI clip check:** for each scene, up to 10 candidate clips are found. Gemini sees each sentence with the clips' tags and
+  titles in one request, and approves only clips that clearly show it (wrong sport, unrelated place or generic background is
+  rejected). A scene with no approved clip gets a real photo or a picture instead. If Gemini is busy, strict tag matching is used
+  (2/3 of the search words must appear). Unchecked stock footage is never used.
+- Tested locally: fast-mode timing at several times of day with real data, clip approval, rejection, and the fallback when Gemini is busy.
+
 ## 2026-12-16 evening: real video clips, fixed pictures
 **Owner's request:** use as many moving video clips as possible, matched to each scene, and fix the broken AI pictures.
 **Found in the Dan Lawrence video:** backup AI pictures with mangled hands and the wrong person (a woman in a red kit for a
