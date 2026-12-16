@@ -1,33 +1,5 @@
 [
  {
-  "t": "2026-12-13T16:16:13+00:00",
-  "run": "49132646314",
-  "step": "research",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-13T16:16:53+00:00",
-  "run": "49132646314",
-  "step": "research",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-13T16:17:53+00:00",
-  "run": "49132646314",
-  "step": "research",
-  "level": "warn",
-  "msg": "Web-grounded research failed, writing from general knowledge: Gemini error 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": "
- },
- {
-  "t": "2026-12-13T16:18:56+00:00",
-  "run": "49132646314",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 493 tokens in, 2059 out"
- },
- {
   "t": "2026-12-13T16:18:56+00:00",
   "run": "49132646314",
   "step": "script",
@@ -7954,6 +7926,34 @@
  {
   "t": "2026-12-16T04:16:24+00:00",
   "run": "49716807925",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T04:37:17+00:00",
+  "run": "49719608697",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T04:37:17+00:00",
+  "run": "49719608697",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T04:37:17+00:00",
+  "run": "49719608697",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T04:37:17+00:00",
+  "run": "49719608697",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
