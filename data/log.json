@@ -1,64 +1,5 @@
 [
  {
-  "t": "2026-12-14T15:05:46+00:00",
-  "run": "49316125190",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-14T15:09:55+00:00",
-  "run": "49316125190",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2604 tokens in, 1386 out"
- },
- {
-  "t": "2026-12-14T15:09:55+00:00",
-  "run": "49316125190",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 7 scenes",
-  "detail": {
-   "title": "GTA 6 ওপেন ওয়ার্ল্ড কেন এত জীবন্ত? 🤯"
-  }
- },
- {
-  "t": "2026-12-14T15:10:36+00:00",
-  "run": "49316125190",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-14T15:10:36+00:00",
-  "run": "49316125190",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up, using the backup picture service for the rest of this cycle"
- },
- {
-  "t": "2026-12-14T15:17:37+00:00",
-  "run": "49316125190",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/7 ready (38s so far, 0 real photos, 5 AI pictures)"
- },
- {
-  "t": "2026-12-14T15:20:41+00:00",
-  "run": "49316125190",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 7/7 ready (52s so far, 0 real photos, 7 AI pictures)"
- },
- {
-  "t": "2026-12-14T15:20:52+00:00",
-  "run": "49316125190",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 52 seconds, 5.9 MB"
- },
- {
   "t": "2026-12-14T15:20:54+00:00",
   "run": "49316125190",
   "step": "plan",
@@ -8049,6 +7990,62 @@
  {
   "t": "2026-12-16T14:13:12+00:00",
   "run": "49813213398",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T14:21:55+00:00",
+  "run": "49818484076",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T14:21:55+00:00",
+  "run": "49818484076",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T14:21:58+00:00",
+  "run": "49818484076",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/6H29mA4wuJ4 (public)"
+ },
+ {
+  "t": "2026-12-16T14:21:59+00:00",
+  "run": "49818484076",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-16T14:21:59+00:00",
+  "run": "49818484076",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-16T14:21:59+00:00",
+  "run": "49818484076",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 6 recent videos: 52 views in total"
+ },
+ {
+  "t": "2026-12-16T14:21:59+00:00",
+  "run": "49818484076",
+  "step": "plan",
+  "level": "info",
+  "msg": "Fast mode: next short video from 21:43 (3 still to make before the 2 PM reset, one every 1.5 h)"
+ },
+ {
+  "t": "2026-12-16T14:21:59+00:00",
+  "run": "49818484076",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
