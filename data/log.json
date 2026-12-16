@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-13T17:58:02+00:00",
-  "run": "49143713254",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-13T17:58:02+00:00",
-  "run": "49143713254",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "parma vs fiorentina (2,000+)",
-    "real sociedad vs getafe (1,000+)",
-    "bundesliga (500+)",
-    "sunderland a.f.c. vs nottingham forest standings (500+)",
-    "বাংলাদেশ বনাম দক্ষিণ আফ্রিকা (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T17:59:08+00:00",
-  "run": "49143713254",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-13T18:00:36+00:00",
-  "run": "49143713254",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 1081 tokens in, 1365 out"
- },
- {
-  "t": "2026-12-13T18:00:36+00:00",
-  "run": "49143713254",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Nicolas Jackson: The Most Polarizing Striker in the Premier League\" for a short video (score 88)",
-  "detail": {
-   "why": "Chelsea and Premier League banter content drives high engagement and comment debates among young Bangladeshi football viewers.",
-   "audience": "English Premier League and Chelsea fans in Bangladesh aged 16-35 (500K+ reach)"
-  }
- },
- {
   "t": "2026-12-13T18:00:36+00:00",
   "run": "49143713254",
   "step": "research",
@@ -7951,6 +7900,41 @@
  {
   "t": "2026-12-16T05:18:24+00:00",
   "run": "49725249307",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T05:39:02+00:00",
+  "run": "49728090941",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T05:39:02+00:00",
+  "run": "49728090941",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T05:39:02+00:00",
+  "run": "49728090941",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 35 views in total"
+ },
+ {
+  "t": "2026-12-16T05:39:02+00:00",
+  "run": "49728090941",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T05:39:02+00:00",
+  "run": "49728090941",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
