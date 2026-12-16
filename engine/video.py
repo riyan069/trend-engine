@@ -253,6 +253,37 @@ def still_to_clip(img, dur, kind, out, i):
          "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", str(out)])
 
 
+def join_audio(files, out):
+    """Join the voice clips by decoding each one (any format: mp3, wav, ...) into one clean track.
+    The old way (concat demuxer) copied the first file's format onto all others: on 2026-12-16 a WAV first clip
+    followed by MP3 clips gave a video with voice only in scene 1 and an '85 minute' sound track."""
+    args = ["ffmpeg", "-y"]
+    for f in files:
+        args += ["-i", str(f)]
+    chains = "".join(f"[{i}:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=mono[a{i}];"
+                     for i in range(len(files)))
+    chains += "".join(f"[a{i}]" for i in range(len(files))) + f"concat=n={len(files)}:v=0:a=1[out]"
+    run(args + ["-filter_complex", chains, "-map", "[out]", "-c:a", "aac", "-b:a", "160k", str(out)])
+
+
+def check_video(path, expected):
+    """Never upload a broken file: picture and sound must both be there and about as long as the script."""
+    out = json.loads(run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,duration",
+                          "-of", "json", str(path)]))
+    total = float(out["format"]["duration"])
+    lens = {st["codec_type"]: float(st.get("duration") or 0) for st in out.get("streams", [])}
+    problems = []
+    if "audio" not in lens or "video" not in lens:
+        problems.append(f"missing {'sound' if 'audio' not in lens else 'picture'}")
+    if abs(total - expected) > 2:
+        problems.append(f"length {total:.1f}s but the voice-over is {expected:.1f}s")
+    if lens.get("audio") and lens.get("video") and abs(lens["audio"] - lens["video"]) > 1.5:
+        problems.append(f"sound {lens['audio']:.1f}s vs picture {lens['video']:.1f}s")
+    if problems:
+        raise RuntimeError("Broken video, not uploading: " + "; ".join(problems))
+    log("render", f"Checked the file: picture and sound both {total:.1f}s")
+
+
 def shot(img, dur, kind, out, i):
     """One scene from one picture. On Shorts, a long scene becomes 2 quick shots (a punch-in cut half way),
     so the picture changes about every 2-3 seconds and viewers don't swipe away."""
@@ -284,7 +315,7 @@ def make_video(vid_id, kind, script, ctl):
     for i, (sc, vo) in enumerate(zip(items, voices)):
         if i == 0:
             # the voice must start at the very first frame: cut any silence before the first word
-            trimmed = d / "a_first.wav"
+            trimmed = d / ("a_first" + Path(vo["audio"]).suffix)   # same format as the other voice files
             try:
                 run(["ffmpeg", "-y", "-i", str(vo["audio"]), "-af",
                      "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05", str(trimmed)])
@@ -333,7 +364,7 @@ def make_video(vid_id, kind, script, ctl):
     (d / "v.txt").write_text("".join(f"file '{s['video'].name}'\n" for s in scenes))
     (d / "a.txt").write_text("".join(f"file '{s['audio'].name}'\n" for s in scenes))
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(d / "v.txt"), "-c", "copy", str(d / "video.mp4")])
-    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(d / "a.txt"), "-c:a", "aac", "-b:a", "160k", str(d / "audio.m4a")])
+    join_audio([sc["audio"] for sc in scenes], d / "audio.m4a")
     sub_text = ctl.get("subscribe_text") or ("সাবস্ক্রাইব করুন 🔔" if font == "Noto Sans Bengali" else "Subscribe for more")
     write_ass(d / "subs.ass", kind, font, caption_lines(scenes, kind), script.get("hook_text", ""), offset,
               sub_text.replace("🔔", "").strip(),
@@ -350,6 +381,8 @@ def make_video(vid_id, kind, script, ctl):
          "-filter_complex", vf, "-map", "[v]", "-map", "1:a",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)])
+
+    check_video(out, offset)
 
     # thumbnail: a frame + big text
     frame = d / "frame.jpg"

@@ -2,6 +2,19 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16 17:50 Dhaka: broken sound in the Bancroft video (fixed)
+**What went wrong:** the long video posted at 17:24 (https://youtu.be/nEeN0arSkw4) had the voice only in the first scene,
+and YouTube showed it as about 85 minutes long (picture 124 s, sound track "5115 s"). Cause: the first-word silence trim
+added earlier that day saved scene 1's voice as WAV while the other scenes were MP3. The joining step (ffmpeg concat
+demuxer) copied the first file's format onto all the others, so their timing broke. The owner was asked to delete the video.
+**Fixes:**
+- The voice clips are now joined by decoding each one into a single clean track (`join_audio`), whatever format each clip is in.
+  The trimmed first clip keeps the same format as the others.
+- **New safety check before every upload** (`check_video`): picture and sound must both exist and be the same length as
+  the voice-over (within 2 s). Otherwise the video is not uploaded and the next cycle makes a new one. Run on the broken
+  file, it reports: "length 5115.2s but the voice-over is 124.4s".
+- Tested with a full local render using MP3 voices with a silent start: picture 16.13 s, sound 16.14 s.
+
 ## 2026-12-16: learning from viral videos, channel branding
 - **17:24: the replacement long video was posted** ("Cameron Bancroft ball tampering কাণ্ডের পর কীভাবে ফিরে এলেন?",
   https://youtu.be/nEeN0arSkw4), using the missed 17:00 slot. It was only 2 minutes long instead of about 6, because the scene
