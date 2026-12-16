@@ -72,7 +72,7 @@ def youtube_upload(yt, v, file, thumb, privacy):
     if v.get("ai_images"):
         desc += "\n\nSome visuals are AI-generated illustrations."
     if v.get("credits"):
-        desc += "\n\nPhoto credits (free licences): " + "; ".join(v["credits"][:15])
+        desc += "\n\nCredits for photos and video clips (free licences): " + "; ".join(v["credits"][:15])
     body = {
         "snippet": {"title": title[:100], "description": desc[:4900], "tags": fit_tags(v.get("tags", [])),
                     "categoryId": str(v.get("category_id") or "24")},

@@ -210,7 +210,7 @@ SCENES:
 
 Return JSON: {{"<scene number>": [chosen clip ids], ...}} with every scene number present."""
     res = gemini(prompt, ctl.get("gemini_model"), step="footage")
-    return {int(k): [int(x) for x in v if str(x).isdigit()] for k, v in (res or {}).items() if str(k).isdigit()}
+    return {int(k): [str(x) for x in v] for k, v in (res or {}).items() if str(k).isdigit() and isinstance(v, list)}
 
 
 def research(ctl, topic, angle, news_fn=None, query=None):
@@ -304,6 +304,7 @@ Return JSON:
 "scenes": [{{"narration": "{'1-2 sentences' if kind == 'short' else '3-4 full sentences (35-55 words)'} spoken in this scene",
   "chapter": "{'empty string' if kind == 'short' else '2-4 word section title on the FIRST scene of each section, otherwise empty string'}",
   "visual_type": "clip" (moving real video footage, the DEFAULT) or "photo" (only when the sentence is about a specific named person, film poster, product or building whose exact look matters),
+  "commons_query": "ENGLISH search for REAL news/event footage of this scene's subject on Wikimedia Commons (e.g. 'cricket match', 'Dhaka traffic', 'IPL', 'rocket launch'), 1-3 words",
   "clip_query": "ENGLISH stock-video search, 2-4 plain words of something a camera can film that matches this sentence's action and mood (e.g. 'cricket batsman hitting six', 'stadium crowd cheering night', 'auction paddle raised', 'counting money hands', 'smartphone unboxing', 'cinema audience watching'); never a person's name",
   "photo_query": "ENGLISH Wikimedia Commons search for a REAL photo of the exact named person (never a politician or official), place, team, film, building, animal or object this scene is about (e.g. 'Shah Rukh Khan', 'Old Trafford', 'Bangladesh national cricket team', 'Padma Bridge'); 1-5 words, proper names only; empty string if the scene has no specific real subject",
   "on_screen": "1-5 word key fact shown BIG on screen in the narration language, ideally a number, score, date, amount or name (e.g. '৩ গোলে জয়', '১০০ কোটি টাকা', '১৯৫৪ সাল'); empty string if nothing stands out",

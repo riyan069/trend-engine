@@ -131,8 +131,20 @@ def stock_clip(query, kind, dest, used):
     return None
 
 
+CLIP_UA = {"User-Agent": "TrendEngineVideoMaker/1.0 (automated; python-requests)"}
+_commons_busy = [False]
+
+
+def _pick_file(files, want_w):
+    """files: [(url, width, height)] -> the one closest to our frame width (not tiny)."""
+    files = [f for f in files if f[0]]
+    if not files:
+        return None
+    return min(files, key=lambda f: abs((f[1] or 0) - want_w) + (0 if (f[1] or 0) >= want_w * 0.6 else 5000))
+
+
 def pixabay_hits(query, kind):
-    """Relevant Pixabay videos for a query (free to use on YouTube, no credit required)."""
+    """Pixabay videos (free for YouTube, no credit needed), as candidate clips."""
     key = os.environ.get("PIXABAY_API_KEY")
     if not key or not query:
         return []
@@ -140,79 +152,158 @@ def pixabay_hits(query, kind):
         r = requests.get("https://pixabay.com/api/videos/", timeout=30,
                          params={"key": key, "q": query[:100], "per_page": 30, "safesearch": "true"})
         use("pixabay_calls")
-        hits = [h for h in r.json().get("hits", []) if _relevant(h.get("tags"), query)]
+        hits = r.json().get("hits", [])
     except Exception as e:
         log("footage", f"Pixabay search failed for '{query}': {str(e)[:100]}", "warn")
         return []
-    def fit(h):
-        m = h["videos"].get("medium") or {}
-        portrait = (m.get("height") or 0) > (m.get("width") or 1)
-        return (portrait == (kind == "short")) * 2 + min(h.get("duration", 0), 20) / 10
-    return sorted(hits, key=fit, reverse=True)
+    out = []
+    for h in hits:
+        v = h.get("videos", {})
+        f = _pick_file([(v[x].get("url"), v[x].get("width"), v[x].get("height")) for x in ("large", "medium", "small")
+                        if v.get(x)], SIZES[kind][0])
+        if not f:
+            continue
+        slug = re.sub(r"[-_/]+", " ", re.sub(r"https?://[^/]+/videos/|\d+/?$", "", h.get("pageURL", ""))).strip()
+        out.append({"id": f"pb{h['id']}", "about": f"{h.get('tags', '')} | {slug}", "url": f[0], "width": f[1],
+                    "height": f[2], "seconds": h.get("duration", 0), "credit": None, "source": "Pixabay"})
+    return out
 
 
-def _about(hit):
-    """What a Pixabay clip shows: its tags plus the words in its page address (e.g. 'cricket-match-stadium')."""
-    slug = re.sub(r"[-_/]+", " ", re.sub(r"https?://[^/]+/videos/|\d+/?$", "", hit.get("pageURL", "")))
-    return f"{hit.get('tags', '')} | {slug.strip()}"
+def pexels_hits(query, kind):
+    """Pexels videos (free for YouTube), lots of vertical footage. Needs PEXELS_API_KEY."""
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key or not query:
+        return []
+    try:
+        r = requests.get("https://api.pexels.com/videos/search", headers={"Authorization": key}, timeout=30,
+                         params={"query": query, "per_page": 15, "size": "medium",
+                                 "orientation": "portrait" if kind == "short" else "landscape"})
+        use("pexels_calls")
+        if r.status_code != 200:
+            log("footage", f"Pexels unavailable ({r.status_code})", "warn")
+            return []
+        vids = r.json().get("videos", [])
+    except Exception as e:
+        log("footage", f"Pexels search failed: {str(e)[:100]}", "warn")
+        return []
+    out = []
+    for v in vids:
+        f = _pick_file([(x.get("link"), x.get("width"), x.get("height")) for x in v.get("video_files", [])
+                        if x.get("file_type") == "video/mp4"], SIZES[kind][0])
+        if not f:
+            continue
+        slug = re.sub(r"[-_/]+", " ", re.sub(r"https?://[^/]+/video/|\d+/?$", "", v.get("url", ""))).strip()
+        out.append({"id": f"px{v['id']}", "about": slug, "url": f[0], "width": f[1], "height": f[2],
+                    "seconds": v.get("duration", 0), "credit": None, "source": "Pexels"})
+    return out
+
+
+def commons_hits(query, kind):
+    """Free-licensed or public-domain videos on Wikimedia Commons, including real news and event footage.
+    CC BY / BY-SA footage is credited in the description."""
+    from .images import FREE_LICENCE, POLITICAL, _plain
+    if not query or _commons_busy[0]:
+        return []
+    try:
+        time.sleep(1.5)                       # Wikimedia asks automated tools to go slowly
+        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=CLIP_UA, timeout=30, params={
+            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 12,
+            "gsrsearch": f"{query} filetype:video", "prop": "videoinfo",
+            "viprop": "url|size|mime|extmetadata|derivatives"})
+        use("commons_calls")
+        if r.status_code == 429 or "too-busy" in r.text[:300]:
+            _commons_busy[0] = True
+            log("footage", "Wikimedia is busy, no Commons clips for the rest of this video", "warn")
+            return []
+        pages = (r.json().get("query") or {}).get("pages", {})
+    except Exception as e:
+        log("footage", f"Commons video search failed: {str(e)[:100]}", "warn")
+        return []
+    out = []
+    for p in pages.values():
+        vi = (p.get("videoinfo") or [{}])[0]
+        meta = vi.get("extmetadata", {})
+        lic = (meta.get("LicenseShortName") or {}).get("value", "")
+        desc = _plain((meta.get("ImageDescription") or {}).get("value", ""))[:200]
+        title = p.get("title", "")[5:]
+        if not FREE_LICENCE.search(lic) or POLITICAL.search(title + " " + desc):
+            continue
+        if not 3 <= float(vi.get("duration") or 0) <= 1200:
+            continue
+        ders = [(x.get("src"), x.get("width"), x.get("height")) for x in vi.get("derivatives", [])
+                if "webm" in (x.get("type") or "") or "mp4" in (x.get("type") or "")]
+        f = _pick_file(ders, SIZES[kind][0]) or (vi.get("url"), vi.get("width"), vi.get("height"))
+        if not f[0] or (f[1] or 0) < 480:
+            continue
+        artist = _plain((meta.get("Artist") or {}).get("value", ""))[:60] or "unknown"
+        out.append({"id": f"wc{p['pageid']}", "about": f"{title} | {desc}"[:220], "url": f[0], "width": f[1],
+                    "height": f[2], "seconds": float(vi.get("duration") or 0), "source": "Wikimedia Commons",
+                    "credit": f"Video: {title} by {artist}, {lic} (Wikimedia Commons)"})
+    return out
 
 
 def find_clips(ctl, topic, items, kind):
-    """Search footage for every scene, then let the AI approve only clips that truly match each sentence.
-    Returns {scene index: [approved hits, best first]}."""
-    cands, hits_by_id, sentences = {}, {}, {}
+    """Search ALL free footage sources for every scene (Pixabay, Pexels, Wikimedia Commons), then let the AI approve
+    only clips that truly fit each sentence. Returns {scene index: [approved clips, best first]}."""
+    _commons_busy[0] = False
+    cands, by_id, sentences, per_source = {}, {}, {}, {}
     for i, sc in enumerate(items):
         found = []
-        for q in [sc.get("clip_query"), sc.get("visual"), sc.get("visual_backup")]:
-            for hit in pixabay_hits(q, kind) if q else []:
+        main_q = sc.get("clip_query") or sc.get("visual")
+        searches = [(pixabay_hits, q) for q in (main_q, sc.get("visual"), sc.get("visual_backup")) if q]
+        searches += [(pexels_hits, main_q), (commons_hits, sc.get("commons_query") or main_q)]
+        for fn, q in searches:
+            for hit in fn(q, kind):
                 if hit["id"] not in {x["id"] for x in found}:
                     found.append(hit)
-            if len(found) >= 10:
-                break
-        found = found[:10]
+                    per_source[hit["source"]] = per_source.get(hit["source"], 0) + 1
+        found = found[:16]
         if found:
-            cands[i] = [{"id": x["id"], "about": _about(x)[:160]} for x in found]
-            hits_by_id.update({x["id"]: x for x in found})
+            cands[i] = [{"id": x["id"], "about": x["about"][:160]} for x in found]
+            by_id.update({x["id"]: x for x in found})
             sentences[i] = sc.get("narration", "")
     if not cands:
+        log("footage", "No clip candidates found for any scene", "warn")
         return {}
     try:
         from .ai import pick_clips
         chosen = pick_clips(ctl, topic, sentences, cands)
     except Exception as e:
-        log("footage", f"AI clip check unavailable ({str(e)[:100]}), using strict tag matching instead", "warn")
+        log("footage", f"AI clip check unavailable ({str(e)[:100]}), using strict word matching instead", "warn")
         chosen = {}
         for i, sc in enumerate(items):
             words = [w for w in re.findall(r"[a-z]+", (sc.get("clip_query") or "").lower()) if len(w) > 2]
-            need = max(1, -(-len(words) * 2 // 3))
+            need = max(1, -(-len(words) // 2))
             chosen[i] = [c["id"] for c in cands.get(i, [])
-                         if sum(w.rstrip("s") in _about(hits_by_id[c["id"]]).lower() for w in words) >= need]
-    out = {i: [hits_by_id[x] for x in ids if x in hits_by_id] for i, ids in chosen.items()}
-    log("footage", f"Matched video clips: {sum(1 for v in out.values() if v)} of {len(items)} scenes "
-                   f"have clips that really fit ({sum(len(c) for c in cands.values())} candidates checked)")
+                         if sum(w.rstrip("s") in by_id[c["id"]]["about"].lower() for w in words) >= need]
+    out = {i: [by_id[x] for x in ids if x in by_id] for i, ids in chosen.items()}
+    log("footage", f"Matched video clips: {sum(1 for v in out.values() if v)} of {len(items)} scenes have clips that "
+                   f"really fit ({sum(len(c) for c in cands.values())} candidates checked)", sources=per_source,
+        approved={str(i): [x["id"] for x in v] for i, v in out.items() if v})
     return out
 
 
-def scene_clips(approved, kind, dur, d, i, used):
+def scene_clips(approved, kind, dur, d, i, used, credits):
     """Real moving footage for one scene from the approved clips: 1 clip per ~4.5 s (max 4), all different.
     Returns the rendered scene parts, or [] when there is no approved footage."""
     w, h = SIZES[kind]
     n = max(1, min(4, round(dur / 4.5)))
-    picks = [x for x in approved if ("pb", x["id"]) not in used][:n]
+    picks = [x for x in approved if x["id"] not in used][:n]
     if not picks:
         return []
     parts, part_len = [], dur / len(picks)
     for k, hit in enumerate(picks):
-        files = [f for f in (hit["videos"].get(x) for x in ("large", "medium", "small")) if f and f.get("url")]
-        if not files:
-            continue
-        f = min(files, key=lambda f: abs((f.get("width") or 0) - w) + (0 if (f.get("width") or 0) >= w * 0.6 else 5000))
-        raw = d / f"raw{i:02d}_{k}.mp4"
+        raw = d / f"raw{i:02d}_{k}{Path(hit['url'].split('?')[0]).suffix or '.mp4'}"
         try:
-            _download(f["url"], raw)
+            with requests.get(hit["url"], stream=True, timeout=120, headers=CLIP_UA) as s:
+                s.raise_for_status()
+                with open(raw, "wb") as fh:
+                    for chunk in s.iter_content(1 << 20):
+                        fh.write(chunk)
             src_len = duration(raw)
         except Exception as e:
-            log("footage", f"Clip download failed: {str(e)[:100]}", "warn")
+            log("footage", f"Clip download failed ({hit['source']}): {str(e)[:100]}", "warn")
+            raw.unlink(missing_ok=True)
             continue
         start = max(0.0, (src_len - part_len) / 2) if src_len > part_len else 0.0
         # cover the frame, then a slow pan (alternating direction) so even a still shot keeps moving
@@ -221,10 +312,18 @@ def scene_clips(approved, kind, dur, d, i, used):
               f"crop={w}:{h}:x='{x}':y='(ih-oh)/2',fps=30,setsar=1,format=yuv420p")
         out = d / f"v{i:02d}_{k}.mp4"
         loop = ["-stream_loop", "-1"] if src_len < part_len else []
-        run(["ffmpeg", "-y", *loop, "-ss", f"{start:.2f}", "-i", str(raw), "-t", f"{part_len:.3f}", "-vf", vf, "-an",
-             "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-video_track_timescale", "15360", str(out)])
-        raw.unlink(missing_ok=True)
-        used.add(("pb", hit["id"]))
+        try:
+            run(["ffmpeg", "-y", *loop, "-ss", f"{start:.2f}", "-i", str(raw), "-t", f"{part_len:.3f}", "-vf", vf,
+                 "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-video_track_timescale", "15360",
+                 str(out)])
+        except Exception as e:
+            log("footage", f"Clip could not be used ({hit['source']}): {str(e)[:100]}", "warn")
+            continue
+        finally:
+            raw.unlink(missing_ok=True)
+        used.add(hit["id"])
+        if hit.get("credit"):
+            credits.append(hit["credit"])
         parts.append(out)
     if not parts:
         return []
@@ -451,7 +550,7 @@ def make_video(vid_id, kind, script, ctl):
         want_photo = sc.get("visual_type") == "photo" and (sc.get("photo_query") or "").strip()
 
         def try_clips():
-            parts = scene_clips(approved.get(i, []), kind, dur, d, i, used)
+            parts = scene_clips(approved.get(i, []), kind, dur, d, i, used, credits)
             if parts:
                 join_parts(parts, seg)
             return bool(parts)

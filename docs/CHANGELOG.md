@@ -2,6 +2,21 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16 ~20:30 Dhaka: more footage sources
+**Owner's request:** many more clips, more sources and more checks; clips should be trending and relevant.
+- Clips are now searched in **3 free sources** per scene: **Pixabay** (3 searches per scene), **Pexels** (used when the
+  `PEXELS_API_KEY` secret works; the old key was paused) and **Wikimedia Commons** videos (free-licensed or public-domain real
+  footage of events, sports and places, e.g. 930 cricket videos and 120 of Dhaka). The script writer adds a `commons_query`
+  for real event footage. Up to 16 candidates per scene go to the AI clip check.
+- CC BY / BY-SA Commons clips are credited in the description: the credit line is now "Credits for photos and video clips (free licences)".
+- Political Commons footage is skipped. If Wikimedia is busy, Commons is skipped for that video.
+- The backup word matching (used when Gemini is busy) now needs half the search words, not two-thirds.
+- The log now shows candidates per source and which clips were approved per scene.
+- Tested locally with a full render: approved Pixabay and Commons clips used, the Commons credit added, picture and sound
+  checked. The live Commons search could not be tested from the owner's PC (Wikimedia rate limit); the first cloud video will show it.
+- Again not done: downloading clips from other platforms and editing them to avoid copyright detection (asked again). Only
+  footage whose licence allows reuse is used.
+
 ## 2026-12-16 19:21 Dhaka: first radar video; clip check loosened
 - The trend radar spotted "dasun shanaka" at 19:13, and the Short was live at 19:21 (https://youtu.be/yrD3fE1gLec, 44 s,
   picture and sound checked). Fast mode and the radar work as designed.
