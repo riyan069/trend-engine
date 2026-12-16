@@ -1,53 +1,5 @@
 [
  {
-  "t": "2026-12-13T16:13:54+00:00",
-  "run": "49132646314",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "bangladesh national cricket team vs south africa national cricket team match scorecard (50,000+)",
-    "hoffenheim vs bayern (2,000+)",
-    "spain u-17 vs italy u-17 (2,000+)",
-    "coventry vs aston villa (2,000+)",
-    "আসিফ মাহমুদ (1,000+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T16:13:57+00:00",
-  "run": "49132646314",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-13T16:15:53+00:00",
-  "run": "49132646314",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 971 tokens in, 1384 out"
- },
- {
-  "t": "2026-12-13T16:15:53+00:00",
-  "run": "49132646314",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Bangladesh vs South Africa Cricket Clash\" for a long video (score 95)",
-  "detail": {
-   "why": "Cricket content featuring the national team is the single most viral and emotionally resonant sports topic in Bangladesh.",
-   "audience": "Cricket lovers across Bangladesh and the Bengali diaspora; estimated 500K-1M potential reach."
-  }
- },
- {
-  "t": "2026-12-13T16:15:53+00:00",
-  "run": "49132646314",
-  "step": "research",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-13T16:16:13+00:00",
   "run": "49132646314",
   "step": "research",
@@ -7967,6 +7919,41 @@
  {
   "t": "2026-12-16T03:55:48+00:00",
   "run": "49713963634",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T04:16:22+00:00",
+  "run": "49716807925",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T04:16:22+00:00",
+  "run": "49716807925",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T04:16:24+00:00",
+  "run": "49716807925",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-16T04:16:24+00:00",
+  "run": "49716807925",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T04:16:24+00:00",
+  "run": "49716807925",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
