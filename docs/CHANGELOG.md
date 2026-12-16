@@ -3,6 +3,9 @@
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
 ## 2026-12-16: learning from viral videos, channel branding
+- **Gemini overload:** at 16:47 the long video failed because every Gemini model answered "503 high demand" for 2 minutes.
+  The engine now also tries `gemini-pro-latest`, and if all models are busy it waits 90 seconds and goes through them once more.
+  The viral study itself worked in that cycle (75 videos studied).
 - **"Run one cycle now" starts within about a minute.** Before, a cycle started by hand could wait up to 20 minutes
   behind the previous cycle's pause (seen at 16:25: the requested cycle waited until 16:41). The pause now checks every minute and steps aside.
 - **Viral playbook** (new, `update_playbook` in the engine): once a day it finds the most-viewed Bangla Shorts of the last

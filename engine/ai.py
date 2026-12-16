@@ -19,9 +19,18 @@ def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, st
         body["generationConfig"]["responseMimeType"] = "application/json"
     if search:
         body["tools"] = [{"google_search": {}}]
-    models = list(dict.fromkeys([model or "gemini-flash-latest", "gemini-flash-latest", "gemini-flash-lite-latest"]))
-    last = None
+    models = list(dict.fromkeys([model or "gemini-flash-latest", "gemini-flash-latest", "gemini-flash-lite-latest",
+                                 "gemini-pro-latest"]))
+    # Google's "high demand" spikes usually pass in a few minutes: go through all models, wait, then once more
+    models = models + ["WAIT"] + models
+    last, missing = None, set()
     for m in models:
+        if m in missing:
+            continue
+        if m == "WAIT":
+            log(step, "All Gemini models are busy, waiting 90 seconds and trying again", "warn")
+            time.sleep(90)
+            continue
         r = None
         for attempt in range(tries):
             try:
@@ -44,6 +53,7 @@ def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, st
             continue   # next model
         if r.status_code == 404:
             last = f"model {m} not found"
+            missing.add(m)   # do not ask again in the second round
             continue
         if r.status_code != 200:
             raise RuntimeError(f"Gemini error {r.status_code}: {r.text[:300]}")
