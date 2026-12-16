@@ -2,6 +2,14 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16 ~20:45 Dhaka: steady, professional footage
+**Owner's feedback:** the sideways pan on every clip disturbed viewing; people should see the clip exactly.
+- Video clips are shown steady and complete, with no added pan or zoom (the footage already moves).
+- In Shorts, a wide (landscape) clip is shown across the full width over a blurred copy of itself, so nothing is cut off.
+  Vertical clips fill the screen.
+- Photos and pictures keep only a slow, gentle zoom (6%, was up to 20% with sideways pans). The two sideways pan moves were removed.
+- Tested locally: frames show the whole clip, steady; picture and sound match (39.1 s).
+
 ## 2026-12-16 20:13 Dhaka: clips work; upload connection fix
 - First video with the new footage system ("pathum nissanka", spotted by the radar at 19:56): **6 of 6 scenes got approved
   moving clips** (Pixabay, 447 candidates found, 96 checked by the AI; Wikimedia was busy). Picture and sound checked: 37.1 s.

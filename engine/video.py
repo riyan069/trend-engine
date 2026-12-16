@@ -308,14 +308,23 @@ def scene_clips(approved, kind, dur, d, i, used, credits):
             raw.unlink(missing_ok=True)
             continue
         start = max(0.0, (src_len - part_len) / 2) if src_len > part_len else 0.0
-        # cover the frame, then a slow pan (alternating direction) so even a still shot keeps moving
-        x = f"(iw-ow)*t/{part_len:.3f}" if (i + k) % 2 == 0 else f"(iw-ow)*(1-t/{part_len:.3f})"
-        vf = (f"scale={int(w * 1.1)}:{int(h * 1.1)}:force_original_aspect_ratio=increase,"
-              f"crop={w}:{h}:x='{x}':y='(ih-oh)/2',fps=30,setsar=1,format=yuv420p")
+        # real footage already moves: show it steady and complete, no extra pan or zoom (that looks shaky)
+        try:
+            sw, sh = _dims(raw)
+        except Exception:
+            sw, sh = hit.get("width") or w, hit.get("height") or h
+        tail = "fps=30,setsar=1,format=yuv420p"
+        if kind == "short" and sw > sh * 1.05:
+            # a wide clip in a vertical Short: the whole clip across the full width, over a blurred copy of itself
+            vf = (f"[0:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},boxblur=22:3,"
+                  f"eq=brightness=-0.15[bg];[0:v]scale={w}:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,{tail}")
+        else:
+            vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},{tail}"
         out = d / f"v{i:02d}_{k}.mp4"
         loop = ["-stream_loop", "-1"] if src_len < part_len else []
         try:
-            run(["ffmpeg", "-y", *loop, "-ss", f"{start:.2f}", "-i", str(raw), "-t", f"{part_len:.3f}", "-vf", vf,
+            run(["ffmpeg", "-y", *loop, "-ss", f"{start:.2f}", "-i", str(raw), "-t", f"{part_len:.3f}",
+                 "-filter_complex" if ";" in vf else "-vf", vf,
                  "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-video_track_timescale", "15360",
                  str(out)])
         except Exception as e:
@@ -445,7 +454,7 @@ def _dims(path):
 
 
 def still_to_clip(img, dur, kind, out, i):
-    """Turn one picture into a moving shot (slow zoom or pan) of exactly `dur` seconds."""
+    """Turn one picture into a shot with a slow, gentle zoom, exactly `dur` seconds long."""
     w, h = SIZES[kind]
     frames = max(2, int(round(dur * 30)))
     iw, ih = _dims(img)
@@ -461,12 +470,11 @@ def still_to_clip(img, dur, kind, out, i):
     else:
         run(["ffmpeg", "-y", "-i", str(img), "-vf", f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}",
              "-frames:v", "1", str(comp)])
+    # calm, professional movement: a slow, gentle zoom only (no sideways pans)
     moves = [
-        ("min(1+0.20*on/{f},1.20)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),          # zoom in
-        ("1.20-0.20*on/{f}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),                 # zoom out
-        ("1.16", "(iw-iw/zoom)*on/{f}", "ih/2-(ih/zoom/2)"),                         # pan right
-        ("min(1.05+0.15*on/{f},1.20)", "iw/2-(iw/zoom/2)", "(ih-ih/zoom)*0.3"),       # zoom in, upper part (faces)
-        ("1.16", "(iw-iw/zoom)*(1-on/{f})", "ih/2-(ih/zoom/2)"),                     # pan left
+        ("1+0.06*on/{f}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),                   # gentle zoom in
+        ("1.06-0.06*on/{f}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),                # gentle zoom out
+        ("1.02+0.05*on/{f}", "iw/2-(iw/zoom/2)", "(ih-ih/zoom)*0.35"),               # gentle zoom in, upper part
     ]
     z, x, y = (m.format(f=frames) for m in moves[i % len(moves)])
     run(["ffmpeg", "-y", "-i", str(comp), "-vf",
@@ -513,7 +521,7 @@ def shot(img, dur, kind, out, i):
     a, b = out.with_name(out.stem + "a.mp4"), out.with_name(out.stem + "b.mp4")
     first = round(dur * 0.5, 3)
     still_to_clip(img, first, kind, a, i)
-    still_to_clip(img, dur - first, kind, b, i + 3)   # a different move: zoom vs pan, upper part vs centre
+    still_to_clip(img, dur - first, kind, b, i + 1)   # a different gentle move for the second shot
     lst = out.with_name(out.stem + ".txt")
     lst.write_text(f"file '{a.name}'\nfile '{b.name}'\n")
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)])
