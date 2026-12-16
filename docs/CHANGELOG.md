@@ -2,6 +2,14 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16 20:13 Dhaka: clips work; upload connection fix
+- First video with the new footage system ("pathum nissanka", spotted by the radar at 19:56): **6 of 6 scenes got approved
+  moving clips** (Pixabay, 447 candidates found, 96 checked by the AI; Wikimedia was busy). Picture and sound checked: 37.1 s.
+- The upload then failed ("SSL unexpected EOF" / "Broken pipe"): the YouTube connection opened at the start of the cycle had
+  gone stale during the 17 minutes it took to make the video. Fixed: a fresh connection is opened for the upload, and a
+  dropped connection is retried up to 3 times with a reconnect. Other errors (quota, upload limit) are not retried this way.
+  The video stayed "ready" and is uploaded by the next cycle.
+
 ## 2026-12-16 ~20:30 Dhaka: more footage sources
 **Owner's request:** many more clips, more sources and more checks; clips should be trending and relevant.
 - Clips are now searched in **3 free sources** per scene: **Pixabay** (3 searches per scene), **Pexels** (used when the

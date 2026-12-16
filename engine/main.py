@@ -10,6 +10,7 @@ import os
 import re
 import shutil
 import subprocess
+import time
 import traceback
 import uuid
 from zoneinfo import ZoneInfo
@@ -95,6 +96,22 @@ def apply_decisions(ctl, videos):
                 pass
 
 
+NET_ERRORS = re.compile(r"EOF|Broken pipe|Connection|timed out|Remote end closed|reset by peer", re.I)
+
+
+def _retry_net(call, yt, tries=3):
+    """Run a YouTube call; on a dropped or stale connection, reconnect and try again (up to 3 times)."""
+    for attempt in range(tries):
+        try:
+            return call(yt)
+        except Exception as e:
+            if attempt + 1 == tries or not NET_ERRORS.search(str(e)):
+                raise
+            log("upload", f"Connection to YouTube dropped ({str(e)[:80]}), reconnecting and trying again", "warn")
+            time.sleep(5 * (attempt + 1))
+            yt = upload.youtube_client()
+
+
 def do_uploads(ctl, videos, yt, h):
     now = now_utc()
     due = [v for v in videos.values()
@@ -104,7 +121,7 @@ def do_uploads(ctl, videos, yt, h):
     existing = {}
     if due and yt and h["youtube"] and ctl["platforms"].get("youtube"):
         try:
-            existing = upload.youtube_recent_titles(yt)
+            existing = _retry_net(lambda c: upload.youtube_recent_titles(c), yt)
         except Exception as e:
             log("upload", f"Could not check existing uploads: {e}", "warn")
     scheduled_done = 0
@@ -134,7 +151,8 @@ def do_uploads(ctl, videos, yt, h):
         ok = False
         if ctl["platforms"].get("youtube") and h["youtube"] and not v.get("yt_id"):
             try:
-                v["yt_id"] = upload.youtube_upload(yt, v, file, thumb, ctl.get("youtube_privacy", "public"))
+                v["yt_id"] = _retry_net(lambda c: upload.youtube_upload(c, v, file, thumb,
+                                                                       ctl.get("youtube_privacy", "public")), yt)
                 v["related"] = related_video(v, videos)
                 others = sum(1 for o in videos.values() if o is not v and o["status"] in ("ready", "approved"))
                 if yt_units_left() - 1600 * others >= 120:
@@ -698,6 +716,8 @@ def main():
             if kind:
                 generate(ctl, videos, yt, kind)
                 if ctl.get("mode") == "auto":
+                    # making the video takes 10-30 minutes: open a fresh YouTube connection for the upload
+                    yt = upload.youtube_client() if h["youtube"] else None
                     do_uploads(ctl, videos, yt, h)
     except Exception as e:
         log("error", f"{type(e).__name__}: {e}", "error", trace=traceback.format_exc()[-1500:])
