@@ -2,6 +2,12 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16 18:23 Dhaka: replacement long video posted
+- "Dan Lawrence KKR-এ ৯ কোটিতে? আসল সত্যটা শুনলে মাথা ঘুরে যাবে!" (https://youtu.be/ARhgK1XVAh4): 254 s, 18 scenes,
+  7 real photos. The new safety check confirmed picture and sound are both 254.2 s. It is the first video made with every fix of the day.
+- Seen in this cycle: Google News once sent a malformed feed for one topic, and the engine moved on to the next idea, as designed.
+  Cloudflare's daily picture allowance ran out, so the backup picture service was used.
+
 ## 2026-12-16 17:50 Dhaka: broken sound in the Bancroft video (fixed)
 **What went wrong:** the long video posted at 17:24 (https://youtu.be/nEeN0arSkw4) had the voice only in the first scene,
 and YouTube showed it as about 85 minutes long (picture 124 s, sound track "5115 s"). Cause: the first-word silence trim
