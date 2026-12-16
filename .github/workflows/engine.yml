@@ -104,8 +104,9 @@ jobs:
           queued() { gh run list -R "${{ github.repository }}" --workflow engine.yml --limit 20 --json status,databaseId \
             -q '[.[] | select(.status != "completed" and .databaseId != ${{ github.run_id }})] | length'; }
           if [ "$(queued)" != "0" ]; then echo "Another cycle is already waiting, it will carry on now"; exit 0; fi
-          # wait 20 minutes, but step aside at once if a cycle is started meanwhile (e.g. "Run one cycle now")
-          for i in $(seq 1 20); do
+          # wait 8 minutes (fast reaction to new trends; Actions minutes are free for public repos), but step aside
+          # at once if a cycle is started meanwhile (e.g. "Run one cycle now")
+          for i in $(seq 1 8); do
             sleep 60
             if [ "$(queued)" != "0" ]; then echo "A new cycle was started, it will carry on now"; exit 0; fi
           done

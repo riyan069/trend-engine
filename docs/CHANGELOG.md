@@ -2,6 +2,22 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16 ~20:00 Dhaka: trend radar, faster cycles, more data
+**Owner's request:** use every data source possible, and above all be fast, before other channels.
+- **Trend radar:** between videos, every cycle checks Google Trends (free). A brand-new trend (started in the last 3 hours,
+  not seen before, at least as big as the median trend, not political) starts a video at once, even before the normal gap
+  (at least 30 minutes after the last video), and that trend is put first in the topic choice. Seen trends are kept in
+  `data/radar.json`. On the first run it only records what is trending.
+- **Cycles every ~10 minutes** instead of ~20: the pause between cycles is 8 minutes. GitHub Actions minutes are free for public repositories.
+- **New data source: Bangla Wikipedia's most-read pages** of the previous day (free Wikimedia API), a signal of what
+  Bangladeshis are curious about. Adult and unsafe pages are filtered out, and topics from it may be chosen like trends.
+- Google Trends items now carry their start time. The political-topic filter is shared by the radar and the topic choice, and now also catches party names.
+- All data sources used now: Google Trends BD, YouTube trending BD, YouTube search suggestions, Google News, Bangla Wikipedia
+  most-read, the daily viral playbook (most-viewed Bangla Shorts and their comments), our own YouTube Analytics (watch %,
+  subscribers, traffic sources), views, likes and comments on our videos, and viewer comments.
+- Tested locally: radar first run, no change, political trend ignored, new big trend fires, a 5-hour-old trend ignored; the
+  breakout trend is researched first; live Google Trends and Wikipedia data were read successfully.
+
 ## 2026-12-16 ~19:30 Dhaka: post immediately, only matching clips
 **Owner's request:** in Auto mode, post as fast as possible, with no waiting for posting times, so we are early on new trends.
 Use the most related clips possible, never unrelated ones, and focus on quality.

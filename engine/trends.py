@@ -1,5 +1,6 @@
 """Trend sources: Google Trends (RSS) and YouTube trending (Data API)."""
 import datetime as dt
+import email.utils
 import re
 import xml.etree.ElementTree as ET
 import requests
@@ -32,7 +33,11 @@ def google_trends(geo):
         title = (it.findtext("title") or "").strip()
         traffic = it.findtext("ht:approx_traffic", namespaces=NS)
         news = [n.findtext("ht:news_item_title", namespaces=NS) for n in it.findall("ht:news_item", NS)]
-        out.append({"title": title, "searches": _num(traffic), "news": [x for x in news if x][:2]})
+        try:
+            started = email.utils.parsedate_to_datetime(it.findtext("pubDate")).astimezone(dt.timezone.utc).isoformat()
+        except Exception:
+            started = ""
+        out.append({"title": title, "searches": _num(traffic), "news": [x for x in news if x][:2], "started": started})
     out.sort(key=lambda x: x["searches"], reverse=True)
     log("trends", f"Google Trends {geo}: {len(out)} rising searches",
         top=[f'{x["title"]} ({x["searches"]:,}+)' for x in out[:5]])
@@ -64,6 +69,26 @@ def youtube_popular(yt, region):
     out.sort(key=lambda x: x["views_per_hour"], reverse=True)
     log("trends", f"YouTube trending {region}: {len(out)} videos",
         top=[f'{x["title"][:60]} ({x["views_per_hour"]:,}/h)' for x in out[:5]])
+    return out
+
+
+UNSAFE = re.compile(r"যৌন|ধর্ষণ|নগ্ন|পর্ন|খলিফা|লিওন|sex|porn|nude|rape|xxx|adult", re.I)
+WIKI_SKIP = re.compile(r"^(বিশেষ|প্রধান_পাতা|উইকিপিডিয়া|Special|Main_Page|Wikipedia|পাতা|সাহায্য|চিত্র|ফাইল)[:_]?")
+
+
+def wiki_top(lang="bn", n=25):
+    """What people in Bangladesh read most on Bangla Wikipedia yesterday (free Wikimedia API)."""
+    day = (now_utc() - dt.timedelta(days=1)).strftime("%Y/%m/%d")
+    try:
+        r = requests.get(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/{lang}.wikipedia/all-access/{day}",
+                         headers={"User-Agent": "trend-engine/1.0 (automated)"}, timeout=30)
+        arts = r.json()["items"][0]["articles"]
+    except Exception as e:
+        log("trends", f"Wikipedia most-read unavailable: {str(e)[:100]}", "warn")
+        return []
+    out = [{"title": a["article"].replace("_", " "), "views": a["views"]} for a in arts
+           if not WIKI_SKIP.match(a["article"]) and not UNSAFE.search(a["article"])][:n]
+    log("trends", f"Bangla Wikipedia most read: {len(out)} pages", top=[f'{x["title"]} ({x["views"]:,})' for x in out[:5]])
     return out
 
 

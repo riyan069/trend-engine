@@ -114,7 +114,7 @@ def _perf_line(v):
                f'+{s.get("yt_subs", 0)} subscribers' if s.get("yt_avg_pct") is not None else ''))
 
 
-def rank_trends(ctl, gtrends, ytpop, history, recent_topics, feedback=None, demand=None, playbook=None):
+def rank_trends(ctl, gtrends, ytpop, history, recent_topics, feedback=None, demand=None, playbook=None, wiki=None):
     perf = sorted([v for v in history if v.get("stats")], key=score, reverse=True)
     best = [_perf_line(v) for v in perf[:5]]
     worst = [_perf_line(v) for v in perf[-5:]] if len(perf) > 5 else []
@@ -127,6 +127,9 @@ Google Trends searches right now (title | approx searches | related news):
 
 YouTube trending videos right now (title | views | views per hour since upload | likes and comments per 1000 views):
 {json.dumps(ytpop[:30], ensure_ascii=False)}
+
+What Bangladeshis read most on Bangla Wikipedia yesterday (page | views), a sign of real curiosity:
+{json.dumps(wiki or [], ensure_ascii=False)}
 
 What people in this country type into YouTube search for each trend (more and more specific suggestions = more
 searches; no suggestions = almost nobody searches it on YouTube):
@@ -155,10 +158,10 @@ have not covered yet (just appeared in Google Trends, few or no YouTube videos a
 more than an old one everybody already made videos about. For each give a unique angle we can make in 1-10 minutes.
 
 Return JSON: {{"summary": "2 sentences on what is trending and why",
-"candidates": [{{"trend": "the EXACT title copied from one of the two lists above", "topic": "...", "angle": "the specific video idea", "best_format": "short" or "long",
+"candidates": [{{"trend": "the EXACT title copied from one of the lists above (Google Trends, YouTube trending or Wikipedia)", "topic": "...", "angle": "the specific video idea", "best_format": "short" or "long",
 "score": 0-100 (expected views), "audience": "who will watch and roughly how big",
 "signals": "which trend data supports it", "why": "one sentence", "risk": "low|medium|high"}}]}}
-Every candidate MUST be one of the trends in the two lists above: copy its title exactly into "trend".
+Every candidate MUST be one of the items in the lists above: copy its title exactly into "trend".
 Never invent a topic that is not in the lists. Sort by score, highest first."""
     return gemini(prompt, ctl.get("gemini_model"), step="analyse")
 

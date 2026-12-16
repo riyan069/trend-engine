@@ -19,6 +19,9 @@ from .util import (DATA, ROOT, control, flush_log, flush_usage, iso, load, log, 
                    parse_iso, save, tz, yt_units_left)
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
+POLITICAL_TOPIC = re.compile(r"politic|minister|election|parliament|government|president|prime minister|party|protest|"
+                             r"boycott|diplomat|sanction|war\b|army|military|bnp\b|awami|jamaat|"
+                             r"নির্বাচন|রাজনীতি|মন্ত্রী|সরকার|সংসদ|বিএনপি|আওয়ামী|জামায়াত", re.I)
 RELEASE = "videos"
 
 
@@ -457,6 +460,8 @@ def next_job(ctl, videos):
         last = max((parse_iso(v["created"]) for v in videos.values()
                     if v["status"] not in ("rejected", "failed", "removed")), default=None)
         if last and now_utc() - last < dt.timedelta(hours=gap) and not force:
+            if now_utc() - last >= dt.timedelta(minutes=30) and trend_radar(ctl):
+                return kind
             nxt = (last + dt.timedelta(hours=gap)).astimezone(zone)
             log("plan", f"Fast mode: next {kind} video from {nxt:%H:%M} ({left} still to make before the 2 PM reset, "
                         f"one every {gap:.1f} h)")
@@ -474,6 +479,32 @@ def next_job(ctl, videos):
         log("plan", "A video was made in the last 35 minutes, waiting a little")
         return None
     return kind
+
+
+def trend_radar(ctl):
+    """Between videos, watch Google Trends every cycle: a brand-new trend (started in the last 3 hours, not seen
+    before, among the biggest right now) is made at once instead of waiting for the normal gap."""
+    gt = trends.google_trends(ctl["region"])
+    if not gt:
+        return False
+    radar = load("radar.json", {})
+    seen = set(radar.get("seen", []))
+    first = not seen
+    now = now_utc()
+    top = sorted(x["searches"] for x in gt)[len(gt) // 2]          # median size of today's trends
+    fresh = [x for x in gt if x["title"].lower() not in seen and x["searches"] >= max(200, top)
+             and (parse_iso(x.get("started", "")) or now - dt.timedelta(days=1)) > now - dt.timedelta(hours=3)
+             and not POLITICAL_TOPIC.search(x["title"] + " " + " ".join(x.get("news", [])))]
+    radar["seen"] = sorted(seen | {x["title"].lower() for x in gt})[-300:]
+    if fresh and not first:
+        radar["breakout"] = {"title": fresh[0]["title"], "at": iso()}
+    radar["checked"] = iso()
+    save("radar.json", radar)
+    if fresh and not first:
+        log("plan", f"Breakout trend just appeared: \"{fresh[0]['title']}\" ({fresh[0]['searches']:,}+ searches). "
+                    "Making a video now to be first", new=[x["title"] for x in fresh[:3]])
+        return True
+    return False
 
 
 def asap(ctl):
@@ -513,14 +544,15 @@ def generate(ctl, videos, yt, kind):
     if not gt and not yp:
         raise RuntimeError("No trend data available this hour")
     feedback = load("feedback.json", {})
+    wiki = trends.wiki_top("bn") if ctl.get("language", "Bangla").lower().startswith("bang") else []
     demand = trends.search_demand([t["title"] for t in gt[:12]], ctl["region"])
     pbk = load("playbook.json", {}).get("playbook") or {}
     ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback, demand,
-                            {k: pbk.get(k) for k in ("summary", "hot_topic_types", "our_gap")} if pbk else None)
+                            {k: pbk.get(k) for k in ("summary", "hot_topic_types", "our_gap")} if pbk else None, wiki)
     cands = ranked.get("candidates", [])
     analysis = {"time": iso(), "run": os.environ.get("GITHUB_RUN_ID", "local"), "summary": ranked.get("summary", ""),
                 "google_trends": gt[:20], "youtube_trending": yp[:20], "candidates": cands, "made": kind}
-    titles = [t["title"].lower().strip() for t in gt + yp]
+    titles = [t["title"].lower().strip() for t in gt + yp + wiki]
 
     def grounded(c):
         tr = (c.get("trend") or "").lower().strip()
@@ -531,14 +563,21 @@ def generate(ctl, videos, yt, kind):
     dropped = [c["topic"] for c in cands if not c["from_trends"]]
     if dropped:
         log("analyse", f"Dropped {len(dropped)} ideas that were not in the trend data", "warn", ideas=dropped)
-    political = re.compile(r"politic|minister|election|parliament|government|president|prime minister|party|protest|"
-                           r"boycott|diplomat|sanction|war\b|army|military|নির্বাচন|রাজনীতি|মন্ত্রী|সরকার|সংসদ", re.I)
     for c in cands:
-        if political.search(" ".join(str(c.get(k, "")) for k in ("trend", "topic", "angle", "why"))):
+        if POLITICAL_TOPIC.search(" ".join(str(c.get(k, "")) for k in ("trend", "topic", "angle", "why"))):
             c["risk"] = "high"
             c["skipped"] = "political"
     valid = [c for c in cands if c["from_trends"] and c.get("risk") != "high" and c["topic"] not in recent]
+    bo = load("radar.json", {}).get("breakout") or {}
+    first = []
+    if bo and now_utc() - (parse_iso(bo.get("at", "")) or now_utc() - dt.timedelta(days=1)) < dt.timedelta(minutes=40):
+        first = [c for c in valid if bo["title"].lower() in (c.get("trend") or "").lower()
+                 or (c.get("trend") or "").lower() in bo["title"].lower()]
+        if first:   # the radar woke us for this trend: make it first
+            valid = first + [c for c in valid if c not in first]
+            log("analyse", f"Breakout trend first: {first[0]['topic']}")
     order = [c for c in valid if c.get("best_format") == kind] + [c for c in valid if c.get("best_format") != kind]
+    order = first + [c for c in order if c not in first]
     pick, facts = None, ""
     for c in order[:4]:
         log("analyse", f"Checking \"{c['topic']}\" (score {c.get('score')}, trend: {c.get('trend')})")
