@@ -1,31 +1,49 @@
 {
- "time": "2026-12-16T14:54:44+00:00",
- "run": "49824180708",
- "summary": "Cricket excitement is peaking in Bangladesh around fast-bowler Nahid Rana's massive IPL interest, alongside buzz over the architectural tech of Dhaka Airport's Terminal 3. Simultaneously, hyper-localized simulation gameplay memes and viral pop culture music adaptations are driving massive YouTube viewership.",
+ "time": "2026-12-16T15:56:15+00:00",
+ "run": "49838207406",
+ "summary": "Sports and global entertainment dominate current search interest in Bangladesh, highlighted by cricket auction surprises, Cristiano Ronaldo fixtures, and massive music-film tie-ins. The optimal approach is leveraging local cricket heroes, underdog sports phenomena, and winter weather science packaged as crisp visual facts.",
  "google_trends": [
+  {
+   "title": "psg vs mamelodi sundowns",
+   "searches": 10000,
+   "news": [
+    "South Africa's Sundowns relishing PSG test in final",
+    "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG"
+   ],
+   "started": "2026-12-16T15:10:00+00:00"
+  },
+  {
+   "title": "al-fayha vs al-nassr",
+   "searches": 5000,
+   "news": [
+    "Cristiano Ronaldo’s Al-Nassr secures Saudi Pro League fixture change ahead of Al-Fayha clash with one final...",
+    "Al Fayha vs Al Nassr Prediction: Both Sides are Expected to Score"
+   ],
+   "started": "2026-12-16T15:20:00+00:00"
+  },
+  {
+   "title": "pavan rathnayake",
+   "searches": 2000,
+   "news": [
+    "Kohli, Rathnayake and Kusal progress in ODI rankings for batters",
+    "Kusal Mendis and Pavan Rathnayake break into ICC ODI batting top 10"
+   ],
+   "started": "2026-12-16T14:00:00+00:00"
+  },
   {
    "title": "নাহিদ রানা",
    "searches": 2000,
    "news": [
-    "১৫ কোটি রুপিতে রাজস্থান রয়্যালসে নাহিদ",
-    "দলে স্টোকস, গ্রিন, পাওয়েল! কাকে ছেড়ে কাকে খেলাবে কলকাতা? রইল নাইটদের সম্ভাব্য একাদশ"
+    "দলে স্টোকস, গ্রিন, পাওয়েল! কাকে ছেড়ে কাকে খেলাবে কলকাতা? রইল নাইটদের সম্ভাব্য একাদশ",
+    "Ben Stokes: কোহলিদের আরসিবির সঙ্গে প্রবল দর কষাকষির পর বেন স্টোকসকে কিনল কেকেআর, কত দাম উঠল?"
    ],
    "started": "2026-12-16T12:50:00+00:00"
-  },
-  {
-   "title": "pavan rathnayake",
-   "searches": 1000,
-   "news": [
-    "Kohli, Rathnayake and Kusal progress in ODI rankings for batters",
-    "KOHLI, RATHNAYAKE MOVE UP IN ICC MEN’S ODI BATTING RANKINGS"
-   ],
-   "started": "2026-12-16T14:00:00+00:00"
   },
   {
    "title": "বিদ্যালয়",
    "searches": 1000,
    "news": [
-    "বিজয় দিবসে বিদ্যালয়ে কর্মসূচি নেই, শেখ মুজিবের ছবি নিয়ে সমালোচনা",
+    "বিজয় দিবসে বিদ্যালয়ে কর্মসূচি নেই, টাঙানো ছিল শেখ মুজিবের ছবি থাকা ব্যানার",
     "বিজয় দিবসে স্কুলে রাখা হয়নি কোনো কর্মসূচি, সাড়ে ১০টায় আসা শিক্ষকদের বের করে দিয়ে ফটকে তালা"
    ],
    "started": "2026-12-16T13:50:00+00:00"
@@ -43,53 +61,35 @@
    "title": "al fateh vs al kholood",
    "searches": 500,
    "news": [
-    "Al Fateh vs Al Kholood Odds: 1X2 (2.60 / 3.62 / 2.27), Asian Handicap & Over/Under | Saudi Pro League",
-    "Al-Fateh – Al Kholood – live · stream · lineups | Saudi Pro League | All Football"
+    "Al-Fateh – Al Kholood – live · stream · lineups | Saudi Pro League | All Football",
+    "Al-Fateh vs Al-Kholood prediction: team news, lineups, expert analysis"
    ],
    "started": "2026-12-16T14:10:00+00:00"
   },
   {
-   "title": "ipl auction 2027 all team players list",
-   "searches": 500,
-   "news": [
-    "Auction Day LIVE - Reviewing IPL 2027 auction",
-    "IPL auction 2027: Player signings, late withdrawals, PSL – as it happened"
-   ],
-   "started": "2026-12-16T13:30:00+00:00"
-  },
-  {
-   "title": "বিমানবন্দর",
-   "searches": 500,
-   "news": [
-    "আজ চালু হচ্ছে বহুল প্রতিক্ষিত থার্ড টার্মিনাল, উদ্বোধন করবেন রাষ্ট্রপতি",
-    "দুয়ার খুলল শাহজালালের তৃতীয় টার্মিনালের"
-   ],
-   "started": "2026-12-16T12:40:00+00:00"
-  },
-  {
-   "title": "দৈনিক প্রথম আলো",
-   "searches": 500,
-   "news": [
-    "রেফারেন্স রেটের সর্বোচ্চ ১ টাকা বেশিতে ডলার কেনার ফের নির্দেশনা মানিচেঞ্জারদের",
-    "রিজার্ভ নিয়ে উদ্বেগ, ব্যাংকগুলোতে ডলারের চাপ"
-   ],
-   "started": "2026-12-16T12:40:00+00:00"
-  },
-  {
-   "title": "kusal mendis",
+   "title": "কুয়াশা",
    "searches": 200,
    "news": [
-    "Kusal Mendis considering re-entering IPL auction despite PSL deal with Zalmi",
-    "Peshawar Zalmi retain Kusal Mendis as direct signing for PSL 12"
+    "পৌষের প্রথম দিনেই ১০ জেলায় শৈত্যপ্রবাহ",
+    "রাজধানীসহ দেশের বিভিন্ন স্থানে ঘন কুয়াশা, কোথাও বৃষ্টি"
    ],
-   "started": "2026-12-16T14:00:00+00:00"
+   "started": "2026-12-16T15:30:00+00:00"
+  },
+  {
+   "title": "bailapudi yeswanth cricketer",
+   "searches": 100,
+   "news": [
+    "From an accidental grip change to an IPL contract: Bailapudi Yeswanth's journey",
+    "Staggering INR 15.25 Cr bid! SRH get B Yeswanth in exciting bidding war"
+   ],
+   "started": "2026-12-16T14:50:00+00:00"
   },
   {
    "title": "liam livingstone ipl",
    "searches": 100,
    "news": [
     "Livingstone retires from IPL, signs multi-year deal with Karachi Kings",
-    "Rs 6 Crore CSK Star Liam Livingstone Set To Make Last-Minute IPL Snub For Pakistan Super League: Report"
+    "Pakistan Super League's Karachi Kings troll CSK after poaching Liam Livingstone"
    ],
    "started": "2026-12-16T13:50:00+00:00"
   }
@@ -98,160 +98,160 @@
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 81963526,
-   "views_per_hour": 2556316,
-   "likes_per_1000_views": 8.3,
+   "views": 84182638,
+   "views_per_hour": 2541916,
+   "likes_per_1000_views": 8.2,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 128580427,
-   "views_per_hour": 849748,
+   "views": 128614528,
+   "views_per_hour": 844090,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "GTA 6 Without Breaking Any Laws!",
    "channel": "MrBeast Gaming",
-   "views": 66139166,
-   "views_per_hour": 252617,
+   "views": 66200545,
+   "views_per_hour": 251837,
    "likes_per_1000_views": 9.0,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
    "channel": "Warner Bros.",
-   "views": 36134605,
-   "views_per_hour": 190351,
+   "views": 36146839,
+   "views_per_hour": 189363,
    "likes_per_1000_views": 7.8,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
    "channel": "T-Series",
-   "views": 59969926,
-   "views_per_hour": 131409,
+   "views": 60031669,
+   "views_per_hour": 131241,
    "likes_per_1000_views": 5.6,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11",
    "channel": "Techno Gamerz",
-   "views": 9018031,
-   "views_per_hour": 108240,
-   "likes_per_1000_views": 29.5,
+   "views": 9070284,
+   "views_per_hour": 107506,
+   "likes_per_1000_views": 29.4,
    "comments_per_1000_views": 1.5
   },
   {
    "title": "Avengers: Doomsday | In Theaters December 18",
    "channel": "Marvel Entertainment",
-   "views": 16305062,
-   "views_per_hour": 79980,
-   "likes_per_1000_views": 13.5,
+   "views": 16400918,
+   "views_per_hour": 80036,
+   "likes_per_1000_views": 13.4,
    "comments_per_1000_views": 0.4
   },
   {
    "title": "KING Trailer Review | Yogi Bolta Hai",
    "channel": "YOGI BOLTA HAI",
-   "views": 1538270,
-   "views_per_hour": 51607,
-   "likes_per_1000_views": 23.7,
+   "views": 1551219,
+   "views_per_hour": 50263,
+   "likes_per_1000_views": 23.6,
    "comments_per_1000_views": 1.5
   },
   {
    "title": "King Shahrukh Khan Trailer REVIEW | Deeksha Sharma",
    "channel": "Filmi Indian",
-   "views": 1285744,
-   "views_per_hour": 45405,
-   "likes_per_1000_views": 17.8,
-   "comments_per_1000_views": 4.2
+   "views": 1305492,
+   "views_per_hour": 44447,
+   "likes_per_1000_views": 17.6,
+   "comments_per_1000_views": 4.1
   },
   {
    "title": "KING Trailer • Reaction",
    "channel": "thePJ",
-   "views": 1411854,
-   "views_per_hour": 44685,
+   "views": 1417913,
+   "views_per_hour": 43427,
    "likes_per_1000_views": 30.3,
    "comments_per_1000_views": 2.9
   },
   {
    "title": "King Trailer is Shocking!",
    "channel": "FlickVerse",
-   "views": 1197316,
-   "views_per_hour": 43540,
+   "views": 1197526,
+   "views_per_hour": 41939,
    "likes_per_1000_views": 22.8,
    "comments_per_1000_views": 1.4
   },
   {
-   "title": "Wait… King trailer is actually GOOD?",
-   "channel": "BnfTV",
-   "views": 918921,
-   "views_per_hour": 35326,
-   "likes_per_1000_views": 27.4,
-   "comments_per_1000_views": 2.1
-  },
-  {
    "title": "New Song 2026 | New Hindi Song | Tere Bina  Sanam | Emran Hashmi | Kriti Sanon | New Song",
    "channel": "Prakash Jojawar",
-   "views": 1232963,
-   "views_per_hour": 34365,
+   "views": 1295103,
+   "views_per_hour": 35066,
    "likes_per_1000_views": 2.2,
    "comments_per_1000_views": 0.0
   },
   {
+   "title": "Wait… King trailer is actually GOOD?",
+   "channel": "BnfTV",
+   "views": 923839,
+   "views_per_hour": 34131,
+   "likes_per_1000_views": 27.4,
+   "comments_per_1000_views": 2.1
+  },
+  {
    "title": "KING Trailer Review",
    "channel": "PJ Explained",
-   "views": 913760,
-   "views_per_hour": 32226,
+   "views": 920497,
+   "views_per_hour": 31299,
    "likes_per_1000_views": 22.2,
    "comments_per_1000_views": 1.5
   },
   {
    "title": "King Trailer REVIEW | Suraj Kumar ",
    "channel": "Suraj Kumar",
-   "views": 726604,
-   "views_per_hour": 25909,
-   "likes_per_1000_views": 34.9,
+   "views": 732345,
+   "views_per_hour": 25167,
+   "likes_per_1000_views": 34.7,
    "comments_per_1000_views": 3.5
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 1963470,
-   "views_per_hour": 23859,
+   "views": 1981759,
+   "views_per_hour": 23777,
    "likes_per_1000_views": 7.8,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 6241103,
-   "views_per_hour": 18073,
+   "views": 6258601,
+   "views_per_hour": 18069,
    "likes_per_1000_views": 2.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "শেরু ভাইয়ের ছেলেকে পুলিশ জেলখানায় ভরে দিল 😱🚔 | Sheru Bhai Life Simulator Gameplay ",
    "channel": "SHUDU HASI FS ",
-   "views": 511604,
-   "views_per_hour": 14586,
+   "views": 516903,
+   "views_per_hour": 14306,
    "likes_per_1000_views": 3.0,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 4400661,
-   "views_per_hour": 13956,
+   "views": 4420360,
+   "views_per_hour": 13972,
    "likes_per_1000_views": 3.8,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "যে গান শুনে কেঁদেছে হাজারো মানুষ 😭| নিজের চিন্তা নিজে কর Ver 2 |  Joynal Zain",
    "channel": "Joynal Zain",
-   "views": 4871369,
-   "views_per_hour": 13096,
+   "views": 4897540,
+   "views_per_hour": 13129,
    "likes_per_1000_views": 2.3,
    "comments_per_1000_views": 0.0
   }
@@ -259,101 +259,102 @@
  "candidates": [
   {
    "trend": "নাহিদ রানা",
-   "topic": "Nahid Rana's 150+ kmph bowling mechanics and unprecedented IPL auction valuation",
-   "angle": "বায়োমেকানিক্স বিশ্লেষণ: কীভাবে নাহিদ রানা ঘণ্টায় ১৫০ কিমি গতির নিখুঁত বাউন্সার ছোড়েন এবং আইপিএল ফ্র্যাঞ্চাইজিগুলোর কাছে কেন এক্সপ্রেস পেসাররা সবচেয়ে দামি?",
+   "topic": "Nahid Rana's Express Fast Bowling Mechanics",
+   "angle": "The terrifying science and biomechanics behind Nahid Rana clocking 150+ km/h and why world cricket franchises are lining up for him.",
    "best_format": "short",
-   "score": 95,
-   "audience": "Bangladeshi cricket fans, sports enthusiasts, and young bowlers (massive youth appeal across BD)",
-   "signals": "Top trending on Google BD (2,000+ searches), deep YouTube queries like 'নাহিদ রানার বলের গতি' and 'নাহিদ রানার আইপিএলের নিলাম'",
-   "why": "Nahid Rana is currently the biggest national sports talking point in Bangladesh with passionate search demand for his bowling speed and auction value.",
+   "score": 92,
+   "audience": "Bangladeshi cricket fans, youth, and sports enthusiasts (~3M+ audience pool)",
+   "signals": "2,000+ Google searches, multiple related YouTube autocomplete queries around his bowling speed and IPL buzz.",
+   "why": "Nahid Rana is Bangladesh's most exciting homegrown fast bowling prodigy, creating unmatched local pride and organic curiosity.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "বিমানবন্দর",
-   "topic": "The futuristic engineering and automated tech inside Dhaka Airport's Terminal 3",
-   "angle": "শাহজালাল বিমানবন্দরের থার্ড টার্মিনালের হিডেন টেকনোলজি: স্বয়ংক্রিয় লাগেজ হ্যান্ডলিং এবং বায়োমেট্রিক বোর্ডিং কীভাবে আন্তর্জাতিক ভ্রমণের অভিজ্ঞতা বদলে দিচ্ছে?",
-   "best_format": "short",
-   "score": 91,
-   "audience": "Tech lovers, travellers, diaspora workers, and curious general viewers in Bangladesh",
-   "signals": "Google Trends spike with news of the long-awaited Terminal 3 launch; YouTube searches for 'বিমানবন্দর ঢাকা' and 'বিমানবন্দর দেখতে চাই'",
-   "why": "The new terminal opening is an iconic visual event in Bangladesh that triggers intense curiosity about interior world-class features.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "Sheru Bhai Life Simulator Gameplay",
-   "topic": "The viral explosion of localized desi meme gaming in Bangladesh",
-   "angle": "ছোট অ্যান্ড্রয়েড গেম কীভাবে কোটি ভিউ পাচ্ছে? দেশি অ্যানিমেশন এবং লোকাল ভয়েসওভারের কারণে 'শেরু ভাই' গেমপ্লে ভাইরাল হওয়ার পেছনের মনস্তত্ত্ব।",
+   "trend": "bailapudi yeswanth cricketer",
+   "topic": "Bailapudi Yeswanth's 15.25 Crore IPL Cinderella Story",
+   "angle": "How an unknown net bowler transformed his career with an accidental grip tweak to trigger a shocking 15.25 Crore IPL bidding war.",
    "best_format": "short",
    "score": 88,
-   "audience": "Bangla mobile gamers, teenage YouTube audience, and meme comedy fans",
-   "signals": "Multiple Bangla gaming channels in YouTube Trending racking up millions of views and fast view-per-hour velocity",
-   "why": "Bangla gaming audiences enthusiastically binge relatable desi character simulator explainers with quick humor.",
-   "risk": "low",
-   "from_trends": true
+   "audience": "Cricket fans and IPL auction followers across Bangladesh",
+   "signals": "Surging Google search breakout today with explosive news headlines on his INR 15.25 Cr contract.",
+   "why": "Incredible rags-to-riches underdog stories generate massive watch time and high emotional engagement on YouTube Shorts.",
+   "risk": "high",
+   "from_trends": true,
+   "skipped": "political"
   },
   {
-   "trend": "ipl auction 2027 all team players list",
-   "topic": "The data science and purse calculation tactics inside mega T20 auctions",
-   "angle": "আইপিএল নিলামের গোপন গণিত: কোটি কোটি টাকার বিডিং ওয়ার কীভাবে টিম স্ট্র্যাটেজি আর অ্যানালিটিক্স ডেটা দিয়ে নিয়ন্ত্রিত হয়?",
-   "best_format": "long",
-   "score": 84,
-   "audience": "Die-hard franchise cricket fans and fantasy sports analytics enthusiasts",
-   "signals": "High search volume on Google Trends and strong YouTube keyword searches for IPL player list breakdowns",
-   "why": "T20 auction strategies create persistent evergreen curiosity right after auction events when fans want team rosters explained.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "pavan rathnayake",
-   "topic": "Pavan Rathnayake's aggressive batting technique and sudden ICC ranking climb",
-   "angle": "কে এই পাওয়ান রথনায়েক? শ্রীলঙ্কার নতুন পাওয়ার হিটারের ব্যাটিং টেকনিক এবং আইসিসি ওয়ানডে র‍্যাঙ্কিংয়ে হঠাৎ উল্কার মতো উত্থানের নেপথ্য গল্প।",
+   "trend": "al-fayha vs al-nassr",
+   "topic": "Cristiano Ronaldo's Ageless Goal Scoring Run",
+   "angle": "How 41-year-old Cristiano Ronaldo continues to shatter goalscoring records with his extreme daily discipline ahead of the Al-Fayha showdown.",
    "best_format": "short",
-   "score": 81,
-   "audience": "South Asian cricket purists and stats followers",
-   "signals": "Google Trends top 2 (1,000+ searches) with trending ICC ODI ranking progression reports and YouTube batting stance searches",
-   "why": "Viewers love discovering the technical secrets of newly emerging underdog cricketers who suddenly jump into global rankings.",
+   "score": 85,
+   "audience": "Football fanatics and Cristiano Ronaldo supporters in Bangladesh",
+   "signals": "5,000+ Google searches with 10+ specific YouTube search queries for Al Nassr match highlights and goals.",
+   "why": "Ronaldo retains the largest individual athlete fanbase in Bangladesh, guaranteeing immediate click-through on Shorts.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
-   "topic": "How 1978 Euro-disco classic 'Daddy Cool' was reinvented for modern mega cinema",
-   "angle": "১৯৭৮ সালের বনি এম-এর ডিস্কো হিট কীভাবে ২০২৬-এর অ্যাকশন ট্রেইলারে রূপ নিল? চার দশকের মিউজিক স্যাম্পলিংয়ের ইতিহাস ও সাউন্ড ইঞ্জিনিয়ারিং ট্রিকস।",
+   "topic": "The Fascinating Evolution of the Disco Hit 'Daddy Cool'",
+   "angle": "The bizarre global journey of Boney M's 1976 disco anthem 'Daddy Cool' and how it was reborn 50 years later for Shah Rukh Khan.",
    "best_format": "short",
-   "score": 78,
-   "audience": "Bollywood movie buffs, music nerds, and pop culture fans",
-   "signals": "Over 59M views on YouTube trending with huge hourly view velocity for the soundtrack remake",
-   "why": "Explaining the nostalgic roots and audio production secret behind a massive trending song triggers instant 'aha' engagement.",
+   "score": 82,
+   "audience": "Bollywood fans, retro music enthusiasts, and youth listening to trending songs",
+   "signals": "60M+ YouTube views, gaining 131,000+ views per hour right now.",
+   "why": "Tapping into the hottest viral sound on YouTube with a surprising backstory delivers instant retention.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "মালদ্বীপ",
-   "topic": "How the Maldives is building floating engineering marvels to survive rising oceans",
-   "angle": "সমুদ্রের বুকে বিশ্বের প্রথম ভাসমান শহর: মালদ্বীপ কীভাবে ডুবে যাওয়ার হাত থেকে বাঁচতে হাইপার-মডার্ন দ্বীপ তৈরি করছে?",
+   "trend": "psg vs mamelodi sundowns",
+   "topic": "Mamelodi Sundowns' Historic Intercontinental Cup Run",
+   "angle": "How South African powerhouse Mamelodi Sundowns defied all odds to set up an epic clash against European champions PSG.",
    "best_format": "short",
-   "score": 75,
-   "audience": "Travel dreamers, science/geography enthusiasts, and students",
-   "signals": "Consistently among the top visited Wikipedia pages in Bangladesh yesterday (666 views)",
-   "why": "Bangladeshi audiences are deeply fascinated by Maldives travel and jaw-dropping marine geo-engineering projects.",
+   "score": 79,
+   "audience": "Global football followers and sports quiz fans in BD",
+   "signals": "10,000+ Google searches today, ranking as the #1 trending search topic.",
+   "why": "High-volume search traffic on match day makes a quick David vs Goliath explainer highly discoverable.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "কুয়াশা",
+   "topic": "Winter Fog Science Across Bengal",
+   "angle": "Why Bengal experiences sudden 'Advection Fog' during Poush and the strange atmospheric condition turning entire cities white overnight.",
+   "best_format": "short",
+   "score": 76,
+   "audience": "General public across Bangladesh experiencing winter temperature drops",
+   "signals": "Google Trends breakout with news covering dense fog and sudden cold waves in 10 districts.",
+   "why": "Weather phenomena affecting everyday life create immediate relatability and high social sharing among family audiences.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "liam livingstone ipl",
-   "topic": "The biomechanics of Liam Livingstone's monstrous 115-meter six-hitting ability",
-   "angle": "লিভিংস্টোনের ব্যাটের সুইং স্পিড ও লোয়ার-বডি টর্ক: কোন ফিজিক্সের কারণে তিনি ক্রিকেট ইতিহাসের দীর্ঘতম ছক্কাগুলো মারতে পারেন?",
+   "topic": "Liam Livingstone's Shocking Franchise Move",
+   "angle": "Why power-hitter Liam Livingstone chose to walk away from the IPL auction to pursue a multi-year T20 contract elsewhere.",
    "best_format": "short",
-   "score": 72,
-   "audience": "T20 power-hitting fans and cricket technique nerds",
-   "signals": "Search spike in Google Trends regarding Livingstone's franchise league moves, paired with YouTube batting search queries",
-   "why": "Sports science breakdowns of brutal boundary hitters consistently retain viewer watch time on short-form platforms.",
+   "score": 73,
+   "audience": "T20 cricket analytics and franchise league enthusiasts",
+   "signals": "Surging search trend with numerous YouTube suggestions searching for Livingstone's auction salary.",
+   "why": "Unexpected franchise league player decisions spark spirited comment-section debates among cricket fans.",
    "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "পরীমনি",
+   "topic": "Pori Moni's Milestones in Dhallywood Cinema",
+   "angle": "Three lesser-known career milestones and box office achievements of Dhallywood star Pori Moni that redefined modern Bangladeshi cinema.",
+   "best_format": "short",
+   "score": 70,
+   "audience": "Bangladeshi cinema lovers and pop-culture enthusiasts",
+   "signals": "720 pageviews on Bangla Wikipedia yesterday, ranking among the highest searched non-political individuals.",
+   "why": "Focusing purely on her acting filmography and achievements taps into widespread celebrity interest safely without personal controversy.",
+   "risk": "medium",
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Pavan Rathnayake's aggressive batting technique and sudden ICC ranking climb"
+ "chosen": "Mamelodi Sundowns' Historic Intercontinental Cup Run"
 }

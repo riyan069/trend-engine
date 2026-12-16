@@ -945,7 +945,7 @@
    "yt_likes": 2,
    "yt_comments": 1,
    "total_views": 11,
-   "checked": "2026-12-16T12:44:23+00:00",
+   "checked": "2026-12-16T15:52:17+00:00",
    "history": [
     [
      "2026-12-14T13:07:27+00:00",
@@ -1009,6 +1009,10 @@
     ],
     [
      "2026-12-16T12:44:23+00:00",
+     11
+    ],
+    [
+     "2026-12-16T15:52:17+00:00",
      11
     ]
    ]
@@ -1464,7 +1468,7 @@
    "yt_likes": 2,
    "yt_comments": 0,
    "total_views": 14,
-   "checked": "2026-12-16T12:44:23+00:00",
+   "checked": "2026-12-16T15:52:17+00:00",
    "history": [
     [
      "2026-12-15T05:05:48+00:00",
@@ -1508,6 +1512,10 @@
     ],
     [
      "2026-12-16T12:44:23+00:00",
+     14
+    ],
+    [
+     "2026-12-16T15:52:17+00:00",
      14
     ]
    ]
@@ -1577,7 +1585,7 @@
    "yt_likes": 2,
    "yt_comments": 1,
    "total_views": 7,
-   "checked": "2026-12-16T12:44:23+00:00",
+   "checked": "2026-12-16T15:52:17+00:00",
    "history": [
     [
      "2026-12-15T11:10:34+00:00",
@@ -1613,6 +1621,10 @@
     ],
     [
      "2026-12-16T12:44:23+00:00",
+     7
+    ],
+    [
+     "2026-12-16T15:52:17+00:00",
      7
     ]
    ]
@@ -1687,7 +1699,7 @@
    "yt_likes": 2,
    "yt_comments": 1,
    "total_views": 8,
-   "checked": "2026-12-16T12:44:23+00:00",
+   "checked": "2026-12-16T15:52:17+00:00",
    "history": [
     [
      "2026-12-15T14:19:42+00:00",
@@ -1719,6 +1731,10 @@
     ],
     [
      "2026-12-16T12:44:23+00:00",
+     8
+    ],
+    [
+     "2026-12-16T15:52:17+00:00",
      8
     ]
    ]
@@ -2263,15 +2279,19 @@
   },
   "posted": "2026-12-16T12:23:37+00:00",
   "stats": {
-   "yt_views": 1,
-   "yt_likes": 0,
+   "yt_views": 15,
+   "yt_likes": 1,
    "yt_comments": 1,
-   "total_views": 1,
-   "checked": "2026-12-16T12:44:23+00:00",
+   "total_views": 15,
+   "checked": "2026-12-16T15:52:17+00:00",
    "history": [
     [
      "2026-12-16T12:44:23+00:00",
      1
+    ],
+    [
+     "2026-12-16T15:52:17+00:00",
+     15
     ]
    ]
   }
@@ -2514,5 +2534,68 @@
     ]
    ]
   }
+ },
+ "20261216-1603-b4d5": {
+  "id": "20261216-1603-b4d5",
+  "type": "short",
+  "created": "2026-12-16T16:11:06+00:00",
+  "topic": "Mamelodi Sundowns' Historic Intercontinental Cup Run",
+  "angle": "How South African powerhouse Mamelodi Sundowns defied all odds to set up an epic clash against European champions PSG.",
+  "score": 79,
+  "why": "High-volume search traffic on match day makes a quick David vs Goliath explainer highly discoverable.",
+  "audience": "Global football followers and sports quiz fans in BD",
+  "title_youtube": "psg vs mamelodi sundowns ফাইনালে কে জিতবে? 😱",
+  "title_facebook": "PSG vs Mamelodi Sundowns ফাইনালে মুখোমুখি! কে করবে বাজিমাত?",
+  "description": "psg vs mamelodi sundowns ম্যাচের লাইভ স্ট্রিম এবং ফাইনাল প্রিভিউ। জানুন ২০২৬ ফিফা ইন্টারকন্টিনেন্টাল কাপের সব আপডেট।\n\n🔔 প্রতিদিনের ট্রেন্ড আপডেট পেতে সাবস্ক্রাইব করুন: https://www.youtube.com/@trendbanglabd?sub_confirmation=1\n\n▶️ আরও দেখুন:\nPavan Rathnayake batting: ৫ ইনিংসেই বিরাটের রেকর্ড স্পর্শ! কে এই ব্যাটার? 🤯: https://youtu.be/1LaIntu1tAk\npathum nissanka batting রহস্য: কীভাবে হলেন অপ্রতিরোধ্য? 🏏: https://youtu.be/6H29mA4wuJ4",
+  "facebook_caption": "পিএসজি বনাম মামেলোদি সানডাউনস ফাইনাল নিয়ে আপনার কি মনে হয়? কে জিতবে ট্রফি? কমেন্টে জানান!",
+  "title_options": [
+   "psg vs mamelodi sundowns ফাইনালে কে জিতবে? 😱",
+   "psg vs mamelodi sundowns দেখার সেরা উপায়! ⚽",
+   "psg vs mamelodi sundowns ২০২৬ ফাইনাল প্রিভিউ!"
+  ],
+  "hook_text": "কে জিতবে এই ফাইনাল?",
+  "title_english": "PSG vs Mamelodi Sundowns Intercontinental Cup Final Preview",
+  "description_english": "Watch PSG vs Mamelodi Sundowns in the 2026 FIFA Intercontinental Cup final. Live stream, team news, and match preview.",
+  "comment": "আপনার মতে এই হাই-ভোল্টেজ ম্যাচে কে জিতবে? পিএসজি নাকি সানডাউনস? কমেন্টে আপনার মতামত জানান!",
+  "playlist": "sports",
+  "tags": [
+   "psg vs mamelodi sundowns",
+   "psg vs mamelodi sundowns live",
+   "fifa intercontinental cup",
+   "psg match",
+   "mamelodi sundowns",
+   "football final",
+   "psg vs mamelodi sundowns 2026",
+   "football match",
+   "sports live",
+   "soccer final",
+   "psg squad",
+   "mamelodi sundowns match",
+   "fifa final"
+  ],
+  "hashtags": [
+   "#PSGSundowns",
+   "#Football",
+   "#Shorts"
+  ],
+  "thumbnail_text": "PSG VS SUNDOWNS",
+  "category_id": "17",
+  "narration": "পিএসজি বনাম মামেলোদি সানডাউনস ফাইনাল নিয়ে উত্তেজনার শেষ নেই! ২০২৬ সালের ফিফা ইন্টারকন্টিনেন্টাল কাপে মুখোমুখি এই দুই দল। কীভাবে দেখবেন এই ম্যাচ, তা নিয়ে চলছে নানা আলোচনা। দুই দলের স্কোয়াড ও পরিসংখ্যান বলছে জমজমাট এক লড়াইয়ের কথা। শেষ পর্যন্ত ট্রফি কার হাতে উঠবে? কমেন্টে আপনার মতামত জানান!",
+  "seconds": 23.3,
+  "credits": [],
+  "ai_images": 0,
+  "real_photos": 0,
+  "video_clips": 5,
+  "asset": "20261216-1603-b4d5.mp4",
+  "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261216-1603-b4d5.mp4",
+  "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261216-1603-b4d5_thumb.jpg",
+  "status": "posted",
+  "post_at": "2026-12-16T16:11:06+00:00",
+  "yt_id": "N10xSu7i2QM",
+  "related": {
+   "title": "Man United কেন ক্রিস্টাল প্যালেসের কাছে হারে?",
+   "yt_id": "CsQBm_tD15E"
+  },
+  "posted": "2026-12-16T16:11:11+00:00"
  }
 }

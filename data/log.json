@@ -1,388 +1,5 @@
 [
  {
-  "t": "2026-12-14T17:40:10+00:00",
-  "run": "49350450848",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 5 views in total"
- },
- {
-  "t": "2026-12-14T17:40:10+00:00",
-  "run": "49350450848",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 0.8h ago, spacing them out (1 still to make today)"
- },
- {
-  "t": "2026-12-14T17:40:10+00:00",
-  "run": "49350450848",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T18:00:44+00:00",
-  "run": "49354711717",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T18:00:44+00:00",
-  "run": "49354711717",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T18:00:46+00:00",
-  "run": "49354711717",
-  "step": "upload",
-  "level": "error",
-  "msg": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
- },
- {
-  "t": "2026-12-14T18:00:46+00:00",
-  "run": "49354711717",
-  "step": "upload",
-  "level": "error",
-  "msg": "Gave up uploading 20261214-1656-2fec after 3 tries"
- },
- {
-  "t": "2026-12-14T18:00:47+00:00",
-  "run": "49354711717",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-14T18:00:47+00:00",
-  "run": "49354711717",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (2 still to make today)"
- },
- {
-  "t": "2026-12-14T18:00:47+00:00",
-  "run": "49354711717",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T18:22:08+00:00",
-  "run": "49359029284",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T18:22:08+00:00",
-  "run": "49359029284",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T18:22:08+00:00",
-  "run": "49359029284",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (2 still to make today)"
- },
- {
-  "t": "2026-12-14T18:22:08+00:00",
-  "run": "49359029284",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T18:43:08+00:00",
-  "run": "49363424151",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T18:43:08+00:00",
-  "run": "49363424151",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T18:43:08+00:00",
-  "run": "49363424151",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 23 views in total"
- },
- {
-  "t": "2026-12-14T18:43:08+00:00",
-  "run": "49363424151",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (2 still to make today)"
- },
- {
-  "t": "2026-12-14T18:43:08+00:00",
-  "run": "49363424151",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T19:03:49+00:00",
-  "run": "49367724101",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T19:03:49+00:00",
-  "run": "49367724101",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T19:03:49+00:00",
-  "run": "49367724101",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (2 still to make today)"
- },
- {
-  "t": "2026-12-14T19:03:49+00:00",
-  "run": "49367724101",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T19:24:24+00:00",
-  "run": "49372032501",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T19:24:24+00:00",
-  "run": "49372032501",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T19:24:25+00:00",
-  "run": "49372032501",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 4 views in total"
- },
- {
-  "t": "2026-12-14T19:24:25+00:00",
-  "run": "49372032501",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (2 still to make today)"
- },
- {
-  "t": "2026-12-14T19:24:25+00:00",
-  "run": "49372032501",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T19:44:56+00:00",
-  "run": "49376225280",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T19:44:56+00:00",
-  "run": "49376225280",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T19:44:56+00:00",
-  "run": "49376225280",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (2 still to make today)"
- },
- {
-  "t": "2026-12-14T19:44:56+00:00",
-  "run": "49376225280",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T20:05:32+00:00",
-  "run": "49380385229",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T20:05:32+00:00",
-  "run": "49380385229",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T20:05:34+00:00",
-  "run": "49380385229",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-14T20:05:34+00:00",
-  "run": "49380385229",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-14T20:05:34+00:00",
-  "run": "49380385229",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "dubai capitals vs abu dhabi knight riders standings (2,000+)",
-    "ইন্ডিয়ান প্রিমিয়ার লিগ (1,000+)",
-    "hull vs spurs (1,000+)",
-    "juventus vs monza (1,000+)",
-    "espanyol vs celta (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T20:05:34+00:00",
-  "run": "49380385229",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,127,801/h)",
-    "GTA 6 Without Breaking Any Laws! (292,303/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (242,053/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (185,859/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (141,494/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T20:07:13+00:00",
-  "run": "49380385229",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4647 tokens in, 1459 out"
- },
- {
-  "t": "2026-12-14T20:07:13+00:00",
-  "run": "49380385229",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Faf du Plessis' incredible longevity and 13,000 T20 runs milestone\" (score 88, trend: dubai capitals vs abu dhabi knight riders standings)"
- },
- {
-  "t": "2026-12-14T20:07:13+00:00",
-  "run": "49380385229",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Abu Dhabi Knight Riders vs Dubai Capitals ILT20 2026 Match 30, Dream 11 Prediction Fantasy Cricket - BDCricTime",
-    "ILT20: Shadab Khan, Shimron Hetmyer power Desert Vipers to 35-run win over Gulf Giants - Yahoo Sports",
-    "MI Emirates Cricket Team matches, scorecards, news and statistics - Cricbuzz",
-    "ADKR vs DV, 27th Match, International League T20 2026 - Commentary - Cricbuzz",
-    "Replay: Abu Dhabi Knight Riders vs Desert Vipers | ILT20 2026 - Cricbuzz"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T20:07:13+00:00",
-  "run": "49380385229",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Faf du Plessis' incredible longevity and 13,000 T20 runs milestone\" for a short video (score 88)",
-  "detail": {
-   "why": "Cricket milestone explainers in short format produce immediate virality and high watch time in Bangladesh.",
-   "audience": "Cricket lovers in Bangladesh who follow franchise T20s, fitness enthusiasts (approx. 2M+ potential reach)"
-  }
- },
- {
-  "t": "2026-12-14T20:07:13+00:00",
-  "run": "49380385229",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Abu Dhabi Knight Riders vs Dubai Capitals ILT20 2026 Match 30, Dream 11 Prediction Fantasy Cricket - BDCricTime (BDCricTime, Mon, 14 Dec 2026)\n- ILT20: Shadab Khan, Shimron Hetmyer power Desert Vipers to 35-run win over Gulf Giants - Yahoo Sports (Yahoo Sports, Mon, 14 Dec 2026)\n- MI Emirates Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Mon, 14 Dec 2026)\n- ADKR vs DV, 27th Match, International League T20 2026 - Commentary - Cricbuzz (Cricbuzz, Sun, 13 Dec 2026)\n- Replay: Abu Dhabi Knight Riders vs Desert Vipers | ILT20 2026 - Cricbuzz (Cricbuzz, Sat, 12 Dec 2026)\n- ADKR vs DCP, 30th Match, International League T20 2026 - Live Stream - Cricbuzz (Cricbuzz, Mon, 14 Dec 2026)\n- ILT20:"
-  }
- },
- {
-  "t": "2026-12-14T20:07:14+00:00",
-  "run": "49380385229",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-14T20:08:43+00:00",
-  "run": "49380385229",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2725 tokens in, 1247 out"
- },
- {
-  "t": "2026-12-14T20:08:43+00:00",
-  "run": "49380385229",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "Faf du Plessis ৪০ বছরে ১৩০০০ রান! ফিটনেসের রহস্য কী?"
-  }
- },
- {
-  "t": "2026-12-14T20:09:03+00:00",
-  "run": "49380385229",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-14T20:09:07+00:00",
-  "run": "49380385229",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up, using the backup picture service for the rest of this cycle"
- },
- {
-  "t": "2026-12-14T20:11:34+00:00",
-  "run": "49380385229",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (36s so far, 1 real photos, 4 AI pictures)"
- },
- {
   "t": "2026-12-14T20:12:20+00:00",
   "run": "49380385229",
   "step": "render",
@@ -8077,6 +7694,476 @@
  {
   "t": "2026-12-16T15:43:22+00:00",
   "run": "49836266677",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T15:52:17+00:00",
+  "run": "49838207406",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T15:52:17+00:00",
+  "run": "49838207406",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T15:52:17+00:00",
+  "run": "49838207406",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 5 recent videos: 55 views in total"
+ },
+ {
+  "t": "2026-12-16T15:52:18+00:00",
+  "run": "49838207406",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "psg vs mamelodi sundowns (10,000+)",
+    "al-fayha vs al-nassr (5,000+)",
+    "pavan rathnayake (2,000+)",
+    "নাহিদ রানা (2,000+)",
+    "বিদ্যালয় (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T15:52:18+00:00",
+  "run": "49838207406",
+  "step": "plan",
+  "level": "info",
+  "msg": "Breakout trend just appeared: \"psg vs mamelodi sundowns\" (10,000+ searches). Making a video now to be first",
+  "detail": {
+   "new": [
+    "psg vs mamelodi sundowns",
+    "al-fayha vs al-nassr"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T15:52:18+00:00",
+  "run": "49838207406",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-16T15:52:18+00:00",
+  "run": "49838207406",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "psg vs mamelodi sundowns (10,000+)",
+    "al-fayha vs al-nassr (5,000+)",
+    "pavan rathnayake (2,000+)",
+    "নাহিদ রানা (2,000+)",
+    "বিদ্যালয় (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T15:52:19+00:00",
+  "run": "49838207406",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (2,541,916/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (844,090/h)",
+    "GTA 6 Without Breaking Any Laws! (251,837/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (189,363/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (131,241/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T15:52:19+00:00",
+  "run": "49838207406",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বিজয় দিবস (বাংলাদেশ) (3,764)",
+    "স্থূল অভ্যন্তরীণ উৎপাদন (1,219)",
+    "ফ্যামিলি কার্ড (782)",
+    "বাংলাদেশ (733)",
+    "পরীমনি (720)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T15:52:20+00:00",
+  "run": "49838207406",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "psg vs mamelodi sundowns": 4,
+    "al-fayha vs al-nassr": 10,
+    "pavan rathnayake": 10,
+    "নাহিদ রানা": 10,
+    "বিদ্যালয়": 10,
+    "pathum nissanka": 10,
+    "al fateh vs al kholood": 2,
+    "কুয়াশা": 10,
+    "bailapudi yeswanth cricketer": 3,
+    "liam livingstone ipl": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-16T15:52:22+00:00",
+  "run": "49838207406",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:56:15+00:00",
+  "run": "49838207406",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 6916 tokens in, 1408 out"
+ },
+ {
+  "t": "2026-12-16T15:56:15+00:00",
+  "run": "49838207406",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Breakout trend first: Mamelodi Sundowns' Historic Intercontinental Cup Run"
+ },
+ {
+  "t": "2026-12-16T15:56:15+00:00",
+  "run": "49838207406",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Mamelodi Sundowns' Historic Intercontinental Cup Run\" (score 79, trend: psg vs mamelodi sundowns)"
+ },
+ {
+  "t": "2026-12-16T15:56:15+00:00",
+  "run": "49838207406",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 11 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "PSG vs. Mamelodi Sundowns 2026 livestream: How to watch FIFA Intercontinental Cup for free - Mashable",
+    "How to Watch PSG vs. Mamelodi Sundowns? Live Streaming & TV Channels for FIFA Intercontinental Cup Final - Athlon Sports",
+    "Paris Saint-Germain vs Mamelodi Sundowns: FIFA Intercontinental Cup stats & head-to-head - BBC",
+    "Watch FIFA Intercontinental Cup final 2026: FREE live streams for PSG vs Mamelodi Sundowns - TechRadar",
+    "PSG vs Mamelodi Sundowns – Match preview and team news - Yahoo Sports"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T15:56:15+00:00",
+  "run": "49838207406",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Mamelodi Sundowns' Historic Intercontinental Cup Run\" for a short video (score 79)",
+  "detail": {
+   "why": "High-volume search traffic on match day makes a quick David vs Goliath explainer highly discoverable.",
+   "audience": "Global football followers and sports quiz fans in BD"
+  }
+ },
+ {
+  "t": "2026-12-16T15:56:15+00:00",
+  "run": "49838207406",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- PSG vs. Mamelodi Sundowns 2026 livestream: How to watch FIFA Intercontinental Cup for free - Mashable (Mashable, Wed, 16 Dec 2026)\n- How to Watch PSG vs. Mamelodi Sundowns? Live Streaming & TV Channels for FIFA Intercontinental Cup Final - Athlon Sports (Athlon Sports, Wed, 16 Dec 2026)\n- Paris Saint-Germain vs Mamelodi Sundowns: FIFA Intercontinental Cup stats & head-to-head - BBC (BBC, Wed, 16 Dec 2026)\n- Watch FIFA Intercontinental Cup final 2026: FREE live streams for PSG vs Mamelodi Sundowns - TechRadar (TechRadar, Wed, 16 Dec 2026)\n- PSG vs Mamelodi Sundowns – Match preview and team news - Yahoo Sports (Yahoo Sports, Wed, 16 Dec 2026)\n- PSG vs Mamelodi Sundowns: Intercontinental Cup Final Preview - Opta A"
+  }
+ },
+ {
+  "t": "2026-12-16T15:56:16+00:00",
+  "run": "49838207406",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "psg vs mamelodi sundowns",
+    "psg vs lille",
+    "psg vs",
+    "psg vs marseille",
+    "mamelodi sundowns vs al hilal",
+    "mamelodi sundowns full match",
+    "mamelodi sundowns fifa club world cup"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T15:56:21+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:56:41+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:57:23+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:57:24+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:57:45+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:58:26+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:58:26+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:58:46+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:59:26+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:59:26+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
+ },
+ {
+  "t": "2026-12-16T16:00:56+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T16:01:17+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T16:01:57+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T16:01:57+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T16:02:18+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T16:03:01+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4219 tokens in, 1190 out"
+ },
+ {
+  "t": "2026-12-16T16:03:01+00:00",
+  "run": "49838207406",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "psg vs mamelodi sundowns ফাইনালে কে জিতবে? 😱"
+  }
+ },
+ {
+  "t": "2026-12-16T16:03:21+00:00",
+  "run": "49838207406",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-16T16:03:26+00:00",
+  "run": "49838207406",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-16T16:03:27+00:00",
+  "run": "49838207406",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T16:03:47+00:00",
+  "run": "49838207406",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T16:10:28+00:00",
+  "run": "49838207406",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-16T16:10:39+00:00",
+  "run": "49838207406",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4604 tokens in, 258 out"
+ },
+ {
+  "t": "2026-12-16T16:10:39+00:00",
+  "run": "49838207406",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 326,
+    "Wikimedia Commons": 11
+   },
+   "approved": {
+    "0": [
+     "pb41823",
+     "pb1630",
+     "pb201013",
+     "pb34411"
+    ],
+    "1": [
+     "pb158633",
+     "pb202749",
+     "pb202760",
+     "pb10827"
+    ],
+    "2": [
+     "pb1360",
+     "pb202987",
+     "pb174003",
+     "pb134872"
+    ],
+    "3": [
+     "pb103462",
+     "pb141074",
+     "pb10827",
+     "pb239964"
+    ],
+    "4": [
+     "pb201955",
+     "pb326677",
+     "pb121985",
+     "pb1630"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-16T16:10:55+00:00",
+  "run": "49838207406",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (23s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T16:11:03+00:00",
+  "run": "49838207406",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 23.3s"
+ },
+ {
+  "t": "2026-12-16T16:11:03+00:00",
+  "run": "49838207406",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 23 seconds, 9.4 MB"
+ },
+ {
+  "t": "2026-12-16T16:11:06+00:00",
+  "run": "49838207406",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: posting right now, while the trend is fresh"
+ },
+ {
+  "t": "2026-12-16T16:11:11+00:00",
+  "run": "49838207406",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/N10xSu7i2QM (public)"
+ },
+ {
+  "t": "2026-12-16T16:11:11+00:00",
+  "run": "49838207406",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-16T16:11:11+00:00",
+  "run": "49838207406",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
