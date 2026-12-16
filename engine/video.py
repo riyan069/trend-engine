@@ -131,6 +131,93 @@ def stock_clip(query, kind, dest, used):
     return None
 
 
+def pixabay_hits(query, kind):
+    """Relevant Pixabay videos for a query (free to use on YouTube, no credit required)."""
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key or not query:
+        return []
+    try:
+        r = requests.get("https://pixabay.com/api/videos/", timeout=30,
+                         params={"key": key, "q": query[:100], "per_page": 30, "safesearch": "true"})
+        use("pixabay_calls")
+        hits = [h for h in r.json().get("hits", []) if _relevant(h.get("tags"), query)]
+    except Exception as e:
+        log("footage", f"Pixabay search failed for '{query}': {str(e)[:100]}", "warn")
+        return []
+    def fit(h):
+        m = h["videos"].get("medium") or {}
+        portrait = (m.get("height") or 0) > (m.get("width") or 1)
+        return (portrait == (kind == "short")) * 2 + min(h.get("duration", 0), 20) / 10
+    return sorted(hits, key=fit, reverse=True)
+
+
+def scene_clips(queries, kind, dur, d, i, used):
+    """Real moving footage for one scene: 1 clip per ~4.5 s (max 4), all different, matched to the sentence.
+    Returns the rendered scene parts, or [] when not enough footage was found."""
+    w, h = SIZES[kind]
+    n = max(1, min(4, round(dur / 4.5)))
+    picks = []
+    for q in [x for x in queries if x]:
+        for hit in pixabay_hits(q, kind):
+            if ("pb", hit["id"]) in used or any(p["id"] == hit["id"] for p in picks):
+                continue
+            picks.append(hit)
+            if len(picks) >= n:
+                break
+        if len(picks) >= n:
+            break
+    if not picks:
+        return []
+    parts, part_len = [], dur / len(picks)
+    for k, hit in enumerate(picks):
+        files = [f for f in (hit["videos"].get(x) for x in ("large", "medium", "small")) if f and f.get("url")]
+        if not files:
+            continue
+        f = min(files, key=lambda f: abs((f.get("width") or 0) - w) + (0 if (f.get("width") or 0) >= w * 0.6 else 5000))
+        raw = d / f"raw{i:02d}_{k}.mp4"
+        try:
+            _download(f["url"], raw)
+            src_len = duration(raw)
+        except Exception as e:
+            log("footage", f"Clip download failed: {str(e)[:100]}", "warn")
+            continue
+        start = max(0.0, (src_len - part_len) / 2) if src_len > part_len else 0.0
+        # cover the frame, then a slow pan (alternating direction) so even a still shot keeps moving
+        x = f"(iw-ow)*t/{part_len:.3f}" if (i + k) % 2 == 0 else f"(iw-ow)*(1-t/{part_len:.3f})"
+        vf = (f"scale={int(w * 1.1)}:{int(h * 1.1)}:force_original_aspect_ratio=increase,"
+              f"crop={w}:{h}:x='{x}':y='(ih-oh)/2',fps=30,setsar=1,format=yuv420p")
+        out = d / f"v{i:02d}_{k}.mp4"
+        loop = ["-stream_loop", "-1"] if src_len < part_len else []
+        run(["ffmpeg", "-y", *loop, "-ss", f"{start:.2f}", "-i", str(raw), "-t", f"{part_len:.3f}", "-vf", vf, "-an",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-video_track_timescale", "15360", str(out)])
+        raw.unlink(missing_ok=True)
+        used.add(("pb", hit["id"]))
+        parts.append(out)
+    if not parts:
+        return []
+    if len(parts) < len(picks):           # a download failed: stretch the others to fill the scene
+        return scene_clips_fill(parts, dur, d, i)
+    return parts
+
+
+def scene_clips_fill(parts, dur, d, i):
+    out = d / f"v{i:02d}_fill.mp4"
+    lst = d / f"v{i:02d}_fill.txt"
+    lst.write_text("".join(f"file '{p.name}'\n" for p in parts))
+    run(["ffmpeg", "-y", "-stream_loop", "-1", "-f", "concat", "-safe", "0", "-i", str(lst), "-t", f"{dur:.3f}",
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-video_track_timescale", "15360", str(out)])
+    return [out]
+
+
+def join_parts(parts, out):
+    if len(parts) == 1:
+        parts[0].replace(out)
+        return
+    lst = out.with_suffix(".txt")
+    lst.write_text("".join(f"file '{p.name}'\n" for p in parts))
+    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)])
+
+
 # ---------- captions (ASS subtitles, shaped by libass so Bangla renders correctly) ----------
 def _ts(s):
     s = max(0, s)
@@ -309,7 +396,7 @@ def make_video(vid_id, kind, script, ctl):
         raise RuntimeError("Script had no scenes")
     voices = make_voice([sc["narration"].strip() for sc in items], ctl, d)
     style = ctl.get("visual_style", "ai")
-    scenes, used, credits, ai_count, real_count, photos_used = [], set(), [], 0, 0, set()
+    scenes, used, credits, ai_count, real_count, photos_used, clip_count = [], set(), [], 0, 0, set(), 0
     offset = 0.0
     total = len(items)
     for i, (sc, vo) in enumerate(zip(items, voices)):
@@ -327,13 +414,33 @@ def make_video(vid_id, kind, script, ctl):
         seg = d / f"v{i:02d}.mp4"
         done = False
         img = d / f"img{i:02d}.jpg"
-        if style == "ai" and (sc.get("photo_query") or "").strip():
+        want_photo = sc.get("visual_type") == "photo" and (sc.get("photo_query") or "").strip()
+        clip_q = [sc.get("clip_query"), sc.get("visual"), sc.get("visual_backup")]
+
+        def try_clips():
+            parts = scene_clips(clip_q, kind, dur, d, i, used)
+            if parts:
+                join_parts(parts, seg)
+            return bool(parts)
+
+        def try_photo():
+            if not (sc.get("photo_query") or "").strip():
+                return False
             credit = commons_photo(sc["photo_query"], img, kind, photos_used)
             if credit:
                 shot(img, dur, kind, seg, i)
                 credits.append(credit)
-                real_count += 1
+            return bool(credit)
+
+        # moving footage first (it holds viewers best); a real photo first only when the named person/thing matters
+        for attempt in ((try_photo, try_clips) if want_photo else (try_clips, try_photo)):
+            if attempt():
                 done = True
+                if attempt is try_clips:
+                    clip_count += 1
+                else:
+                    real_count += 1
+                break
         if style == "ai" and not done:
             src = scene_image(sc.get("image_prompt") or sc.get("visual") or script.get("broll", ""), kind, img, ctl)
             if src:
@@ -357,7 +464,7 @@ def make_video(vid_id, kind, script, ctl):
                        "audio": vo["audio"], "video": seg, "chapter": (sc.get("chapter") or "").strip()})
         offset += dur
         if (i + 1) % 5 == 0 or i + 1 == total:
-            log("render", f"Scene {i + 1}/{total} ready ({offset:.0f}s so far, {real_count} real photos, {ai_count} AI pictures)")
+            log("render", f"Scene {i + 1}/{total} ready ({offset:.0f}s so far, {clip_count} video clips, {real_count} real photos, {ai_count} AI pictures)")
 
     if not scenes:
         raise RuntimeError("Script had no scenes")
@@ -398,5 +505,5 @@ def make_video(vid_id, kind, script, ctl):
     run(["ffmpeg", "-y", "-i", str(thumb), "-vf", "scale=360:-2", "-q:v", "5", str(small)])
     log("render", f"Video rendered: {offset:.0f} seconds, {out.stat().st_size / 1e6:.1f} MB")
     return {"file": out, "thumb": thumb, "thumb_small": small, "seconds": round(offset, 1),
-            "credits": list(dict.fromkeys(credits)), "ai_images": ai_count, "real_photos": real_count,
+            "credits": list(dict.fromkeys(credits)), "ai_images": ai_count, "real_photos": real_count, "video_clips": clip_count,
             "chapters": [(round(sc["offset"]), sc["chapter"]) for sc in scenes if sc["chapter"]]}

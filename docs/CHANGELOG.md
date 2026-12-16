@@ -2,6 +2,25 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16 evening: real video clips, fixed pictures
+**Owner's request:** use as many moving video clips as possible, matched to each scene, and fix the broken AI pictures.
+**Found in the Dan Lawrence video:** backup AI pictures with mangled hands and the wrong person (a woman in a red kit for a
+male cricketer), "real photos" unrelated to the topic (a dining room, an office building), and a "pollinations.ai" watermark on
+backup pictures.
+**Changes:**
+- **Video clips first:** for each scene the script writer chooses `visual_type` "clip" (default, at least 60% of scenes) or
+  "photo" (only when the named person or thing must be seen), and writes a `clip_query` for the exact moment of the sentence.
+  Clips come from Pixabay's free video library (free for YouTube, no credit needed).
+- **Fast cuts:** long scenes get one different clip every ~4.5 seconds (up to 4 per scene), with a slow pan, instead of one looping clip.
+- **Real photos only if they really match:** most of the search words must be in the photo's name or description, and at least one in the name.
+- **AI pictures are the last resort:** wide or medium shots of places, objects and crowds only; no close-up faces or hands. The backup service's watermark is cut off.
+- Tested locally: a Short and a long video with clip scenes, a photo scene and an AI fallback scene. The check confirmed picture and
+  sound match (39.1 s). The cuts change every few seconds. A real backup picture came out clean, with no watermark.
+- **Not done, on purpose:** downloading viral clips from other platforms or channels, and editing them (reverse, flip, crop,
+  pitch) to get past YouTube's copyright detection. The owner asked three times. This is copyright infringement and detection
+  evasion; Content ID usually catches it anyway, and the result is strikes or deletion of the channel. The engine learns from viral
+  videos' *ideas* (the viral playbook), not their footage.
+
 ## 2026-12-16 18:23 Dhaka: replacement long video posted
 - "Dan Lawrence KKR-এ ৯ কোটিতে? আসল সত্যটা শুনলে মাথা ঘুরে যাবে!" (https://youtu.be/ARhgK1XVAh4): 254 s, 18 scenes,
   7 real photos. The new safety check confirmed picture and sound are both 254.2 s. It is the first video made with every fix of the day.

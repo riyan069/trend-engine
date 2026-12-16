@@ -4,6 +4,7 @@ Otherwise an AI picture: Cloudflare Workers AI (free daily allowance) first, Pol
 import base64
 import os
 import re
+import subprocess
 import time
 import urllib.parse
 from pathlib import Path
@@ -14,7 +15,8 @@ from .util import log, use
 
 STYLE = ("award-winning documentary photograph, ultra realistic, real people and real places, 35mm lens, "
          "dramatic natural light, shallow depth of field, rich true-to-life colour, high detail, "
-         "no text, no letters, no watermark, no logos")
+         "wide or medium shot, people only far away or seen from behind, no close-up faces, no close-up hands, "
+         "correct anatomy, no text, no letters, no watermark, no logos")
 UA = {"User-Agent": "TrendEngineVideoMaker/1.0 (automated; python-requests)"}
 FREE_LICENCE = re.compile(r"^(cc0|public domain|pd\b|pd-|cc[ -]by(-sa)?[ -]?\d|attribution)", re.I)
 SKIP_WORDS = re.compile(r"logo|map|flag|coat of arms|emblem|diagram|chart|graph|signature|icon|seal|svg|locator|"
@@ -72,9 +74,13 @@ def pollinations_image(prompt, path, w, h):
             continue
         use("pollinations_calls")
         if r.ok and r.headers.get("content-type", "").startswith("image/"):
-            with open(path, "wb") as f:
-                f.write(r.content)
-            return True
+            raw = Path(str(path) + ".raw")
+            raw.write_bytes(r.content)
+            # the free service stamps "pollinations.ai" in the bottom corner even with nologo: cut that strip off
+            res = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-vf", "crop=iw:ih*0.91:0:0",
+                                  "-q:v", "2", str(path)], capture_output=True)
+            raw.unlink(missing_ok=True)
+            return res.returncode == 0
         m = re.search(r"Retry after (\d+)", r.text)
         time.sleep(int(m.group(1)) + 2 if m else 15)
     return False
@@ -137,6 +143,11 @@ def commons_photo(query, path, kind, used):
         if min(w, h) < 480 or max(w, h) / max(1, min(w, h)) > 2.4:
             continue
         name = title.lower()
+        # must really be OF the subject: most query words in the file name or description, at least one in the name
+        hay = name + " " + desc.lower()
+        hits = sum(1 for wd in words if wd in hay)
+        if words and (hits < max(1, -(-len(words) // 2)) or not any(wd in name for wd in words)):
+            continue
         score = sum(2 for wd in words if wd in name) + min(w * h, 12e6) / 4e6 - pg.get("index", 20) * 0.1
         if kind == "short" and h > w:
             score += 1
