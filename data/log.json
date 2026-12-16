@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-14T11:28:29+00:00",
-  "run": "49269739717",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download photo File:Board-of-Control-For-Cricket-In-India.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-14T11:28:29+00:00",
-  "run": "49269739717",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
- },
- {
-  "t": "2026-12-14T11:29:13+00:00",
-  "run": "49269739717",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 20/22 ready (253s so far, 12 real photos, 8 AI pictures)"
- },
- {
-  "t": "2026-12-14T11:29:13+00:00",
-  "run": "49269739717",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
- },
- {
-  "t": "2026-12-14T11:29:55+00:00",
-  "run": "49269739717",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up"
- },
- {
-  "t": "2026-12-14T11:30:41+00:00",
-  "run": "49269739717",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 22/22 ready (279s so far, 12 real photos, 10 AI pictures)"
- },
- {
   "t": "2026-12-14T11:31:46+00:00",
   "run": "49269739717",
   "step": "render",
@@ -7934,6 +7892,48 @@
  {
   "t": "2026-12-16T12:23:37+00:00",
   "run": "49792530607",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T12:44:23+00:00",
+  "run": "49799463113",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T12:44:23+00:00",
+  "run": "49799463113",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T12:44:23+00:00",
+  "run": "49799463113",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 5 recent videos: 41 views in total"
+ },
+ {
+  "t": "2026-12-16T12:44:24+00:00",
+  "run": "49799463113",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-16T12:44:24+00:00",
+  "run": "49799463113",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:00. The short video for it will be made from 18:50, so its topic is fresh (5 still to make today)"
+ },
+ {
+  "t": "2026-12-16T12:44:24+00:00",
+  "run": "49799463113",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
