@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-15T08:16:41+00:00",
-  "run": "49494749252",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2266 tokens in, 3495 out"
- },
- {
-  "t": "2026-12-15T08:16:41+00:00",
-  "run": "49494749252",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 21 scenes",
-  "detail": {
-   "title": "Roblox Monster Games কেন এত জনপ্রিয়? মনস্তত্ত্বের আসল রহস্য 😱"
-  }
- },
- {
-  "t": "2026-12-15T08:19:06+00:00",
-  "run": "49494749252",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-15T08:22:03+00:00",
-  "run": "49494749252",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/21 ready (69s so far, 0 real photos, 5 AI pictures)"
- },
- {
   "t": "2026-12-15T08:22:35+00:00",
   "run": "49494749252",
   "step": "render",
@@ -8242,6 +8211,34 @@
  {
   "t": "2026-12-16T21:34:27+00:00",
   "run": "49910360914",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T21:43:34+00:00",
+  "run": "49912096519",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T21:43:34+00:00",
+  "run": "49912096519",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T21:43:34+00:00",
+  "run": "49912096519",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T21:43:34+00:00",
+  "run": "49912096519",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
