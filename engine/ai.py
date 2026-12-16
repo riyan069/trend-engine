@@ -190,6 +190,11 @@ GROWTH RULES (views, watch time, likes, comments, subscribers):
 - Retention: the first sentence is the hook. It must create curiosity or promise a payoff in under 3 seconds
   (a surprising fact, a bold question, or "what nobody tells you about..."). No greetings, no "hello friends",
   no channel intro.
+- THE FIRST 2 SECONDS DECIDE EVERYTHING (our viewers watch only about 18% on average, so most leave at once):
+  the first sentence is at most 8 words, starts in the middle of the action or with the most shocking number,
+  never with background or a name alone (bad: "Shah Rukh Khan is a famous actor." good: "এই এক সিনেমার জন্য
+  শাহরুখ ৫ বছর অপেক্ষা করেছেন!"). The first scene's picture must be the most dramatic, curious image of the whole
+  video, and its on_screen text the most surprising number. Scene 2 must already deliver something new.
 - Story shape: hook (open a question the viewer needs answered) -> one line of context -> 3-6 escalating facts,
   each more surprising than the last, with real names, places, dates and NUMBERS from the facts above -> the
   twist or big reveal that answers the hook -> ending. Every 2-3 sentences add a "re-hook" that pulls the viewer

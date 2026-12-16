@@ -253,6 +253,20 @@ def still_to_clip(img, dur, kind, out, i):
          "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", str(out)])
 
 
+def shot(img, dur, kind, out, i):
+    """One scene from one picture. On Shorts, a long scene becomes 2 quick shots (a punch-in cut half way),
+    so the picture changes about every 2-3 seconds and viewers don't swipe away."""
+    if kind != "short" or dur <= 3.4:
+        return still_to_clip(img, dur, kind, out, i)
+    a, b = out.with_name(out.stem + "a.mp4"), out.with_name(out.stem + "b.mp4")
+    first = round(dur * 0.5, 3)
+    still_to_clip(img, first, kind, a, i)
+    still_to_clip(img, dur - first, kind, b, i + 3)   # a different move: zoom vs pan, upper part vs centre
+    lst = out.with_name(out.stem + ".txt")
+    lst.write_text(f"file '{a.name}'\nfile '{b.name}'\n")
+    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)])
+
+
 def make_video(vid_id, kind, script, ctl):
     d = WORK / vid_id
     d.mkdir(parents=True, exist_ok=True)
@@ -268,6 +282,16 @@ def make_video(vid_id, kind, script, ctl):
     offset = 0.0
     total = len(items)
     for i, (sc, vo) in enumerate(zip(items, voices)):
+        if i == 0:
+            # the voice must start at the very first frame: cut any silence before the first word
+            trimmed = d / "a_first.wav"
+            try:
+                run(["ffmpeg", "-y", "-i", str(vo["audio"]), "-af",
+                     "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05", str(trimmed)])
+                if duration(trimmed) > 0.5:
+                    vo["audio"] = trimmed
+            except Exception:
+                pass
         dur = duration(vo["audio"])
         seg = d / f"v{i:02d}.mp4"
         done = False
@@ -275,14 +299,14 @@ def make_video(vid_id, kind, script, ctl):
         if style == "ai" and (sc.get("photo_query") or "").strip():
             credit = commons_photo(sc["photo_query"], img, kind, photos_used)
             if credit:
-                still_to_clip(img, dur, kind, seg, i)
+                shot(img, dur, kind, seg, i)
                 credits.append(credit)
                 real_count += 1
                 done = True
         if style == "ai" and not done:
             src = scene_image(sc.get("image_prompt") or sc.get("visual") or script.get("broll", ""), kind, img, ctl)
             if src:
-                still_to_clip(img, dur, kind, seg, i)
+                shot(img, dur, kind, seg, i)
                 ai_count += 1
                 done = True
         if not done:

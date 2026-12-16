@@ -2,6 +2,16 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16: stronger first seconds
+**Finding (first YouTube Analytics data):** viewers watch only **17.6%** of a video on average, so most swipe away in the
+first seconds. Of the first 27 views YouTube has counted, 11 came from the channel page (mostly the owner) and only
+7 from the Shorts feed, so YouTube is not yet pushing the videos to new people.
+- The first sentence is at most 8 words and starts mid-action or with the most shocking number. The first scene gets the most
+  dramatic picture and the most surprising fact card.
+- Any silence before the first word is cut, so the voice starts on the very first frame.
+- On Shorts, scenes longer than 3.4 seconds become 2 quick shots (a punch-in cut half way), so the picture changes every 2–3 seconds.
+- Tested locally: a 1-second silent start was trimmed, and 5-second scenes were split into 2 shots.
+
 ## 2026-12-16: YouTube Analytics
 - New helper `tools/connect_analytics.py`: a one-time login that adds read-only YouTube Analytics access to the existing
   login (upload, comments and playlists keep working). The new key is written to a file, never shown, and goes into the
@@ -13,6 +23,8 @@ Every change to the engine, newest first, with what happened and why. Times are 
 - Dashboard v9: a "YouTube Analytics" part in **Viewers** (views, minutes watched, subscribers, traffic sources), and
   % watched and subscribers per video in **Videos**.
 - The owner's channel is already phone-verified (2026-12-16). Facebook will be connected later.
+- Connected on 2026-12-16: the login was done with the channel's Gmail (channel "Trend Bangla"), and `YT_REFRESH_TOKEN` was updated by the owner.
+  The first cloud cycle at 16:20 read Analytics successfully.
 
 ## 2026-12-16: growth upgrade
 
