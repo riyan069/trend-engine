@@ -1,383 +1,5 @@
 [
  {
-  "t": "2026-12-14T13:48:50+00:00",
-  "run": "49301152111",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T13:48:50+00:00",
-  "run": "49301152111",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-14T13:48:50+00:00",
-  "run": "49301152111",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "কুয়াশা (1,000+)",
-    "actor lee majors (500+)",
-    "19 (200+)",
-    "realme 17 ultra (200+)",
-    "আইনজীবী (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T13:48:51+00:00",
-  "run": "49301152111",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,194,418/h)",
-    "GTA 6 Without Breaking Any Laws! (298,889/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (251,602/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (197,187/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (142,749/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T13:51:06+00:00",
-  "run": "49301152111",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4515 tokens in, 1517 out"
- },
- {
-  "t": "2026-12-14T13:51:06+00:00",
-  "run": "49301152111",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Marvel Cinematic Universe & Doctor Doom Lore\" (score 92, trend: Avengers: Doomsday | In Theaters December 18)"
- },
- {
-  "t": "2026-12-14T13:51:07+00:00",
-  "run": "49301152111",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 11 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "‘DunesDay’ Box Office: ‘Avengers: Doomsday’ and ‘Dune 3’ Surpass $100 Million in Advance Ticket Sales at AMC Theatres - Variety",
-    "How to get up to speed ahead of 'Avengers: Doomsday' - ABC13 Houston",
-    "While 'Hunger Games: Sunrise on the Reaping' lead a quiet weekend at global box office, it's all about the $1B+ combined that 'Doomsday' and 'Dune 3' could make. \n\nRead more below. - Facebook",
-    "Check out 'Avengers: Doomsday' collectible popcorn buckets in Arizona - San Luis Obispo Tribune",
-    "Avengers: Doomsday Soundtrack Arrives With 15-Minute Doctor Doom Theme - Vermilion County First"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T13:51:07+00:00",
-  "run": "49301152111",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Marvel Cinematic Universe & Doctor Doom Lore\" for a short video (score 92)",
-  "detail": {
-   "why": "Massive global anticipation combined with RDJ's iconic status guarantees viral replay value in short-form Bangla breakdown format.",
-   "audience": "Marvel fans, comic geeks, and pop-culture viewers in BD aged 15-30 (1M+ potential reach)"
-  }
- },
- {
-  "t": "2026-12-14T13:51:07+00:00",
-  "run": "49301152111",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ‘DunesDay’ Box Office: ‘Avengers: Doomsday’ and ‘Dune 3’ Surpass $100 Million in Advance Ticket Sales at AMC Theatres - Variety (Variety, Mon, 14 Dec 2026)\n- How to get up to speed ahead of 'Avengers: Doomsday' - ABC13 Houston (ABC13 Houston, Mon, 14 Dec 2026)\n- While 'Hunger Games: Sunrise on the Reaping' lead a quiet weekend at global box office, it's all about the $1B+ combined that 'Doomsday' and 'Dune 3' could make. \n\nRead more below. - Facebook (Facebook, Mon, 14 Dec 2026)\n- Check out 'Avengers: Doomsday' collectible popcorn buckets in Arizona - San Luis Obispo Tribune (San Luis Obispo Tribune, Mon, 14 Dec 2026)\n- Avengers: Doomsday Soundtrack Arrives With 15-Minute Doctor Doom Theme - Vermilion County Fi"
-  }
- },
- {
-  "t": "2026-12-14T13:52:48+00:00",
-  "run": "49301152111",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2699 tokens in, 1333 out"
- },
- {
-  "t": "2026-12-14T13:52:48+00:00",
-  "run": "49301152111",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 7 scenes",
-  "detail": {
-   "title": "MCU Doctor Doom কেন ক্যাংকে সরাল? 😱"
-  }
- },
- {
-  "t": "2026-12-14T13:53:36+00:00",
-  "run": "49301152111",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-14T13:54:05+00:00",
-  "run": "49301152111",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up, using the backup picture service for the rest of this cycle"
- },
- {
-  "t": "2026-12-14T13:55:43+00:00",
-  "run": "49301152111",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/7 ready (30s so far, 2 real photos, 3 AI pictures)"
- },
- {
-  "t": "2026-12-14T13:58:47+00:00",
-  "run": "49301152111",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 7/7 ready (42s so far, 2 real photos, 5 AI pictures)"
- },
- {
-  "t": "2026-12-14T13:58:59+00:00",
-  "run": "49301152111",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 42 seconds, 6.3 MB"
- },
- {
-  "t": "2026-12-14T13:59:01+00:00",
-  "run": "49301152111",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-14T14:00:00+00:00"
- },
- {
-  "t": "2026-12-14T13:59:01+00:00",
-  "run": "49301152111",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T14:19:53+00:00",
-  "run": "49307320118",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T14:19:53+00:00",
-  "run": "49307320118",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T14:19:57+00:00",
-  "run": "49307320118",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/_GlHlVZUoTo (public)"
- },
- {
-  "t": "2026-12-14T14:19:58+00:00",
-  "run": "49307320118",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'entertainment'"
- },
- {
-  "t": "2026-12-14T14:19:58+00:00",
-  "run": "49307320118",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-14T14:19:59+00:00",
-  "run": "49307320118",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 4 views in total"
- },
- {
-  "t": "2026-12-14T14:19:59+00:00",
-  "run": "49307320118",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 0.8h ago, spacing them out (2 still to make today)"
- },
- {
-  "t": "2026-12-14T14:19:59+00:00",
-  "run": "49307320118",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T14:40:59+00:00",
-  "run": "49311685079",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T14:40:59+00:00",
-  "run": "49311685079",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T14:40:59+00:00",
-  "run": "49311685079",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 0.8h ago, spacing them out (2 still to make today)"
- },
- {
-  "t": "2026-12-14T14:40:59+00:00",
-  "run": "49311685079",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T15:01:30+00:00",
-  "run": "49316125190",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T15:01:30+00:00",
-  "run": "49316125190",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T15:01:30+00:00",
-  "run": "49316125190",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-14T15:01:30+00:00",
-  "run": "49316125190",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "south africa vs bangladesh t20 match (100,000+)",
-    "কুয়াশা (1,000+)",
-    "ভারতীয় পাসপোর্ট (200+)",
-    "বাংলাদেশ ছাত্রলীগ (200+)",
-    "19 (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T15:01:31+00:00",
-  "run": "49316125190",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,180,945/h)",
-    "GTA 6 Without Breaking Any Laws! (297,557/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (249,707/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (194,925/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (142,466/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T15:01:33+00:00",
-  "run": "49316125190",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-14T15:01:57+00:00",
-  "run": "49316125190",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-14T15:03:46+00:00",
-  "run": "49316125190",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4491 tokens in, 1554 out"
- },
- {
-  "t": "2026-12-14T15:03:46+00:00",
-  "run": "49316125190",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"GTA 6 realism, advanced NPC behavior, and physics systems\" (score 92, trend: GTA 6 Without Breaking Any Laws!)"
- },
- {
-  "t": "2026-12-14T15:03:47+00:00",
-  "run": "49316125190",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "GTA 6 Players Discover You Can Use Actual Poop To Rob Stores Without Attracting Cops - ScreenRant",
-    "I Love That GTA 6 Feels Nothing Like Grand Theft Auto 5 - IGN",
-    "‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review - Forbes",
-    "GTA 6 Leonida Crime System: 35 Crimes Tested vs Florida Law - destroy all fanboys!",
-    "GTA 6: How To Earn Moses's Ultimate Street Racing Car - HotCars"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T15:03:47+00:00",
-  "run": "49316125190",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"GTA 6 realism, advanced NPC behavior, and physics systems\" for a short video (score 92)",
-  "detail": {
-   "why": "Gaming explainers featuring GTA 6 draw massive organic curiosity and high click-through rates among Bangladeshi youth.",
-   "audience": "Gamers and tech-savvy youth in Bangladesh (3M-5M potential viewers)"
-  }
- },
- {
-  "t": "2026-12-14T15:03:47+00:00",
-  "run": "49316125190",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- GTA 6 Players Discover You Can Use Actual Poop To Rob Stores Without Attracting Cops - ScreenRant (ScreenRant, Mon, 14 Dec 2026)\n- I Love That GTA 6 Feels Nothing Like Grand Theft Auto 5 - IGN (IGN, Sat, 12 Dec 2026)\n- ‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review - Forbes (Forbes, Sat, 12 Dec 2026)\n- GTA 6 Leonida Crime System: 35 Crimes Tested vs Florida Law - destroy all fanboys! (destroy all fanboys!, Sat, 12 Dec 2026)\n- GTA 6: How To Earn Moses's Ultimate Street Racing Car - HotCars (HotCars, Sat, 12 Dec 2026)\n- Top 5 Side Missions You Shouldn’t Miss In GTA 6 - GameSpot (GameSpot, Fri, 11 Dec 2026)\n- From Keith Richards to Cool Dog: Some of GTA 6’s biggest cameos are hiding in plain "
-  }
- },
- {
-  "t": "2026-12-14T15:03:50+00:00",
-  "run": "49316125190",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-14T15:05:46+00:00",
   "run": "49316125190",
   "step": "script",
@@ -7997,6 +7619,436 @@
  {
   "t": "2026-12-16T13:47:33+00:00",
   "run": "49811474503",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T13:56:18+00:00",
+  "run": "49813213398",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T13:56:18+00:00",
+  "run": "49813213398",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T13:56:19+00:00",
+  "run": "49813213398",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "pathum nissanka (2,000+)",
+    "nahid rana (2,000+)",
+    "নাহিদ রানা (1,000+)",
+    "দৈনিক প্রথম আলো (1,000+)",
+    "adelaide strikers vs sydney thunder standings (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T13:56:19+00:00",
+  "run": "49813213398",
+  "step": "plan",
+  "level": "info",
+  "msg": "Breakout trend just appeared: \"pathum nissanka\" (2,000+ searches). Making a video now to be first",
+  "detail": {
+   "new": [
+    "pathum nissanka",
+    "nahid rana"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T13:56:19+00:00",
+  "run": "49813213398",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-16T13:56:19+00:00",
+  "run": "49813213398",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "pathum nissanka (2,000+)",
+    "nahid rana (2,000+)",
+    "নাহিদ রানা (1,000+)",
+    "দৈনিক প্রথম আলো (1,000+)",
+    "adelaide strikers vs sydney thunder standings (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T13:56:19+00:00",
+  "run": "49813213398",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (2,619,427/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (854,582/h)",
+    "GTA 6 Without Breaking Any Laws! (253,339/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (191,199/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (131,592/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T13:56:20+00:00",
+  "run": "49813213398",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বিজয় দিবস (বাংলাদেশ) (3,764)",
+    "স্থূল অভ্যন্তরীণ উৎপাদন (1,219)",
+    "ফ্যামিলি কার্ড (782)",
+    "বাংলাদেশ (733)",
+    "পরীমনি (720)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T13:56:20+00:00",
+  "run": "49813213398",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "pathum nissanka": 10,
+    "nahid rana": 10,
+    "নাহিদ রানা": 10,
+    "দৈনিক প্রথম আলো": 8,
+    "adelaide strikers vs sydney thunder standings": 1,
+    "জেলা প্রশাসক": 10,
+    "বিমানবন্দর": 10,
+    "বম": 10,
+    "nandita thakur": 6,
+    "gurnoor brar": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-16T13:58:18+00:00",
+  "run": "49813213398",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 6772 tokens in, 1695 out"
+ },
+ {
+  "t": "2026-12-16T13:58:18+00:00",
+  "run": "49813213398",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Breakout trend first: Pathum Nissanka's batting technique and meteoric ICC ODI rise"
+ },
+ {
+  "t": "2026-12-16T13:58:18+00:00",
+  "run": "49813213398",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Pathum Nissanka's batting technique and meteoric ICC ODI rise\" (score 74, trend: pathum nissanka)"
+ },
+ {
+  "t": "2026-12-16T13:58:18+00:00",
+  "run": "49813213398",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Pathum Nissanka Stats | IPLT20 - IPL",
+    "Pathum Nissanka signs for PSL, will remain part of IPL auction - Cricinfo",
+    "Pathum Nissanka Auction Price & Team - IPL 2026 - Cricbuzz",
+    "Pathum Nissanka signs three-year deal with PSL's Karachi Kings, set to miss part of IPL 2027 | Cricket - Hindustan Times",
+    "sri-lankan-cricketer-pathum-nissanka-signs-three-year-deal-karachi-kings-psl Archives - TV ONE USA"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T13:58:19+00:00",
+  "run": "49813213398",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Pathum Nissanka's batting technique and meteoric ICC ODI rise\" for a short video (score 74)",
+  "detail": {
+   "why": "Sports breakdowns of underdog players achieving world-class batting records perform reliably well with male youth demographics.",
+   "audience": "Hardcore cricket analytics fans and Subcontinental sports followers (600K+)"
+  }
+ },
+ {
+  "t": "2026-12-16T13:58:19+00:00",
+  "run": "49813213398",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Pathum Nissanka Stats | IPLT20 - IPL (IPL, Wed, 16 Dec 2026)\n- Pathum Nissanka signs for PSL, will remain part of IPL auction - Cricinfo (Cricinfo, Mon, 14 Dec 2026)\n- Pathum Nissanka Auction Price & Team - IPL 2026 - Cricbuzz (Cricbuzz, Wed, 16 Dec 2026)\n- Pathum Nissanka signs three-year deal with PSL's Karachi Kings, set to miss part of IPL 2027 | Cricket - Hindustan Times (Hindustan Times, Tue, 15 Dec 2026)\n- sri-lankan-cricketer-pathum-nissanka-signs-three-year-deal-karachi-kings-psl Archives - TV ONE USA (TV ONE USA, Wed, 16 Dec 2026)\n- PSL team Karachi Kings secure Pathum Nissanka for three years as IPL auction possibility remains - Industry Odisha (Industry Odisha, Tue, 15 Dec 2026)\n- Nissanka Signs $1."
+  }
+ },
+ {
+  "t": "2026-12-16T13:58:19+00:00",
+  "run": "49813213398",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "pathum nissanka batting",
+    "pathum nissanka",
+    "pathum nissanka 200",
+    "pathum nissanka batting vs india",
+    "pathum nissanka wife",
+    "pathum nissanka vs harshit rana",
+    "pathum nissanka 210",
+    "pathum nissanka song",
+    "pathum nissanka batting ipl",
+    "pathum nissanka batting test",
+    "pathum nissanka test batting",
+    "pathum nissanka batting practice",
+    "pathum nissanka batting stance",
+    "pathum nissanka batting in nets"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T13:58:19+00:00",
+  "run": "49813213398",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T14:03:07+00:00",
+  "run": "49813213398",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini took too long (ConnectionError), trying again"
+ },
+ {
+  "t": "2026-12-16T14:03:17+00:00",
+  "run": "49813213398",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T14:03:17+00:00",
+  "run": "49813213398",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T14:03:44+00:00",
+  "run": "49813213398",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T14:04:32+00:00",
+  "run": "49813213398",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T14:04:32+00:00",
+  "run": "49813213398",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T14:04:53+00:00",
+  "run": "49813213398",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T14:05:33+00:00",
+  "run": "49813213398",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T14:05:33+00:00",
+  "run": "49813213398",
+  "step": "script",
+  "level": "warn",
+  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
+ },
+ {
+  "t": "2026-12-16T14:10:32+00:00",
+  "run": "49813213398",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4745 tokens in, 1474 out"
+ },
+ {
+  "t": "2026-12-16T14:10:32+00:00",
+  "run": "49813213398",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "pathum nissanka batting রহস্য: কীভাবে হলেন অপ্রতিরোধ্য? 🏏"
+  }
+ },
+ {
+  "t": "2026-12-16T14:11:01+00:00",
+  "run": "49813213398",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-16T14:11:03+00:00",
+  "run": "49813213398",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-16T14:11:07+00:00",
+  "run": "49813213398",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T14:11:27+00:00",
+  "run": "49813213398",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T14:12:07+00:00",
+  "run": "49813213398",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T14:12:10+00:00",
+  "run": "49813213398",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 5734 tokens in, 133 out"
+ },
+ {
+  "t": "2026-12-16T14:12:10+00:00",
+  "run": "49813213398",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 447
+   },
+   "approved": {
+    "0": [
+     "pb189845"
+    ],
+    "1": [
+     "pb215484",
+     "pb91069"
+    ],
+    "2": [
+     "pb1630",
+     "pb41823",
+     "pb8140"
+    ],
+    "3": [
+     "pb50622",
+     "pb50628",
+     "pb172891"
+    ],
+    "4": [
+     "pb54904",
+     "pb198890",
+     "pb1985"
+    ],
+    "5": [
+     "pb110945",
+     "pb189845"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-16T14:12:35+00:00",
+  "run": "49813213398",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (31s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T14:12:40+00:00",
+  "run": "49813213398",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (37s so far, 6 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T14:13:05+00:00",
+  "run": "49813213398",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 37.1s"
+ },
+ {
+  "t": "2026-12-16T14:13:06+00:00",
+  "run": "49813213398",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 37 seconds, 19.4 MB"
+ },
+ {
+  "t": "2026-12-16T14:13:10+00:00",
+  "run": "49813213398",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: posting right now, while the trend is fresh"
+ },
+ {
+  "t": "2026-12-16T14:13:10+00:00",
+  "run": "49813213398",
+  "step": "upload",
+  "level": "warn",
+  "msg": "Could not check existing uploads: [Errno 32] Broken pipe"
+ },
+ {
+  "t": "2026-12-16T14:13:12+00:00",
+  "run": "49813213398",
+  "step": "upload",
+  "level": "error",
+  "msg": "YouTube upload failed: [SSL: UNEXPECTED_EOF_WHILE_READING] unexpected eof while reading (_ssl.c:2581)"
+ },
+ {
+  "t": "2026-12-16T14:13:12+00:00",
+  "run": "49813213398",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
