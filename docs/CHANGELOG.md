@@ -3,6 +3,9 @@
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
 ## 2026-12-16: learning from viral videos, channel branding
+- **Missed slots are caught up:** a posting time missed by up to 90 minutes (because a video was removed or Gemini was busy) is still
+  used, and its video is made and posted at once. Before, at 17:08 the engine skipped the empty 17:00 slot and waited for 20:00.
+  Setting: `catchup_minutes` (default 90).
 - **Gemini overload:** at 16:47 the long video failed because every Gemini model answered "503 high demand" for 2 minutes.
   The engine now also tries `gemini-pro-latest`, and if all models are busy it waits 90 seconds and goes through them once more.
   The viral study itself worked in that cycle (75 videos studied).

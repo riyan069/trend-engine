@@ -460,6 +460,7 @@ def boost_today(ctl):
 def post_time(ctl, videos):
     zone = tz(ctl)
     local = now_utc().astimezone(zone)
+    grace = dt.timedelta(minutes=int(ctl.get("catchup_minutes", 90)))
     taken = {v.get("post_at") or v.get("planned_at") for v in videos.values()
              if (v.get("post_at") or v.get("planned_at")) and v["status"] not in ("rejected", "failed", "removed")}
     for add in range(0, 3):
@@ -468,7 +469,8 @@ def post_time(ctl, videos):
         hours = b.get("post_hours") if b.get("date") == day.isoformat() and b.get("post_hours") else ctl.get("post_hours")
         for hr in sorted(hours or [18]):
             t = dt.datetime(day.year, day.month, day.day, int(hr), tzinfo=zone)
-            if t > local and iso(t.astimezone(dt.timezone.utc)) not in taken:
+            # a slot missed by up to 90 minutes (e.g. a video was removed or Gemini was busy) is still used: post ASAP
+            if t > local - grace and iso(t.astimezone(dt.timezone.utc)) not in taken:
                 return iso(t.astimezone(dt.timezone.utc))
     return iso()
 
