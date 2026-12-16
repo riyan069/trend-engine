@@ -2,6 +2,12 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16 16:25 Dhaka: old videos replaced
+- At the owner's request, the 2 finished videos made before the upgrades were removed and not posted: the IPL auction
+  Short (Nahid and Taskin), due at 17:00, and the Britney Spears and Justin Timberlake long video, due at 20:00. Their files were deleted.
+- Only 1 video had been posted since the 14:00 reset, so 5 new ones are made with all of today's upgrades. The first
+  starts right away, and the others are made just before 20:00, 23:00, 08:00 and 11:00.
+
 ## 2026-12-16: stronger first seconds
 **Finding (first YouTube Analytics data):** viewers watch only **17.6%** of a video on average, so most swipe away in the
 first seconds. Of the first 27 views YouTube has counted, 11 came from the channel page (mostly the owner) and only

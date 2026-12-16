@@ -1952,8 +1952,8 @@
   "asset": "20261216-0252-8eeb.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261216-0252-8eeb.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261216-0252-8eeb_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-16T11:00:00+00:00"
+  "status": "rejected",
+  "note": "Removed by the owner on 2026-12-16 16:25 Dhaka: made before the growth upgrade; replaced by new videos"
  },
  "20261216-0828-22e7": {
   "id": "20261216-0828-22e7",
@@ -2012,7 +2012,7 @@
   "asset": "20261216-0828-22e7.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261216-0828-22e7.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261216-0828-22e7_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-16T14:00:00+00:00"
+  "status": "rejected",
+  "note": "Removed by the owner on 2026-12-16 16:25 Dhaka: made before the growth upgrade; replaced by new videos"
  }
 }
