@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-13T18:00:36+00:00",
-  "run": "49143713254",
-  "step": "research",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-13T18:00:36+00:00",
-  "run": "49143713254",
-  "step": "research",
-  "level": "warn",
-  "msg": "Gemini web search not available on the free tier right now (Gemini error 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded y). Using Google News instead."
- },
- {
-  "t": "2026-12-13T18:00:37+00:00",
-  "run": "49143713254",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2026-12-13T18:02:05+00:00",
-  "run": "49143713254",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 649 tokens in, 769 out"
- },
- {
   "t": "2026-12-13T18:02:05+00:00",
   "run": "49143713254",
   "step": "script",
@@ -7935,6 +7904,34 @@
  {
   "t": "2026-12-16T05:39:02+00:00",
   "run": "49728090941",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T05:59:32+00:00",
+  "run": "49730869303",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T05:59:32+00:00",
+  "run": "49730869303",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T05:59:33+00:00",
+  "run": "49730869303",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T05:59:33+00:00",
+  "run": "49730869303",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
