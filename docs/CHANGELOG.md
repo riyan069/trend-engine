@@ -44,7 +44,7 @@ demuxer) copied the first file's format onto all the others, so their timing bro
   "ট্রেন্ড বাংলা" in Bangladesh green and red (Hind Siliguri font), on a real photo of Sher-e-Bangla stadium at night
   (CC BY-SA 4.0; credited in the channel description).
   `branding/CHANNEL_TEXT.md` has the channel description and keywords. YouTube does not let apps change the profile
-  picture, so the owner uploads these in YouTube Studio.
+  picture, so the owner uploads these in YouTube Studio. **Done:** the owner uploaded the logo and banner on 2026-12-16.
 
 ## 2026-12-16 16:25 Dhaka: old videos replaced
 - At the owner's request, the 2 finished videos made before the upgrades were removed and not posted: the IPL auction

@@ -59,7 +59,7 @@ Last updated: 2026-12-16.
 | **Add YouTube Analytics** | The engine learns from watch time, % watched and subscribers gained per video, not just views | Being connected on 2026-12-16: `tools/connect_analytics.py` |
 | **Share each new video once** | The first viewers in the first hour decide how far YouTube pushes a video. Real people from your Facebook, WhatsApp and Messenger count | Share the link. Never ask people to "watch and like for support" in bulk, and never use exchange groups |
 | **Pin the first comment** | Pinned questions get more replies, which helps the video | YouTube Studio → Comments → ⋮ → Pin |
-| **Channel art** | A clear logo, banner and description make the channel look trustworthy | Ready in `branding/`: upload `logo.png` and `banner.png`, and paste the text from `branding/CHANNEL_TEXT.md` (YouTube Studio → Customisation) |
+| ~~Channel art~~ | Done: the owner uploaded the new logo and banner (2026-12-16) | Description and keywords: `branding/CHANNEL_TEXT.md` |
 
 ## Honest expectations
 - Growth on YouTube is uneven: most videos get little, and then one gets picked up.
