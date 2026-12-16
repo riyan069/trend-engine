@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-15T08:10:53+00:00",
-  "run": "49494749252",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 8 views in total"
- },
- {
-  "t": "2026-12-15T08:10:53+00:00",
-  "run": "49494749252",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-15T08:10:53+00:00",
-  "run": "49494749252",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "sydney sixers vs brisbane heat match scorecard (500+)",
-    "নাহিদ ইসলাম (500+)",
-    "ইশরাক হোসেন (500+)",
-    "king (200+)",
-    "tin (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T08:10:53+00:00",
-  "run": "49494749252",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,015,947/h)",
-    "GTA 6 Without Breaking Any Laws! (279,686/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (224,722/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (148,891/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (138,136/h)"
-   ]
-  }
- },
- {
   "t": "2026-12-15T08:15:25+00:00",
   "run": "49494749252",
   "step": "analyse",
@@ -8275,6 +8226,34 @@
  {
   "t": "2026-12-16T21:16:51+00:00",
   "run": "49906893388",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T21:25:41+00:00",
+  "run": "49908615632",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T21:25:41+00:00",
+  "run": "49908615632",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T21:25:41+00:00",
+  "run": "49908615632",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T21:25:41+00:00",
+  "run": "49908615632",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
