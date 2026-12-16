@@ -1,52 +1,5 @@
 [
  {
-  "t": "2026-12-14T09:19:33+00:00",
-  "run": "49252802800",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (manual run, auto mode)"
- },
- {
-  "t": "2026-12-14T09:19:33+00:00",
-  "run": "49252802800",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T09:19:34+00:00",
-  "run": "49252802800",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 21 views in total"
- },
- {
-  "t": "2026-12-14T09:19:34+00:00",
-  "run": "49252802800",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-14T09:19:34+00:00",
-  "run": "49252802800",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "facebook instagram outage (5,000+)",
-    "আজকের আবহাওয়ার পূর্বাভাস (1,000+)",
-    "১৪ ডিসেম্বর শহীদ বুদ্ধিজীবীদের (500+)",
-    "পাকিস্তান (500+)",
-    "14 (200+)"
-   ]
-  }
- },
- {
   "t": "2026-12-14T09:19:34+00:00",
   "run": "49252802800",
   "step": "trends",
@@ -7913,6 +7866,41 @@
  {
   "t": "2026-12-16T10:47:33+00:00",
   "run": "49774647955",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T11:08:05+00:00",
+  "run": "49778902886",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T11:08:05+00:00",
+  "run": "49778902886",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T11:08:05+00:00",
+  "run": "49778902886",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 5 recent videos: 51 views in total"
+ },
+ {
+  "t": "2026-12-16T11:08:05+00:00",
+  "run": "49778902886",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:00. The long video for it will be made from 18:20, so its topic is fresh (6 still to make today)"
+ },
+ {
+  "t": "2026-12-16T11:08:05+00:00",
+  "run": "49778902886",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
