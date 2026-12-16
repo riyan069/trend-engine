@@ -8,7 +8,7 @@ Every change to the engine, newest first, with what happened and why. Times are 
 - The upload then failed ("SSL unexpected EOF" / "Broken pipe"): the YouTube connection opened at the start of the cycle had
   gone stale during the 17 minutes it took to make the video. Fixed: a fresh connection is opened for the upload, and a
   dropped connection is retried up to 3 times with a reconnect. Other errors (quota, upload limit) are not retried this way.
-  The video stayed "ready" and is uploaded by the next cycle.
+  The video stayed "ready" and was uploaded by the next cycle: https://youtu.be/6H29mA4wuJ4
 
 ## 2026-12-16 ~20:30 Dhaka: more footage sources
 **Owner's request:** many more clips, more sources and more checks; clips should be trending and relevant.
