@@ -2,6 +2,13 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16 19:21 Dhaka: first radar video; clip check loosened
+- The trend radar spotted "dasun shanaka" at 19:13, and the Short was live at 19:21 (https://youtu.be/yrD3fE1gLec, 44 s,
+  picture and sound checked). Fast mode and the radar work as designed.
+- But the AI clip check approved 0 of 60 candidate clips: it rejected even general cricket footage for cricket sentences.
+  The rule now accepts same-subject footage (any cricket batting, bowling, stadium or crowd for a cricketer; any smartphone
+  for a phone; cash for money) and still rejects unrelated footage.
+
 ## 2026-12-16 ~20:00 Dhaka: trend radar, faster cycles, more data
 **Owner's request:** use every data source possible, and above all be fast, before other channels.
 - **Trend radar:** between videos, every cycle checks Google Trends (free). A brand-new trend (started in the last 3 hours,
