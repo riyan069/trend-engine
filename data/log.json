@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-14T20:12:20+00:00",
-  "run": "49380385229",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (43s so far, 1 real photos, 5 AI pictures)"
- },
- {
-  "t": "2026-12-14T20:12:37+00:00",
-  "run": "49380385229",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 43 seconds, 5.5 MB"
- },
- {
-  "t": "2026-12-14T20:12:41+00:00",
-  "run": "49380385229",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-15T02:00:00+00:00"
- },
- {
-  "t": "2026-12-14T20:12:41+00:00",
-  "run": "49380385229",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T20:33:14+00:00",
-  "run": "49386064514",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T20:33:14+00:00",
-  "run": "49386064514",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2026-12-14T20:33:14+00:00",
   "run": "49386064514",
   "step": "plan",
@@ -8164,6 +8122,57 @@
  {
   "t": "2026-12-16T16:11:11+00:00",
   "run": "49838207406",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T16:34:47+00:00",
+  "run": "49844432752",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T16:34:47+00:00",
+  "run": "49844432752",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T16:34:47+00:00",
+  "run": "49844432752",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 16 views in total"
+ },
+ {
+  "t": "2026-12-16T16:34:48+00:00",
+  "run": "49844432752",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 4 videos, 27 views, 2 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "channel page": 11,
+    "Shorts feed": 7,
+    "other YouTube pages": 5,
+    "links outside YouTube": 4,
+    "direct or unknown": 0
+   }
+  }
+ },
+ {
+  "t": "2026-12-16T16:34:48+00:00",
+  "run": "49844432752",
+  "step": "plan",
+  "level": "info",
+  "msg": "Fast mode: next short video from 23:41 (1 still to make before the 2 PM reset, one every 1.5 h)"
+ },
+ {
+  "t": "2026-12-16T16:34:48+00:00",
+  "run": "49844432752",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
