@@ -9,6 +9,9 @@ Every change to the engine, newest first, with what happened and why. Times are 
   the biggest gap between them and us. Saved in `data/playbook.json`. The topic ranker and script writer follow it.
   Cost: about 110 YouTube API units a day. It runs only when today's uploads still have enough units left; otherwise it waits for the next reset.
 - **Channel branding:** `tools/make_branding.py` makes `branding/logo.png` (profile picture) and `branding/banner.png`.
+  The first version (an English "TB" with an arrow) looked too plain and AI-made to the owner, so it was redesigned as a Bangla wordmark
+  "ট্রেন্ড বাংলা" in Bangladesh green and red (Hind Siliguri font), on a real photo of Sher-e-Bangla stadium at night
+  (CC BY-SA 4.0; credited in the channel description).
   `branding/CHANNEL_TEXT.md` has the channel description and keywords. YouTube does not let apps change the profile
   picture, so the owner uploads these in YouTube Studio.
 

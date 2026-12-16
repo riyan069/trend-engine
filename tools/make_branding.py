@@ -2,120 +2,51 @@
 
     python tools/make_branding.py OUTPUT_DIR
 
-Needs Pillow and ffmpeg. Shapes and English text are drawn with Pillow; Bangla text is added with ffmpeg (libass),
-because it joins Bangla letters correctly. Output: logo.png (800x800) and banner.png (2560x1440).
+Needs Pillow, requests and ffmpeg. Downloads the free font Hind Siliguri (SIL Open Font License) and a free-licensed
+Wikimedia Commons photo into OUTPUT_DIR/src. Bangla text is drawn with ffmpeg (libass), which joins Bangla letters
+correctly. Output: logo.png (800x800) and banner.png (2560x1440).
+Design: a Bangla wordmark in Bangladesh green and red (like trusted local news brands), on a real photo.
 """
-import math
 import subprocess
 import sys
+import time
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+import requests
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "branding").resolve()
-OUT.mkdir(parents=True, exist_ok=True)
-FONTS = Path("C:/Windows/Fonts") if Path("C:/Windows/Fonts").exists() else Path("/usr/share/fonts")
-BOLD = str(FONTS / "segoeuib.ttf")
-HEAD = str(FONTS / "bahnschrift.ttf")
-NAVY, NAVY2, YELLOW, RED, WHITE = (8, 16, 44), (30, 27, 95), (255, 212, 0), (233, 30, 75), (255, 255, 255)
+SRC = OUT / "src"
+SRC.mkdir(parents=True, exist_ok=True)
+UA = {"User-Agent": "trend-engine-branding/1.0"}
+GREEN, DARK, RED = (0, 106, 78), (0, 40, 30), (244, 42, 65)
+PHOTO = "Sher-e-Bangla National Cricket Stadium at night.jpg"   # by Xkalponik, CC BY-SA 4.0
+CREDIT = "Banner photo: Sher-e-Bangla National Cricket Stadium at night, by Xkalponik, CC BY-SA 4.0 (Wikimedia Commons)"
 
 
-def head(size):
-    f = ImageFont.truetype(HEAD, size)
-    try:
-        f.set_variation_by_name("Bold")
-    except Exception:
-        pass
-    return f
+def fetch():
+    for name in ("HindSiliguri-Bold.ttf", "HindSiliguri-SemiBold.ttf"):
+        if not (SRC / name).exists():
+            r = requests.get(f"https://github.com/google/fonts/raw/main/ofl/hindsiliguri/{name}", timeout=60)
+            r.raise_for_status()
+            (SRC / name).write_bytes(r.content)
+    if not (SRC / "photo.jpg").exists():
+        for _ in range(5):
+            r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=60, params={
+                "action": "query", "format": "json", "titles": "File:" + PHOTO, "prop": "imageinfo",
+                "iiprop": "url", "iiurlwidth": 2560})
+            if r.ok and r.text.startswith("{"):
+                break
+            time.sleep(8)
+        url = list(r.json()["query"]["pages"].values())[0]["imageinfo"][0]["thumburl"]
+        img = requests.get(url, headers=UA, timeout=120)
+        if not img.content.startswith(b"\xff\xd8"):
+            raise RuntimeError(f"Wikimedia did not send the photo (HTTP {img.status_code}); try again in a minute")
+        (SRC / "photo.jpg").write_bytes(img.content)
 
 
-def gradient(w, h, a, b, angle=True):
-    img = Image.new("RGB", (w, h), a)
-    px = img.load()
-    for y in range(h):
-        for x in range(0, w, 1):
-            t = ((x / w) * 0.6 + (y / h) * 0.4) if angle else y / h
-            px[x, y] = tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3))
-    return img
-
-
-def glow(img, xy_draw, radius=30):
-    """Draw shapes on a separate layer, blur it, and add it under the sharp version (neon glow)."""
-    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    xy_draw(ImageDraw.Draw(layer))
-    img.alpha_composite(layer.filter(ImageFilter.GaussianBlur(radius)))
-    img.alpha_composite(layer)
-
-
-def grid(img, step, horizontal_only=False, alpha=16):
-    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    d = ImageDraw.Draw(layer)
-    w, h = img.size
-    for y in range(step, h, step):
-        d.line([(0, y), (w, y)], fill=(255, 255, 255, alpha), width=2)
-    if not horizontal_only:
-        for x in range(step, w, step):
-            d.line([(x, 0), (x, h)], fill=(255, 255, 255, alpha), width=2)
-    img.alpha_composite(layer)
-
-
-def trend_arrow(d, pts, width, color):
-    d.line(pts, fill=color, width=width, joint="curve")
-    for p in pts[1:-1]:
-        d.ellipse([p[0] - width * .9, p[1] - width * .9, p[0] + width * .9, p[1] + width * .9], fill=color)
-    (x1, y1), (x2, y2) = pts[-2], pts[-1]
-    ang = math.atan2(y2 - y1, x2 - x1)
-    L = width * 3.2
-    tip = (x2 + math.cos(ang) * L * .55, y2 + math.sin(ang) * L * .55)
-    left = (x2 + math.cos(ang + 2.4) * L, y2 + math.sin(ang + 2.4) * L)
-    right = (x2 + math.cos(ang - 2.4) * L, y2 + math.sin(ang - 2.4) * L)
-    d.polygon([tip, left, right], fill=color)
-
-
-def logo():
-    S = 800
-    img = gradient(S, S, NAVY, NAVY2).convert("RGBA")
-    grid(img, 100, horizontal_only=True)
-    d = ImageDraw.Draw(img)
-    f = head(290)
-    tw = d.textlength("TB", font=f)
-    d.text(((S - tw) / 2, 95), "TB", font=f, fill=WHITE)
-    pts = [(140, 660), (290, 560), (410, 615), (630, 420)]
-    glow(img, lambda dd: trend_arrow(dd, pts, 34, YELLOW), 22)
-    d = ImageDraw.Draw(img)
-    d.ellipse([(S + tw) / 2 + 5, 120, (S + tw) / 2 + 75, 190], fill=RED)   # "new" dot
-    img.convert("RGB").save(OUT / "logo.png")
-
-
-def banner_base():
-    W, H = 2560, 1440
-    img = gradient(W, H, NAVY, NAVY2).convert("RGBA")
-    grid(img, 128, alpha=12)
-    # rising trend line below the text, climbing on the right (full line on TVs, partly cropped on phones)
-    pts = [(0, 1230), (420, 1110), (700, 1170), (1100, 1030), (1450, 1080), (2050, 1000), (2300, 760), (2560, 420)]
-    glow(img, lambda dd: dd.line(pts, fill=(255, 212, 0, 150), width=10, joint="curve"), 18)
-    # logo badge on the left of the safe area (safe area: x 507-2053, y 508-931)
-    lg = Image.open(OUT / "logo.png").resize((360, 360))
-    mask = Image.new("L", (360, 360), 0)
-    ImageDraw.Draw(mask).ellipse([0, 0, 359, 359], fill=255)
-    ring = Image.new("RGBA", (384, 384), (0, 0, 0, 0))
-    ImageDraw.Draw(ring).ellipse([0, 0, 383, 383], fill=YELLOW)
-    img.alpha_composite(ring, (548, 528))
-    img.paste(lg, (560, 540), mask)
-    d = ImageDraw.Draw(img)
-    f = head(140)
-    d.text((990, 545), "TREND BANGLA", font=f, fill=WHITE)
-    f2 = ImageFont.truetype(BOLD, 34)
-    pw = d.textlength("NEW VIDEOS DAILY", font=f2)
-    d.rounded_rectangle([994, 862, 994 + pw + 56, 918], radius=28, fill=RED)
-    d.text((1022, 866), "NEW VIDEOS DAILY", font=f2, fill=WHITE)
-    img.convert("RGB").save(OUT / "banner_base.png")
-
-
-def ass_text(base, out, lines, w, h):
-    """Add Bangla text lines with ffmpeg/libass: lines = [(text, x, y, size, '&HBBGGRR&', bold)]."""
-    ev = "\n".join(f"Dialogue: 0,0:00:00.00,0:00:05.00,S,,0,0,0,,{{\\an7\\pos({x},{y})\\fs{fs}\\c{c}\\b{int(b)}}}{t}"
-                   for t, x, y, fs, c, b in lines)
+def ass(base, out, w, h, events):
+    """events: ASS dialogue lines. Styles: T (plain text) and B (text on a filled red box)."""
     sub = OUT / "text.ass"
     sub.write_text(f"""[Script Info]
 ScriptType: v4.00+
@@ -124,23 +55,72 @@ PlayResY: {h}
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: S,Nirmala UI,60,&H00FFFFFF,&H00000000,&H80000000,1,0,1,0,3,7,0,0,0,1
+Style: T,Hind Siliguri,60,&H00FFFFFF,&H00000000,&H64000000,1,0,1,0,0,7,0,0,0,1
+Style: B,Hind Siliguri,60,&H00FFFFFF,&H00412AF4,&H00000000,1,0,3,14,0,7,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-{ev}
-""", encoding="utf-8")
-    fontsdir = str(FONTS).replace("\\", "/").replace(":", "\\:")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(base), "-vf",
-                    f"ass={sub.name}:fontsdir='{fontsdir}'", "-frames:v", "1", str(out)], check=True, cwd=OUT)
+""" + "\n".join(f"Dialogue: 0,0:00:00.00,0:00:05.00,{e}" for e in events) + "\n", encoding="utf-8")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(base), "-vf", "ass=text.ass:fontsdir=src",
+                    "-frames:v", "1", str(out)], check=True, cwd=OUT)
     sub.unlink()
 
 
+def logo():
+    S = 800
+    img = Image.new("RGB", (S, S), GREEN)
+    px = img.load()
+    for y in range(S):                       # soft light from the top: looks printed, not flat
+        for x in range(S):
+            t = min(1, ((x - 400) ** 2 + (y - 250) ** 2) ** .5 / 650)
+            px[x, y] = tuple(int(GREEN[i] + (DARK[i] - GREEN[i]) * t) for i in range(3))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([170, 480, 630, 640], radius=26, fill=RED)    # red tag for "বাংলা"
+    img.save(OUT / "logo_base.png")
+    ass(OUT / "logo_base.png", OUT / "logo.png", S, S, [
+        r"T,,0,0,0,,{\an5\pos(400,330)\fs310\b1\c&HFFFFFF&}ট্রেন্ড",
+        r"T,,0,0,0,,{\an5\pos(400,566)\fs150\b1\c&HFFFFFF&}বাংলা",
+    ])
+    (OUT / "logo_base.png").unlink()
+
+
+def banner():
+    W, H = 2560, 1440
+    ph = Image.open(SRC / "photo.jpg").convert("RGB")
+    scale = max(W / ph.width, H / ph.height)
+    ph = ph.resize((int(ph.width * scale) + 1, int(ph.height * scale) + 1))
+    top = int((ph.height - H) * 0.55)
+    ph = ph.crop((ph.width - W, top, ph.width, top + H))
+    ph = ImageEnhance.Color(ph).enhance(1.1).filter(ImageFilter.GaussianBlur(1.2))
+    # dark green wash, strong on the left where the text is, lighter on the right so the stadium shows
+    shade = Image.new("RGBA", (W, H))
+    sp = shade.load()
+    for x in range(W):
+        a = int(205 - 150 * (x - 1300) / 1260) if x > 1300 else 205
+        for y in range(H):
+            sp[x, y] = (0, 30, 22, a)
+    img = ph.convert("RGBA")
+    img.alpha_composite(shade)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, H - 18, W, H], fill=RED)
+    # logo badge with a white ring
+    lg = Image.open(OUT / "logo.png").resize((330, 330))
+    mask = Image.new("L", (330, 330), 0)
+    ImageDraw.Draw(mask).ellipse([0, 0, 329, 329], fill=255)
+    d.ellipse([557, 553, 903, 899], fill=(255, 255, 255))
+    img.paste(lg, (565, 561), mask)
+    img.convert("RGB").save(OUT / "banner_base.png")
+    ass(OUT / "banner_base.png", OUT / "banner.png", W, H, [
+        r"T,,0,0,0,,{\an7\pos(965,500)\fs200\b1\shad4}ট্রেন্ড বাংলা",
+        r"T,,0,0,0,,{\an7\pos(978,722)\fs62\b0\c&HE6F0EB&}বাংলাদেশে যা ট্রেন্ড করছে, তার আসল গল্প",
+        r"B,,0,0,0,,{\an7\pos(992,842)\fs44\b1}প্রতিদিন নতুন ভিডিও",
+        r"T,,0,0,0,,{\an7\pos(1265,838)\fs48\b0}খেলা  •  সিনেমা  •  টেক  •  অবাক করা তথ্য",
+    ])
+    (OUT / "banner_base.png").unlink()
+
+
+fetch()
 logo()
-banner_base()
-ass_text(OUT / "banner_base.png", OUT / "banner.png", [
-    ("প্রতিদিনের ট্রেন্ড, সহজ বাংলায়", 996, 715, 82, "&H00D4FF&", True),
-    ("খেলা  •  সিনেমা  •  টেক  •  অবাক করা তথ্য", 1400, 858, 46, "&HFFFFFF&", False),
-], 2560, 1440)
-(OUT / "banner_base.png").unlink()
+banner()
 print("made", OUT / "logo.png", OUT / "banner.png")
+print(CREDIT)
