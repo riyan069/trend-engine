@@ -1,62 +1,5 @@
 [
  {
-  "t": "2026-12-13T19:27:10+00:00",
-  "run": "49153238080",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,447,145/h)",
-    "GTA 6 Without Breaking Any Laws! (322,410/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (265,728/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (148,027/h)",
-    "WE BOUGHT OUR FIRST HOUSE | GTA 6 GAMEPLAY #10 (111,861/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T19:28:33+00:00",
-  "run": "49153238080",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2965 tokens in, 1521 out"
- },
- {
-  "t": "2026-12-13T19:28:33+00:00",
-  "run": "49153238080",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"MonsterVerse: Godzilla x Kong Supernova Lore\" (score 88, trend: Godzilla x Kong: Supernova | Official Teaser Trailer)"
- },
- {
-  "t": "2026-12-13T19:28:33+00:00",
-  "run": "49153238080",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "It's a Monster Mash as 'Godzilla x Kong: Supernova' Officially Debuts First Teaser Trailer - IMDb",
-    "Godzilla and Kong team up as they battle an extraterrestrial menace after crystalline meteors land on Earth.\n\n“Godzilla x Kong: Supernova” is scheduled to premiere in March 2027.\n\nLink to full story in the comments. - Facebook",
-    "Godzilla x Kong: Supernova Trailer Lands With Sam Neill’s Final Role - 25YearsLaterSite.com",
-    "Wild Monsterverse Theory Claims Godzilla x Kong: Supernova Is A Time Travel Movie - ScreenRant",
-    "SpaceGodzilla, Explained: Everything To Know Before Godzilla x Kong: Supernova - Tokyo Weekender"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T19:28:33+00:00",
-  "run": "49153238080",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"MonsterVerse: Godzilla x Kong Supernova Lore\" for a short video (score 88)",
-  "detail": {
-   "why": "MonsterVerse creature explainers achieve exceptional completion and retention rates on Bangladeshi Facebook & YouTube.",
-   "audience": "Teens and young adult action/sci-fi fans in Bangladesh; massive Facebook video demographic."
-  }
- },
- {
   "t": "2026-12-13T19:28:33+00:00",
   "run": "49153238080",
   "step": "research",
@@ -7917,6 +7860,41 @@
  {
   "t": "2026-12-16T06:40:52+00:00",
   "run": "49736861383",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T07:01:26+00:00",
+  "run": "49739866997",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T07:01:26+00:00",
+  "run": "49739866997",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T07:01:26+00:00",
+  "run": "49739866997",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 10 views in total"
+ },
+ {
+  "t": "2026-12-16T07:01:26+00:00",
+  "run": "49739866997",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T07:01:26+00:00",
+  "run": "49739866997",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
