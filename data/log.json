@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-13T16:18:56+00:00",
-  "run": "49132646314",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 21 scenes",
-  "detail": {
-   "title": "বাংলাদেশ বনাম দক্ষিণ আফ্রিকা: টি-টোয়েন্টিতে প্রোটিয়ারা কেন সবচেয়ে কঠিন?"
-  }
- },
- {
-  "t": "2026-12-13T16:19:29+00:00",
-  "run": "49132646314",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/21 ready (60s so far)"
- },
- {
-  "t": "2026-12-13T16:20:14+00:00",
-  "run": "49132646314",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 10/21 ready (124s so far)"
- },
- {
-  "t": "2026-12-13T16:20:59+00:00",
-  "run": "49132646314",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 15/21 ready (189s so far)"
- },
- {
-  "t": "2026-12-13T16:21:47+00:00",
-  "run": "49132646314",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 20/21 ready (255s so far)"
- },
- {
   "t": "2026-12-13T16:21:58+00:00",
   "run": "49132646314",
   "step": "render",
@@ -7954,6 +7916,41 @@
  {
   "t": "2026-12-16T04:37:17+00:00",
   "run": "49719608697",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T04:57:46+00:00",
+  "run": "49722383174",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T04:57:46+00:00",
+  "run": "49722383174",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T04:57:46+00:00",
+  "run": "49722383174",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 45 views in total"
+ },
+ {
+  "t": "2026-12-16T04:57:46+00:00",
+  "run": "49722383174",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T04:57:46+00:00",
+  "run": "49722383174",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
