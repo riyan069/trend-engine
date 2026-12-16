@@ -88,3 +88,30 @@ def google_news(topic, region, limit=10):
     log("research", f"Found {len(out)} recent news articles about the topic",
         headlines=[n["title"] for n in out[:5]])
     return out
+
+
+def yt_suggest(query, region="BD", hl="bn"):
+    """What people actually type into YouTube search, starting with `query` (free, no API units)."""
+    try:
+        r = requests.get("https://suggestqueries.google.com/complete/search", timeout=15,
+                         params={"client": "firefox", "ds": "yt", "hl": hl, "gl": region.lower(), "q": query},
+                         headers={"User-Agent": "Mozilla/5.0"})
+        use("suggest_calls")
+        return [x for x in r.json()[1] if isinstance(x, str)][:10]
+    except Exception:
+        return []
+
+
+def search_demand(terms, region="BD"):
+    """For each trend term: the YouTube searches that start with it. More suggestions = more people searching."""
+    out = {}
+    for t in terms:
+        t = (t or "").strip()
+        if not t or t in out:
+            continue
+        sug = yt_suggest(t[:60], region, "bn") or yt_suggest(t[:60], region, "en")
+        out[t] = sug
+    if out:
+        log("trends", f"Checked YouTube search demand for {len(out)} trends",
+            searched={k: len(v) for k, v in list(out.items())[:12]})
+    return out

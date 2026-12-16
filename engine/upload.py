@@ -33,12 +33,24 @@ def youtube_upload(yt, v, file, thumb, privacy):
     }
     if v.get("ai_images"):
         body["status"]["containsSyntheticMedia"] = True   # YouTube's "altered or synthetic content" label
+    if v.get("title_english"):
+        # an English title and description too, so people searching in English can also find the video
+        body["snippet"]["defaultLanguage"] = "bn"
+        body["snippet"]["defaultAudioLanguage"] = "bn"
+        en_title = v["title_english"][:100 - (8 if v["type"] == "short" else 0)] + (" #Shorts" if v["type"] == "short" else "")
+        body["localizations"] = {"en": {"title": en_title[:100],
+                                        "description": ((v.get("description_english") or "") + "\n\n" + desc)[:4900]}}
     try:
         res = _insert(yt, body, file)
     except Exception as e:
-        if "containsSyntheticMedia" not in str(e):
+        msg = str(e)
+        if "uploadLimitExceeded" in msg or "quotaExceeded" in msg:
+            raise
+        if "containsSyntheticMedia" not in msg and "ocaliz" not in msg and "anguage" not in msg:
             raise
         body["status"].pop("containsSyntheticMedia", None)
+        body.pop("localizations", None)
+        body["snippet"].pop("defaultLanguage", None)
         res = _insert(yt, body, file)
     use("yt_units", 1600)
     vid = res["id"]
@@ -120,7 +132,7 @@ def youtube_reply(yt, parent_id, text):
 
 def _insert(yt, body, file):
     from googleapiclient.http import MediaFileUpload
-    req = yt.videos().insert(part="snippet,status", body=body,
+    req = yt.videos().insert(part=",".join(k for k in ("snippet", "status", "localizations") if k in body), body=body,
                              media_body=MediaFileUpload(str(file), chunksize=8 << 20, resumable=True))
     res = None
     while res is None:

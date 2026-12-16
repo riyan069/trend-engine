@@ -19,7 +19,7 @@ def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, st
         body["generationConfig"]["responseMimeType"] = "application/json"
     if search:
         body["tools"] = [{"google_search": {}}]
-    models = list(dict.fromkeys([model, "gemini-flash-latest", "gemini-2.5-flash"]))
+    models = list(dict.fromkeys([model or "gemini-flash-latest", "gemini-flash-latest", "gemini-flash-lite-latest"]))
     last = None
     for m in models:
         r = None
@@ -98,7 +98,7 @@ def _perf_line(v):
             f'engagements per 1000 views)')
 
 
-def rank_trends(ctl, gtrends, ytpop, history, recent_topics, feedback=None):
+def rank_trends(ctl, gtrends, ytpop, history, recent_topics, feedback=None, demand=None):
     perf = sorted([v for v in history if v.get("stats")], key=score, reverse=True)
     best = [_perf_line(v) for v in perf[:5]]
     worst = [_perf_line(v) for v in perf[-5:]] if len(perf) > 5 else []
@@ -112,6 +112,10 @@ Google Trends searches right now (title | approx searches | related news):
 YouTube trending videos right now (title | views | views per hour since upload | likes and comments per 1000 views):
 {json.dumps(ytpop[:30], ensure_ascii=False)}
 
+What people in this country type into YouTube search for each trend (more and more specific suggestions = more
+searches; no suggestions = almost nobody searches it on YouTube):
+{json.dumps(demand or {}, ensure_ascii=False)}
+
 Our past videos that performed best (views AND engagement): {best or 'no data yet'}
 Our past videos that performed worst: {worst or 'no data yet'}
 What our viewers say in the comments: {(feedback or {}).get('summary') or 'no comments yet'}
@@ -123,7 +127,12 @@ Topics we already covered recently (do not repeat): {recent_topics or 'none'}
 {RULES}
 
 Pick the 8 trend topics most likely to bring the MOST views and the LARGEST audience for a new, original,
-faceless explainer/facts video made from stock footage + voice-over. Prefer topics that are rising, broad,
+faceless explainer/facts video made from stock footage + voice-over. We are a SMALL new channel: we cannot outrank
+big channels on huge global topics, so prefer topics where (a) Bangladeshi viewers clearly search on YouTube (see the
+search suggestions), (b) a Bangla explanation is rare or missing, (c) there is a curiosity gap a 30-second video can
+answer, and (d) the topic connects to Bangladesh or to things Bangladeshi youth love (cricket, football, Bangla and
+Indian films and stars, Hollywood blockbusters, gaming, phones and tech, amazing facts). Avoid topics that only a
+live stream, a trailer or a match highlight can satisfy (people want the clip, not an explainer). Prefer topics that are rising, broad,
 searchable and still fresh for 1-3 days. For each give a unique angle we can make in 1-10 minutes.
 
 Return JSON: {{"summary": "2 sentences on what is trending and why",
@@ -151,9 +160,9 @@ and say clearly what is confirmed vs. unconfirmed. Plain text, English."""
         f"- {n['title']} ({n['source']}, {n['date']})" + (f": {n['snippet']}" if n.get("snippet") else "") for n in news)
 
 
-def write_script(ctl, cand, kind, facts, learn=""):
+def write_script(ctl, cand, kind, facts, learn="", searches=None):
     if kind == "short":
-        length = "35-55 seconds when spoken (about 90-130 words total), 6-9 scenes"
+        length = "25-40 seconds when spoken (about 65-100 words total), 5-7 scenes: short Shorts get watched to the end and replayed"
     else:
         words = int(ctl.get("long_minutes", 6)) * 140
         length = f"about {ctl.get('long_minutes', 6)} minutes when spoken (about {words} words total), 18-32 scenes"
@@ -168,6 +177,8 @@ Facts you may use (use ONLY these for specific claims; do not invent numbers):
 {RULES}
 
 {learn}
+
+{('WHAT PEOPLE TYPE INTO YOUTUBE SEARCH about this topic: ' + json.dumps(searches, ensure_ascii=False) + chr(10) + 'Put the best-matching search phrase (exact words people type) at the start of the title, as the first tag, and in the first line of the description, so the video shows up in search.') if searches else ''}
 
 GROWTH RULES (views, watch time, likes, comments, subscribers):
 - Retention: the first sentence is the hook. It must create curiosity or promise a payoff in under 3 seconds
@@ -203,6 +214,8 @@ HASHTAG RULES: exactly 3 (the first 3 show above the title): the main topic, the
 Return JSON:
 {{"title_options": ["3 different titles"],
 "title_youtube": "the strongest of the 3",
+"title_english": "the same title in natural English (for English-language search), max 90 chars",
+"description_english": "2-3 line English summary with the main keyword",
 "title_facebook": "max 80 chars, conversational version",
 "hook_text": "3-6 word on-screen text for the first 3 seconds, the same promise as the hook",
 "description_body": "2-line hook, then {'2-4' if kind == 'short' else '6-10'} lines of summary",

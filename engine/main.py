@@ -78,8 +78,9 @@ def apply_decisions(ctl, videos):
                 v["status"] = "approved"
                 log("approve", f"You approved: {v['title_youtube']}")
             else:
+                planned = v.pop("planned_at", None)
                 v["status"] = "ready"
-                v["post_at"] = post_time(ctl, videos)
+                v["post_at"] = planned if planned and (parse_iso(planned) or now_utc()) > now_utc() else post_time(ctl, videos)
                 log("approve", f"You approved: {v['title_youtube']}. It will post at the next free posting time",
                     post_at=v["post_at"])
         elif d.get("action") == "reject":
@@ -94,8 +95,9 @@ def apply_decisions(ctl, videos):
 def do_uploads(ctl, videos, yt, h):
     now = now_utc()
     due = [v for v in videos.values()
-           if v["status"] == "approved"
-           or (v["status"] == "ready" and (parse_iso(v.get("post_at", "")) or now) <= now)]
+           if (v["status"] == "approved"
+               or (v["status"] == "ready" and (parse_iso(v.get("post_at", "")) or now) <= now))
+           and (parse_iso(v.get("retry_after", "")) or now) <= now]
     existing = {}
     if due and yt and h["youtube"] and ctl["platforms"].get("youtube"):
         try:
@@ -138,6 +140,15 @@ def do_uploads(ctl, videos, yt, h):
                     log("upload", "Skipped playlist and first comment to keep YouTube units for the next uploads")
                 ok = True
             except Exception as e:
+                msg = str(e)
+                if "uploadLimitExceeded" in msg or "quotaExceeded" in msg:
+                    # a daily limit, not a broken video: wait and try again later, never give up on it
+                    v["retry_after"] = iso(now + dt.timedelta(hours=3))
+                    why = ("YouTube's daily upload limit for this channel" if "uploadLimit" in msg
+                           else "YouTube's daily API allowance")
+                    log("upload", f"Reached {why}. The video waits and is tried again after {v['retry_after'][11:16]} UTC. "
+                                  "Verifying the channel by phone (youtube.com/verify) raises the upload limit.", "warn")
+                    break
                 v.setdefault("errors", []).append(f"YouTube: {e}")
                 log("upload", f"YouTube upload failed: {e}", "error")
         if ctl["platforms"].get("facebook") and h["facebook"] and not v.get("fb_id"):
@@ -320,19 +331,23 @@ def next_job(ctl, videos):
         log("plan", f"Today's target reached ({shorts} shorts, {longs} long"
                     + (f"; {rej} rejected ones were already replaced" if rej else "") + "). Next videos after YouTube's daily reset.")
         return None
-    # spread videos over the day, but squeeze the spacing when rejected videos need replacing late in the day
-    pnow = now_utc().astimezone(pac)
-    hours_left = max(0.5, 23.5 - pnow.hour - pnow.minute / 60)   # until YouTube's next reset
-    gap = min(max(1.0, 18.0 / max(total, 1)), max(0.75, hours_left / max(1, total - shorts - longs)))
-    if boost_today(ctl):
-        gap = float(ctl["boost"].get("gap_hours", 0.75))
-    last = max((parse_iso(v["created"]) for v in videos.values()), default=None)
-    if last and now_utc() - last < dt.timedelta(hours=gap) and not os.environ.get("FORCE") == "true":
-        log("plan", f"Last video was made under {gap:.1f}h ago, spacing them out ({total - shorts - longs} still to make today)")
+    if any((parse_iso(v.get("retry_after", "")) or now_utc()) > now_utc() for v in videos.values()
+           if v["status"] in ("ready", "approved")):
+        log("plan", "A finished video is waiting for YouTube's upload limit to reset, not making more yet")
         return None
-    if longs < want_l and (local.hour >= 8 or shorts >= want_s):
-        return "long"
-    return "short" if shorts < want_s else "long"
+    kind = "long" if longs < want_l and (local.hour >= 8 or shorts >= want_s) else ("short" if shorts < want_s else "long")
+    # just in time: make each video shortly before its posting time, so the trend is still fresh when it goes live
+    slot = parse_iso(post_time(ctl, videos))
+    lead = dt.timedelta(minutes=int(ctl.get("lead_minutes", 100 if kind == "long" else 70)))
+    if slot - now_utc() > lead and os.environ.get("FORCE") != "true":
+        log("plan", f"Next posting time is {slot.astimezone(zone):%H:%M}. The {kind} video for it will be made from "
+                    f"{(slot - lead).astimezone(zone):%H:%M}, so its topic is fresh ({total - shorts - longs} still to make today)")
+        return None
+    last = max((parse_iso(v["created"]) for v in videos.values()), default=None)
+    if last and now_utc() - last < dt.timedelta(minutes=35) and os.environ.get("FORCE") != "true":
+        log("plan", "A video was made in the last 35 minutes, waiting a little")
+        return None
+    return kind
 
 
 def boost_today(ctl):
@@ -344,8 +359,8 @@ def boost_today(ctl):
 def post_time(ctl, videos):
     zone = tz(ctl)
     local = now_utc().astimezone(zone)
-    taken = {v.get("post_at") for v in videos.values()
-             if v.get("post_at") and v["status"] not in ("rejected", "failed")}   # a rejected video frees its slot
+    taken = {v.get("post_at") or v.get("planned_at") for v in videos.values()
+             if (v.get("post_at") or v.get("planned_at")) and v["status"] not in ("rejected", "failed", "removed")}
     for add in range(0, 3):
         day = local.date() + dt.timedelta(days=add)
         b = ctl.get("boost") or {}
@@ -365,7 +380,8 @@ def generate(ctl, videos, yt, kind):
     if not gt and not yp:
         raise RuntimeError("No trend data available this hour")
     feedback = load("feedback.json", {})
-    ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback)
+    demand = trends.search_demand([t["title"] for t in gt[:12]], ctl["region"])
+    ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback, demand)
     cands = ranked.get("candidates", [])
     analysis = {"time": iso(), "run": os.environ.get("GITHUB_RUN_ID", "local"), "summary": ranked.get("summary", ""),
                 "google_trends": gt[:20], "youtube_trending": yp[:20], "candidates": cands, "made": kind}
@@ -406,7 +422,11 @@ def generate(ctl, videos, yt, kind):
     log("analyse", f"Chose \"{pick['topic']}\" for a {kind} video (score {pick.get('score')})",
         why=pick.get("why"), audience=pick.get("audience"))
     log("research", "Fact sheet ready for the script", facts=facts[:800])
-    script = ai.write_script(ctl, pick, kind, facts, learn_notes(videos, yp, feedback))
+    searches = list(dict.fromkeys(trends.yt_suggest(pick.get("trend") or pick["topic"], ctl["region"], "bn")
+                                  + trends.yt_suggest(pick["topic"][:50], ctl["region"], "en")))[:15]
+    if searches:
+        log("research", "What people search on YouTube about it", searches=searches)
+    script = ai.write_script(ctl, pick, kind, facts, learn_notes(videos, yp, feedback), searches)
     log("script", f"Script ready: {len(script.get('scenes', []))} scenes", title=script.get("title_youtube"))
 
     vid_id = now_utc().strftime("%Y%m%d-%H%M") + "-" + uuid.uuid4().hex[:4]
@@ -426,6 +446,7 @@ def generate(ctl, videos, yt, kind):
         "description": build_description(ctl, script, kind, out.get("chapters", []), videos),
         "facebook_caption": script.get("facebook_caption", ""),
         "title_options": script.get("title_options", []), "hook_text": script.get("hook_text", ""),
+        "title_english": script.get("title_english", ""), "description_english": script.get("description_english", ""),
         "comment": script.get("comment", ""), "playlist": script.get("playlist", ""),
         "tags": script.get("tags", []), "hashtags": script.get("hashtags", []),
         "thumbnail_text": script.get("thumbnail_text", ""), "category_id": script.get("category_id", "24"),
@@ -439,7 +460,8 @@ def generate(ctl, videos, yt, kind):
         log("plan", f"Auto mode: will post at {v['post_at']}")
     else:
         v["status"] = "waiting"
-        log("plan", "Waiting for your approval in the dashboard")
+        v["planned_at"] = post_time(ctl, videos)
+        log("plan", f"Waiting for your approval in the dashboard (planned for {v['planned_at'][11:16]} UTC)")
     videos[vid_id] = v
 
 

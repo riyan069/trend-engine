@@ -1,0 +1,54 @@
+# Change log
+
+Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
+
+## 2026-12-16: growth upgrade
+
+**Problems found** (checked on the live data):
+- Videos were made 3–9 hours **before** their posting time, so they waited and trends went stale. For example, a video made at
+  02:32 was posted at 11:00. Cycles themselves ran reliably, about every 21 minutes.
+- 2 videos (GTA 6, Bengal Winter) were thrown away on 2026-12-14 because YouTube's **daily upload limit for the channel** was
+  reached (`uploadLimitExceeded`). The duplicates and re-uploads that day had used it up.
+- Gemini's backup model `gemini-2.5-flash` no longer exists, so when the main model was busy, some cycles stopped with an error.
+- Views are 5–30 per video, mostly from the owner.
+
+**Changes:**
+- **Just-in-time production.** A video is made about 70 minutes (Short) or 100 minutes (long) before its posting time,
+  and posts within about 20 minutes of the slot. In Approval mode, a video waiting for approval keeps its planned slot.
+- **Upload limit:** a video that hits YouTube's daily limit now waits 3 hours and is tried again, instead of failing.
+  No new videos are made while one is waiting for the limit to reset.
+- **Search demand:** topics are ranked using YouTube search suggestions for Bangladesh (free). The script puts the exact
+  phrase people type at the start of the title, as the first tag, and in the first line of the description.
+- **Topic strategy:** prefer topics Bangladeshi viewers search for, where a Bangla explanation is rare and there's a curiosity
+  gap. Avoid topics only a trailer, live stream or match clip can satisfy.
+- **Shorts** are now 25–40 seconds (was 35–55 seconds), so more viewers watch to the end.
+- **English title and description** are added as a YouTube translation, so English searches find the videos too.
+  If YouTube rejects it, the upload is retried without it.
+- **AI backup model** changed to `gemini-flash-lite-latest`.
+- Added this change log, [GROWTH.md](GROWTH.md), and an updated README.
+
+## 2026-12-14
+- Private data option prepared (not active yet): if a `DATA_TOKEN` secret and a private repository `trend-data` exist,
+  settings and data live there. The owner chose to finish this later. The steps are in the chat history and in Claude's notes.
+- **No politics:** political topics are skipped, and photos of politicians or officials are blocked. This came after a
+  cricket-board video showed ministers in real government photos; the owner deleted it.
+- Pictures: slower, retried Wikimedia downloads. Cloudflare is no longer asked for pictures once its daily allowance is used.
+- Gemini: waits up to 6 minutes and retries. Comments: deleted videos are skipped. The 2 re-uploaded videos are tracked by their remaining copies
+  (`AYgOE6x509U`, `vyR6dzjXsdk`). The owner deleted the originals.
+- One-day "boost" setting for extra videos on a chosen date (used on 2026-12-14).
+- The daily target follows YouTube's allowance day (resets 14:00 Dhaka). Approved videos post at the next free time.
+- Learning and engagement: score by views plus likes and comments, read and reply to comments (up to 15 a day), link a related video in the first comment.
+- Quality upgrade: real Wikimedia photos, fact cards, progress bar, more motion, a storyteller voice, a gripping story structure.
+- The engine wakes itself about every 20 minutes, because GitHub's schedule did not fire at first.
+- Volume: 5 Shorts + 1 long a day. YouTube API: 10,000 units a day, and one upload costs about 1,600.
+- Dashboard: works on slow connections, shows errors on screen, uses server time (the owner's PC clock was 6 hours behind).
+
+## 2026-12-13: first version
+- Pipeline: trends → Gemini ranking → Google News facts → script → voice → pictures → ffmpeg → YouTube.
+- Fixed on day 1:
+  - The Pexels key was paused, so Pixabay was added.
+  - Gemini web search isn't free, so Google News is used for facts.
+  - A made-up topic was produced, so topics must now come from the trend data.
+  - The voice sounded robotic and didn't match the pictures, so the Gemini voice and per-sentence AI pictures were added.
+  - The first upload went to the wrong channel (Gmail A), so the login was redone with Gmail B.
+  - Duplicate uploads happened, so cycles now use the latest code and check titles already on the channel.
