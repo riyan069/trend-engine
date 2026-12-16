@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-15T05:46:49+00:00",
-  "run": "49473693064",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-15T05:46:49+00:00",
-  "run": "49473693064",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-15T05:46:49+00:00",
-  "run": "49473693064",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-15T06:07:35+00:00",
-  "run": "49476495110",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-15T06:07:35+00:00",
-  "run": "49476495110",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2026-12-15T06:07:35+00:00",
   "run": "49476495110",
   "step": "plan",
@@ -8275,6 +8240,41 @@
  {
   "t": "2026-12-16T20:14:33+00:00",
   "run": "49894158603",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T20:23:14+00:00",
+  "run": "49896113496",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T20:23:14+00:00",
+  "run": "49896113496",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T20:23:14+00:00",
+  "run": "49896113496",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 2 views in total"
+ },
+ {
+  "t": "2026-12-16T20:23:14+00:00",
+  "run": "49896113496",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-16T20:23:14+00:00",
+  "run": "49896113496",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
