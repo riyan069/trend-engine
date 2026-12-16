@@ -1,379 +1,5 @@
 [
  {
-  "t": "2026-12-14T16:02:30+00:00",
-  "run": "49329339416",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T16:02:30+00:00",
-  "run": "49329339416",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T16:02:33+00:00",
-  "run": "49329339416",
-  "step": "upload",
-  "level": "error",
-  "msg": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
- },
- {
-  "t": "2026-12-14T16:02:33+00:00",
-  "run": "49329339416",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 0.8h ago, spacing them out (1 still to make today)"
- },
- {
-  "t": "2026-12-14T16:02:33+00:00",
-  "run": "49329339416",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T16:23:09+00:00",
-  "run": "49333912301",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T16:23:09+00:00",
-  "run": "49333912301",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T16:23:11+00:00",
-  "run": "49333912301",
-  "step": "upload",
-  "level": "error",
-  "msg": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
- },
- {
-  "t": "2026-12-14T16:23:11+00:00",
-  "run": "49333912301",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2026-12-14T16:23:11+00:00",
-  "run": "49333912301",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-14T16:23:11+00:00",
-  "run": "49333912301",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "south africa vs bangladesh cricket match (10,000+)",
-    "আগামীকালের আবহাওয়া (2,000+)",
-    "ভারতীয় পাসপোর্ট (1,000+)",
-    "cyclone kaani (200+)",
-    "faf du plessis (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T16:23:12+00:00",
-  "run": "49333912301",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,166,073/h)",
-    "GTA 6 Without Breaking Any Laws! (296,070/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (247,405/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (192,349/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (142,194/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T16:23:13+00:00",
-  "run": "49333912301",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-14T16:23:38+00:00",
-  "run": "49333912301",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-14T16:28:38+00:00",
-  "run": "49333912301",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4571 tokens in, 1479 out"
- },
- {
-  "t": "2026-12-14T16:28:38+00:00",
-  "run": "49333912301",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"The Science Behind Sudden Winter Cold Waves in Bengal\" (score 88, trend: আগামীকালের আবহাওয়া)"
- },
- {
-  "t": "2026-12-14T16:28:38+00:00",
-  "run": "49333912301",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "ঠান্ডায় কাঁপবে রাজ্যের একাধিক জেলা, কলকাতায় কত? আগামীকালের আবহাওয়া - India Hood",
-    "বৃষ্টি কত দিন থাকবে জানালো আবহাওয়া অফিস - এখন টিভি",
-    "আজ রাত ও আগামীকালের (১৩ ডিসেম্বর, ২০২৬) আবহাওয়ার পূর্বাভাস: উত্তরে শীতল আবহাওয়া, সন্ধ্যায় দক্ষিণে বজ্রসহ বৃষ্টি। - Vietnam.vn",
-    "দক্ষিণবঙ্গের ১০ জেলায় বজ্রবিদ্যুৎ সহ বৃষ্টির ভ্রুকুটি, সঙ্গে ঘন কুয়াশা! আগামীকালের আবহাওয়া - India Hood",
-    "দুপুরে ঢাকায় হঠাৎ কেন রাতের অন্ধকার? কারণ জানালো আবহাওয়া অফিস - এখন টিভি"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T16:28:38+00:00",
-  "run": "49333912301",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"The Science Behind Sudden Winter Cold Waves in Bengal\" for a short video (score 88)",
-  "detail": {
-   "why": "Seasonal weather curiosity appeals universally to all demographics without any risk of controversy.",
-   "audience": "Broad general audience across Bangladesh and West Bengal (millions of daily viewers)"
-  }
- },
- {
-  "t": "2026-12-14T16:28:38+00:00",
-  "run": "49333912301",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ঠান্ডায় কাঁপবে রাজ্যের একাধিক জেলা, কলকাতায় কত? আগামীকালের আবহাওয়া - India Hood (India Hood, Mon, 14 Dec 2026)\n- বৃষ্টি কত দিন থাকবে জানালো আবহাওয়া অফিস - এখন টিভি (এখন টিভি, Sun, 13 Dec 2026)\n- আজ রাত ও আগামীকালের (১৩ ডিসেম্বর, ২০২৬) আবহাওয়ার পূর্বাভাস: উত্তরে শীতল আবহাওয়া, সন্ধ্যায় দক্ষিণে বজ্রসহ বৃষ্টি। - Vietnam.vn (Vietnam.vn, Sat, 12 Dec 2026)\n- দক্ষিণবঙ্গের ১০ জেলায় বজ্রবিদ্যুৎ সহ বৃষ্টির ভ্রুকুটি, সঙ্গে ঘন কুয়াশা! আগামীকালের আবহাওয়া - India Hood (India Hood, Sat, 12 Dec 2026)\n- দুপুরে ঢাকায় হঠাৎ কেন রাতের অন্ধকার? কারণ জানালো আবহাওয়া অফিস - এখন টিভি (এখন টিভি, Sun, 13 Dec 2026)\n- ৬ ডিগ্রি কমতে পারে তাপমাত্রা, ঘূর্ণাবর্তের জেরে বৃষ্টি দক্ষিণবঙ্গের ৪ জেলায়, আজকের আবহাওয়া - India Hood (India "
-  }
- },
- {
-  "t": "2026-12-14T16:28:44+00:00",
-  "run": "49333912301",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-14T16:29:04+00:00",
-  "run": "49333912301",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-14T16:29:45+00:00",
-  "run": "49333912301",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-14T16:29:45+00:00",
-  "run": "49333912301",
-  "step": "error",
-  "level": "error",
-  "msg": "RuntimeError: Gemini unavailable: model gemini-2.5-flash not found",
-  "detail": {
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 500, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 409, in generate\n    script = ai.write_script(ctl, pick, kind, facts, learn_notes(videos, yp, feedback))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 244, in write_script\n    return gemini(prompt, ctl.get(\"gemini_model\"), step=\"script\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 61, in gemini\n    raise RuntimeError(f\"Gemini unavailable: {last}\")\nRuntimeError: Gemini unavailable: model gemini-2.5-flash not found\n"
-  }
- },
- {
-  "t": "2026-12-14T16:29:45+00:00",
-  "run": "49333912301",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T16:50:45+00:00",
-  "run": "49339852706",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T16:50:45+00:00",
-  "run": "49339852706",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T16:50:49+00:00",
-  "run": "49339852706",
-  "step": "upload",
-  "level": "error",
-  "msg": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
- },
- {
-  "t": "2026-12-14T16:50:49+00:00",
-  "run": "49339852706",
-  "step": "upload",
-  "level": "error",
-  "msg": "Gave up uploading 20261214-1509-af6d after 3 tries"
- },
- {
-  "t": "2026-12-14T16:50:49+00:00",
-  "run": "49339852706",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-14T16:50:50+00:00",
-  "run": "49339852706",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "আগামীকালের আবহাওয়া (2,000+)",
-    "ভারতীয় পাসপোর্ট (2,000+)",
-    "south africa vs bangladesh cricket match (500+)",
-    "cyclone kaani (200+)",
-    "faf du plessis (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T16:50:50+00:00",
-  "run": "49339852706",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,161,180/h)",
-    "GTA 6 Without Breaking Any Laws! (295,631/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (246,764/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (192,304/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (142,119/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T16:50:54+00:00",
-  "run": "49339852706",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-14T16:51:14+00:00",
-  "run": "49339852706",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-14T16:55:48+00:00",
-  "run": "49339852706",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4489 tokens in, 1462 out"
- },
- {
-  "t": "2026-12-14T16:55:48+00:00",
-  "run": "49339852706",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Sudden winter temperature drop across Bengal\" (score 88, trend: আগামীকালের আবহাওয়া)"
- },
- {
-  "t": "2026-12-14T16:55:48+00:00",
-  "run": "49339852706",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "বৃষ্টি কত দিন থাকবে জানালো আবহাওয়া অফিস - এখন টিভি",
-    "আজ রাত ও আগামীকালের (১৩ ডিসেম্বর, ২০২৬) আবহাওয়ার পূর্বাভাস: উত্তরে শীতল আবহাওয়া, সন্ধ্যায় দক্ষিণে বজ্রসহ বৃষ্টি। - Vietnam.vn",
-    "দুপুরে ঢাকায় হঠাৎ কেন রাতের অন্ধকার? কারণ জানালো আবহাওয়া অফিস - এখন টিভি",
-    "ঢাকাসহ যেসব এলাকায় ভারি বৃষ্টির পূর্বাভাস আবহাওয়া অধিদপ্তরের - এখন টিভি",
-    "ভরদুপুরেই সন্ধ্যা নেমে এলো ব্যস্ত নগরী ঢাকায় - Business Bangladesh"
-   ]
-  }
- },
- {
-  "t": "2026-12-14T16:55:48+00:00",
-  "run": "49339852706",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Sudden winter temperature drop across Bengal\" for a short video (score 88)",
-  "detail": {
-   "why": "Seasonal weather curiosity is universally relatable and guarantees immediate high viewer retention when presented with crisp scientific visuals.",
-   "audience": "Broad general audience in Bangladesh and West Bengal planning daily routines, massive seasonal reach (500k+ potential)"
-  }
- },
- {
-  "t": "2026-12-14T16:55:48+00:00",
-  "run": "49339852706",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- বৃষ্টি কত দিন থাকবে জানালো আবহাওয়া অফিস - এখন টিভি (এখন টিভি, Sun, 13 Dec 2026)\n- আজ রাত ও আগামীকালের (১৩ ডিসেম্বর, ২০২৬) আবহাওয়ার পূর্বাভাস: উত্তরে শীতল আবহাওয়া, সন্ধ্যায় দক্ষিণে বজ্রসহ বৃষ্টি। - Vietnam.vn (Vietnam.vn, Sat, 12 Dec 2026)\n- দুপুরে ঢাকায় হঠাৎ কেন রাতের অন্ধকার? কারণ জানালো আবহাওয়া অফিস - এখন টিভি (এখন টিভি, Sun, 13 Dec 2026)\n- ঢাকাসহ যেসব এলাকায় ভারি বৃষ্টির পূর্বাভাস আবহাওয়া অধিদপ্তরের - এখন টিভি (এখন টিভি, Sat, 12 Dec 2026)\n- ভরদুপুরেই সন্ধ্যা নেমে এলো ব্যস্ত নগরী ঢাকায় - Business Bangladesh (Business Bangladesh, Sun, 13 Dec 2026)\n- আগামীকাল আবহাওয়া কেমন থাকবে, বাড়বে কি কুয়াশা ও শীত? - 24updatenews (24updatenews, Mon, 14 Dec 2026)\n- দক্ষিণবঙ্গের ১০ জেলায় বজ্রবিদ্যুৎ সহ বৃষ্টির ভ্র"
-  }
- },
- {
-  "t": "2026-12-14T16:56:11+00:00",
-  "run": "49339852706",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2595 tokens in, 1279 out"
- },
- {
-  "t": "2026-12-14T16:56:11+00:00",
-  "run": "49339852706",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 7 scenes",
-  "detail": {
-   "title": "Bengal Winter হঠাৎ ঘন কুয়াশা ও শৈত্যপ্রবাহের কারণ"
-  }
- },
- {
-  "t": "2026-12-14T16:56:38+00:00",
-  "run": "49339852706",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-14T16:56:54+00:00",
-  "run": "49339852706",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up, using the backup picture service for the rest of this cycle"
- },
- {
   "t": "2026-12-14T16:57:00+00:00",
   "run": "49339852706",
   "step": "render",
@@ -8046,6 +7672,411 @@
  {
   "t": "2026-12-16T14:40:05+00:00",
   "run": "49822238815",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T14:48:59+00:00",
+  "run": "49824180708",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T14:48:59+00:00",
+  "run": "49824180708",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T14:48:59+00:00",
+  "run": "49824180708",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 16 views in total"
+ },
+ {
+  "t": "2026-12-16T14:49:01+00:00",
+  "run": "49824180708",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-16T14:49:01+00:00",
+  "run": "49824180708",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "নাহিদ রানা (2,000+)",
+    "pavan rathnayake (1,000+)",
+    "বিদ্যালয় (1,000+)",
+    "pathum nissanka (1,000+)",
+    "al fateh vs al kholood (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T14:49:01+00:00",
+  "run": "49824180708",
+  "step": "plan",
+  "level": "info",
+  "msg": "Breakout trend just appeared: \"pavan rathnayake\" (1,000+ searches). Making a video now to be first",
+  "detail": {
+   "new": [
+    "pavan rathnayake",
+    "বিদ্যালয়",
+    "al fateh vs al kholood"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T14:49:01+00:00",
+  "run": "49824180708",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-16T14:49:02+00:00",
+  "run": "49824180708",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "নাহিদ রানা (2,000+)",
+    "pavan rathnayake (1,000+)",
+    "বিদ্যালয় (1,000+)",
+    "pathum nissanka (1,000+)",
+    "al fateh vs al kholood (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T14:49:02+00:00",
+  "run": "49824180708",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (2,556,316/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (849,748/h)",
+    "GTA 6 Without Breaking Any Laws! (252,617/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (190,351/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (131,409/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T14:49:02+00:00",
+  "run": "49824180708",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বিজয় দিবস (বাংলাদেশ) (3,764)",
+    "স্থূল অভ্যন্তরীণ উৎপাদন (1,219)",
+    "ফ্যামিলি কার্ড (782)",
+    "বাংলাদেশ (733)",
+    "পরীমনি (720)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T14:49:03+00:00",
+  "run": "49824180708",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "নাহিদ রানা": 10,
+    "pavan rathnayake": 10,
+    "বিদ্যালয়": 10,
+    "pathum nissanka": 10,
+    "al fateh vs al kholood": 2,
+    "ipl auction 2027 all team players list": 1,
+    "বিমানবন্দর": 10,
+    "দৈনিক প্রথম আলো": 8,
+    "kusal mendis": 10,
+    "liam livingstone ipl": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-16T14:54:44+00:00",
+  "run": "49824180708",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 6835 tokens in, 1615 out"
+ },
+ {
+  "t": "2026-12-16T14:54:44+00:00",
+  "run": "49824180708",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Breakout trend first: Pavan Rathnayake's aggressive batting technique and sudden ICC ranking climb"
+ },
+ {
+  "t": "2026-12-16T14:54:44+00:00",
+  "run": "49824180708",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Pavan Rathnayake's aggressive batting technique and sudden ICC ranking climb\" (score 81, trend: pavan rathnayake)"
+ },
+ {
+  "t": "2026-12-16T14:54:45+00:00",
+  "run": "49824180708",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Kohli, Rathnayake and Kusal progress in ODI rankings for batters - Cricinfo",
+    "Pavan Rathnayake Auction Price & Team - IPL 2027 - Cricbuzz",
+    "5 innings vs 13! Sri Lanka's Pavan Rathnayake equals Virat Kohli's big ODI record - Yahoo Sports",
+    "India Sri Lanka Cricket - GazetteXtra",
+    "Mendis, Rathnayake share 243-run stand as Sri Lanka beats India in 1st cricket ODI despite Kohli ton - New Haven Register"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T14:54:45+00:00",
+  "run": "49824180708",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Pavan Rathnayake's aggressive batting technique and sudden ICC ranking climb\" for a short video (score 81)",
+  "detail": {
+   "why": "Viewers love discovering the technical secrets of newly emerging underdog cricketers who suddenly jump into global rankings.",
+   "audience": "South Asian cricket purists and stats followers"
+  }
+ },
+ {
+  "t": "2026-12-16T14:54:45+00:00",
+  "run": "49824180708",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Kohli, Rathnayake and Kusal progress in ODI rankings for batters - Cricinfo (Cricinfo, Wed, 16 Dec 2026)\n- Pavan Rathnayake Auction Price & Team - IPL 2027 - Cricbuzz (Cricbuzz, Wed, 16 Dec 2026)\n- 5 innings vs 13! Sri Lanka's Pavan Rathnayake equals Virat Kohli's big ODI record - Yahoo Sports (Yahoo Sports, Mon, 14 Dec 2026)\n- India Sri Lanka Cricket - GazetteXtra (GazetteXtra, Wed, 16 Dec 2026): India Sri Lanka Cricket &nbsp;&nbsp; GazetteXtra\n- Mendis, Rathnayake share 243-run stand as Sri Lanka beats India in 1st cricket ODI despite Kohli ton - New Haven Register (New Haven Register, Sun, 13 Dec 2026)\n- 10th Match, Group A (D/N), Asia Cup Rising Stars (50 Overs) at Doha, Nov 23 2026 - ESPN (ESPN, Tue, 15 De"
+  }
+ },
+ {
+  "t": "2026-12-16T14:54:45+00:00",
+  "run": "49824180708",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "pavan rathnayake",
+    "pavan rathnayake run out",
+    "pavan rathnayake bowling",
+    "pavan rathnayake batting",
+    "pavan rathnayake interview",
+    "pavan rathnayake batting stance",
+    "pavan rathnayake batting vs england",
+    "pavan rathnayake batting t20",
+    "pavan rathnayake batting technique",
+    "pavan rathnayake run out today",
+    "best batting stance for power hitting",
+    "aggressive batting tips",
+    "batting stance for tennis cricket",
+    "tennis cricket best batting stance",
+    "perfect stance in cricket"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T15:00:22+00:00",
+  "run": "49824180708",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4774 tokens in, 1525 out"
+ },
+ {
+  "t": "2026-12-16T15:00:22+00:00",
+  "run": "49824180708",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Pavan Rathnayake batting: ৫ ইনিংসেই বিরাটের রেকর্ড স্পর্শ! কে এই ব্যাটার? 🤯"
+  }
+ },
+ {
+  "t": "2026-12-16T15:00:45+00:00",
+  "run": "49824180708",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-16T15:00:48+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-16T15:00:51+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:01:18+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:07:58+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-16T15:08:09+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:08:30+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:09:11+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:09:11+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:09:31+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:10:11+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T15:10:11+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "warn",
+  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
+ },
+ {
+  "t": "2026-12-16T15:14:59+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4824 tokens in, 61 out"
+ },
+ {
+  "t": "2026-12-16T15:14:59+00:00",
+  "run": "49824180708",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 2 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 339
+   },
+   "approved": {
+    "0": [
+     "pb189845"
+    ],
+    "2": [
+     "pb189845"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-16T15:15:41+00:00",
+  "run": "49824180708",
+  "step": "images",
+  "level": "warn",
+  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up, using the backup picture service for the rest of this cycle"
+ },
+ {
+  "t": "2026-12-16T15:16:36+00:00",
+  "run": "49824180708",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (44s so far, 1 video clips, 3 real photos, 1 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T15:16:51+00:00",
+  "run": "49824180708",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 43.8s"
+ },
+ {
+  "t": "2026-12-16T15:16:51+00:00",
+  "run": "49824180708",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 44 seconds, 7.0 MB"
+ },
+ {
+  "t": "2026-12-16T15:16:55+00:00",
+  "run": "49824180708",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: posting right now, while the trend is fresh"
+ },
+ {
+  "t": "2026-12-16T15:16:59+00:00",
+  "run": "49824180708",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/1LaIntu1tAk (public)"
+ },
+ {
+  "t": "2026-12-16T15:16:59+00:00",
+  "run": "49824180708",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-16T15:16:59+00:00",
+  "run": "49824180708",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
