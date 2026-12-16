@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-13T20:49:25+00:00",
-  "run": "49161984095",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (3 shorts, 1 long). Next videos tomorrow."
- },
- {
-  "t": "2026-12-13T20:49:25+00:00",
-  "run": "49161984095",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-13T20:51:44+00:00",
-  "run": "49162224414",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (manual run, approval mode)"
- },
- {
-  "t": "2026-12-13T20:51:44+00:00",
-  "run": "49162224414",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-13T20:51:44+00:00",
-  "run": "49162224414",
-  "step": "approve",
-  "level": "info",
-  "msg": "You approved: শাহরুখের কিং কি অ্যাকশন সিনেমা বদলে দিচ্ছে? জানুন আসল রহস্য"
- },
- {
   "t": "2026-12-13T20:51:47+00:00",
   "run": "49162224414",
   "step": "upload",
@@ -7873,6 +7838,41 @@
  {
   "t": "2026-12-16T09:17:51+00:00",
   "run": "49762166139",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T09:38:21+00:00",
+  "run": "49765944190",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T09:38:21+00:00",
+  "run": "49765944190",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T09:38:21+00:00",
+  "run": "49765944190",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 39 views in total"
+ },
+ {
+  "t": "2026-12-16T09:38:21+00:00",
+  "run": "49765944190",
+  "step": "plan",
+  "level": "info",
+  "msg": "Last video was made under 3.0h ago, spacing them out (5 still to make today)"
+ },
+ {
+  "t": "2026-12-16T09:38:21+00:00",
+  "run": "49765944190",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
