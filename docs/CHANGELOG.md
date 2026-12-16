@@ -5,7 +5,7 @@ Every change to the engine, newest first, with what happened and why. Times are 
 ## 2026-12-16 ~20:30 Dhaka: more footage sources
 **Owner's request:** many more clips, more sources and more checks; clips should be trending and relevant.
 - Clips are now searched in **3 free sources** per scene: **Pixabay** (3 searches per scene), **Pexels** (used when the
-  `PEXELS_API_KEY` secret works; the old key was paused) and **Wikimedia Commons** videos (free-licensed or public-domain real
+  `PEXELS_API_KEY` secret works; the old key was paused, and on 2026-12-16 Pexels had stopped issuing new keys, so it is skipped for now) and **Wikimedia Commons** videos (free-licensed or public-domain real
   footage of events, sports and places, e.g. 930 cricket videos and 120 of Dhaka). The script writer adds a `commons_query`
   for real event footage. Up to 16 candidates per scene go to the AI clip check.
 - CC BY / BY-SA Commons clips are credited in the description: the credit line is now "Credits for photos and video clips (free licences)".

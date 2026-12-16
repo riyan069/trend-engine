@@ -133,6 +133,7 @@ def stock_clip(query, kind, dest, used):
 
 CLIP_UA = {"User-Agent": "TrendEngineVideoMaker/1.0 (automated; python-requests)"}
 _commons_busy = [False]
+_pexels_off = [False]
 
 
 def _pick_file(files, want_w):
@@ -172,7 +173,7 @@ def pixabay_hits(query, kind):
 def pexels_hits(query, kind):
     """Pexels videos (free for YouTube), lots of vertical footage. Needs PEXELS_API_KEY."""
     key = os.environ.get("PEXELS_API_KEY")
-    if not key or not query:
+    if not key or not query or _pexels_off[0]:
         return []
     try:
         r = requests.get("https://api.pexels.com/videos/search", headers={"Authorization": key}, timeout=30,
@@ -180,7 +181,8 @@ def pexels_hits(query, kind):
                                  "orientation": "portrait" if kind == "short" else "landscape"})
         use("pexels_calls")
         if r.status_code != 200:
-            log("footage", f"Pexels unavailable ({r.status_code})", "warn")
+            _pexels_off[0] = True       # e.g. the key is paused: ask once per video, not per scene
+            log("footage", f"Pexels unavailable ({r.status_code}), using the other sources")
             return []
         vids = r.json().get("videos", [])
     except Exception as e:
@@ -245,7 +247,7 @@ def commons_hits(query, kind):
 def find_clips(ctl, topic, items, kind):
     """Search ALL free footage sources for every scene (Pixabay, Pexels, Wikimedia Commons), then let the AI approve
     only clips that truly fit each sentence. Returns {scene index: [approved clips, best first]}."""
-    _commons_busy[0] = False
+    _commons_busy[0] = _pexels_off[0] = False
     cands, by_id, sentences, per_source = {}, {}, {}, {}
     for i, sc in enumerate(items):
         found = []
