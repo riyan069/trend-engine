@@ -276,7 +276,7 @@ Return JSON:
 "playlist": "one of: {', '.join(ctl.get('playlists', {}).keys()) or 'sports, entertainment, tech, news'}",
 "category_id": "YouTube category id number as string, e.g. 24 Entertainment, 25 News, 27 Education, 28 Science & Tech, 17 Sports, 20 Gaming",
 "broll": "2-3 word ENGLISH stock search for the whole topic, very common subject (e.g. cricket stadium)",
-"scenes": [{{"narration": "1-2 sentences spoken in this scene",
+"scenes": [{{"narration": "{'1-2 sentences' if kind == 'short' else '3-4 full sentences (35-55 words)'} spoken in this scene",
   "chapter": "{'empty string' if kind == 'short' else '2-4 word section title on the FIRST scene of each section, otherwise empty string'}",
   "photo_query": "ENGLISH Wikimedia Commons search for a REAL photo of the exact named person (never a politician or official), place, team, film, building, animal or object this scene is about (e.g. 'Shah Rukh Khan', 'Old Trafford', 'Bangladesh national cricket team', 'Padma Bridge'); 1-5 words, proper names only; empty string if the scene has no specific real subject",
   "on_screen": "1-5 word key fact shown BIG on screen in the narration language, ideally a number, score, date, amount or name (e.g. '৩ গোলে জয়', '১০০ কোটি টাকা', '১৯৫৪ সাল'); empty string if nothing stands out",
@@ -303,7 +303,19 @@ Stock footage rules: footage comes from free stock libraries that only have gene
 people, teams, nicknames, brands or places in visual queries. Describe what the camera literally sees,
 e.g. "cricket stadium crowd", "cricket ball bat", "football players running", "phone screen typing",
 "city traffic night", "rain window". Keep every visual matching the topic's real-world setting (no snow for a cricket match)."""
-    return gemini(prompt, ctl.get("gemini_model"), step="script")
+    script = gemini(prompt, ctl.get("gemini_model"), step="script")
+    if kind != "short":
+        said = sum(len((sc.get("narration") or "").split()) for sc in script.get("scenes", []))
+        if said < 0.6 * words:     # far too short for a long video: ask once more, with the numbers
+            log("script", f"Script too short for a long video ({said} of about {words} words), asking for a full one", "warn")
+            again = gemini(prompt + f"""
+
+IMPORTANT: your last version had only {said} words of narration, but a long video needs about {words}
+words. Write the full-length version: every scene 3-4 full sentences, more facts, examples and context.""",
+                           ctl.get("gemini_model"), step="script")
+            if sum(len((sc.get("narration") or "").split()) for sc in again.get("scenes", [])) > said:
+                script = again
+    return script
 
 
 def read_comments(ctl, comments, own_titles):

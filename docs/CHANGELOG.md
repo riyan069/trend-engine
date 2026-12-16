@@ -3,6 +3,10 @@
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
 ## 2026-12-16: learning from viral videos, channel branding
+- **17:24: the replacement long video was posted** ("Cameron Bancroft ball tampering কাণ্ডের পর কীভাবে ফিরে এলেন?",
+  https://youtu.be/nEeN0arSkw4), using the missed 17:00 slot. It was only 2 minutes long instead of about 6, because the scene
+  template said "1-2 sentences per scene". Fixed: long videos now get 3-4 sentences (35-55 words) per scene, and a script under
+  60% of the target length is rewritten once.
 - **Missed slots are caught up:** a posting time missed by up to 90 minutes (because a video was removed or Gemini was busy) is still
   used, and its video is made and posted at once. Before, at 17:08 the engine skipped the empty 17:00 slot and waited for 20:00.
   Setting: `catchup_minutes` (default 90).
