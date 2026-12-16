@@ -1,226 +1,5 @@
 [
  {
-  "t": "2026-12-13T20:10:21+00:00",
-  "run": "49157740024",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- The Weeknd, Michael McDonald, Justice “My Only Vice” & “Starting From Zero” GTAVI - The Game Awards - Dosya Haber (Dosya Haber, Fri, 11 Dec 2026)\n- Resident Evil Requiem - Echoes of Spencer - Reveal Trailer - Dosya Haber (Dosya Haber, Fri, 11 Dec 2026)\n- Eetha takes over Mirchi Top 20 with three songs on this week's chart - mirchi.in (mirchi.in, Sun, 13 Dec 2026)\n- Chess: SINDAROV v. GUKESH! Must Win Or It's Over! Salesforce FIDE World Championship 2026 Game 13 - Dosya Haber (Dosya Haber, Thu, 10 Dec 2026)\n- The Best Game Awards 2026 Trailers - Dosya Haber (Dosya Haber, Fri, 11 Dec 2026)\n- Knights of the Old Republic Remake™ | Announcement Trailer - Dosya Haber (Dosya Haber, Fri, 11 Dec 2026)\n- Help Hay Day Com"
-  }
- },
- {
-  "t": "2026-12-13T20:10:47+00:00",
-  "run": "49157740024",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 1234 tokens in, 1052 out"
- },
- {
-  "t": "2026-12-13T20:10:47+00:00",
-  "run": "49157740024",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 7 scenes",
-  "detail": {
-   "title": "শাহরুখের কিং কি অ্যাকশন সিনেমা বদলে দিচ্ছে? জানুন আসল রহস্য"
-  }
- },
- {
-  "t": "2026-12-13T20:11:06+00:00",
-  "run": "49157740024",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-13T20:11:31+00:00",
-  "run": "49157740024",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/7 ready (33s so far, 5 AI pictures)"
- },
- {
-  "t": "2026-12-13T20:11:40+00:00",
-  "run": "49157740024",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 7/7 ready (45s so far, 7 AI pictures)"
- },
- {
-  "t": "2026-12-13T20:11:51+00:00",
-  "run": "49157740024",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 45 seconds, 5.1 MB"
- },
- {
-  "t": "2026-12-13T20:11:53+00:00",
-  "run": "49157740024",
-  "step": "plan",
-  "level": "info",
-  "msg": "Waiting for your approval in the dashboard"
- },
- {
-  "t": "2026-12-13T20:11:53+00:00",
-  "run": "49157740024",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-13T20:21:11+00:00",
-  "run": "49158966056",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (manual run, approval mode)"
- },
- {
-  "t": "2026-12-13T20:21:11+00:00",
-  "run": "49158966056",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-13T20:21:15+00:00",
-  "run": "49158966056",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/BYPxls6J78Y (public)"
- },
- {
-  "t": "2026-12-13T20:21:15+00:00",
-  "run": "49158966056",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2026-12-13T20:21:15+00:00",
-  "run": "49158966056",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-13T20:21:15+00:00",
-  "run": "49158966056",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "palace vs man utd (10,000+)",
-    "hoffenheim vs bayern munich standings (5,000+)",
-    "real sociedad vs getafe (2,000+)",
-    "napoli vs milan (1,000+)",
-    "sunderland a.f.c. vs nottingham forest standings (1,000+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T20:21:15+00:00",
-  "run": "49158966056",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,432,510/h)",
-    "GTA 6 Without Breaking Any Laws! (321,175/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (264,956/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (147,777/h)",
-    "WE BOUGHT OUR FIRST HOUSE | GTA 6 GAMEPLAY #10 (110,925/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T20:21:44+00:00",
-  "run": "49158966056",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2981 tokens in, 1438 out"
- },
- {
-  "t": "2026-12-13T20:21:44+00:00",
-  "run": "49158966056",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Sanjay Leela Bhansali's Love & War Story Background & Trivia\" (score 95, trend: Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal)"
- },
- {
-  "t": "2026-12-13T20:21:45+00:00",
-  "run": "49158966056",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 17 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "‘Love & War’ Trailer Puts Bhansali’s Grand Style Against A Wartime Love Triangle - News India Times",
-    "Vicky Kaushal Recalls Ranbir’s Advice on Working With Bhansali - IndiaWest",
-    "Sanjay Leela Bhansali’s Love & War Debuts Official Trailer Ahead of January 21 Release - The Hype Magazine",
-    "Ranbir Kapoor, Vicky Kaushal Become Romantic Rivals Over Alia Bhatt in Sanjay Leela Bhansali’s Spectacular ‘Love & War’ Trailer (EXCLUSIVE) - www.wtyefm.com",
-    "More Than A Love Triangle: The Ranbir-Vicky Dynamic In Love & War - MensXP"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T20:21:45+00:00",
-  "run": "49158966056",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Sanjay Leela Bhansali's Love & War Story Background & Trivia\" for a long video (score 95)",
-  "detail": {
-   "why": "Bollywood mega-trailers consistently trigger immense curiosity and search volume across Bangladeshi audiences.",
-   "audience": "Bollywood movie buffs and mainstream entertainment consumers in Bangladesh (millions potential reach)"
-  }
- },
- {
-  "t": "2026-12-13T20:21:45+00:00",
-  "run": "49158966056",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ‘Love & War’ Trailer Puts Bhansali’s Grand Style Against A Wartime Love Triangle - News India Times (News India Times, Sun, 13 Dec 2026)\n- Vicky Kaushal Recalls Ranbir’s Advice on Working With Bhansali - IndiaWest (IndiaWest, Sun, 13 Dec 2026)\n- Sanjay Leela Bhansali’s Love & War Debuts Official Trailer Ahead of January 21 Release - The Hype Magazine (The Hype Magazine, Fri, 11 Dec 2026)\n- Ranbir Kapoor, Vicky Kaushal Become Romantic Rivals Over Alia Bhatt in Sanjay Leela Bhansali’s Spectacular ‘Love & War’ Trailer (EXCLUSIVE) - www.wtyefm.com (www.wtyefm.com, Thu, 10 Dec 2026)\n- More Than A Love Triangle: The Ranbir-Vicky Dynamic In Love & War - MensXP (MensXP, Sun, 13 Dec 2026)\n- ‘Love & War’ trailer: Ranbir "
-  }
- },
- {
-  "t": "2026-12-13T20:22:48+00:00",
-  "run": "49158966056",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 1727 tokens in, 3125 out"
- },
- {
-  "t": "2026-12-13T20:22:48+00:00",
-  "run": "49158966056",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 22 scenes",
-  "detail": {
-   "title": "Love & War পেছনের অজানা গল্প: বানসালির মহাকাব্যিক সিনেমা"
-  }
- },
- {
-  "t": "2026-12-13T20:23:15+00:00",
-  "run": "49158966056",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-13T20:24:53+00:00",
-  "run": "49158966056",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/22 ready (66s so far, 5 AI pictures)"
- },
- {
   "t": "2026-12-13T20:25:26+00:00",
   "run": "49158966056",
   "step": "render",
@@ -7879,6 +7658,221 @@
  {
   "t": "2026-12-16T08:04:41+00:00",
   "run": "49749382039",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T08:25:40+00:00",
+  "run": "49752985675",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T08:25:40+00:00",
+  "run": "49752985675",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T08:25:40+00:00",
+  "run": "49752985675",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 13 views in total"
+ },
+ {
+  "t": "2026-12-16T08:25:41+00:00",
+  "run": "49752985675",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-16T08:25:41+00:00",
+  "run": "49752985675",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-16T08:25:41+00:00",
+  "run": "49752985675",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "india national cricket team vs sri lanka national cricket team match scorecard (2,000+)",
+    "india vs south africa (2,000+)",
+    "সালাহউদ্দিন আহমেদ (500+)",
+    "bahrain vs bhutan (500+)",
+    "adelaide strikers vs sydney thunder match scorecard (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T08:25:42+00:00",
+  "run": "49752985675",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (3,087,511/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (885,762/h)",
+    "GTA 6 Without Breaking Any Laws! (257,916/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (196,691/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (132,726/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T08:25:43+00:00",
+  "run": "49752985675",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T08:26:46+00:00",
+  "run": "49752985675",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4639 tokens in, 1521 out"
+ },
+ {
+  "t": "2026-12-16T08:26:46+00:00",
+  "run": "49752985675",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Early 2000s Pop Stardom and the Price of Paparazzi Culture\" (score 74, trend: justin timberlake)"
+ },
+ {
+  "t": "2026-12-16T08:26:47+00:00",
+  "run": "49752985675",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Justin Timberlake says it’s unfair to blame his song for Britney Spears’ mental health decline - Los Angeles Times",
+    "Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era - Billboard",
+    "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together - Rolling Stone",
+    "Justin Timberlake Remembers Britney Spears’s Abortion Differently - The Cut",
+    "Justin Timberlake Documentary Sparks Britney Spears Backlash - LAmag"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T08:26:47+00:00",
+  "run": "49752985675",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Early 2000s Pop Stardom and the Price of Paparazzi Culture\" for a long video (score 74)",
+  "detail": {
+   "why": "Docu-style explainers covering 2000s pop culture evolution provide safe, engaging long-form watch time.",
+   "audience": "Western pop culture enthusiasts and documentary fans in urban Bangladesh (500K+ potential)"
+  }
+ },
+ {
+  "t": "2026-12-16T08:26:47+00:00",
+  "run": "49752985675",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Justin Timberlake says it’s unfair to blame his song for Britney Spears’ mental health decline - Los Angeles Times (Los Angeles Times, Wed, 16 Dec 2026)\n- Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era - Billboard (Billboard, Tue, 15 Dec 2026)\n- Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together - Rolling Stone (Rolling Stone, Tue, 15 Dec 2026)\n- Justin Timberlake Remembers Britney Spears’s Abortion Differently - The Cut (The Cut, Tue, 15 Dec 2026)\n- Justin Timberlake Documentary Sparks Britney Spears Backlash - LAmag (LAmag, Tue, 15 Dec 2026)\n- Justin Timberlake Speaks Out for the First Time About Britn"
+  }
+ },
+ {
+  "t": "2026-12-16T08:26:51+00:00",
+  "run": "49752985675",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T08:28:15+00:00",
+  "run": "49752985675",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2552 tokens in, 3898 out"
+ },
+ {
+  "t": "2026-12-16T08:28:15+00:00",
+  "run": "49752985675",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 22 scenes",
+  "detail": {
+   "title": "Britney Spears ও Justin Timberlake: পাপারাজ্জি যুগের অন্ধকার সত্যি! 📸"
+  }
+ },
+ {
+  "t": "2026-12-16T08:29:08+00:00",
+  "run": "49752985675",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-16T08:33:35+00:00",
+  "run": "49752985675",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/22 ready (81s so far, 2 real photos, 3 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T08:34:09+00:00",
+  "run": "49752985675",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 10/22 ready (154s so far, 2 real photos, 8 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T08:34:39+00:00",
+  "run": "49752985675",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 15/22 ready (221s so far, 3 real photos, 12 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T08:35:13+00:00",
+  "run": "49752985675",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 20/22 ready (281s so far, 3 real photos, 17 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T08:35:21+00:00",
+  "run": "49752985675",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 22/22 ready (300s so far, 3 real photos, 19 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T08:36:31+00:00",
+  "run": "49752985675",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 300 seconds, 38.2 MB"
+ },
+ {
+  "t": "2026-12-16T08:36:36+00:00",
+  "run": "49752985675",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-16T14:00:00+00:00"
+ },
+ {
+  "t": "2026-12-16T08:36:36+00:00",
+  "run": "49752985675",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
