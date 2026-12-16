@@ -1,33 +1,5 @@
 [
  {
-  "t": "2026-12-14T17:19:35+00:00",
-  "run": "49346087370",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-14T17:40:07+00:00",
-  "run": "49350450848",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-14T17:40:07+00:00",
-  "run": "49350450848",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-14T17:40:10+00:00",
-  "run": "49350450848",
-  "step": "upload",
-  "level": "error",
-  "msg": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
- },
- {
   "t": "2026-12-14T17:40:10+00:00",
   "run": "49350450848",
   "step": "learn",
@@ -8077,6 +8049,34 @@
  {
   "t": "2026-12-16T15:34:32+00:00",
   "run": "49834322112",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T15:43:22+00:00",
+  "run": "49836266677",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T15:43:22+00:00",
+  "run": "49836266677",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T15:43:22+00:00",
+  "run": "49836266677",
+  "step": "plan",
+  "level": "info",
+  "msg": "Fast mode: next short video from 22:46 (2 still to make before the 2 PM reset, one every 1.5 h)"
+ },
+ {
+  "t": "2026-12-16T15:43:22+00:00",
+  "run": "49836266677",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
