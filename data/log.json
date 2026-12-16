@@ -2,46 +2,6 @@
  {
   "t": "2026-12-13T20:51:47+00:00",
   "run": "49162224414",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/Tsy82sbx6pg (public)"
- },
- {
-  "t": "2026-12-13T20:51:47+00:00",
-  "run": "49162224414",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2026-12-13T20:51:47+00:00",
-  "run": "49162224414",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-13T20:51:47+00:00",
-  "run": "49162224414",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "palace vs man utd (10,000+)",
-    "hoffenheim vs bayern munich standings (5,000+)",
-    "werder vs leverkusen (2,000+)",
-    "napoli vs milan (1,000+)",
-    "usa vs jamaica (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-13T20:51:47+00:00",
-  "run": "49162224414",
   "step": "trends",
   "level": "info",
   "msg": "YouTube trending BD: 50 videos",
@@ -7873,6 +7833,34 @@
  {
   "t": "2026-12-16T09:38:21+00:00",
   "run": "49765944190",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T09:59:28+00:00",
+  "run": "49769664809",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T09:59:28+00:00",
+  "run": "49769664809",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T09:59:28+00:00",
+  "run": "49769664809",
+  "step": "plan",
+  "level": "info",
+  "msg": "Last video was made under 3.0h ago, spacing them out (5 still to make today)"
+ },
+ {
+  "t": "2026-12-16T09:59:28+00:00",
+  "run": "49769664809",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
