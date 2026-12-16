@@ -172,7 +172,7 @@ a{color:var(--acc)}
 </main>
 <div id="toast" role="status"></div>
 <script>
-const VERSION='v8';
+const VERSION='v9';
 let CLOCK=0;const NOW=()=>Date.now()+CLOCK;  // server time, so a wrong computer clock does not matter
 fetch(location.pathname,{method:'HEAD',cache:'no-store'}).then(r=>{const d=Date.parse(r.headers.get('date'));if(d&&Math.abs(d-Date.now())>120000){CLOCK=d-Date.now();if(typeof render==='function')render()}}).catch(()=>{});
 window.addEventListener('error',e=>{try{toast('Page error: '+e.message,1)}catch(_){}});
@@ -302,7 +302,7 @@ async function renderRuns(){
 }
 function renderLib(){
   const v=Object.values(D.videos).sort((a,b)=>b.created.localeCompare(a.created));
-  $('#lib').innerHTML=`<thead><tr><th></th><th>Title</th><th>Status</th><th>Views</th><th>Links</th></tr></thead><tbody>`+(v.length?v.map(x=>`<tr><td><img src="${esc(x.thumb)}" alt=""></td><td><b>${esc(x.title_youtube)}</b><div class="meta">${x.type==='short'?'Short':'Long'} · ${esc(ago(x.created))}</div></td><td>${esc(x.status)}${x.errors?`<div class="meta">${esc(x.errors.at(-1))}</div>`:''}</td><td>${fmt(x.stats?.total_views)}${x.stats?` <span class="meta">(YT ${fmt(x.stats.yt_views)} · FB ${fmt(x.stats.fb_views)})</span>`:''}</td><td>${x.yt_id?`<a href="https://youtu.be/${esc(x.yt_id)}">YouTube</a> `:''}${x.fb_id?`<a href="https://www.facebook.com/${esc(x.fb_id)}">Facebook</a> `:''}<a href="${esc(x.url)}">File</a></td></tr>`).join(''):'<tr><td colspan="5" class="empty">No videos yet.</td></tr>')+'</tbody>';
+  $('#lib').innerHTML=`<thead><tr><th></th><th>Title</th><th>Status</th><th>Views</th><th>Links</th></tr></thead><tbody>`+(v.length?v.map(x=>`<tr><td><img src="${esc(x.thumb)}" alt=""></td><td><b>${esc(x.title_youtube)}</b><div class="meta">${x.type==='short'?'Short':'Long'} · ${esc(ago(x.created))}</div></td><td>${esc(x.status)}${x.errors?`<div class="meta">${esc(x.errors.at(-1))}</div>`:''}</td><td>${fmt(x.stats?.total_views)}${x.stats?.yt_avg_pct!=null?` <span class="meta">${Math.round(x.stats.yt_avg_pct)}% watched · ${x.stats.yt_subs>=0?'+':''}${x.stats.yt_subs} subs</span>`:''}</td><td>${x.yt_id?`<a href="https://youtu.be/${esc(x.yt_id)}">YouTube</a> `:''}${x.fb_id?`<a href="https://www.facebook.com/${esc(x.fb_id)}">Facebook</a> `:''}<a href="${esc(x.url)}">File</a></td></tr>`).join(''):'<tr><td colspan="5" class="empty">No videos yet.</td></tr>')+'</tbody>';
 }
 function renderSettings(){
   if(document.activeElement?.closest('#sf'))return;const c=D.ctl;
@@ -323,6 +323,10 @@ function renderViewers(){
    (f.requests&&f.requests.length?`<h3>Viewers asked for</h3><p>${f.requests.map(esc).join(' · ')}</p>`:'')+
    (reps.length?`<h3>Latest replies</h3>`+reps.map(e=>`<div class="bar"><span>“${esc(e.detail.comment||'')}”</span><b>↳ ${esc(e.detail.reply)}</b></div>`).join(''):'')+
    `<p class="muted">Last checked ${esc(ago(f.checked))}</p>`;
+  const a=D.analytics||{};
+  $('#fb').insertAdjacentHTML('beforeend',`<h3>YouTube Analytics</h3>`+(a.error?`<p class="muted">${esc(a.error)}</p>`:!a.totals?'<p class="muted">Not read yet.</p>':
+    `<div class="kpis"><div class="kpi"><b>${fmt(a.totals.views)}</b><span>views</span></div><div class="kpi"><b>${fmt(a.totals.estimatedMinutesWatched)}</b><span>minutes watched</span></div><div class="kpi"><b>+${fmt((a.totals.subscribersGained||0)-(a.totals.subscribersLost||0))}</b><span>subscribers</span></div></div>`+
+    (a.traffic?`<p><b>Where views come from:</b> ${Object.entries(a.traffic).map(([k,n])=>esc(k)+' '+fmt(n)).join(' · ')}</p>`:'')+`<p class="muted">YouTube's numbers are 1-3 days behind. Checked ${esc(ago(a.checked))}.</p>`));
 }
 function render(){renderTop();renderQueue();renderAnalysis();renderViewers();renderUsage();renderLog();renderLib();renderSettings();renderHealth()}
 async function load(){
@@ -333,8 +337,8 @@ async function load(){
 async function loadInner(){
   if(KEY&&!loadInner.probed){loadInner.probed=true;const owner=REPO.split('/')[0];
     try{await api('/contents/control.json',{repo:owner+'/trend-data',cache:'no-cache'});DREPO=owner+'/trend-data'}catch(e){}}
-  const [ctl,videos,trends,usage,log,health,status,feedback]=await Promise.all([read('control.json',{}),read('data/videos.json',{}),read('data/trends.json',{}),read('data/usage.json',{days:{}}),read('data/log.json',[]),read('data/health.json',{}),read('data/status.json',{}),read('data/feedback.json',{})]);
-  D={ctl,videos,trends,usage,log,health,status,feedback};render();renderRuns();
+  const [ctl,videos,trends,usage,log,health,status,feedback,analytics]=await Promise.all([read('control.json',{}),read('data/videos.json',{}),read('data/trends.json',{}),read('data/usage.json',{days:{}}),read('data/log.json',[]),read('data/health.json',{}),read('data/status.json',{}),read('data/feedback.json',{}),read('data/analytics.json',{})]);
+  D={ctl,videos,trends,usage,log,health,status,feedback,analytics};render();renderRuns();
 }
 $('#power').addEventListener('click',async()=>{
   if(!D||!D.ctl){toast('Still loading your data. Wait a few seconds and tap again.',1);return}

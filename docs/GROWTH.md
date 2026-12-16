@@ -49,9 +49,9 @@ Last updated: 2026-12-16.
 
 | Step | Why it matters | How |
 |---|---|---|
-| **Verify the channel by phone** | Raises the daily upload limit (2 videos failed on 2026-12-14 because of it), and allows custom thumbnails on long videos | https://www.youtube.com/verify, then enter your phone number and the SMS code |
+| ~~Verify the channel by phone~~ | Done (already verified, 2026-12-16) | |
 | **Connect the Facebook Page** | In Bangladesh, Facebook Reels reach far more people than YouTube for a new creator. The engine can post every video there too, for free | Ask Claude to "connect Facebook" |
-| **Add YouTube Analytics** | The engine can then learn from watch time, retention and subscribers gained per video, not just views | Ask Claude to "add YouTube Analytics" (one login with the channel's Gmail) |
+| **Add YouTube Analytics** | The engine learns from watch time, % watched and subscribers gained per video, not just views | Being connected on 2026-12-16: `tools/connect_analytics.py` |
 | **Share each new video once** | The first viewers in the first hour decide how far YouTube pushes a video. Real people from your Facebook, WhatsApp and Messenger count | Share the link. Never ask people to "watch and like for support" in bulk, and never use exchange groups |
 | **Pin the first comment** | Pinned questions get more replies, which helps the video | YouTube Studio → Comments → ⋮ → Pin |
 | **Channel art** | A clear logo and banner make people subscribe | YouTube Studio → Customisation |

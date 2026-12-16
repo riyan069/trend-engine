@@ -2,6 +2,18 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16: YouTube Analytics
+- New helper `tools/connect_analytics.py`: a one-time login that adds read-only YouTube Analytics access to the existing
+  login (upload, comments and playlists keep working). The new key is written to a file, never shown, and goes into the
+  `YT_REFRESH_TOKEN` secret.
+- The engine reads YouTube Analytics every 6 hours: watch time, % of each video watched, average watch time,
+  subscribers gained and lost, shares, and where views come from (Shorts feed, search, suggested videos and so on). It's saved in `data/analytics.json`.
+- Video scoring now rewards videos people watch to the end and videos that bring subscribers, not just views. The script
+  writer is told which videos were watched longest, so it copies their hooks and pacing.
+- Dashboard v9: a "YouTube Analytics" part in **Viewers** (views, minutes watched, subscribers, traffic sources), and
+  % watched and subscribers per video in **Videos**.
+- The owner's channel is already phone-verified (2026-12-16). Facebook will be connected later.
+
 ## 2026-12-16: growth upgrade
 
 **Problems found** (checked on the live data):

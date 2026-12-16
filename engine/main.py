@@ -222,6 +222,17 @@ def learn_notes(videos, ytpop, feedback):
         lines.append("- Trending titles with the most engaged audiences: " + "; ".join(f'"{x["title"][:80]}"' for x in hot))
     if feedback.get("summary"):
         lines.append(f"- What our viewers say: {feedback['summary']}")
+    watched = [v for v in videos.values() if (v.get("stats") or {}).get("yt_avg_pct") is not None]
+    if len(watched) >= 3:
+        watched.sort(key=lambda v: v["stats"]["yt_avg_pct"], reverse=True)
+        lines.append("- Videos people watched longest (% of the video watched): " + "; ".join(
+            f'"{v["title_youtube"][:60]}" {v["stats"]["yt_avg_pct"]:.0f}%' for v in watched[:3])
+            + ". Watched least: " + "; ".join(f'"{v["title_youtube"][:60]}" {v["stats"]["yt_avg_pct"]:.0f}%'
+                                               for v in watched[-2:])
+            + ". Copy the hook and pacing of the long-watched ones.")
+    traffic = load("analytics.json", {}).get("traffic")
+    if traffic:
+        lines.append(f"- Where our views come from: {traffic}")
     return "\n".join(lines) if len(lines) > 1 else ""
 
 
@@ -306,6 +317,56 @@ def engage(ctl, videos, yt, h):
     save("feedback.json", fb)
     if sent:
         log("comments", f"Replied to {sent} viewers ({done_today + sent}/{cap} today)")
+
+
+TRAFFIC_NAMES = {"SHORTS": "Shorts feed", "YT_SEARCH": "YouTube search", "RELATED_VIDEO": "suggested videos",
+                 "SUBSCRIBER": "subscribers", "EXT_URL": "links outside YouTube", "YT_CHANNEL": "channel page",
+                 "BROWSE": "home page", "PLAYLIST": "playlists", "NOTIFICATION": "notifications",
+                 "NO_LINK_OTHER": "direct or unknown", "YT_OTHER_PAGE": "other YouTube pages", "HASHTAGS": "hashtag pages",
+                 "END_SCREEN": "end screens", "SOUND_PAGE": "sound pages"}
+
+
+def learn_analytics(ctl, videos, h):
+    """Every 6 hours: watch time, % watched, subscribers gained per video and where views come from."""
+    if not h["youtube"]:
+        return
+    an = load("analytics.json", {})
+    now = now_utc()
+    wait = 12 if an.get("error") else 6
+    if now - (parse_iso(an.get("checked", "")) or now - dt.timedelta(days=1)) < dt.timedelta(hours=wait):
+        return
+    an["checked"] = iso()
+    posted = {v["yt_id"]: v for v in videos.values() if v.get("yt_id") and v["status"] == "posted"}
+    if not posted:
+        save("analytics.json", an)
+        return
+    start = min(parse_iso(v["posted"]) for v in posted.values() if v.get("posted")).date().isoformat()
+    end = now.date().isoformat()
+    try:
+        ya = upload.analytics_client()
+        rows = upload.video_analytics(ya, list(posted), start, end)
+        an["traffic"] = {TRAFFIC_NAMES.get(k, k): n for k, n in upload.channel_traffic(ya, start, end).items()}
+        an["totals"] = upload.channel_totals(ya, start, end)
+        an.pop("error", None)
+    except Exception as e:
+        msg = str(e)
+        an["error"] = ("not connected yet: run tools/connect_analytics.py" if "insufficient" in msg.lower()
+                       or "403" in msg or "scope" in msg.lower() else msg[:200])
+        log("learn", f"YouTube Analytics unavailable ({an['error'][:120]})", "warn")
+        save("analytics.json", an)
+        return
+    for vid, r in rows.items():
+        s = posted[vid].setdefault("stats", {})
+        s.update({"yt_avg_pct": round(float(r.get("averageViewPercentage", 0)), 1),
+                  "yt_avg_sec": round(float(r.get("averageViewDuration", 0)), 1),
+                  "yt_minutes": round(float(r.get("estimatedMinutesWatched", 0)), 1),
+                  "yt_subs": int(r.get("subscribersGained", 0)) - int(r.get("subscribersLost", 0)),
+                  "yt_shares": int(r.get("shares", 0))})
+    an["videos"] = len(rows)
+    save("analytics.json", an)
+    log("learn", f"YouTube Analytics: {len(rows)} videos, {an['totals'].get('views', 0)} views, "
+                 f"{an['totals'].get('subscribersGained', 0)} subscribers gained since {start}",
+        traffic=an["traffic"])
 
 
 # ---------- 4: generate ----------
@@ -513,6 +574,7 @@ def main():
         apply_decisions(ctl, videos)
         do_uploads(ctl, videos, yt, h)
         refresh_stats(ctl, videos, yt, h)
+        learn_analytics(ctl, videos, h)
         engage(ctl, videos, yt, h)
         if not (h["gemini"] and h["footage"]):
             log("plan", "Add the Gemini key and a Pixabay (or Pexels) key to start making videos", "warn")

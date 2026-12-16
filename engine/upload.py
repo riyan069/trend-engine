@@ -7,15 +7,62 @@ from .util import log, use
 YT_SCOPES = None  # use whatever scopes the saved login was granted
 
 
-def youtube_client():
+def _creds():
     cid, sec, tok = (os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
     if not (cid and sec and tok):
         return None
     from google.oauth2.credentials import Credentials
+    return Credentials(None, refresh_token=tok, token_uri="https://oauth2.googleapis.com/token",
+                       client_id=cid, client_secret=sec, scopes=YT_SCOPES)
+
+
+def youtube_client():
+    creds = _creds()
+    if not creds:
+        return None
     from googleapiclient.discovery import build
-    creds = Credentials(None, refresh_token=tok, token_uri="https://oauth2.googleapis.com/token",
-                        client_id=cid, client_secret=sec, scopes=YT_SCOPES)
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+def analytics_client():
+    """YouTube Analytics (needs the login from tools/connect_analytics.py). Has its own free quota."""
+    creds = _creds()
+    if not creds:
+        return None
+    from googleapiclient.discovery import build
+    return build("youtubeAnalytics", "v2", credentials=creds, cache_discovery=False)
+
+
+VIDEO_METRICS = ("views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,"
+                 "subscribersGained,subscribersLost,likes,shares,comments")
+
+
+def video_analytics(ya, ids, start, end):
+    """Per-video watch time, % watched, subscribers gained and shares (data is 1-3 days behind)."""
+    out = {}
+    for i in range(0, len(ids), 50):
+        res = ya.reports().query(ids="channel==MINE", startDate=start, endDate=end, metrics=VIDEO_METRICS,
+                                 dimensions="video", filters="video==" + ",".join(ids[i:i + 50]),
+                                 maxResults=200, sort="-views").execute()
+        cols = [h["name"] for h in res.get("columnHeaders", [])]
+        for row in res.get("rows", []):
+            r = dict(zip(cols, row))
+            out[r["video"]] = r
+    return out
+
+
+def channel_traffic(ya, start, end):
+    """Where views come from: Shorts feed, YouTube search, suggested videos, external, ..."""
+    res = ya.reports().query(ids="channel==MINE", startDate=start, endDate=end, metrics="views",
+                             dimensions="insightTrafficSourceType", sort="-views").execute()
+    return {row[0]: row[1] for row in res.get("rows", [])}
+
+
+def channel_totals(ya, start, end):
+    res = ya.reports().query(ids="channel==MINE", startDate=start, endDate=end,
+                             metrics="views,estimatedMinutesWatched,subscribersGained,subscribersLost").execute()
+    cols = [h["name"] for h in res.get("columnHeaders", [])]
+    return dict(zip(cols, (res.get("rows") or [[0] * len(cols)])[0]))
 
 
 def youtube_upload(yt, v, file, thumb, privacy):

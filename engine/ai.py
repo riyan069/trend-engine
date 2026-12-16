@@ -87,7 +87,11 @@ RULES = """Hard rules:
 def score(v):
     """How well one of our videos did: views, plus extra weight for likes and comments (engagement)."""
     s = v.get("stats") or {}
-    return s.get("total_views", 0) + 20 * s.get("yt_likes", 0) + 60 * s.get("yt_comments", 0)
+    views = s.get("total_views", 0)
+    if s.get("yt_avg_pct") is not None:   # YouTube Analytics: reward videos people actually watch to the end
+        views *= 0.5 + min(s["yt_avg_pct"], 150) / 100
+    return (views + 20 * s.get("yt_likes", 0) + 60 * s.get("yt_comments", 0)
+            + 300 * s.get("yt_subs", 0) + 40 * s.get("yt_shares", 0))
 
 
 def _perf_line(v):
@@ -95,7 +99,9 @@ def _perf_line(v):
     views = max(s.get("total_views", 0), 1)
     return (f'{v["topic"]} ({v["type"]}): {s.get("total_views", 0)} views, {s.get("yt_likes", 0)} likes, '
             f'{s.get("yt_comments", 0)} comments ({1000 * (s.get("yt_likes", 0) + s.get("yt_comments", 0)) / views:.0f} '
-            f'engagements per 1000 views)')
+            f'engagements per 1000 views)'
+            + (f', watched {s["yt_avg_pct"]:.0f}% on average ({s.get("yt_avg_sec", 0):.0f}s), '
+               f'+{s.get("yt_subs", 0)} subscribers' if s.get("yt_avg_pct") is not None else ''))
 
 
 def rank_trends(ctl, gtrends, ytpop, history, recent_topics, feedback=None, demand=None):
