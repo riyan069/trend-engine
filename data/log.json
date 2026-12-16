@@ -7709,5 +7709,192 @@
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-16T02:49:52+00:00",
+  "run": "49704790241",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-16T02:49:52+00:00",
+  "run": "49704790241",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-16T02:49:52+00:00",
+  "run": "49704790241",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-16T02:49:52+00:00",
+  "run": "49704790241",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "al-ahli saudi fc vs al-ettifaq standings (1,000+)",
+    "লিওনেল মেসি (500+)",
+    "বাংলাদেশ জাতীয় ক্রিকেট দল (500+)",
+    "silver palace redeem codes (200+)",
+    "প্রধান শিক্ষক (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T02:49:53+00:00",
+  "run": "49704790241",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (3,229,477/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (920,778/h)",
+    "GTA 6 Without Breaking Any Laws! (262,719/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (202,593/h)",
+    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (133,985/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T02:49:53+00:00",
+  "run": "49704790241",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T02:50:38+00:00",
+  "run": "49704790241",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4581 tokens in, 1577 out"
+ },
+ {
+  "t": "2026-12-16T02:50:38+00:00",
+  "run": "49704790241",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Bangladeshi Fast Bowlers Entering the IPL Auction Shortlist\" (score 96, trend: ipl auction 2027)"
+ },
+ {
+  "t": "2026-12-16T02:50:39+00:00",
+  "run": "49704790241",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "How to watch IPL 2027 mini-auction show: Start time, TV channel, live streaming and broadcast details - Yahoo Sports",
+    "IPL 2027 auction players list - Olympics",
+    "Which team has the biggest purse in IPL 2027 mini auction? - Yahoo Sports",
+    "IPL 2027 auction: Full list of players set to go under the hammer in Goa, with base prices and sets | Cricket - Hindustan Times",
+    "IPL 2027 auction hit by fresh withdrawals! Who's pulled out? - Rediff.com"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-16T02:50:39+00:00",
+  "run": "49704790241",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Bangladeshi Fast Bowlers Entering the IPL Auction Shortlist\" for a short video (score 96)",
+  "detail": {
+   "why": "Bangladeshi players entering international franchise auctions always generates intense national pride, debate, and rapid viral shares.",
+   "audience": "Bangladeshi cricket fans, IPL followers, sports enthusiasts (est. 1.5M+ potential reach across BD)."
+  }
+ },
+ {
+  "t": "2026-12-16T02:50:39+00:00",
+  "run": "49704790241",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- How to watch IPL 2027 mini-auction show: Start time, TV channel, live streaming and broadcast details - Yahoo Sports (Yahoo Sports, Tue, 15 Dec 2026)\n- IPL 2027 auction players list - Olympics (Olympics, Mon, 14 Dec 2026)\n- Which team has the biggest purse in IPL 2027 mini auction? - Yahoo Sports (Yahoo Sports, Tue, 15 Dec 2026)\n- IPL 2027 auction: Full list of players set to go under the hammer in Goa, with base prices and sets | Cricket - Hindustan Times (Hindustan Times, Wed, 16 Dec 2026)\n- IPL 2027 auction hit by fresh withdrawals! Who's pulled out? - Rediff.com (Rediff.com, Tue, 15 Dec 2026)\n- IPL 2027 auction: the what, when, where and how - Cricinfo (Cricinfo, Mon, 14 Dec 2026)\n- How to watch IPL 2027 au"
+  }
+ },
+ {
+  "t": "2026-12-16T02:50:39+00:00",
+  "run": "49704790241",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T02:50:59+00:00",
+  "run": "49704790241",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-16T02:52:19+00:00",
+  "run": "49704790241",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 3108 tokens in, 1282 out"
+ },
+ {
+  "t": "2026-12-16T02:52:19+00:00",
+  "run": "49704790241",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "IPL Auction-এ নাহিদ ও তাসকিন! ⚡"
+  }
+ },
+ {
+  "t": "2026-12-16T02:52:37+00:00",
+  "run": "49704790241",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-16T02:53:36+00:00",
+  "run": "49704790241",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (39s so far, 4 real photos, 1 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T02:53:43+00:00",
+  "run": "49704790241",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (47s so far, 4 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-16T02:54:00+00:00",
+  "run": "49704790241",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 47 seconds, 7.7 MB"
+ },
+ {
+  "t": "2026-12-16T02:54:03+00:00",
+  "run": "49704790241",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-16T11:00:00+00:00"
+ },
+ {
+  "t": "2026-12-16T02:54:03+00:00",
+  "run": "49704790241",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
  }
 ]
