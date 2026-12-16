@@ -1,4 +1,5 @@
 """Trend sources: Google Trends (RSS) and YouTube trending (Data API)."""
+import datetime as dt
 import re
 import xml.etree.ElementTree as ET
 import requests
@@ -63,6 +64,61 @@ def youtube_popular(yt, region):
     out.sort(key=lambda x: x["views_per_hour"], reverse=True)
     log("trends", f"YouTube trending {region}: {len(out)} videos",
         top=[f'{x["title"][:60]} ({x["views_per_hour"]:,}/h)' for x in out[:5]])
+    return out
+
+
+def _secs(iso_dur):
+    m = re.match(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso_dur or "")
+    if not m:
+        return 0
+    d, h, mi, se = (int(x or 0) for x in m.groups())
+    return d * 86400 + h * 3600 + mi * 60 + se
+
+
+def viral_videos(yt, region="BD", lang="bn", days=4):
+    """The most-viewed Bangla Shorts of the last few days plus trending long videos, with their top comments.
+    Costs about 110 YouTube API units (1 search = 100), so the engine runs it once a day."""
+    since = (now_utc() - dt.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    ids = []
+    for q in ("shorts", "বাংলা"):
+        res = yt.search().list(part="id", type="video", q=q, regionCode=region, relevanceLanguage=lang,
+                               order="viewCount", publishedAfter=since, maxResults=50,
+                               videoDuration="short" if q == "shorts" else "any").execute()
+        use("yt_units", 100)
+        ids += [i["id"]["videoId"] for i in res.get("items", []) if i["id"].get("videoId")]
+        if q == "shorts" and len(ids) >= 30:
+            break                      # enough: save 100 units
+    pop = yt.videos().list(part="id", chart="mostPopular", regionCode=region, maxResults=25).execute()
+    ids += [i["id"] for i in pop.get("items", [])]
+    use("yt_units", 1)
+    out, now = [], now_utc()
+    ids = list(dict.fromkeys(ids))
+    for i in range(0, len(ids), 50):
+        res = yt.videos().list(part="snippet,statistics,contentDetails", id=",".join(ids[i:i + 50])).execute()
+        use("yt_units", 1)
+        for v in res.get("items", []):
+            st, sn = v.get("statistics", {}), v["snippet"]
+            views = int(st.get("viewCount", 0))
+            pub = parse_iso(sn["publishedAt"].replace("Z", "+00:00"))
+            hours = max(1, (now - pub).total_seconds() / 3600) if pub else 24
+            secs = _secs(v.get("contentDetails", {}).get("duration"))
+            out.append({"id": v["id"], "title": sn["title"], "channel": sn["channelTitle"], "seconds": secs,
+                        "format": "short" if secs <= 180 else "long", "views": views,
+                        "views_per_hour": int(views / hours),
+                        "likes_per_1000_views": round(1000 * int(st.get("likeCount", 0)) / max(views, 1), 1),
+                        "comments_per_1000_views": round(1000 * int(st.get("commentCount", 0)) / max(views, 1), 1),
+                        "description_start": (sn.get("description") or "")[:160],
+                        "tags": (sn.get("tags") or [])[:8], "language": sn.get("defaultAudioLanguage", "")})
+    out.sort(key=lambda x: x["views_per_hour"], reverse=True)
+    for v in [x for x in out if x["format"] == "short"][:4] + [x for x in out if x["format"] == "long"][:2]:
+        try:
+            res = yt.commentThreads().list(part="snippet", videoId=v["id"], order="relevance", maxResults=8,
+                                           textFormat="plainText").execute()
+            use("yt_units", 1)
+            v["top_comments"] = [c["snippet"]["topLevelComment"]["snippet"]["textDisplay"][:140]
+                                 for c in res.get("items", [])]
+        except Exception:
+            pass
     return out
 
 

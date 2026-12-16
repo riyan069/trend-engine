@@ -23,6 +23,11 @@ Last updated: 2026-12-16.
 - It skips topics that only a trailer, live stream or match clip can satisfy, plus politics and tragedies.
 - It learns from the channel's own winners: views plus likes and comments, and what commenters ask for.
 
+### 1b. Copies what goes viral (since 2026-12-16)
+- Once a day, it studies the most-viewed Bangla Shorts and trending videos of the last few days, and their comments.
+  It writes a "viral playbook": title formulas, hooks, hot topic types, the best length and comment triggers.
+  Every new video follows it. See `data/playbook.json`.
+
 ### 2. Gets found in search
 - It puts the exact phrase people type at the start of the title, as the first tag, and in the first line of the description.
 - It adds an **English title and description** (a YouTube translation), so people searching in English can also find
@@ -54,7 +59,7 @@ Last updated: 2026-12-16.
 | **Add YouTube Analytics** | The engine learns from watch time, % watched and subscribers gained per video, not just views | Being connected on 2026-12-16: `tools/connect_analytics.py` |
 | **Share each new video once** | The first viewers in the first hour decide how far YouTube pushes a video. Real people from your Facebook, WhatsApp and Messenger count | Share the link. Never ask people to "watch and like for support" in bulk, and never use exchange groups |
 | **Pin the first comment** | Pinned questions get more replies, which helps the video | YouTube Studio → Comments → ⋮ → Pin |
-| **Channel art** | A clear logo and banner make people subscribe | YouTube Studio → Customisation |
+| **Channel art** | A clear logo, banner and description make the channel look trustworthy | Ready in `branding/`: upload `logo.png` and `banner.png`, and paste the text from `branding/CHANNEL_TEXT.md` (YouTube Studio → Customisation) |
 
 ## Honest expectations
 - Growth on YouTube is uneven: most videos get little, and then one gets picked up.

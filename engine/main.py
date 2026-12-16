@@ -230,6 +230,15 @@ def learn_notes(videos, ytpop, feedback):
             + ". Watched least: " + "; ".join(f'"{v["title_youtube"][:60]}" {v["stats"]["yt_avg_pct"]:.0f}%'
                                                for v in watched[-2:])
             + ". Copy the hook and pacing of the long-watched ones.")
+    pb = load("playbook.json", {}).get("playbook") or {}
+    if pb:
+        lines.append("- VIRAL PLAYBOOK (from today's most-viewed Bangla videos; follow it closely):")
+        for k, label in (("title_formulas", "Title formulas that go viral"), ("hook_patterns", "Hooks that stop the scroll"),
+                         ("do", "Do"), ("avoid", "Avoid"), ("comment_triggers", "Make people comment by")):
+            if pb.get(k):
+                lines.append(f"  - {label}: " + " | ".join(str(x) for x in pb[k][:8]))
+        if pb.get("our_gap"):
+            lines.append(f"  - Our biggest gap vs viral videos: {pb['our_gap']}")
     traffic = load("analytics.json", {}).get("traffic")
     if traffic:
         lines.append(f"- Where our views come from: {traffic}")
@@ -317,6 +326,37 @@ def engage(ctl, videos, yt, h):
     save("feedback.json", fb)
     if sent:
         log("comments", f"Replied to {sent} viewers ({done_today + sent}/{cap} today)")
+
+
+def update_playbook(ctl, videos, yt, h):
+    """Once a day: study the most-viewed recent Bangla videos (about 110 API units, only if uploads stay covered)."""
+    if not (yt and h["youtube"]):
+        return
+    pb = load("playbook.json", {})
+    now = now_utc()
+    if now - (parse_iso(pb.get("checked", "")) or now - dt.timedelta(days=2)) < dt.timedelta(hours=20):
+        return
+    pac = ZoneInfo("America/Los_Angeles")
+    day = now.astimezone(pac).date()
+    posted = sum(1 for v in videos.values() if v.get("posted") and parse_iso(v["posted"]).astimezone(pac).date() == day)
+    total = int(ctl.get("shorts_per_day", 3)) + int(ctl.get("long_per_day", 1))
+    if yt_units_left() - 1600 * max(0, total - posted) < 230:
+        return                          # keep the units for today's uploads; try after the next reset
+    pb["checked"] = iso()
+    try:
+        vids = trends.viral_videos(yt, ctl["region"], "bn")
+        ours = [{"title": v["title_youtube"], "type": v["type"], "views": (v.get("stats") or {}).get("total_views", 0),
+                 "watched_pct": (v.get("stats") or {}).get("yt_avg_pct"), "subs": (v.get("stats") or {}).get("yt_subs")}
+                for v in sorted(videos.values(), key=lambda v: v.get("posted") or "", reverse=True)
+                if v["status"] == "posted"][:15]
+        pb["playbook"] = ai.viral_playbook(ctl, vids, ours)
+        pb["top"] = [{k: x[k] for k in ("title", "channel", "format", "seconds", "views", "views_per_hour")}
+                     for x in vids[:15]]
+        log("learn", f"Studied {len(vids)} viral videos: {(pb['playbook'] or {}).get('summary', '')[:200]}",
+            gap=(pb["playbook"] or {}).get("our_gap"))
+    except Exception as e:
+        log("learn", f"Viral video study failed: {str(e)[:200]}", "warn")
+    save("playbook.json", pb)
 
 
 TRAFFIC_NAMES = {"SHORTS": "Shorts feed", "YT_SEARCH": "YouTube search", "RELATED_VIDEO": "suggested videos",
@@ -442,7 +482,9 @@ def generate(ctl, videos, yt, kind):
         raise RuntimeError("No trend data available this hour")
     feedback = load("feedback.json", {})
     demand = trends.search_demand([t["title"] for t in gt[:12]], ctl["region"])
-    ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback, demand)
+    pbk = load("playbook.json", {}).get("playbook") or {}
+    ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback, demand,
+                            {k: pbk.get(k) for k in ("summary", "hot_topic_types", "our_gap")} if pbk else None)
     cands = ranked.get("candidates", [])
     analysis = {"time": iso(), "run": os.environ.get("GITHUB_RUN_ID", "local"), "summary": ranked.get("summary", ""),
                 "google_trends": gt[:20], "youtube_trending": yp[:20], "candidates": cands, "made": kind}
@@ -575,6 +617,7 @@ def main():
         do_uploads(ctl, videos, yt, h)
         refresh_stats(ctl, videos, yt, h)
         learn_analytics(ctl, videos, h)
+        update_playbook(ctl, videos, yt, h)
         engage(ctl, videos, yt, h)
         if not (h["gemini"] and h["footage"]):
             log("plan", "Add the Gemini key and a Pixabay (or Pexels) key to start making videos", "warn")

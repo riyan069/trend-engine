@@ -104,7 +104,7 @@ def _perf_line(v):
                f'+{s.get("yt_subs", 0)} subscribers' if s.get("yt_avg_pct") is not None else ''))
 
 
-def rank_trends(ctl, gtrends, ytpop, history, recent_topics, feedback=None, demand=None):
+def rank_trends(ctl, gtrends, ytpop, history, recent_topics, feedback=None, demand=None, playbook=None):
     perf = sorted([v for v in history if v.get("stats")], key=score, reverse=True)
     best = [_perf_line(v) for v in perf[:5]]
     worst = [_perf_line(v) for v in perf[-5:]] if len(perf) > 5 else []
@@ -129,6 +129,7 @@ Topics our viewers asked for: {(feedback or {}).get('requests') or 'none yet'}
 Learn from all of this: favour topics and formats like our winners, the topics viewers ask for, and trending
 videos with high engagement (likes and comments per 1000 views show a passionate audience), avoid what flopped.
 Topics we already covered recently (do not repeat): {recent_topics or 'none'}
+What is going viral in Bangla right now and why (our own study of the most-viewed recent videos): {playbook or 'not studied yet'}
 
 {RULES}
 
@@ -148,6 +149,33 @@ Return JSON: {{"summary": "2 sentences on what is trending and why",
 Every candidate MUST be one of the trends in the two lists above: copy its title exactly into "trend".
 Never invent a topic that is not in the lists. Sort by score, highest first."""
     return gemini(prompt, ctl.get("gemini_model"), step="analyse")
+
+
+def viral_playbook(ctl, vids, ours):
+    """Study what makes today's most-viewed Bangla videos spread, and turn it into rules for our videos."""
+    prompt = f"""You are a YouTube growth analyst. Below are the most-viewed recent videos watched in {ctl['region']}
+(mostly Bangla), sorted by views per hour since upload, with their length, engagement, opening lines of the
+description, tags and top viewer comments. Then our own small channel's videos with their results.
+
+VIRAL VIDEOS:
+{json.dumps(vids[:40], ensure_ascii=False)}
+
+OUR VIDEOS (title, views, % watched, subscribers gained):
+{json.dumps(ours, ensure_ascii=False)}
+
+Work out WHY the viral ones spread: title formulas and words, emotions (shock, pride, curiosity, humour, fear of
+missing out), topics and formats, length, how the first seconds probably grab attention (judge from titles,
+descriptions and comments), and what makes viewers comment. Only patterns a FACELESS channel made of photos,
+captions and a voice-over can copy, and never politics. Compare with our videos: what do we do differently?
+
+Return JSON: {{"summary": "3 sentences: what is going viral now and why",
+"title_formulas": ["5-8 fill-in-the-blank title formulas in Bangla that the viral titles use"],
+"hook_patterns": ["5-8 first-sentence patterns that stop the scroll, in Bangla with an example"],
+"hot_topic_types": ["6-10 kinds of topics that get the most views per hour right now"],
+"best_short_seconds": number, "comment_triggers": ["3-5 ways the viral videos make people comment"],
+"do": ["5-8 concrete rules for our next videos"], "avoid": ["3-5 things that hurt us or that do not work"],
+"our_gap": "one sentence: the biggest difference between us and the viral videos"}}"""
+    return gemini(prompt, ctl.get("gemini_model"), step="playbook")
 
 
 def research(ctl, topic, angle, news_fn=None, query=None):

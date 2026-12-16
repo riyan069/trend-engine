@@ -2,6 +2,16 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-16: learning from viral videos, channel branding
+- **Viral playbook** (new, `update_playbook` in the engine): once a day it finds the most-viewed Bangla Shorts of the last
+  4 days (YouTube search), plus trending videos in Bangladesh and their top comments. Gemini works out why they spread:
+  title formulas, scroll-stopping hooks, hot topic types, the best Short length, what makes people comment, and
+  the biggest gap between them and us. Saved in `data/playbook.json`. The topic ranker and script writer follow it.
+  Cost: about 110 YouTube API units a day. It runs only when today's uploads still have enough units left; otherwise it waits for the next reset.
+- **Channel branding:** `tools/make_branding.py` makes `branding/logo.png` (profile picture) and `branding/banner.png`.
+  `branding/CHANNEL_TEXT.md` has the channel description and keywords. YouTube does not let apps change the profile
+  picture, so the owner uploads these in YouTube Studio.
+
 ## 2026-12-16 16:25 Dhaka: old videos replaced
 - At the owner's request, the 2 finished videos made before the upgrades were removed and not posted: the IPL auction
   Short (Nahid and Taskin), due at 17:00, and the Britney Spears and Justin Timberlake long video, due at 20:00. Their files were deleted.
