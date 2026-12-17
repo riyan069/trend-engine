@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-15T23:41:07+00:00",
-  "run": "49675652022",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-15T23:41:48+00:00",
-  "run": "49675652022",
-  "step": "images",
-  "level": "warn",
-  "msg": "Wikimedia is busy, skipped photo File:Jonathan Trott1.jpg"
- },
- {
-  "t": "2026-12-15T23:42:43+00:00",
-  "run": "49675652022",
-  "step": "images",
-  "level": "warn",
-  "msg": "Wikimedia is busy, skipped photo File:Jonathan Trott1.jpg"
- },
- {
-  "t": "2026-12-15T23:42:53+00:00",
-  "run": "49675652022",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (40s so far, 3 real photos, 2 AI pictures)"
- },
- {
-  "t": "2026-12-15T23:42:59+00:00",
-  "run": "49675652022",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (49s so far, 3 real photos, 3 AI pictures)"
- },
- {
   "t": "2026-12-15T23:43:17+00:00",
   "run": "49675652022",
   "step": "render",
@@ -7969,6 +7934,41 @@
  {
   "t": "2026-12-17T07:49:58+00:00",
   "run": "50004165682",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T07:58:41+00:00",
+  "run": "50005454986",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T07:58:41+00:00",
+  "run": "50005454986",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T07:58:42+00:00",
+  "run": "50005454986",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 23 views in total"
+ },
+ {
+  "t": "2026-12-17T07:58:42+00:00",
+  "run": "50005454986",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T07:58:42+00:00",
+  "run": "50005454986",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
