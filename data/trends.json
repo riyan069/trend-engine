@@ -1,25 +1,25 @@
 {
- "time": "2026-12-17T09:49:14+00:00",
- "run": "50024236804",
- "summary": "Audiences in Bangladesh are heavily driven by rapid cricket stories, viral AI video breakthroughs, mega cinema spectacles, and fascinating historical curiosities. Choosing fresh sports biographies, tech innovations, and historical facts offers a clear curiosity gap that faceless Bangla explainer videos can instantly capture.",
+ "time": "2026-12-17T10:36:03+00:00",
+ "run": "50031711689",
+ "summary": "Cricket auction fairy-tales and entertainment buzz are captivating Bangladeshi audiences today, alongside deep curiosity regarding historical lore and viral tech tools. Creators can capture high engagement by blending inspiring sports underdog stories with fascinating cultural and architectural deep-dives in Bangla.",
  "google_trends": [
   {
    "title": "arosa sc vs atlético madrid",
-   "searches": 1000,
+   "searches": 2000,
    "news": [
     "Preview: Arosa vs Atletico Madrid - prediction, team news, lineups",
-    "Arnau’s historic night leads Atlético into the Copa del Rey’s last 16"
+    "Ratings: Arnau Ortiz poker steers Atlético to comfortable Copa win"
    ],
    "started": "2026-12-17T09:40:00+00:00"
   },
   {
-   "title": "emilio gay",
+   "title": "তারা সুতারিয়া",
    "searches": 1000,
    "news": [
-    "Tribe called up to Test squad as McKinney heads home with fractured finger",
-    "England reshuffle squad on eve of first South Africa Test | ICC World Test Championship"
+    "কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা",
+    "এপি ধিলোঁকে চুমু খাওয়ায় জাহ্নবীর কটাক্ষ, ‘নিজের চরকায় তেল দে’, পালটা তারা সুতারিয়ার, বলিউডে ফের কেচ্ছা!"
    ],
-   "started": "2026-12-17T08:10:00+00:00"
+   "started": "2026-12-17T10:10:00+00:00"
   },
   {
    "title": "kling 4.5 preview",
@@ -29,6 +29,33 @@
     "Kling AI Launches Kling 4.5 Preview, Bringing 45-Second Video Generation and Cost-effective Draft Mode to Creators"
    ],
    "started": "2026-12-17T08:30:00+00:00"
+  },
+  {
+   "title": "15",
+   "searches": 200,
+   "news": [
+    "'We've Addressed It': Mike McCarthy Says Steelers Understand 'Urgency' Needed To Fix Their Issues",
+    "'Turn the page' approach for the offense"
+   ],
+   "started": "2026-12-17T09:30:00+00:00"
+  },
+  {
+   "title": "nvidia ceo jensen huang",
+   "searches": 200,
+   "news": [
+    "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings"
+   ],
+   "started": "2026-12-17T09:20:00+00:00"
+  },
+  {
+   "title": "nikhil chaudhary",
+   "searches": 200,
+   "news": [
+    "Indian-origin Australian cricketer Nikhil Chaudhary lands dream IPL deal with Punjab Kings",
+    "Chaudhary's hopes high after 'best moment of his life'"
+   ],
+   "started": "2026-12-17T09:10:00+00:00"
   },
   {
    "title": "রফতানি",
@@ -44,45 +71,18 @@
    "searches": 200,
    "news": [
     "এমপিও শিক্ষকদের ডিসেম্বরের বেতন বিল সাবমিটের নির্দেশ",
-    "ফরিদপুরে গাঁজাসহ আটক ৩, ইজিবাইক জব্দ"
+    "গেজেট না হওয়ায় ডিসেম্বরেও নতুন পে-স্কেলে বেতন পাচ্ছেন না এমপিওভুক্ত শিক্ষক-কর্মচারীরা"
    ],
    "started": "2026-12-17T08:20:00+00:00"
   },
   {
-   "title": "15",
+   "title": "siddharth joon cricketer",
    "searches": 100,
    "news": [
-    "NFL Week 15 television maps: Titans vs. Colts",
-    "Cam Ward & Anthony Richardson FACE OFF as Tennessee Titans Look to SWEEP Indianapolis Colts"
+    "How Siddharth Joon became a serial six-hitter, and worth 19.75 crore",
+    "Joon's six-hitting journey from dusty Delhi grounds to making millions in the auction"
    ],
-   "started": "2026-12-17T09:30:00+00:00"
-  },
-  {
-   "title": "nvidia ceo jensen huang",
-   "searches": 100,
-   "news": [
-    "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-    "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings"
-   ],
-   "started": "2026-12-17T09:20:00+00:00"
-  },
-  {
-   "title": "nikhil chaudhary",
-   "searches": 100,
-   "news": [
-    "Nehal Wadhera is a Knight! He will play for KKR at INR 6 Crore",
-    "Nehal Wadhera's 6 Crore Deal, Nikhil Chaudhary's IPL Selection: Coach Charanjit Shares Insights"
-   ],
-   "started": "2026-12-17T09:10:00+00:00"
-  },
-  {
-   "title": "mitchell owen",
-   "searches": 100,
-   "news": [
-    "Six and out: Serious injury fears for Canes’ finals hero",
-    "Mitch Owen retires injured after thumping six"
-   ],
-   "started": "2026-12-17T09:00:00+00:00"
+   "started": "2026-12-17T09:50:00+00:00"
   },
   {
    "title": "রজনীকান্ত",
@@ -98,262 +98,262 @@
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 92275830,
-   "views_per_hour": 1807692,
+   "views": 92523388,
+   "views_per_hour": 1788461,
    "likes_per_1000_views": 7.9,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 129012636,
-   "views_per_hour": 757565,
+   "views": 129021561,
+   "views_per_hour": 754572,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
    "channel": "Warner Bros.",
-   "views": 36298275,
-   "views_per_hour": 173830,
+   "views": 36303430,
+   "views_per_hour": 173284,
    "likes_per_1000_views": 7.8,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11",
    "channel": "Techno Gamerz",
-   "views": 9401940,
-   "views_per_hour": 91907,
+   "views": 9422854,
+   "views_per_hour": 91496,
    "likes_per_1000_views": 28.8,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
    "channel": "ProBoiz 95",
-   "views": 1672373,
-   "views_per_hour": 80367,
-   "likes_per_1000_views": 20.8,
-   "comments_per_1000_views": 2.9
+   "views": 1769977,
+   "views_per_hour": 82338,
+   "likes_per_1000_views": 20.2,
+   "comments_per_1000_views": 2.8
   },
   {
    "title": "Avengers: Doomsday | In Theaters December 18",
    "channel": "Marvel Entertainment",
-   "views": 17581932,
-   "views_per_hour": 78897,
+   "views": 17627566,
+   "views_per_hour": 78859,
    "likes_per_1000_views": 12.7,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "KING Trailer Review | Yogi Bolta Hai",
    "channel": "YOGI BOLTA HAI",
-   "views": 1634814,
-   "views_per_hour": 33507,
+   "views": 1637888,
+   "views_per_hour": 33103,
    "likes_per_1000_views": 22.8,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "King Shahrukh Khan Trailer REVIEW | Deeksha Sharma",
    "channel": "Filmi Indian",
-   "views": 1442340,
-   "views_per_hour": 30493,
-   "likes_per_1000_views": 16.6,
+   "views": 1446246,
+   "views_per_hour": 30138,
+   "likes_per_1000_views": 16.5,
    "comments_per_1000_views": 3.9
   },
   {
    "title": "New Song 2026 | New Hindi Song | Tere Bina  Sanam | Emran Hashmi | Kriti Sanon | New Song",
    "channel": "Prakash Jojawar",
-   "views": 1605937,
-   "views_per_hour": 29272,
+   "views": 1613932,
+   "views_per_hour": 29054,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "KING Trailer • Reaction",
    "channel": "thePJ",
-   "views": 1468831,
-   "views_per_hour": 29040,
-   "likes_per_1000_views": 29.8,
+   "views": 1472746,
+   "views_per_hour": 28727,
+   "likes_per_1000_views": 29.7,
    "comments_per_1000_views": 2.8
   },
   {
    "title": "King Trailer is Shocking!",
    "channel": "FlickVerse",
-   "views": 1232616,
-   "views_per_hour": 26518,
+   "views": 1233805,
+   "views_per_hour": 26157,
    "likes_per_1000_views": 22.6,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 4244929,
-   "views_per_hour": 22306,
+   "views": 4259520,
+   "views_per_hour": 22302,
    "likes_per_1000_views": 5.8,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Wait… King trailer is actually GOOD?",
    "channel": "BnfTV",
-   "views": 978228,
-   "views_per_hour": 21740,
-   "likes_per_1000_views": 26.7,
+   "views": 979719,
+   "views_per_hour": 21446,
+   "likes_per_1000_views": 26.6,
    "comments_per_1000_views": 2.0
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 2161675,
-   "views_per_hour": 21344,
+   "views": 2180984,
+   "views_per_hour": 21390,
    "likes_per_1000_views": 7.5,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "KING Trailer Review",
    "channel": "PJ Explained",
-   "views": 959707,
-   "views_per_hour": 20273,
+   "views": 961022,
+   "views_per_hour": 20010,
    "likes_per_1000_views": 21.8,
    "comments_per_1000_views": 1.5
   },
   {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 6400976,
-   "views_per_hour": 17570,
+   "views": 6412143,
+   "views_per_hour": 17568,
    "likes_per_1000_views": 2.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "King Trailer REVIEW | Suraj Kumar ",
    "channel": "Suraj Kumar",
-   "views": 766265,
-   "views_per_hour": 16294,
+   "views": 767050,
+   "views_per_hour": 16075,
    "likes_per_1000_views": 33.8,
    "comments_per_1000_views": 3.3
   },
   {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 4614387,
-   "views_per_hour": 13803,
+   "views": 4626940,
+   "views_per_hour": 13812,
    "likes_per_1000_views": 3.8,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "যে গান শুনে কেঁদেছে হাজারো মানুষ 😭| নিজের চিন্তা নিজে কর Ver 2 |  Joynal Zain",
    "channel": "Joynal Zain",
-   "views": 5052916,
-   "views_per_hour": 12925,
+   "views": 5060913,
+   "views_per_hour": 12923,
    "likes_per_1000_views": 2.3,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 Moto Doctor Gives Patlu a Painful Injection💉😂 Indian Theft Auto Simulator #gameplay ",
    "channel": "Offer Games",
-   "views": 3957226,
-   "views_per_hour": 11527,
+   "views": 3979738,
+   "views_per_hour": 11569,
    "likes_per_1000_views": 1.8,
    "comments_per_1000_views": 0.0
   }
  ],
  "candidates": [
   {
-   "trend": "নাহিদ রানা",
-   "topic": "Nahid Rana's express 150+ km/h bowling mechanics and global rise",
-   "angle": "How Bangladesh's speed demon Nahid Rana consistently clocks 150 km/h and why world cricket scouts are watching him closely.",
+   "trend": "nikhil chaudhary",
+   "topic": "Nikhil Chaudhary's Inspiring Cricket Journey",
+   "angle": "How an Indian-origin courier delivery boy in Brisbane turned into a Big Bash sensation and bagged a dream IPL contract with Punjab Kings.",
    "best_format": "short",
-   "score": 92,
-   "audience": "Bangladeshi cricket fans, youth, sports enthusiasts (3M+ addressable)",
-   "signals": "Trending high on Bangla Wikipedia with 367 deep-dive page views; high organic interest among youth.",
-   "why": "Raw fast bowling is the most viral sporting hook in South Asia, and Nahid Rana is currently the biggest native excitement.",
+   "score": 88,
+   "audience": "Cricket lovers and youth in Bangladesh inspired by underdog sports journeys (~1.5M potential viewers).",
+   "signals": "Google Trends breakout with strong YouTube search queries ('nikhil chaudhary bbl', 'nikhil chaudhary ipl').",
+   "why": "Bangladeshi cricket fans have immense appetite for dramatic rags-to-riches T20 league breakthroughs.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "nikhil chaudhary",
-   "topic": "Nikhil Chaudhary's fairy-tale cricket journey to the IPL",
-   "angle": "From working odd courier jobs in Australia to bagging a multi-crore IPL contract: The incredible grit of Nikhil Chaudhary.",
+   "trend": "siddharth joon cricketer",
+   "topic": "Siddharth Joon's ₹19.75 Crore IPL Auction Sensation",
+   "angle": "The unreal rise of unknown power-hitter Siddharth Joon from dusty local Delhi tournaments to a record 19.75 crore auction jackpot.",
    "best_format": "short",
-   "score": 88,
-   "audience": "Cricket lovers, aspiring athletes, inspirational story seekers (2M+)",
-   "signals": "Google Trends BD breakout with 100+ queries; extensive YT search suggestions like 'nikhil chaudhary ipl' and 'nikhil chaudhary batting'.",
-   "why": "Underdog rags-to-riches sports stories with an IPL connection generate massive watch time and high comment rates.",
+   "score": 85,
+   "audience": "Die-hard IPL followers and sports fans across Bangladesh (~1M viewers).",
+   "signals": "Google Trends surge, heavy media coverage highlighting his explosive six-hitting record.",
+   "why": "Staggering auction valuations trigger viral curiosity and debate among cricket enthusiasts.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "তারা সুতারিয়া",
+   "topic": "Tara Sutaria's Music Video Buzz & Social Media Storm",
+   "angle": "The real story behind Tara Sutaria and AP Dhillon's viral music video chemistry and why it ignited widespread debate across social platforms.",
+   "best_format": "short",
+   "score": 82,
+   "audience": "Pop culture fans, Bollywood followers, and Gen Z social media scrollers (~1.2M viewers).",
+   "signals": "1000+ Google searches with high YouTube autocomplete queries ('তারা সুতারিয়া গান', 'tara sutaria and ap dhillon').",
+   "why": "Celebrity pop-culture gossip and music video controversies consistently drive huge short-form views.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "kling 4.5 preview",
-   "topic": "Kling 4.5 AI video generation features",
-   "angle": "Can AI replace video creators? Kling 4.5's mind-blowing 45-second generations explained in simple Bangla.",
-   "best_format": "short",
-   "score": 85,
-   "audience": "Tech enthusiasts, freelance creators, youth exploring AI tools (1M+)",
-   "signals": "500 breakout searches on Google Trends BD; high curiosity for generative AI updates.",
-   "why": "AI video tools spark instant visual awe and curiosity about the future of content creation.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "রজনীকান্ত",
-   "topic": "Rajinikanth's iconic aura and historic stage reunion",
-   "angle": "What happens when Rajinikanth, Salman Khan, and Mithun Chakraborty share a single stage? Untold facts behind the mega gathering.",
-   "best_format": "short",
-   "score": 81,
-   "audience": "Cinema fans, retro pop-culture lovers across Bengal (2M+)",
-   "signals": "Trending in Google Trends BD; dominant Bangla search terms for Rajinikanth movies and clips.",
-   "why": "Cross-industry superstar encounters evoke powerful nostalgia and excitement across Bangladeshi pop-culture lovers.",
+   "topic": "Kling 4.5 AI Video Generation Breakthrough",
+   "angle": "How the new Kling 4.5 AI generates hyper-realistic 45-second cinematic video clips and what it means for digital creators.",
+   "best_format": "long",
+   "score": 80,
+   "audience": "Tech enthusiasts, freelance video editors, and AI creators in Bangladesh (~500K viewers).",
+   "signals": "Google Trends surge (500 searches) and major global tech publications announcing the model.",
+   "why": "Bangladeshi youth are eager to adopt cutting-edge AI tools for video production and monetization.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "বাংলা সালতানাত",
-   "topic": "The economic and naval power of the Bengal Sultanate",
-   "angle": "3 shocking facts about the medieval Bengal Sultanate that made Bengal one of the wealthiest regions in world history.",
+   "topic": "The Golden Economic Era of the Bengal Sultanate",
+   "angle": "Why foreign travelers once called medieval Bengal 'the Paradise of Nations'—exploring the immense trade wealth, independent coins, and naval shipyards of the Bengal Sultanate.",
    "best_format": "long",
-   "score": 79,
-   "audience": "History buffs, students, general curious Bangladeshi viewers (1.5M+)",
-   "signals": "Ranked #2 on Bangla Wikipedia yesterday with 2,762 page views.",
-   "why": "Bengali audiences have immense pride and fascination for medieval Bengal's forgotten global wealth and trade dominance.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "emilio gay",
-   "topic": "Emilio Gay's dual-national cricket career and sudden Test spotlight",
-   "angle": "Who is Emilio Gay? The prolific county batter balancing Italian cricket roots and a sudden Test call-up.",
-   "best_format": "short",
-   "score": 75,
-   "audience": "Die-hard cricket followers and stats nerds (800K+)",
-   "signals": "1,000 searches on Google Trends BD; numerous specific YouTube searches for his batting technique.",
-   "why": "Unusual sports trivia and unique multinational player stories perform strongly when viewers search the player's name.",
+   "score": 78,
+   "audience": "History lovers, students, and curious general viewers across Bangladesh (~800K viewers).",
+   "signals": "Over 2,760 pageviews yesterday on Bangla Wikipedia, ranking in the top trending articles.",
+   "why": "Historical pride and fascinating economic facts about Bengal's golden age generate high watch-time and comments.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
-   "topic": "Chilling urban legends and hidden structures in Minecraft",
-   "angle": "3 creepy abandoned structure myths in Minecraft that players thought were fake—until they actually found them.",
+   "topic": "Minecraft Urban Legends and Creepypastas",
+   "angle": "The psychological reasons why millions of gamers remain terrified yet obsessed with abandoned Minecraft myths like Herobrine and Null.",
    "best_format": "short",
-   "score": 73,
-   "audience": "Teenagers, mobile & PC gamers, mystery lore fans (1M+)",
-   "signals": "Over 1.67M views and 80K views/hr on YouTube with high engagement (20.8 likes per 1k views).",
-   "why": "Mystery-driven gaming myths tap directly into teenage curiosity and boast high completion rates.",
+   "score": 76,
+   "audience": "Teenagers, mobile gamers, and Minecraft enthusiasts in Bangladesh (~700K viewers).",
+   "signals": "Trending #5 on YouTube with 82,000+ views per hour and strong engagement (20+ likes per 1k views).",
+   "why": "Gaming lore and eerie mystery explainers trigger irresistible click-through rates among younger audiences.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "mitchell owen",
-   "topic": "Mitchell Owen's explosive batting and freak injury heartbreak",
-   "angle": "From smashing a massive six to walking off in agony: The bittersweet drama of Mitchell Owen's explosive match.",
+   "trend": "রজনীকান্ত",
+   "topic": "Rajinikanth's Enduring Box Office Stardom",
+   "angle": "From a humble bus conductor in Bangalore to the undisputed demigod of Indian cinema—analyzing the secrets behind Rajinikanth's iconic style.",
    "best_format": "short",
-   "score": 70,
-   "audience": "T20 cricket fans, Big Bash League viewers (700K+)",
-   "signals": "Google Trends BD breakout with search queries like 'mitchell owen batting' and 'mitchell owen 155'.",
-   "why": "Dramatic instant moments combining peak athletic heroics with sudden injury create emotional, bite-sized drama.",
+   "score": 74,
+   "audience": "South Indian and Bollywood film lovers across Bangladesh (~900K viewers).",
+   "signals": "Google Trends presence and widespread YouTube searches for his Bangla-dubbed movies and life story.",
+   "why": "Rajinikanth's larger-than-life personality and timeless success story evoke intense admiration and nostalgia.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "জাতীয় স্মৃতিসৌধ",
+   "topic": "Architectural Secrets of the National Martyrs' Memorial",
+   "angle": "The hidden engineering and mathematical symbolism behind the 7 ascending triangular walls designed by architect Syed Mainul Hossain.",
+   "best_format": "short",
+   "score": 71,
+   "audience": "Students, architecture admirers, and national history seekers (~600K viewers).",
+   "signals": "Sustained high pageviews on Bangla Wikipedia following National Victory Day.",
+   "why": "Explaining the unknown architectural design philosophy of an iconic national monument creates an 'aha' moment for viewers.",
    "risk": "low",
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Nahid Rana's express 150+ km/h bowling mechanics and global rise"
+ "chosen": "Tara Sutaria's Music Video Buzz & Social Media Storm"
 }

@@ -1,376 +1,5 @@
 [
  {
-  "t": "2026-12-16T08:25:41+00:00",
-  "run": "49752985675",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-16T08:25:41+00:00",
-  "run": "49752985675",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-16T08:25:41+00:00",
-  "run": "49752985675",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "india national cricket team vs sri lanka national cricket team match scorecard (2,000+)",
-    "india vs south africa (2,000+)",
-    "সালাহউদ্দিন আহমেদ (500+)",
-    "bahrain vs bhutan (500+)",
-    "adelaide strikers vs sydney thunder match scorecard (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T08:25:42+00:00",
-  "run": "49752985675",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (3,087,511/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (885,762/h)",
-    "GTA 6 Without Breaking Any Laws! (257,916/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (196,691/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (132,726/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T08:25:43+00:00",
-  "run": "49752985675",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T08:26:46+00:00",
-  "run": "49752985675",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4639 tokens in, 1521 out"
- },
- {
-  "t": "2026-12-16T08:26:46+00:00",
-  "run": "49752985675",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Early 2000s Pop Stardom and the Price of Paparazzi Culture\" (score 74, trend: justin timberlake)"
- },
- {
-  "t": "2026-12-16T08:26:47+00:00",
-  "run": "49752985675",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Justin Timberlake says it’s unfair to blame his song for Britney Spears’ mental health decline - Los Angeles Times",
-    "Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era - Billboard",
-    "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together - Rolling Stone",
-    "Justin Timberlake Remembers Britney Spears’s Abortion Differently - The Cut",
-    "Justin Timberlake Documentary Sparks Britney Spears Backlash - LAmag"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T08:26:47+00:00",
-  "run": "49752985675",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Early 2000s Pop Stardom and the Price of Paparazzi Culture\" for a long video (score 74)",
-  "detail": {
-   "why": "Docu-style explainers covering 2000s pop culture evolution provide safe, engaging long-form watch time.",
-   "audience": "Western pop culture enthusiasts and documentary fans in urban Bangladesh (500K+ potential)"
-  }
- },
- {
-  "t": "2026-12-16T08:26:47+00:00",
-  "run": "49752985675",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Justin Timberlake says it’s unfair to blame his song for Britney Spears’ mental health decline - Los Angeles Times (Los Angeles Times, Wed, 16 Dec 2026)\n- Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era - Billboard (Billboard, Tue, 15 Dec 2026)\n- Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together - Rolling Stone (Rolling Stone, Tue, 15 Dec 2026)\n- Justin Timberlake Remembers Britney Spears’s Abortion Differently - The Cut (The Cut, Tue, 15 Dec 2026)\n- Justin Timberlake Documentary Sparks Britney Spears Backlash - LAmag (LAmag, Tue, 15 Dec 2026)\n- Justin Timberlake Speaks Out for the First Time About Britn"
-  }
- },
- {
-  "t": "2026-12-16T08:26:51+00:00",
-  "run": "49752985675",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T08:28:15+00:00",
-  "run": "49752985675",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2552 tokens in, 3898 out"
- },
- {
-  "t": "2026-12-16T08:28:15+00:00",
-  "run": "49752985675",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 22 scenes",
-  "detail": {
-   "title": "Britney Spears ও Justin Timberlake: পাপারাজ্জি যুগের অন্ধকার সত্যি! 📸"
-  }
- },
- {
-  "t": "2026-12-16T08:29:08+00:00",
-  "run": "49752985675",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-16T08:33:35+00:00",
-  "run": "49752985675",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/22 ready (81s so far, 2 real photos, 3 AI pictures)"
- },
- {
-  "t": "2026-12-16T08:34:09+00:00",
-  "run": "49752985675",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 10/22 ready (154s so far, 2 real photos, 8 AI pictures)"
- },
- {
-  "t": "2026-12-16T08:34:39+00:00",
-  "run": "49752985675",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 15/22 ready (221s so far, 3 real photos, 12 AI pictures)"
- },
- {
-  "t": "2026-12-16T08:35:13+00:00",
-  "run": "49752985675",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 20/22 ready (281s so far, 3 real photos, 17 AI pictures)"
- },
- {
-  "t": "2026-12-16T08:35:21+00:00",
-  "run": "49752985675",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 22/22 ready (300s so far, 3 real photos, 19 AI pictures)"
- },
- {
-  "t": "2026-12-16T08:36:31+00:00",
-  "run": "49752985675",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 300 seconds, 38.2 MB"
- },
- {
-  "t": "2026-12-16T08:36:36+00:00",
-  "run": "49752985675",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-16T14:00:00+00:00"
- },
- {
-  "t": "2026-12-16T08:36:36+00:00",
-  "run": "49752985675",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T08:57:18+00:00",
-  "run": "49758413487",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T08:57:18+00:00",
-  "run": "49758413487",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T08:57:18+00:00",
-  "run": "49758413487",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 38 views in total"
- },
- {
-  "t": "2026-12-16T08:57:18+00:00",
-  "run": "49758413487",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (5 still to make today)"
- },
- {
-  "t": "2026-12-16T08:57:18+00:00",
-  "run": "49758413487",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T09:17:50+00:00",
-  "run": "49762166139",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T09:17:50+00:00",
-  "run": "49762166139",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T09:17:51+00:00",
-  "run": "49762166139",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (5 still to make today)"
- },
- {
-  "t": "2026-12-16T09:17:51+00:00",
-  "run": "49762166139",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T09:38:21+00:00",
-  "run": "49765944190",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T09:38:21+00:00",
-  "run": "49765944190",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T09:38:21+00:00",
-  "run": "49765944190",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 39 views in total"
- },
- {
-  "t": "2026-12-16T09:38:21+00:00",
-  "run": "49765944190",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (5 still to make today)"
- },
- {
-  "t": "2026-12-16T09:38:21+00:00",
-  "run": "49765944190",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T09:59:28+00:00",
-  "run": "49769664809",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T09:59:28+00:00",
-  "run": "49769664809",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T09:59:28+00:00",
-  "run": "49769664809",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (5 still to make today)"
- },
- {
-  "t": "2026-12-16T09:59:28+00:00",
-  "run": "49769664809",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T10:20:06+00:00",
-  "run": "49773587992",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T10:20:06+00:00",
-  "run": "49773587992",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T10:20:06+00:00",
-  "run": "49773587992",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 11 views in total"
- },
- {
-  "t": "2026-12-16T10:20:07+00:00",
-  "run": "49773587992",
-  "step": "learn",
-  "level": "info",
-  "msg": "YouTube Analytics: 4 videos, 27 views, 2 subscribers gained since 2026-12-13",
-  "detail": {
-   "traffic": {
-    "channel page": 11,
-    "Shorts feed": 7,
-    "other YouTube pages": 5,
-    "links outside YouTube": 4,
-    "direct or unknown": 0
-   }
-  }
- },
- {
-  "t": "2026-12-16T10:20:07+00:00",
-  "run": "49773587992",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 23:00. The short video for it will be made from 21:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-16T10:20:07+00:00",
-  "run": "49773587992",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-16T10:41:02+00:00",
   "run": "49774647955",
   "step": "start",
@@ -8344,6 +7973,462 @@
  {
   "t": "2026-12-17T10:20:28+00:00",
   "run": "50030145054",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T10:29:14+00:00",
+  "run": "50031711689",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T10:29:14+00:00",
+  "run": "50031711689",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T10:29:15+00:00",
+  "run": "50031711689",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "arosa sc vs atlético madrid (2,000+)",
+    "তারা সুতারিয়া (1,000+)",
+    "kling 4.5 preview (500+)",
+    "15 (200+)",
+    "nvidia ceo jensen huang (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T10:29:15+00:00",
+  "run": "50031711689",
+  "step": "plan",
+  "level": "info",
+  "msg": "Breakout trend just appeared: \"তারা সুতারিয়া\" (1,000+ searches). Making a video now to be first",
+  "detail": {
+   "new": [
+    "তারা সুতারিয়া"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T10:29:15+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-17T10:29:15+00:00",
+  "run": "50031711689",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "arosa sc vs atlético madrid (2,000+)",
+    "তারা সুতারিয়া (1,000+)",
+    "kling 4.5 preview (500+)",
+    "15 (200+)",
+    "nvidia ceo jensen huang (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T10:29:15+00:00",
+  "run": "50031711689",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,788,461/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (754,572/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (173,284/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (91,496/h)",
+    "Testing Secret Minecraft Abandoned Myths That Are Actually R (82,338/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T10:29:15+00:00",
+  "run": "50031711689",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বিজয় দিবস (বাংলাদেশ) (4,255)",
+    "বাংলা সালতানাত (2,762)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
+    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
+    "বাংলাদেশ (746)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T10:29:16+00:00",
+  "run": "50031711689",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "arosa sc vs atlético madrid": 3,
+    "তারা সুতারিয়া": 10,
+    "kling 4.5 preview": 3,
+    "15": 10,
+    "nvidia ceo jensen huang": 10,
+    "nikhil chaudhary": 10,
+    "রফতানি": 3,
+    "দ্য ডেইলি ক্যাম্পাস": 10,
+    "siddharth joon cricketer": 4,
+    "রজনীকান্ত": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T10:29:17+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:29:40+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:30:21+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:30:21+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:30:44+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:31:25+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:31:25+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:31:45+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:32:25+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:32:25+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
+ },
+ {
+  "t": "2026-12-17T10:33:59+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:36:03+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 6817 tokens in, 1459 out"
+ },
+ {
+  "t": "2026-12-17T10:36:03+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Breakout trend first: Tara Sutaria's Music Video Buzz & Social Media Storm"
+ },
+ {
+  "t": "2026-12-17T10:36:03+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Tara Sutaria's Music Video Buzz & Social Media Storm\" (score 82, trend: তারা সুতারিয়া)"
+ },
+ {
+  "t": "2026-12-17T10:36:03+00:00",
+  "run": "50031711689",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "যে কারণে জাহ্নবীকে খোঁচা দিলেন তারা সুতারিয়া - Bhorer Kagoj",
+    "‘ভাই তুই নিজেরটা সামলা’, জাহ্নবীকে খোঁচা! মঞ্চে এপী ঢিল্লোঁর সঙ্গে ‘ঘনিষ্ঠতা’ নিয়েও মুখ খুললেন তারা সুতারিয়া - Anandabazar Patrika",
+    "‘পরিকল্পিতভাবে চরিত্রহননের চেষ্টা করা হয়, দাবি তারা সুতারিয়ার - দেশ রূপান্তর",
+    "এপি ধিলোঁকে চুমু খাওয়ায় জাহ্নবীর কটাক্ষ, নিজের চরকায় তেল দে, পালটা তারা সুতারিয়ার, বলিউডে ফের কেচ্ছা! - Sangbad Pratidin",
+    "কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা - প্রথম আলো"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T10:36:03+00:00",
+  "run": "50031711689",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Tara Sutaria's Music Video Buzz & Social Media Storm\" for a short video (score 82)",
+  "detail": {
+   "why": "Celebrity pop-culture gossip and music video controversies consistently drive huge short-form views.",
+   "audience": "Pop culture fans, Bollywood followers, and Gen Z social media scrollers (~1.2M viewers)."
+  }
+ },
+ {
+  "t": "2026-12-17T10:36:03+00:00",
+  "run": "50031711689",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- যে কারণে জাহ্নবীকে খোঁচা দিলেন তারা সুতারিয়া - Bhorer Kagoj (Bhorer Kagoj, Thu, 17 Dec 2026)\n- ‘ভাই তুই নিজেরটা সামলা’, জাহ্নবীকে খোঁচা! মঞ্চে এপী ঢিল্লোঁর সঙ্গে ‘ঘনিষ্ঠতা’ নিয়েও মুখ খুললেন তারা সুতারিয়া - Anandabazar Patrika (Anandabazar Patrika, Thu, 17 Dec 2026)\n- ‘পরিকল্পিতভাবে চরিত্রহননের চেষ্টা করা হয়, দাবি তারা সুতারিয়ার - দেশ রূপান্তর (দেশ রূপান্তর, Thu, 17 Dec 2026)\n- এপি ধিলোঁকে চুমু খাওয়ায় জাহ্নবীর কটাক্ষ, নিজের চরকায় তেল দে, পালটা তারা সুতারিয়ার, বলিউডে ফের কেচ্ছা! - Sangbad Pratidin (Sangbad Pratidin, Thu, 17 Dec 2026)\n- কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা - প্রথম আলো (প্রথম আলো, Thu, 17 Dec 2026)\n- কনসার্টের ভিডিও প্রসঙ্গে তারা সুতারিয়ার ব্যাখ্যা, ‘শুধু আলিঙ্গন’ দা"
+  }
+ },
+ {
+  "t": "2026-12-17T10:36:04+00:00",
+  "run": "50031711689",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "তারা সুতারিয়া",
+    "তারা সুতারিয়া মুভি",
+    "তারা সুতারিয়া গান",
+    "tara sutaria",
+    "tara sutaria songs",
+    "tara sutaria and ap dhillon",
+    "tara sutaria movies",
+    "tara sutaria interview",
+    "tara sutaria toxic",
+    "tara sutaria song",
+    "tara sutaria fashion show",
+    "tara sutaria youtube channel"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T10:36:04+00:00",
+  "run": "50031711689",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:38:03+00:00",
+  "run": "50031711689",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4159 tokens in, 1426 out"
+ },
+ {
+  "t": "2026-12-17T10:38:03+00:00",
+  "run": "50031711689",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "তারা সুতারিয়া বনাম জাহ্নবী: আসল রহস্য কী? 😱"
+  }
+ },
+ {
+  "t": "2026-12-17T10:38:28+00:00",
+  "run": "50031711689",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-17T10:38:30+00:00",
+  "run": "50031711689",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-17T10:38:33+00:00",
+  "run": "50031711689",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:38:53+00:00",
+  "run": "50031711689",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T10:42:13+00:00",
+  "run": "50031711689",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 5346 tokens in, 217 out"
+ },
+ {
+  "t": "2026-12-17T10:42:13+00:00",
+  "run": "50031711689",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 413
+   },
+   "approved": {
+    "0": [
+     "pb26774",
+     "pb284254",
+     "pb1630",
+     "pb29322"
+    ],
+    "1": [
+     "pb207436",
+     "pb11720",
+     "pb1630",
+     "pb172"
+    ],
+    "2": [
+     "pb286879",
+     "pb205468",
+     "pb156076",
+     "pb1112"
+    ],
+    "3": [
+     "pb38084",
+     "pb204527",
+     "pb202987",
+     "pb208770"
+    ],
+    "4": [
+     "pb202987",
+     "pb174003",
+     "pb38084",
+     "pb148493"
+    ],
+    "5": [
+     "pb148493",
+     "pb130213"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T10:42:57+00:00",
+  "run": "50031711689",
+  "step": "images",
+  "level": "warn",
+  "msg": "Wikimedia is busy, skipped photo File:Tara Sutaria snapped promoting 'Heropanti 2' in Andheri (9).jpg"
+ },
+ {
+  "t": "2026-12-17T10:43:31+00:00",
+  "run": "50031711689",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (30s so far, 4 video clips, 1 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-17T10:43:38+00:00",
+  "run": "50031711689",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (37s so far, 5 video clips, 1 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-17T10:43:54+00:00",
+  "run": "50031711689",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 36.6s"
+ },
+ {
+  "t": "2026-12-17T10:43:54+00:00",
+  "run": "50031711689",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 37 seconds, 7.9 MB"
+ },
+ {
+  "t": "2026-12-17T10:43:57+00:00",
+  "run": "50031711689",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: posting right now, while the trend is fresh"
+ },
+ {
+  "t": "2026-12-17T10:44:00+00:00",
+  "run": "50031711689",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/udmV69wEoaE (public)"
+ },
+ {
+  "t": "2026-12-17T10:44:00+00:00",
+  "run": "50031711689",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'entertainment'"
+ },
+ {
+  "t": "2026-12-17T10:44:01+00:00",
+  "run": "50031711689",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-17T10:44:01+00:00",
+  "run": "50031711689",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
