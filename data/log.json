@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-16T12:07:15+00:00",
-  "run": "49792530607",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (2,758,137/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (864,749/h)",
-    "GTA 6 Without Breaking Any Laws! (254,786/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (192,964/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (131,951/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T12:07:16+00:00",
-  "run": "49792530607",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "redmi note 18 pro max": 10,
-    "kl rahul": 10,
-    "ravindra jadeja": 10,
-    "dan lawrence": 10,
-    "জাহ্নবী কাপুর": 6,
-    "17": 10,
-    "ইন্ডিয়ান প্রিমিয়ার লিগ": 10,
-    "wanindu hasaranga": 10,
-    "ওরা ১১ জন": 10,
-    "strikers": 10
-   }
-  }
- },
- {
-  "t": "2026-12-16T12:08:19+00:00",
-  "run": "49792530607",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6097 tokens in, 1539 out"
- },
- {
-  "t": "2026-12-16T12:08:19+00:00",
-  "run": "49792530607",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Redmi Note 18 Pro Max leaks and monster battery hype\" (score 92, trend: redmi note 18 pro max)"
- },
- {
-  "t": "2026-12-16T12:08:19+00:00",
-  "run": "49792530607",
-  "step": "research",
-  "level": "warn",
-  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
- },
- {
   "t": "2026-12-16T12:08:19+00:00",
   "run": "49792530607",
   "step": "research",
@@ -8413,6 +8355,41 @@
  {
   "t": "2026-12-17T11:43:56+00:00",
   "run": "50044908158",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T11:52:55+00:00",
+  "run": "50046383192",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T11:52:55+00:00",
+  "run": "50046383192",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T11:52:55+00:00",
+  "run": "50046383192",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 6 recent videos: 76 views in total"
+ },
+ {
+  "t": "2026-12-17T11:52:55+00:00",
+  "run": "50046383192",
+  "step": "plan",
+  "level": "info",
+  "msg": "Fast mode: next short video from 18:56 (1 still to make before the 2 PM reset, one every 1.5 h)"
+ },
+ {
+  "t": "2026-12-17T11:52:55+00:00",
+  "run": "50046383192",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
