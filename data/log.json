@@ -1,72 +1,5 @@
 [
  {
-  "t": "2026-12-16T15:52:19+00:00",
-  "run": "49838207406",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (2,541,916/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (844,090/h)",
-    "GTA 6 Without Breaking Any Laws! (251,837/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (189,363/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (131,241/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T15:52:19+00:00",
-  "run": "49838207406",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বিজয় দিবস (বাংলাদেশ) (3,764)",
-    "স্থূল অভ্যন্তরীণ উৎপাদন (1,219)",
-    "ফ্যামিলি কার্ড (782)",
-    "বাংলাদেশ (733)",
-    "পরীমনি (720)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T15:52:20+00:00",
-  "run": "49838207406",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "psg vs mamelodi sundowns": 4,
-    "al-fayha vs al-nassr": 10,
-    "pavan rathnayake": 10,
-    "নাহিদ রানা": 10,
-    "বিদ্যালয়": 10,
-    "pathum nissanka": 10,
-    "al fateh vs al kholood": 2,
-    "কুয়াশা": 10,
-    "bailapudi yeswanth cricketer": 3,
-    "liam livingstone ipl": 10
-   }
-  }
- },
- {
-  "t": "2026-12-16T15:52:22+00:00",
-  "run": "49838207406",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T15:56:15+00:00",
-  "run": "49838207406",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6916 tokens in, 1408 out"
- },
- {
   "t": "2026-12-16T15:56:15+00:00",
   "run": "49838207406",
   "step": "analyse",
@@ -8136,6 +8069,41 @@
  {
   "t": "2026-12-17T17:54:03+00:00",
   "run": "50119200198",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T18:02:44+00:00",
+  "run": "50121003399",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T18:02:44+00:00",
+  "run": "50121003399",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T18:02:44+00:00",
+  "run": "50121003399",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 6 recent videos: 561 views in total"
+ },
+ {
+  "t": "2026-12-17T18:02:44+00:00",
+  "run": "50121003399",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T18:02:44+00:00",
+  "run": "50121003399",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
