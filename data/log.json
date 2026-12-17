@@ -1,72 +1,5 @@
 [
  {
-  "t": "2026-12-16T10:41:55+00:00",
-  "run": "49774647955",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "india national cricket team vs sri lanka national cricket team (10,000+)",
-    "rohit sharma (2,000+)",
-    "siddharth joon (500+)",
-    "sam konstas (200+)",
-    "ভারত বনাম শ্রীলঙ্কা (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T10:41:55+00:00",
-  "run": "49774647955",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (2,879,448/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (872,820/h)",
-    "GTA 6 Without Breaking Any Laws! (255,972/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (194,381/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (132,248/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T10:41:55+00:00",
-  "run": "49774647955",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "india national cricket team vs sri lanka national cricket team": 10,
-    "rohit sharma": 10,
-    "siddharth joon": 10,
-    "sam konstas": 10,
-    "ভারত বনাম শ্রীলঙ্কা": 10,
-    "apple ios 27.3": 10,
-    "mohammed siraj": 10,
-    "cameron bancroft": 10,
-    "mark chapman": 10,
-    "in": 10
-   }
-  }
- },
- {
-  "t": "2026-12-16T10:43:27+00:00",
-  "run": "49774647955",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6223 tokens in, 1582 out"
- },
- {
-  "t": "2026-12-16T10:43:27+00:00",
-  "run": "49774647955",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"The mystery uncapped player who broke the IPL auction record\" (score 92, trend: siddharth joon)"
- },
- {
   "t": "2026-12-16T10:43:28+00:00",
   "run": "49774647955",
   "step": "research",
@@ -8434,6 +8367,41 @@
  {
   "t": "2026-12-17T10:53:08+00:00",
   "run": "50035869317",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T11:01:55+00:00",
+  "run": "50037486208",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T11:01:55+00:00",
+  "run": "50037486208",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T11:01:55+00:00",
+  "run": "50037486208",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 23 views in total"
+ },
+ {
+  "t": "2026-12-17T11:01:55+00:00",
+  "run": "50037486208",
+  "step": "plan",
+  "level": "info",
+  "msg": "Fast mode: next short video from 18:13 (2 still to make before the 2 PM reset, one every 1.5 h)"
+ },
+ {
+  "t": "2026-12-17T11:01:55+00:00",
+  "run": "50037486208",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
