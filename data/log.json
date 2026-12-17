@@ -1,58 +1,5 @@
 [
  {
-  "t": "2026-12-15T15:45:39+00:00",
-  "run": "49580032456",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "প্রতিমন্ত্রী (2,000+)",
-    "al-hazem vs al qadsiah (1,000+)",
-    "শাবনূর (500+)",
-    "সেনাপ্রধান (500+)",
-    "skydive chatgpt (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T15:45:40+00:00",
-  "run": "49580032456",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (4,254,150/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (998,434/h)",
-    "GTA 6 Without Breaking Any Laws! (272,256/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (215,177/h)",
-    "KING Trailer Review | Yogi Bolta Hai (142,331/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T15:45:40+00:00",
-  "run": "49580032456",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-15T15:46:04+00:00",
-  "run": "49580032456",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-15T15:52:44+00:00",
-  "run": "49580032456",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini took too long (ReadTimeout), trying again"
- },
- {
   "t": "2026-12-15T15:52:54+00:00",
   "run": "49580032456",
   "step": "error",
@@ -8147,6 +8094,41 @@
  {
   "t": "2026-12-17T02:36:20+00:00",
   "run": "49960630437",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T02:45:13+00:00",
+  "run": "49961801974",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T02:45:13+00:00",
+  "run": "49961801974",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T02:45:13+00:00",
+  "run": "49961801974",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 6 recent videos: 76 views in total"
+ },
+ {
+  "t": "2026-12-17T02:45:13+00:00",
+  "run": "49961801974",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T02:45:13+00:00",
+  "run": "49961801974",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
