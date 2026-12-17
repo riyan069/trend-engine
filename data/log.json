@@ -1,39 +1,5 @@
 [
  {
-  "t": "2026-12-16T17:03:17+00:00",
-  "run": "49853345605",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 6825 tokens in, 1365 out"
- },
- {
-  "t": "2026-12-16T17:03:17+00:00",
-  "run": "49853345605",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Dropped 2 ideas that were not in the trend data",
-  "detail": {
-   "ideas": [
-    "Science Behind Sudden Severe Winter Fog in Bengal",
-    "Zahir Raihan's Unsolved Cinematic Mysteries and Masterpieces"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T17:03:17+00:00",
-  "run": "49853345605",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Breakout trend first: FIFA Intercontinental Cup Final Tactical Breakdown"
- },
- {
-  "t": "2026-12-16T17:03:17+00:00",
-  "run": "49853345605",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"FIFA Intercontinental Cup Final Tactical Breakdown\" (score 95, trend: psg vs mamelodi sundowns)"
- },
- {
   "t": "2026-12-16T17:03:18+00:00",
   "run": "49853345605",
   "step": "research",
@@ -8058,6 +8024,34 @@
  {
   "t": "2026-12-17T19:11:13+00:00",
   "run": "50134903704",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T19:20:17+00:00",
+  "run": "50136659400",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T19:20:17+00:00",
+  "run": "50136659400",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T19:20:18+00:00",
+  "run": "50136659400",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T19:20:18+00:00",
+  "run": "50136659400",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
