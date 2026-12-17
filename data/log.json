@@ -1,339 +1,5 @@
 [
  {
-  "t": "2026-12-16T15:56:15+00:00",
-  "run": "49838207406",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Breakout trend first: Mamelodi Sundowns' Historic Intercontinental Cup Run"
- },
- {
-  "t": "2026-12-16T15:56:15+00:00",
-  "run": "49838207406",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Mamelodi Sundowns' Historic Intercontinental Cup Run\" (score 79, trend: psg vs mamelodi sundowns)"
- },
- {
-  "t": "2026-12-16T15:56:15+00:00",
-  "run": "49838207406",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 11 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "PSG vs. Mamelodi Sundowns 2026 livestream: How to watch FIFA Intercontinental Cup for free - Mashable",
-    "How to Watch PSG vs. Mamelodi Sundowns? Live Streaming & TV Channels for FIFA Intercontinental Cup Final - Athlon Sports",
-    "Paris Saint-Germain vs Mamelodi Sundowns: FIFA Intercontinental Cup stats & head-to-head - BBC",
-    "Watch FIFA Intercontinental Cup final 2026: FREE live streams for PSG vs Mamelodi Sundowns - TechRadar",
-    "PSG vs Mamelodi Sundowns – Match preview and team news - Yahoo Sports"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T15:56:15+00:00",
-  "run": "49838207406",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Mamelodi Sundowns' Historic Intercontinental Cup Run\" for a short video (score 79)",
-  "detail": {
-   "why": "High-volume search traffic on match day makes a quick David vs Goliath explainer highly discoverable.",
-   "audience": "Global football followers and sports quiz fans in BD"
-  }
- },
- {
-  "t": "2026-12-16T15:56:15+00:00",
-  "run": "49838207406",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- PSG vs. Mamelodi Sundowns 2026 livestream: How to watch FIFA Intercontinental Cup for free - Mashable (Mashable, Wed, 16 Dec 2026)\n- How to Watch PSG vs. Mamelodi Sundowns? Live Streaming & TV Channels for FIFA Intercontinental Cup Final - Athlon Sports (Athlon Sports, Wed, 16 Dec 2026)\n- Paris Saint-Germain vs Mamelodi Sundowns: FIFA Intercontinental Cup stats & head-to-head - BBC (BBC, Wed, 16 Dec 2026)\n- Watch FIFA Intercontinental Cup final 2026: FREE live streams for PSG vs Mamelodi Sundowns - TechRadar (TechRadar, Wed, 16 Dec 2026)\n- PSG vs Mamelodi Sundowns – Match preview and team news - Yahoo Sports (Yahoo Sports, Wed, 16 Dec 2026)\n- PSG vs Mamelodi Sundowns: Intercontinental Cup Final Preview - Opta A"
-  }
- },
- {
-  "t": "2026-12-16T15:56:16+00:00",
-  "run": "49838207406",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "psg vs mamelodi sundowns",
-    "psg vs lille",
-    "psg vs",
-    "psg vs marseille",
-    "mamelodi sundowns vs al hilal",
-    "mamelodi sundowns full match",
-    "mamelodi sundowns fifa club world cup"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T15:56:21+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T15:56:41+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T15:57:23+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T15:57:24+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T15:57:45+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T15:58:26+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T15:58:26+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T15:58:46+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T15:59:26+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T15:59:26+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
- },
- {
-  "t": "2026-12-16T16:00:56+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T16:01:17+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T16:01:57+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T16:01:57+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T16:02:18+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T16:03:01+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4219 tokens in, 1190 out"
- },
- {
-  "t": "2026-12-16T16:03:01+00:00",
-  "run": "49838207406",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "psg vs mamelodi sundowns ফাইনালে কে জিতবে? 😱"
-  }
- },
- {
-  "t": "2026-12-16T16:03:21+00:00",
-  "run": "49838207406",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-16T16:03:26+00:00",
-  "run": "49838207406",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-16T16:03:27+00:00",
-  "run": "49838207406",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T16:03:47+00:00",
-  "run": "49838207406",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T16:10:28+00:00",
-  "run": "49838207406",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini took too long (ReadTimeout), trying again"
- },
- {
-  "t": "2026-12-16T16:10:39+00:00",
-  "run": "49838207406",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4604 tokens in, 258 out"
- },
- {
-  "t": "2026-12-16T16:10:39+00:00",
-  "run": "49838207406",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 326,
-    "Wikimedia Commons": 11
-   },
-   "approved": {
-    "0": [
-     "pb41823",
-     "pb1630",
-     "pb201013",
-     "pb34411"
-    ],
-    "1": [
-     "pb158633",
-     "pb202749",
-     "pb202760",
-     "pb10827"
-    ],
-    "2": [
-     "pb1360",
-     "pb202987",
-     "pb174003",
-     "pb134872"
-    ],
-    "3": [
-     "pb103462",
-     "pb141074",
-     "pb10827",
-     "pb239964"
-    ],
-    "4": [
-     "pb201955",
-     "pb326677",
-     "pb121985",
-     "pb1630"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-16T16:10:55+00:00",
-  "run": "49838207406",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (23s so far, 5 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-16T16:11:03+00:00",
-  "run": "49838207406",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 23.3s"
- },
- {
-  "t": "2026-12-16T16:11:03+00:00",
-  "run": "49838207406",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 23 seconds, 9.4 MB"
- },
- {
-  "t": "2026-12-16T16:11:06+00:00",
-  "run": "49838207406",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: posting right now, while the trend is fresh"
- },
- {
-  "t": "2026-12-16T16:11:11+00:00",
-  "run": "49838207406",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/N10xSu7i2QM (public)"
- },
- {
-  "t": "2026-12-16T16:11:11+00:00",
-  "run": "49838207406",
-  "step": "upload",
-  "level": "info",
-  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
- },
- {
-  "t": "2026-12-16T16:11:11+00:00",
-  "run": "49838207406",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T16:34:47+00:00",
-  "run": "49844432752",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-16T16:34:47+00:00",
   "run": "49844432752",
   "step": "setup",
@@ -8104,6 +7770,380 @@
  {
   "t": "2026-12-17T18:02:44+00:00",
   "run": "50121003399",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T18:11:40+00:00",
+  "run": "50122813334",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T18:11:40+00:00",
+  "run": "50122813334",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T18:11:40+00:00",
+  "run": "50122813334",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-17T18:11:41+00:00",
+  "run": "50122813334",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "al-hilal vs abha (2,000+)",
+    "কেএনএফ (1,000+)",
+    "international league t20 (500+)",
+    "dubai capitals vs mi emirates (500+)",
+    "west indies vs pakistan (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T18:11:41+00:00",
+  "run": "50122813334",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,615,752/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (722,835/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (167,465/h)",
+    "Testing Secret Minecraft Abandoned Myths That Are Actually R (94,157/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (87,386/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T18:11:41+00:00",
+  "run": "50122813334",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বিজয় দিবস (বাংলাদেশ) (4,255)",
+    "বাংলা সালতানাত (2,762)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
+    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
+    "বাংলাদেশ (746)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T18:11:41+00:00",
+  "run": "50122813334",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "al-hilal vs abha": 1,
+    "কেএনএফ": 5,
+    "international league t20": 10,
+    "dubai capitals vs mi emirates": 10,
+    "west indies vs pakistan": 10,
+    "al-riyadh vs al-ittihad club standings": 3,
+    "পে স্কেল": 10,
+    "dubai capitals vs mi emirates match scorecard": 3,
+    "সেনাপ্রধান": 10,
+    "টিভিতে আজকের খেলা": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T18:11:41+00:00",
+  "run": "50122813334",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T18:13:04+00:00",
+  "run": "50122813334",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 6917 tokens in, 1399 out"
+ },
+ {
+  "t": "2026-12-17T18:13:04+00:00",
+  "run": "50122813334",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Minecraft Urban Legends and Hidden Game Mechanics\" (score 88, trend: Testing Secret Minecraft Abandoned Myths That Are Actually Real...)"
+ },
+ {
+  "t": "2026-12-17T18:13:05+00:00",
+  "run": "50122813334",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 0 recent news articles about the topic",
+  "detail": {
+   "headlines": []
+  }
+ },
+ {
+  "t": "2026-12-17T18:13:05+00:00",
+  "run": "50122813334",
+  "step": "research",
+  "level": "warn",
+  "msg": "No recent news found for \"Testing Secret Minecraft Abandoned Myths That Are Actually Real...\", trying the next idea"
+ },
+ {
+  "t": "2026-12-17T18:13:05+00:00",
+  "run": "50122813334",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Al Hilal's Dominant Saudi Pro League Run\" (score 85, trend: al-hilal vs abha)"
+ },
+ {
+  "t": "2026-12-17T18:13:06+00:00",
+  "run": "50122813334",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 17 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Al Hilal vs. Abha (Dec 17, 2026) Team Stats - ESPN",
+    "Al-Hilal Saudi FC vs Abha - Prediction, where to watch, kick-off time and line-ups 17-12-2026 - OneFootball",
+    "Al Hilal vs Abha: Earlier Kick-Off as Hilal Chase Al Nassr’s 40 Points - https://houseofsaud.com/",
+    "Al Hilal vs. Abha (18 Dec, 2026) Live Score - ESPN Singapore",
+    "Al Hilal vs Abha: Where to Watch, Kick-off Time, Team News and Live Stream Info - Goal.com"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T18:13:06+00:00",
+  "run": "50122813334",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Al Hilal's Dominant Saudi Pro League Run\" for a short video (score 85)",
+  "detail": {
+   "why": "Saudi Pro League discussions have huge traction in BD, and our sports breakdowns have performed reliably well.",
+   "audience": "Football fans across Bangladesh following Gulf football (Large, 300K+ reach)"
+  }
+ },
+ {
+  "t": "2026-12-17T18:13:06+00:00",
+  "run": "50122813334",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Al Hilal vs. Abha (Dec 17, 2026) Team Stats - ESPN (ESPN, Thu, 17 Dec 2026)\n- Al-Hilal Saudi FC vs Abha - Prediction, where to watch, kick-off time and line-ups 17-12-2026 - OneFootball (OneFootball, Thu, 17 Dec 2026)\n- Al Hilal vs Abha: Earlier Kick-Off as Hilal Chase Al Nassr’s 40 Points - https://houseofsaud.com/ (https://houseofsaud.com/, Thu, 17 Dec 2026)\n- Al Hilal vs. Abha (18 Dec, 2026) Live Score - ESPN Singapore (ESPN Singapore, Thu, 17 Dec 2026)\n- Al Hilal vs Abha: Where to Watch, Kick-off Time, Team News and Live Stream Info - Goal.com (Goal.com, Wed, 16 Dec 2026)\n- Al Hilal vs Abha: Saudi Pro League stats & head-to-head - BBC (BBC, Wed, 16 Dec 2026)\n- Al Hilal - Soccerway (Soccerway, Thu, 17 Dec 20"
+  }
+ },
+ {
+  "t": "2026-12-17T18:13:06+00:00",
+  "run": "50122813334",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "al hilal",
+    "al nassr afc champions league",
+    "saudi pro league al hilal",
+    "al nassr asian champions league",
+    "al nassr asian champions league final",
+    "al hilal v al nassr"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T18:13:06+00:00",
+  "run": "50122813334",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T18:13:26+00:00",
+  "run": "50122813334",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T18:14:06+00:00",
+  "run": "50122813334",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T18:14:08+00:00",
+  "run": "50122813334",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T18:14:32+00:00",
+  "run": "50122813334",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4449 tokens in, 1106 out"
+ },
+ {
+  "t": "2026-12-17T18:14:32+00:00",
+  "run": "50122813334",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "al hilal ক্লাব কীভাবে এত অপ্রতিরোধ্য হলো? 😱"
+  }
+ },
+ {
+  "t": "2026-12-17T18:14:46+00:00",
+  "run": "50122813334",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-17T18:14:48+00:00",
+  "run": "50122813334",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-17T18:14:55+00:00",
+  "run": "50122813334",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T18:15:15+00:00",
+  "run": "50122813334",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T18:15:55+00:00",
+  "run": "50122813334",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T18:15:56+00:00",
+  "run": "50122813334",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T18:16:21+00:00",
+  "run": "50122813334",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4728 tokens in, 156 out"
+ },
+ {
+  "t": "2026-12-17T18:16:21+00:00",
+  "run": "50122813334",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 316
+   },
+   "approved": {
+    "0": [
+     "pb147704",
+     "pb202749",
+     "pb202760"
+    ],
+    "1": [
+     "pb141074",
+     "pb27070",
+     "pb10827"
+    ],
+    "2": [
+     "pb5264",
+     "pb158633",
+     "pb205193"
+    ],
+    "3": [
+     "pb147704",
+     "pb202749",
+     "pb10783"
+    ],
+    "4": [
+     "pb201013",
+     "pb141074",
+     "pb8140"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T18:16:41+00:00",
+  "run": "50122813334",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (27s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-17T18:16:51+00:00",
+  "run": "50122813334",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 27.4s"
+ },
+ {
+  "t": "2026-12-17T18:16:52+00:00",
+  "run": "50122813334",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 27 seconds, 11.3 MB"
+ },
+ {
+  "t": "2026-12-17T18:16:55+00:00",
+  "run": "50122813334",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: posting right now, while the trend is fresh"
+ },
+ {
+  "t": "2026-12-17T18:16:59+00:00",
+  "run": "50122813334",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/_hWqdmw3P5U (public)"
+ },
+ {
+  "t": "2026-12-17T18:16:59+00:00",
+  "run": "50122813334",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-17T18:16:59+00:00",
+  "run": "50122813334",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
