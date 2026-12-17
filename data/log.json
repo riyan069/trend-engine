@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-15T17:08:06+00:00",
-  "run": "49597168294",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2677 tokens in, 1184 out"
- },
- {
-  "t": "2026-12-15T17:08:06+00:00",
-  "run": "49597168294",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "OpenAI Skydive দিয়ে কথা বললেই চলবে কম্পিউটার!"
-  }
- },
- {
-  "t": "2026-12-15T17:08:43+00:00",
-  "run": "49597168294",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-15T17:10:21+00:00",
-  "run": "49597168294",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (34s so far, 1 real photos, 4 AI pictures)"
- },
- {
   "t": "2026-12-15T17:10:26+00:00",
   "run": "49597168294",
   "step": "render",
@@ -8041,6 +8010,34 @@
  {
   "t": "2026-12-17T03:51:05+00:00",
   "run": "49970869544",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T03:59:45+00:00",
+  "run": "49972005099",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T03:59:45+00:00",
+  "run": "49972005099",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T03:59:45+00:00",
+  "run": "49972005099",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T03:59:46+00:00",
+  "run": "49972005099",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
