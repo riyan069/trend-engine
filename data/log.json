@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-15T12:09:26+00:00",
-  "run": "49536505497",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-15T12:09:27+00:00",
-  "run": "49536505497",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "বাংলাদেশ ছাত্রলীগ (1,000+)",
-    "বিবিসি (500+)",
-    "শেখ মুজিবুর রহমান (200+)",
-    "marvel avengers doomsday (200+)",
-    "অনন্ত জলিল (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T12:09:27+00:00",
-  "run": "49536505497",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (3,968,248/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,017,402/h)",
-    "GTA 6 Without Breaking Any Laws! (275,643/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (219,549/h)",
-    "KING Trailer • Reaction (159,662/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T12:09:28+00:00",
-  "run": "49536505497",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-15T12:11:11+00:00",
   "run": "49536505497",
   "step": "analyse",
@@ -8210,6 +8161,34 @@
  {
   "t": "2026-12-17T00:06:04+00:00",
   "run": "49937866797",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T00:14:47+00:00",
+  "run": "49939363392",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T00:14:47+00:00",
+  "run": "49939363392",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T00:14:48+00:00",
+  "run": "49939363392",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T00:14:48+00:00",
+  "run": "49939363392",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
