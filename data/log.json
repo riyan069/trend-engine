@@ -1,74 +1,5 @@
 [
  {
-  "t": "2026-12-16T13:58:18+00:00",
-  "run": "49813213398",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Pathum Nissanka's batting technique and meteoric ICC ODI rise\" (score 74, trend: pathum nissanka)"
- },
- {
-  "t": "2026-12-16T13:58:18+00:00",
-  "run": "49813213398",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Pathum Nissanka Stats | IPLT20 - IPL",
-    "Pathum Nissanka signs for PSL, will remain part of IPL auction - Cricinfo",
-    "Pathum Nissanka Auction Price & Team - IPL 2026 - Cricbuzz",
-    "Pathum Nissanka signs three-year deal with PSL's Karachi Kings, set to miss part of IPL 2027 | Cricket - Hindustan Times",
-    "sri-lankan-cricketer-pathum-nissanka-signs-three-year-deal-karachi-kings-psl Archives - TV ONE USA"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T13:58:19+00:00",
-  "run": "49813213398",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Pathum Nissanka's batting technique and meteoric ICC ODI rise\" for a short video (score 74)",
-  "detail": {
-   "why": "Sports breakdowns of underdog players achieving world-class batting records perform reliably well with male youth demographics.",
-   "audience": "Hardcore cricket analytics fans and Subcontinental sports followers (600K+)"
-  }
- },
- {
-  "t": "2026-12-16T13:58:19+00:00",
-  "run": "49813213398",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Pathum Nissanka Stats | IPLT20 - IPL (IPL, Wed, 16 Dec 2026)\n- Pathum Nissanka signs for PSL, will remain part of IPL auction - Cricinfo (Cricinfo, Mon, 14 Dec 2026)\n- Pathum Nissanka Auction Price & Team - IPL 2026 - Cricbuzz (Cricbuzz, Wed, 16 Dec 2026)\n- Pathum Nissanka signs three-year deal with PSL's Karachi Kings, set to miss part of IPL 2027 | Cricket - Hindustan Times (Hindustan Times, Tue, 15 Dec 2026)\n- sri-lankan-cricketer-pathum-nissanka-signs-three-year-deal-karachi-kings-psl Archives - TV ONE USA (TV ONE USA, Wed, 16 Dec 2026)\n- PSL team Karachi Kings secure Pathum Nissanka for three years as IPL auction possibility remains - Industry Odisha (Industry Odisha, Tue, 15 Dec 2026)\n- Nissanka Signs $1."
-  }
- },
- {
-  "t": "2026-12-16T13:58:19+00:00",
-  "run": "49813213398",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "pathum nissanka batting",
-    "pathum nissanka",
-    "pathum nissanka 200",
-    "pathum nissanka batting vs india",
-    "pathum nissanka wife",
-    "pathum nissanka vs harshit rana",
-    "pathum nissanka 210",
-    "pathum nissanka song",
-    "pathum nissanka batting ipl",
-    "pathum nissanka batting test",
-    "pathum nissanka test batting",
-    "pathum nissanka batting practice",
-    "pathum nissanka batting stance",
-    "pathum nissanka batting in nets"
-   ]
-  }
- },
- {
   "t": "2026-12-16T13:58:19+00:00",
   "run": "49813213398",
   "step": "script",
@@ -8333,6 +8264,41 @@
  {
   "t": "2026-12-17T13:52:30+00:00",
   "run": "50068549766",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T14:01:11+00:00",
+  "run": "50070227432",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T14:01:11+00:00",
+  "run": "50070227432",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T14:01:12+00:00",
+  "run": "50070227432",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-17T14:01:12+00:00",
+  "run": "50070227432",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T14:01:12+00:00",
+  "run": "50070227432",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
