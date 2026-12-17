@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-15T20:26:59+00:00",
-  "run": "49639377337",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-15T20:27:00+00:00",
-  "run": "49639377337",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-15T20:27:00+00:00",
-  "run": "49639377337",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "man city vs bradford city (10,000+)",
-    "antequera vs villarreal (500+)",
-    "fc cartagena vs sevilla (200+)",
-    "জোনাথন ট্রট (200+)",
-    "bologna vs palermo (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T20:27:00+00:00",
-  "run": "49639377337",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (4,563,028/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (964,600/h)",
-    "GTA 6 Without Breaking Any Laws! (268,315/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (209,863/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (135,697/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T20:31:06+00:00",
-  "run": "49639377337",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4542 tokens in, 1450 out"
- },
- {
   "t": "2026-12-15T20:31:06+00:00",
   "run": "49639377337",
   "step": "analyse",
@@ -8049,6 +7993,41 @@
  {
   "t": "2026-12-17T05:28:40+00:00",
   "run": "49983831312",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T05:37:20+00:00",
+  "run": "49985075642",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T05:37:20+00:00",
+  "run": "49985075642",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T05:37:21+00:00",
+  "run": "49985075642",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 5 views in total"
+ },
+ {
+  "t": "2026-12-17T05:37:21+00:00",
+  "run": "49985075642",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T05:37:21+00:00",
+  "run": "49985075642",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
