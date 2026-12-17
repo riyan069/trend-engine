@@ -585,7 +585,8 @@ def generate(ctl, videos, yt, kind):
         if POLITICAL_TOPIC.search(" ".join(str(c.get(k, "")) for k in ("trend", "topic", "angle", "why"))):
             c["risk"] = "high"
             c["skipped"] = "political"
-    valid = [c for c in cands if c["from_trends"] and c.get("risk") != "high" and c["topic"] not in recent]
+    valid = [ai.adjust_score(c) for c in cands if c["from_trends"] and c.get("risk") != "high" and c["topic"] not in recent]
+    valid.sort(key=lambda c: -(c.get("score") or 0))   # stable: gaming sinks, sports/Bollywood rise
     bo = load("radar.json", {}).get("breakout") or {}
     first = []
     if bo and now_utc() - (parse_iso(bo.get("at", "")) or now_utc() - dt.timedelta(days=1)) < dt.timedelta(minutes=40):

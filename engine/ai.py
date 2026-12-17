@@ -94,6 +94,37 @@ RULES = """Hard rules:
   games, nature, food, travel, records, history curiosities and amazing facts."""
 
 
+_LOWER_OK = {"vs", "x", "and", "of", "the", "in", "on", "at", "to", "for", "a", "an", "or", "with", "v"}
+
+
+def fix_title(t):
+    """Capitalise English words in a title ("al hilal" -> "Al Hilal"); Bangla and all-caps words are left alone."""
+    def cap(m):
+        w = m.group(0)
+        if w.lower() in _LOWER_OK and not m.start() == 0:
+            return w.lower() if w.islower() else w
+        return w[0].upper() + w[1:] if w.islower() else w
+    return re.sub(r"[A-Za-z][A-Za-z'.-]*", cap, t or "")
+
+
+GAMING = re.compile(r"\b(gameplay|video ?game|gaming|simulator|roblox|minecraft|fortnite|gta|pubg|free fire|playstation|"
+                    r"xbox|steam|esports?|walkthrough|mod apk)\b|গেমপ্লে|গেমিং", re.I)
+BOOST = re.compile(r"cricket|football|fifa|premier league|la liga|champions league|ipl|bpl|world cup|bollywood|"
+                   r"shah rukh|salman|messi|ronaldo|ক্রিকেট|ফুটবল|বলিউড|সিনেমা", re.I)
+
+
+def adjust_score(c):
+    """Our own data: sports and Bollywood win, gaming flops. Nudge Gemini's expected-views score accordingly."""
+    text = " ".join(str(c.get(k, "")) for k in ("trend", "topic", "angle"))
+    sc = c.get("score") or 0
+    if GAMING.search(text):
+        sc *= 0.4
+    elif BOOST.search(text):
+        sc = min(100, sc * 1.15)
+    c["score"] = round(sc)
+    return c
+
+
 def score(v):
     """How well one of our videos did: views, plus extra weight for likes and comments (engagement)."""
     s = v.get("stats") or {}
@@ -152,7 +183,9 @@ big channels on huge global topics, so prefer topics where (a) Bangladeshi viewe
 search suggestions), (b) a Bangla explanation is rare or missing, (c) there is a curiosity gap a 30-second video can
 answer, and (d) the topic connects to Bangladesh or to things Bangladeshi youth love (cricket, football, Bangla and
 Indian films and stars, Hollywood blockbusters, gaming, phones and tech, amazing facts). Avoid topics that only a
-live stream, a trailer or a match highlight can satisfy (people want the clip, not an explainer). Prefer topics that are rising, broad,
+live stream, a trailer or a match highlight can satisfy (people want the clip, not an explainer). Our data shows sports (cricket, football) and Bollywood/celebrity
+stories get 10-50x more views for us than gaming or random viral clips, so rank those highest; give video-game
+and gameplay topics a low score unless a game is itself a big news story. Prefer topics that are rising, broad,
 searchable and still fresh for 1-3 days. BE FIRST: we post within minutes, so a brand-new trend that big channels
 have not covered yet (just appeared in Google Trends, few or no YouTube videos about it in the trending list) is worth
 more than an old one everybody already made videos about. For each give a unique angle we can make in 1-10 minutes.
@@ -272,7 +305,9 @@ GROWTH RULES (views, watch time, likes, comments, subscribers):
 TITLE RULES: honest curiosity plus a clear subject. The main search keyword (as people actually type it, often in
 English, e.g. "Godzilla x Kong", "BAN vs SA") within the first 4 words. {'Under 55 characters' if kind == 'short' else '50-70 characters'}.
 Bangla with the key English term is best for this audience. Use a question, a number, or a strong emotional word.
-No ALL CAPS, at most one emoji, never misleading. Write 3 different options and choose the strongest.
+No ALL CAPS words, at most one emoji, never misleading. Write every English name and word in proper
+capitalisation (Al Hilal, Tara Sutaria, PSG vs Mamelodi Sundowns, never "al hilal" or "tara sutaria"), and keep the
+rest of the title in Bangla: do NOT start the title with an English phrase followed by a colon. Write 3 different options and choose the strongest.
 
 DESCRIPTION RULES: first 2 lines are a second hook and contain the main keyword plus one related search phrase
 (these lines show in search). Then a short, useful summary with 2-3 more keywords used naturally. No links and no
@@ -336,6 +371,10 @@ people, teams, nicknames, brands or places in visual queries. Describe what the 
 e.g. "cricket stadium crowd", "cricket ball bat", "football players running", "phone screen typing",
 "city traffic night", "rain window". Keep every visual matching the topic's real-world setting (no snow for a cricket match)."""
     script = gemini(prompt, ctl.get("gemini_model"), step="script")
+    for k in ("title_youtube", "title_facebook"):
+        if script.get(k):
+            script[k] = fix_title(script[k])
+    script["title_options"] = [fix_title(t) for t in script.get("title_options", []) if isinstance(t, str)]
     if kind != "short":
         said = sum(len((sc.get("narration") or "").split()) for sc in script.get("scenes", []))
         if said < 0.6 * words:     # far too short for a long video: ask once more, with the numbers

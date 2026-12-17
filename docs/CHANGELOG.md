@@ -2,6 +2,12 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-18 Dhaka: clean titles + favour sports/Bollywood over gaming (applies to the next videos)
+**Why:** titles like "al hilal ক্লাব…" looked unprofessional; gaming Shorts got 7-10 views while sports/Bollywood got 500+.
+- Titles: the script prompt now asks for proper capitalisation of English names and no English-phrase-then-colon openings. `ai.fix_title()` also capitalises English words in `title_youtube`, `title_facebook` and `title_options` after Gemini writes them (Bangla and ALL-CAPS words untouched; "vs", "x" stay lowercase).
+- Topics: `ai.adjust_score()` multiplies a candidate's score by 0.4 for gaming/gameplay/simulator topics and by 1.15 (max 100) for cricket/football/Bollywood topics; candidates are re-sorted before choosing. The ranking prompt also says to favour sports/Bollywood and score gaming low.
+- Tested locally (fix_title and adjust_score examples, py_compile). Not yet seen in a real cloud run. Videos already uploaded keep their titles.
+
 ## 2026-12-18 00:10 Dhaka: extra Short uploaded on request
 **Owner's request:** upload one or two more Shorts now.
 - The engine's own count said the YouTube quota was used up (10,343 of 10,000 units), but that is an estimate, so I raised `shorts_per_day` to 6 for the day and ran one cycle to test.
