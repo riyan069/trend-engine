@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-16T10:43:28+00:00",
-  "run": "49774647955",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 14 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Who is Siddharth Joon? LSG break the bank as rookie wicket-keeper becomes most expensive uncapped player in IPL history - Yahoo Sports",
-    "Siddharth Joon Becomes IPL's Most Expensive Uncapped Player with ₹19.75 Crore LSG Bid - Open Magazine",
-    "RECORD ALERT! Siddharth Joon becomes most expensive uncapped player at INR 19.75 Crore - IPL",
-    "Siddharth Joon: LSG’s record-breaking Rs 19.75 crore buy once hit 41 runs in an over! - The Indian Express",
-    "Who is Siddharth Joon? The most expensive uncapped player in IPL auction history - Sportstar"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T10:43:28+00:00",
-  "run": "49774647955",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"The mystery uncapped player who broke the IPL auction record\" for a long video (score 92)",
-  "detail": {
-   "why": "Bangladeshi youth love underdog IPL rags-to-riches stories, and an unknown player selling for nearly 20 crore creates an irresistible curiosity gap.",
-   "audience": "Young cricket and IPL fans in Bangladesh and West Bengal (millions of active auction enthusiasts)."
-  }
- },
- {
-  "t": "2026-12-16T10:43:28+00:00",
-  "run": "49774647955",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Who is Siddharth Joon? LSG break the bank as rookie wicket-keeper becomes most expensive uncapped player in IPL history - Yahoo Sports (Yahoo Sports, Wed, 16 Dec 2026)\n- Siddharth Joon Becomes IPL's Most Expensive Uncapped Player with ₹19.75 Crore LSG Bid - Open Magazine (Open Magazine, Wed, 16 Dec 2026)\n- RECORD ALERT! Siddharth Joon becomes most expensive uncapped player at INR 19.75 Crore - IPL (IPL, Wed, 16 Dec 2026)\n- Siddharth Joon: LSG’s record-breaking Rs 19.75 crore buy once hit 41 runs in an over! - The Indian Express (The Indian Express, Wed, 16 Dec 2026)\n- Who is Siddharth Joon? The most expensive uncapped player in IPL auction history - Sportstar (Sportstar, Wed, 16 Dec 2026)\n- Who is Siddharth Joo"
-  }
- },
- {
-  "t": "2026-12-16T10:43:28+00:00",
-  "run": "49774647955",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "siddharth joon",
-    "siddharth joon in csk",
-    "siddharth joon wicket keeping",
-    "siddharth joon bowling",
-    "siddharth joon dpl",
-    "siddharth joon batting csk",
-    "siddharth joon interview",
-    "siddharth joon in kkr",
-    "siddharth joon brother",
-    "siddharth joon age"
-   ]
-  }
- },
- {
   "t": "2026-12-16T10:45:14+00:00",
   "run": "49774647955",
   "step": "script",
@@ -8402,6 +8344,34 @@
  {
   "t": "2026-12-17T11:01:55+00:00",
   "run": "50037486208",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T11:10:44+00:00",
+  "run": "50039073695",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T11:10:44+00:00",
+  "run": "50039073695",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T11:10:44+00:00",
+  "run": "50039073695",
+  "step": "plan",
+  "level": "info",
+  "msg": "Fast mode: next short video from 18:13 (2 still to make before the 2 PM reset, one every 1.5 h)"
+ },
+ {
+  "t": "2026-12-17T11:10:44+00:00",
+  "run": "50039073695",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
