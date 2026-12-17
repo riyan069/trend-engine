@@ -2,6 +2,12 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-18 00:10 Dhaka: extra Short uploaded on request
+**Owner's request:** upload one or two more Shorts now.
+- The engine's own count said the YouTube quota was used up (10,343 of 10,000 units), but that is an estimate, so I raised `shorts_per_day` to 6 for the day and ran one cycle to test.
+- Result: upload succeeded (https://youtu.be/_hWqdmw3P5U, Al Hilal Saudi Pro League Short, 27 s). Playlist and first comment were skipped to save units.
+- `shorts_per_day` is still 6 in control.json; set it back to 5 if wanted.
+
 ## 2026-12-16 ~20:45 Dhaka: steady, professional footage
 **Owner's feedback:** the sideways pan on every clip disturbed viewing; people should see the clip exactly.
 - Video clips are shown steady and complete, with no added pan or zoom (the footage already moves).
