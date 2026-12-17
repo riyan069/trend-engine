@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-16T14:05:33+00:00",
-  "run": "49813213398",
-  "step": "script",
-  "level": "warn",
-  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
- },
- {
-  "t": "2026-12-16T14:10:32+00:00",
-  "run": "49813213398",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4745 tokens in, 1474 out"
- },
- {
-  "t": "2026-12-16T14:10:32+00:00",
-  "run": "49813213398",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "pathum nissanka batting রহস্য: কীভাবে হলেন অপ্রতিরোধ্য? 🏏"
-  }
- },
- {
-  "t": "2026-12-16T14:11:01+00:00",
-  "run": "49813213398",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
   "t": "2026-12-16T14:11:03+00:00",
   "run": "49813213398",
   "step": "footage",
@@ -8299,6 +8268,34 @@
  {
   "t": "2026-12-17T14:19:02+00:00",
   "run": "50073787507",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T14:28:08+00:00",
+  "run": "50075703971",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T14:28:08+00:00",
+  "run": "50075703971",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T14:28:08+00:00",
+  "run": "50075703971",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T14:28:08+00:00",
+  "run": "50075703971",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
