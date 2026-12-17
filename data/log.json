@@ -1,76 +1,5 @@
 [
  {
-  "t": "2026-12-16T13:56:19+00:00",
-  "run": "49813213398",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "pathum nissanka (2,000+)",
-    "nahid rana (2,000+)",
-    "নাহিদ রানা (1,000+)",
-    "দৈনিক প্রথম আলো (1,000+)",
-    "adelaide strikers vs sydney thunder standings (1,000+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T13:56:19+00:00",
-  "run": "49813213398",
-  "step": "plan",
-  "level": "info",
-  "msg": "Breakout trend just appeared: \"pathum nissanka\" (2,000+ searches). Making a video now to be first",
-  "detail": {
-   "new": [
-    "pathum nissanka",
-    "nahid rana"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T13:56:19+00:00",
-  "run": "49813213398",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-16T13:56:19+00:00",
-  "run": "49813213398",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "pathum nissanka (2,000+)",
-    "nahid rana (2,000+)",
-    "নাহিদ রানা (1,000+)",
-    "দৈনিক প্রথম আলো (1,000+)",
-    "adelaide strikers vs sydney thunder standings (1,000+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T13:56:19+00:00",
-  "run": "49813213398",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (2,619,427/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (854,582/h)",
-    "GTA 6 Without Breaking Any Laws! (253,339/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (191,199/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (131,592/h)"
-   ]
-  }
- },
- {
   "t": "2026-12-16T13:56:20+00:00",
   "run": "49813213398",
   "step": "trends",
@@ -8392,6 +8321,41 @@
  {
   "t": "2026-12-17T13:35:10+00:00",
   "run": "50065170908",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T13:43:47+00:00",
+  "run": "50066868756",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T13:43:47+00:00",
+  "run": "50066868756",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T13:43:49+00:00",
+  "run": "50066868756",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-17T13:43:49+00:00",
+  "run": "50066868756",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T13:43:49+00:00",
+  "run": "50066868756",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
