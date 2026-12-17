@@ -1,66 +1,5 @@
 [
  {
-  "t": "2026-12-16T17:03:18+00:00",
-  "run": "49853345605",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 11 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Paris Saint-Germain vs. Mamelodi Sundowns - Kick-off time, how to watch FIFA Intercontinental Cup final - ESPN",
-    "Mamelodi Sundowns vs. PSG From Anywhere for Free: Stream FIFA Intercontinental Cup Final Soccer - CNET",
-    "PSG vs Mamelodi Sundowns: Confirmed lineups for the 2026 FIFA Intercontinental Cup final - World Soccer Talk",
-    "PSG vs. Mamelodi Sundowns 2026 livestream: How to watch FIFA Intercontinental Cup for free - Mashable",
-    "Paris Saint-Germain vs Mamelodi Sundowns: FIFA Intercontinental Cup stats & head-to-head - BBC"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T17:03:18+00:00",
-  "run": "49853345605",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"FIFA Intercontinental Cup Final Tactical Breakdown\" for a short video (score 95)",
-  "detail": {
-   "why": "Football fever is immense in Bangladesh, and a tactical breakdown of a historic final offers a fresh angle beyond live match streams.",
-   "audience": "Football fans and youth in Bangladesh, approx 2.5 million potential viewers."
-  }
- },
- {
-  "t": "2026-12-16T17:03:18+00:00",
-  "run": "49853345605",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Paris Saint-Germain vs. Mamelodi Sundowns - Kick-off time, how to watch FIFA Intercontinental Cup final - ESPN (ESPN, Wed, 16 Dec 2026)\n- Mamelodi Sundowns vs. PSG From Anywhere for Free: Stream FIFA Intercontinental Cup Final Soccer - CNET (CNET, Wed, 16 Dec 2026)\n- PSG vs Mamelodi Sundowns: Confirmed lineups for the 2026 FIFA Intercontinental Cup final - World Soccer Talk (World Soccer Talk, Wed, 16 Dec 2026)\n- PSG vs. Mamelodi Sundowns 2026 livestream: How to watch FIFA Intercontinental Cup for free - Mashable (Mashable, Wed, 16 Dec 2026)\n- Paris Saint-Germain vs Mamelodi Sundowns: FIFA Intercontinental Cup stats & head-to-head - BBC (BBC, Wed, 16 Dec 2026)\n- Watch Paris Saint-Germain vs Mamelodi Sundowns - "
-  }
- },
- {
-  "t": "2026-12-16T17:03:18+00:00",
-  "run": "49853345605",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "psg vs mamelodi sundowns",
-    "psg vs lille",
-    "psg vs",
-    "psg vs marseille",
-    "world cup final tactical analysis",
-    "fifa 23 false 9"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T17:03:18+00:00",
-  "run": "49853345605",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-16T17:05:54+00:00",
   "run": "49853345605",
   "step": "script",
@@ -8052,6 +7991,41 @@
  {
   "t": "2026-12-17T19:20:18+00:00",
   "run": "50136659400",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T19:28:57+00:00",
+  "run": "50138477539",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T19:28:57+00:00",
+  "run": "50138477539",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T19:28:57+00:00",
+  "run": "50138477539",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 9 recent videos: 1,999 views in total"
+ },
+ {
+  "t": "2026-12-17T19:28:57+00:00",
+  "run": "50138477539",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T19:28:57+00:00",
+  "run": "50138477539",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
