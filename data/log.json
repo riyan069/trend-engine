@@ -1,49 +1,5 @@
 [
  {
-  "t": "2026-12-15T23:39:26+00:00",
-  "run": "49675652022",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Jonathan Trott's Coaching Masterclass\" (score 95, trend: জোনাথন ট্রট)"
- },
- {
-  "t": "2026-12-15T23:39:27+00:00",
-  "run": "49675652022",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "বাংলাদেশের নতুন কোচ জোনাথন ট্রট - Tsports",
-    "জাতীয় ক্রিকেট দলের নতুন প্রধান কোচ জোনাথন ট্রট - Cricket97",
-    "বাংলাদেশের নতুন প্রধান কোচ জোনাথন ট্রট - সময়ের খবর",
-    "বাংলাদেশের নতুন প্রধান কোচ জোনাথন ট্রট - দ্য ডেইলি স্টার বাংলা",
-    "বাংলাদেশের নতুন প্রধান কোচ জোনাথন ট্রট - এইমাত্র"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T23:39:27+00:00",
-  "run": "49675652022",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Jonathan Trott's Coaching Masterclass\" for a short video (score 95)",
-  "detail": {
-   "why": "Bangladeshi viewers are fiercely passionate about national cricket team updates, especially tactical coaching shifts.",
-   "audience": "Bangladeshi cricket fans, sports enthusiasts (est. 1M+ active online audience in BD)"
-  }
- },
- {
-  "t": "2026-12-15T23:39:27+00:00",
-  "run": "49675652022",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- বাংলাদেশের নতুন কোচ জোনাথন ট্রট - Tsports (Tsports, Tue, 15 Dec 2026)\n- জাতীয় ক্রিকেট দলের নতুন প্রধান কোচ জোনাথন ট্রট - Cricket97 (Cricket97, Tue, 15 Dec 2026)\n- বাংলাদেশের নতুন প্রধান কোচ জোনাথন ট্রট - সময়ের খবর (সময়ের খবর, Tue, 15 Dec 2026)\n- বাংলাদেশের নতুন প্রধান কোচ জোনাথন ট্রট - দ্য ডেইলি স্টার বাংলা (দ্য ডেইলি স্টার বাংলা, Tue, 15 Dec 2026)\n- বাংলাদেশের নতুন প্রধান কোচ জোনাথন ট্রট - এইমাত্র (এইমাত্র, Tue, 15 Dec 2026)\n- জোনাথন ট্রট: কড়া হেডমাস্টার, না নরম মনের শিক্ষক? - SAMAKAL (SAMAKAL, Tue, 15 Dec 2026)\n- বাংলাদেশ ক্রিকেট দলের নতুন কোচ জোনাথন ট্রট, চুক্তি ২০২৮ বিশ্বকাপ পর্যন্ত - বাংলার আলো নিউজ (বাংলার আলো নিউজ, Tue, 15 Dec 2026)\n- বাংলাদেশের নতুন কোচ জোনাথন ট্রট - কালের কণ্ঠ (কালের কণ্ঠ, Tue, 15 "
-  }
- },
- {
   "t": "2026-12-15T23:39:27+00:00",
   "run": "49675652022",
   "step": "script",
@@ -7988,6 +7944,34 @@
  {
   "t": "2026-12-17T07:31:55+00:00",
   "run": "50001472191",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T07:41:17+00:00",
+  "run": "50002758458",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T07:41:17+00:00",
+  "run": "50002758458",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T07:41:17+00:00",
+  "run": "50002758458",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T07:41:17+00:00",
+  "run": "50002758458",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
