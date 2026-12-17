@@ -52,9 +52,9 @@
    "pixabay_calls": 69
   },
   "2026-12-17": {
-   "runs": 90,
-   "minutes": 1.4,
-   "yt_units": 74
+   "runs": 91,
+   "minutes": 1.43,
+   "yt_units": 82
   }
  },
  "totals": {
@@ -63,9 +63,9 @@
   "gemini_out": 252222,
   "tts_chars": 36875,
   "pixabay_calls": 97,
-  "runs": 257,
-  "minutes": 338.49,
-  "yt_units": 38847,
+  "runs": 258,
+  "minutes": 338.52,
+  "yt_units": 38855,
   "gemini_tts_calls": 38,
   "cf_images": 141,
   "commons_calls": 144,
@@ -84,6 +84,6 @@
  "cost_usd": 0,
  "yt_quota": {
   "day": "2026-12-16",
-  "units": 13666
+  "units": 13674
  }
 }
