@@ -1,49 +1,5 @@
 [
  {
-  "t": "2026-12-15T17:05:33+00:00",
-  "run": "49597168294",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 14 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac - SiliconANGLE",
-    "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT - MacRumors",
-    "ChatGPT Skydive: Why Millions Can’t Access It Yet - Newsweek",
-    "OpenAI claims ChatGPT will use your computer faster than you can with Skydive - The Verge",
-    "My first day with Skydive — and the future of computing - Axios"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T17:05:33+00:00",
-  "run": "49597168294",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"OpenAI's Voice-Controlled PC Automation\" for a short video (score 92)",
-  "detail": {
-   "why": "AI productivity updates consistently generate high watch time and organic sharing among tech-curious youth.",
-   "audience": "Tech enthusiasts, students, and freelancers in Bangladesh looking for AI automation tips (approx. 200k-500k addressable)"
-  }
- },
- {
-  "t": "2026-12-15T17:05:33+00:00",
-  "run": "49597168294",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac - SiliconANGLE (SiliconANGLE, Mon, 14 Dec 2026)\n- OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT - MacRumors (MacRumors, Tue, 15 Dec 2026)\n- ChatGPT Skydive: Why Millions Can’t Access It Yet - Newsweek (Newsweek, Tue, 15 Dec 2026)\n- OpenAI claims ChatGPT will use your computer faster than you can with Skydive - The Verge (The Verge, Mon, 14 Dec 2026)\n- My first day with Skydive — and the future of computing - Axios (Axios, Tue, 15 Dec 2026)\n- OpenAI’s Skydive brings voice-driven computer control to ChatGPT - Help Net Security (Help Net Security, Tue, 15 Dec 2026)\n- Skydive: ChatGPT will now control your computer just by a"
-  }
- },
- {
-  "t": "2026-12-15T17:05:33+00:00",
-  "run": "49597168294",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-15T17:08:06+00:00",
   "run": "49597168294",
   "step": "script",
@@ -8057,6 +8013,34 @@
  {
   "t": "2026-12-17T03:42:14+00:00",
   "run": "49969726968",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T03:51:05+00:00",
+  "run": "49970869544",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T03:51:05+00:00",
+  "run": "49970869544",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T03:51:05+00:00",
+  "run": "49970869544",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T03:51:05+00:00",
+  "run": "49970869544",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
