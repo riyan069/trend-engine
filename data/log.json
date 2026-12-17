@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-16T11:24:57+00:00",
-  "run": "49782535369",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T11:46:10+00:00",
-  "run": "49788941732",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T11:46:10+00:00",
-  "run": "49788941732",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T11:46:10+00:00",
-  "run": "49788941732",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 3 recent videos: 16 views in total"
- },
- {
-  "t": "2026-12-16T11:46:11+00:00",
-  "run": "49788941732",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:00. The short video for it will be made from 18:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-16T11:46:11+00:00",
-  "run": "49788941732",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-16T12:07:14+00:00",
   "run": "49792530607",
   "step": "start",
@@ -8425,6 +8383,48 @@
  {
   "t": "2026-12-17T11:26:30+00:00",
   "run": "50040648702",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T11:35:17+00:00",
+  "run": "50043390164",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T11:35:17+00:00",
+  "run": "50043390164",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T11:35:18+00:00",
+  "run": "50043390164",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 3 views in total"
+ },
+ {
+  "t": "2026-12-17T11:35:19+00:00",
+  "run": "50043390164",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-17T11:35:19+00:00",
+  "run": "50043390164",
+  "step": "plan",
+  "level": "info",
+  "msg": "Fast mode: next short video from 18:56 (1 still to make before the 2 PM reset, one every 1.5 h)"
+ },
+ {
+  "t": "2026-12-17T11:35:19+00:00",
+  "run": "50043390164",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
