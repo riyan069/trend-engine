@@ -1,33 +1,5 @@
 [
  {
-  "t": "2026-12-16T13:15:56+00:00",
-  "run": "49804973045",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 0 of 6 scenes have clips that really fit (60 candidates checked)"
- },
- {
-  "t": "2026-12-16T13:16:14+00:00",
-  "run": "49804973045",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up, using the backup picture service for the rest of this cycle"
- },
- {
-  "t": "2026-12-16T13:19:30+00:00",
-  "run": "49804973045",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (35s so far, 0 video clips, 2 real photos, 3 AI pictures)"
- },
- {
-  "t": "2026-12-16T13:20:58+00:00",
-  "run": "49804973045",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (44s so far, 0 video clips, 2 real photos, 4 AI pictures)"
- },
- {
   "t": "2026-12-16T13:21:08+00:00",
   "run": "49804973045",
   "step": "render",
@@ -8392,6 +8364,34 @@
  {
   "t": "2026-12-17T12:44:39+00:00",
   "run": "50055657720",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T12:53:25+00:00",
+  "run": "50057311509",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T12:53:25+00:00",
+  "run": "50057311509",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T12:53:25+00:00",
+  "run": "50057311509",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T12:53:25+00:00",
+  "run": "50057311509",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
