@@ -1,49 +1,5 @@
 [
  {
-  "t": "2026-12-16T16:43:27+00:00",
-  "run": "49849623985",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T16:52:04+00:00",
-  "run": "49851511414",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T16:52:04+00:00",
-  "run": "49851511414",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T16:52:06+00:00",
-  "run": "49851511414",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-16T16:52:06+00:00",
-  "run": "49851511414",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "psg vs mamelodi sundowns (20,000+)",
-    "al-fayha vs al-nassr (10,000+)",
-    "pavan rathnayake (2,000+)",
-    "al fateh vs al kholood (500+)",
-    "ঢাকা বিশ্ববিদ্যালয় কেন্দ্রীয় ছাত্র সংসদ (200+)"
-   ]
-  }
- },
- {
   "t": "2026-12-16T16:52:06+00:00",
   "run": "49851511414",
   "step": "plan",
@@ -8126,6 +8082,41 @@
  {
   "t": "2026-12-17T18:26:46+00:00",
   "run": "50125866920",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T18:35:29+00:00",
+  "run": "50127742399",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T18:35:29+00:00",
+  "run": "50127742399",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T18:35:29+00:00",
+  "run": "50127742399",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 1,013 views in total"
+ },
+ {
+  "t": "2026-12-17T18:35:29+00:00",
+  "run": "50127742399",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T18:35:29+00:00",
+  "run": "50127742399",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
