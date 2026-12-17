@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-15T15:22:02+00:00",
-  "run": "49574740641",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 8 views in total"
- },
- {
-  "t": "2026-12-15T15:22:03+00:00",
-  "run": "49574740641",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-15T15:22:03+00:00",
-  "run": "49574740641",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-15T15:22:03+00:00",
-  "run": "49574740641",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "al-hazem vs al qadsiah (1,000+)",
-    "প্রতিমন্ত্রী (1,000+)",
-    "bd back (500+)",
-    "সেনাপ্রধান (500+)",
-    "১৬ ডিসেম্বর (200+)"
-   ]
-  }
- },
- {
   "t": "2026-12-15T15:22:04+00:00",
   "run": "49574740641",
   "step": "trends",
@@ -8174,6 +8134,34 @@
  {
   "t": "2026-12-17T02:09:36+00:00",
   "run": "49956772525",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T02:18:57+00:00",
+  "run": "49958055339",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T02:18:57+00:00",
+  "run": "49958055339",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T02:18:57+00:00",
+  "run": "49958055339",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T02:18:57+00:00",
+  "run": "49958055339",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
