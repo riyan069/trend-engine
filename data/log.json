@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-16T12:08:19+00:00",
-  "run": "49792530607",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2026-12-16T12:08:19+00:00",
-  "run": "49792530607",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"redmi note 18 pro max\", trying the next idea"
- },
- {
-  "t": "2026-12-16T12:08:19+00:00",
-  "run": "49792530607",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Dan Lawrence's INR 9 Crore IPL Auction Surprise\" (score 88, trend: dan lawrence)"
- },
- {
-  "t": "2026-12-16T12:08:20+00:00",
-  "run": "49792530607",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 15 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Dan's the man for KKR! A huge INR 9 Cr bid for Dan Lawrence - IPL",
-    "Dan Lawrence Auction Price & Team - IPL 2027 - Cricbuzz",
-    "Who is Dan Lawrence, English all-rounder bought by Kolkata Knight Riders for Rs. 9 crore at IPL 2027 auction? - Sportstar",
-    "Dan Lawrence IPL Stats, Records, Career Highlights & Squad Details. - The Times of India",
-    "IPL Auction: Dan Lawrence gets 9 cr bid from KKR; Tom Curran goes to RCB - ANI News"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T12:08:20+00:00",
-  "run": "49792530607",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Dan Lawrence's INR 9 Crore IPL Auction Surprise\" for a long video (score 88)",
-  "detail": {
-   "why": "KKR auction picks have deep organic engagement in Bengal, and explainer shorts breaking down surprising big-money signings perform exceptionally well.",
-   "audience": "Bangladeshi cricket fans, IPL followers, and KKR enthusiasts fascinated by surprise auction millionaires (Broad youth demographic)."
-  }
- },
- {
   "t": "2026-12-16T12:08:20+00:00",
   "run": "49792530607",
   "step": "research",
@@ -8390,6 +8339,50 @@
  {
   "t": "2026-12-17T11:52:55+00:00",
   "run": "50046383192",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T12:01:39+00:00",
+  "run": "50047942365",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T12:01:39+00:00",
+  "run": "50047942365",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T12:01:40+00:00",
+  "run": "50047942365",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "arosa sc vs atlético madrid (2,000+)",
+    "bevon jacobs (1,000+)",
+    "siddharth joon cricketer (500+)",
+    "খলিলুর রহমান (200+)",
+    "marco jansen (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T12:01:40+00:00",
+  "run": "50047942365",
+  "step": "plan",
+  "level": "info",
+  "msg": "Fast mode: next short video from 18:56 (1 still to make before the 2 PM reset, one every 1.5 h)"
+ },
+ {
+  "t": "2026-12-17T12:01:40+00:00",
+  "run": "50047942365",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
