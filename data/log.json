@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-15T20:31:26+00:00",
-  "run": "49639377337",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2558 tokens in, 1439 out"
- },
- {
-  "t": "2026-12-15T20:31:26+00:00",
-  "run": "49639377337",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 7 scenes",
-  "detail": {
-   "title": "Avengers Doomsday: ডক্টর ডুম কেন থ্যানোসের চেয়েও ভয়ংকর?"
-  }
- },
- {
-  "t": "2026-12-15T20:31:51+00:00",
-  "run": "49639377337",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-15T20:32:18+00:00",
-  "run": "49639377337",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/7 ready (42s so far, 1 real photos, 4 AI pictures)"
- },
- {
   "t": "2026-12-15T20:32:30+00:00",
   "run": "49639377337",
   "step": "render",
@@ -8012,6 +7981,34 @@
  {
   "t": "2026-12-17T05:46:41+00:00",
   "run": "49986243864",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T05:55:18+00:00",
+  "run": "49987506352",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T05:55:18+00:00",
+  "run": "49987506352",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T05:55:18+00:00",
+  "run": "49987506352",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T05:55:18+00:00",
+  "run": "49987506352",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
