@@ -1,236 +1,5 @@
 [
  {
-  "t": "2026-12-16T05:39:02+00:00",
-  "run": "49728090941",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 35 views in total"
- },
- {
-  "t": "2026-12-16T05:39:02+00:00",
-  "run": "49728090941",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-16T05:39:02+00:00",
-  "run": "49728090941",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T05:59:32+00:00",
-  "run": "49730869303",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T05:59:32+00:00",
-  "run": "49730869303",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T05:59:33+00:00",
-  "run": "49730869303",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-16T05:59:33+00:00",
-  "run": "49730869303",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T06:20:04+00:00",
-  "run": "49733858043",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T06:20:04+00:00",
-  "run": "49733858043",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T06:20:04+00:00",
-  "run": "49733858043",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 37 views in total"
- },
- {
-  "t": "2026-12-16T06:20:06+00:00",
-  "run": "49733858043",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-16T06:20:06+00:00",
-  "run": "49733858043",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-16T06:20:06+00:00",
-  "run": "49733858043",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T06:40:52+00:00",
-  "run": "49736861383",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T06:40:52+00:00",
-  "run": "49736861383",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T06:40:52+00:00",
-  "run": "49736861383",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-16T06:40:52+00:00",
-  "run": "49736861383",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T07:01:26+00:00",
-  "run": "49739866997",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T07:01:26+00:00",
-  "run": "49739866997",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T07:01:26+00:00",
-  "run": "49739866997",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 10 views in total"
- },
- {
-  "t": "2026-12-16T07:01:26+00:00",
-  "run": "49739866997",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-16T07:01:26+00:00",
-  "run": "49739866997",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T07:22:20+00:00",
-  "run": "49742993919",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T07:22:20+00:00",
-  "run": "49742993919",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T07:22:20+00:00",
-  "run": "49742993919",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-16T07:22:20+00:00",
-  "run": "49742993919",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T07:42:53+00:00",
-  "run": "49746180235",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T07:42:53+00:00",
-  "run": "49746180235",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T07:42:53+00:00",
-  "run": "49746180235",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-16T07:42:53+00:00",
-  "run": "49746180235",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T08:03:27+00:00",
-  "run": "49749382039",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T08:03:27+00:00",
-  "run": "49749382039",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T08:03:31+00:00",
-  "run": "49749382039",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/sv20DneVDsI (public)"
- },
- {
   "t": "2026-12-16T08:03:31+00:00",
   "run": "49749382039",
   "step": "upload",
@@ -8247,6 +8016,358 @@
  {
   "t": "2026-12-17T09:39:23+00:00",
   "run": "50022543625",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T09:47:59+00:00",
+  "run": "50024236804",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T09:47:59+00:00",
+  "run": "50024236804",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T09:48:00+00:00",
+  "run": "50024236804",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "arosa sc vs atlético madrid (1,000+)",
+    "emilio gay (1,000+)",
+    "kling 4.5 preview (500+)",
+    "রফতানি (200+)",
+    "দ্য ডেইলি ক্যাম্পাস (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T09:48:00+00:00",
+  "run": "50024236804",
+  "step": "plan",
+  "level": "info",
+  "msg": "Breakout trend just appeared: \"arosa sc vs atlético madrid\" (1,000+ searches). Making a video now to be first",
+  "detail": {
+   "new": [
+    "arosa sc vs atlético madrid"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T09:48:00+00:00",
+  "run": "50024236804",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-17T09:48:01+00:00",
+  "run": "50024236804",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "arosa sc vs atlético madrid (1,000+)",
+    "emilio gay (1,000+)",
+    "kling 4.5 preview (500+)",
+    "রফতানি (200+)",
+    "দ্য ডেইলি ক্যাম্পাস (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T09:48:01+00:00",
+  "run": "50024236804",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,807,692/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (757,565/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (173,830/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (91,907/h)",
+    "Testing Secret Minecraft Abandoned Myths That Are Actually R (80,367/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T09:48:01+00:00",
+  "run": "50024236804",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বিজয় দিবস (বাংলাদেশ) (4,255)",
+    "বাংলা সালতানাত (2,762)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
+    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
+    "বাংলাদেশ (746)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T09:48:02+00:00",
+  "run": "50024236804",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "arosa sc vs atlético madrid": 3,
+    "emilio gay": 10,
+    "kling 4.5 preview": 3,
+    "রফতানি": 3,
+    "দ্য ডেইলি ক্যাম্পাস": 10,
+    "15": 10,
+    "nvidia ceo jensen huang": 10,
+    "nikhil chaudhary": 10,
+    "mitchell owen": 10,
+    "রজনীকান্ত": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T09:49:14+00:00",
+  "run": "50024236804",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 6813 tokens in, 1437 out"
+ },
+ {
+  "t": "2026-12-17T09:49:14+00:00",
+  "run": "50024236804",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Nahid Rana's express 150+ km/h bowling mechanics and global rise\" (score 92, trend: নাহিদ রানা)"
+ },
+ {
+  "t": "2026-12-17T09:49:15+00:00",
+  "run": "50024236804",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 11 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Nahid Rana joins Rajasthan Royals for INR 15 cr - Daily Observer",
+    "১৫ কোটিতে নাহিদ রানার রেকর্ড, বাংলাদেশের অন্যরা কত টাকা পেয়েছিলেন - প্রথম আলো",
+    "আইপিএল নিলামে নাহিদ রানা ‘সম্মান’ পাওয়ায় খুশি তামিম - bdnews24.com",
+    "১৫ কোটি রুপিতে বিক্রি হলেও নাহিদ রানা হাতে পাবেন কত টাকা? জেনে নিন হিসাব - এখন টিভি",
+    "রেকর্ড ১৫ কোটি রূপিতে আইপিএলে নাহিদ রানা - Tsports"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T09:49:15+00:00",
+  "run": "50024236804",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Nahid Rana's express 150+ km/h bowling mechanics and global rise\" for a short video (score 92)",
+  "detail": {
+   "why": "Raw fast bowling is the most viral sporting hook in South Asia, and Nahid Rana is currently the biggest native excitement.",
+   "audience": "Bangladeshi cricket fans, youth, sports enthusiasts (3M+ addressable)"
+  }
+ },
+ {
+  "t": "2026-12-17T09:49:15+00:00",
+  "run": "50024236804",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Nahid Rana joins Rajasthan Royals for INR 15 cr - Daily Observer (Daily Observer, Wed, 16 Dec 2026)\n- ১৫ কোটিতে নাহিদ রানার রেকর্ড, বাংলাদেশের অন্যরা কত টাকা পেয়েছিলেন - প্রথম আলো (প্রথম আলো, Thu, 17 Dec 2026)\n- আইপিএল নিলামে নাহিদ রানা ‘সম্মান’ পাওয়ায় খুশি তামিম - bdnews24.com (bdnews24.com, Thu, 17 Dec 2026)\n- ১৫ কোটি রুপিতে বিক্রি হলেও নাহিদ রানা হাতে পাবেন কত টাকা? জেনে নিন হিসাব - এখন টিভি (এখন টিভি, Thu, 17 Dec 2026)\n- রেকর্ড ১৫ কোটি রূপিতে আইপিএলে নাহিদ রানা - Tsports (Tsports, Wed, 16 Dec 2026)\n- সম্পর্কের বরফ গলবে নাহিদ রানায় - SAMAKAL (SAMAKAL, Thu, 17 Dec 2026)\n- দুই দেশের সম্পর্কের উন্নতিতেই আইপিএলে নাহিদ রানা - Daily Naya Diganta (Daily Naya Diganta, Thu, 17 Dec 2026)\n- পুরো IPL খেলবেন না নাহিদ "
+  }
+ },
+ {
+  "t": "2026-12-17T09:49:15+00:00",
+  "run": "50024236804",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "নাহিদ রানার নিলাম",
+    "নাহিদ রানা",
+    "নাহিদ রানার আইপিএলের নিলাম",
+    "নাহিদ রানা বোলিং",
+    "নাহিদ রানার নিলাম আইপিএল",
+    "নাহিদ রানার নিলামের ভিডিও",
+    "নাহিদ রানা নিলাম আইপিএল",
+    "নাহিদ রানা আইপিল নিলাম",
+    "নাহিদ রানার আইপিল নিলাম",
+    "নাহিদ রানা আইপিএল নিলাম ভিডিও",
+    "160 km h bowling",
+    "bowling machine 150 kmph",
+    "nahid rana fast bowling",
+    "nahid rana bowling speed",
+    "145 km h bowling"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T09:49:55+00:00",
+  "run": "50024236804",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4175 tokens in, 1370 out"
+ },
+ {
+  "t": "2026-12-17T09:49:55+00:00",
+  "run": "50024236804",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "নাহিদ রানা বোলিং গতির আসল রহস্য কী? 😱"
+  }
+ },
+ {
+  "t": "2026-12-17T09:51:04+00:00",
+  "run": "50024236804",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-17T09:51:06+00:00",
+  "run": "50024236804",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-17T09:51:09+00:00",
+  "run": "50024236804",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T09:51:34+00:00",
+  "run": "50024236804",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T09:52:16+00:00",
+  "run": "50024236804",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T09:52:17+00:00",
+  "run": "50024236804",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T09:52:41+00:00",
+  "run": "50024236804",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4800 tokens in, 98 out"
+ },
+ {
+  "t": "2026-12-17T09:52:41+00:00",
+  "run": "50024236804",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 291
+   },
+   "approved": {
+    "0": [
+     "pb189845"
+    ],
+    "1": [
+     "pb110945",
+     "pb139865"
+    ],
+    "2": [
+     "pb108458"
+    ],
+    "3": [
+     "pb286879",
+     "pb1112"
+    ],
+    "4": [
+     "pb110945",
+     "pb189868"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T09:53:32+00:00",
+  "run": "50024236804",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (37s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-17T09:53:42+00:00",
+  "run": "50024236804",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 37.1s"
+ },
+ {
+  "t": "2026-12-17T09:53:42+00:00",
+  "run": "50024236804",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 37 seconds, 11.9 MB"
+ },
+ {
+  "t": "2026-12-17T09:53:44+00:00",
+  "run": "50024236804",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: posting right now, while the trend is fresh"
+ },
+ {
+  "t": "2026-12-17T09:53:48+00:00",
+  "run": "50024236804",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/15Nnpm-Hif0 (public)"
+ },
+ {
+  "t": "2026-12-17T09:53:48+00:00",
+  "run": "50024236804",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-17T09:53:49+00:00",
+  "run": "50024236804",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-17T09:53:49+00:00",
+  "run": "50024236804",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
