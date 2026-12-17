@@ -1,53 +1,5 @@
 [
  {
-  "t": "2026-12-16T10:41:02+00:00",
-  "run": "49774647955",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T10:41:02+00:00",
-  "run": "49774647955",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T10:41:54+00:00",
-  "run": "49774647955",
-  "step": "playbook",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 8790 tokens in, 1201 out"
- },
- {
-  "t": "2026-12-16T10:41:54+00:00",
-  "run": "49774647955",
-  "step": "learn",
-  "level": "info",
-  "msg": "Studied 75 viral videos: Current virality in the region is dominated by high-arousal pop culture events (like the KING and Love & War hype), seasonal winter relatability, and rapid-fire visual curiosity clips under 35 seconds",
-  "detail": {
-   "gap": "আমাদের ভিডিওগুলো তথ্যবহুল স্কুল প্রবন্ধের মতো প্রশ্ন করে শুরু হয়, যেখানে ভাইরাল ভিডিওগুলো দর্শকের মগজে তীব্র কৌতূহল, বিতর্ক এবং প্রথম সেকেন্ডেই চোখের পলক না ফেলার মতো ভিজ্যুয়াল শক তৈরি করে।"
-  }
- },
- {
-  "t": "2026-12-16T10:41:55+00:00",
-  "run": "49774647955",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-16T10:41:55+00:00",
-  "run": "49774647955",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
   "t": "2026-12-16T10:41:55+00:00",
   "run": "49774647955",
   "step": "trends",
@@ -8429,6 +8381,59 @@
  {
   "t": "2026-12-17T10:44:01+00:00",
   "run": "50031711689",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T10:53:07+00:00",
+  "run": "50035869317",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T10:53:07+00:00",
+  "run": "50035869317",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T10:53:08+00:00",
+  "run": "50035869317",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-17T10:53:08+00:00",
+  "run": "50035869317",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 9 videos, 69 views, 2 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "channel page": 32,
+    "Shorts feed": 16,
+    "other YouTube pages": 13,
+    "links outside YouTube": 4,
+    "subscribers": 2,
+    "YouTube search": 2,
+    "direct or unknown": 0
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T10:53:08+00:00",
+  "run": "50035869317",
+  "step": "plan",
+  "level": "info",
+  "msg": "Fast mode: next short video from 18:13 (2 still to make before the 2 PM reset, one every 1.5 h)"
+ },
+ {
+  "t": "2026-12-17T10:53:08+00:00",
+  "run": "50035869317",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
