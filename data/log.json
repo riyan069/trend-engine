@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-16T14:13:10+00:00",
-  "run": "49813213398",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: posting right now, while the trend is fresh"
- },
- {
-  "t": "2026-12-16T14:13:10+00:00",
-  "run": "49813213398",
-  "step": "upload",
-  "level": "warn",
-  "msg": "Could not check existing uploads: [Errno 32] Broken pipe"
- },
- {
-  "t": "2026-12-16T14:13:12+00:00",
-  "run": "49813213398",
-  "step": "upload",
-  "level": "error",
-  "msg": "YouTube upload failed: [SSL: UNEXPECTED_EOF_WHILE_READING] unexpected eof while reading (_ssl.c:2581)"
- },
- {
-  "t": "2026-12-16T14:13:12+00:00",
-  "run": "49813213398",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T14:21:55+00:00",
-  "run": "49818484076",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-16T14:21:55+00:00",
   "run": "49818484076",
   "step": "setup",
@@ -8263,6 +8228,41 @@
  {
   "t": "2026-12-17T14:45:56+00:00",
   "run": "50079447396",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T14:54:46+00:00",
+  "run": "50081320516",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T14:54:46+00:00",
+  "run": "50081320516",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T14:54:46+00:00",
+  "run": "50081320516",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 6 recent videos: 78 views in total"
+ },
+ {
+  "t": "2026-12-17T14:54:46+00:00",
+  "run": "50081320516",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T14:54:46+00:00",
+  "run": "50081320516",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
