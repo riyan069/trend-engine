@@ -1,84 +1,5 @@
 [
  {
-  "t": "2026-12-16T14:49:01+00:00",
-  "run": "49824180708",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-16T14:49:02+00:00",
-  "run": "49824180708",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "নাহিদ রানা (2,000+)",
-    "pavan rathnayake (1,000+)",
-    "বিদ্যালয় (1,000+)",
-    "pathum nissanka (1,000+)",
-    "al fateh vs al kholood (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T14:49:02+00:00",
-  "run": "49824180708",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (2,556,316/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (849,748/h)",
-    "GTA 6 Without Breaking Any Laws! (252,617/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (190,351/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (131,409/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T14:49:02+00:00",
-  "run": "49824180708",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বিজয় দিবস (বাংলাদেশ) (3,764)",
-    "স্থূল অভ্যন্তরীণ উৎপাদন (1,219)",
-    "ফ্যামিলি কার্ড (782)",
-    "বাংলাদেশ (733)",
-    "পরীমনি (720)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T14:49:03+00:00",
-  "run": "49824180708",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "নাহিদ রানা": 10,
-    "pavan rathnayake": 10,
-    "বিদ্যালয়": 10,
-    "pathum nissanka": 10,
-    "al fateh vs al kholood": 2,
-    "ipl auction 2027 all team players list": 1,
-    "বিমানবন্দর": 10,
-    "দৈনিক প্রথম আলো": 8,
-    "kusal mendis": 10,
-    "liam livingstone ipl": 10
-   }
-  }
- },
- {
   "t": "2026-12-16T14:54:44+00:00",
   "run": "49824180708",
   "step": "analyse",
@@ -8247,6 +8168,41 @@
  {
   "t": "2026-12-17T15:39:57+00:00",
   "run": "50091024071",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T15:48:42+00:00",
+  "run": "50092990682",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T15:48:42+00:00",
+  "run": "50092990682",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T15:48:44+00:00",
+  "run": "50092990682",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-17T15:48:44+00:00",
+  "run": "50092990682",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T15:48:44+00:00",
+  "run": "50092990682",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
