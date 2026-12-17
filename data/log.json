@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-16T15:00:22+00:00",
-  "run": "49824180708",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Pavan Rathnayake batting: ৫ ইনিংসেই বিরাটের রেকর্ড স্পর্শ! কে এই ব্যাটার? 🤯"
-  }
- },
- {
-  "t": "2026-12-16T15:00:45+00:00",
-  "run": "49824180708",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-16T15:00:48+00:00",
-  "run": "49824180708",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-16T15:00:51+00:00",
-  "run": "49824180708",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T15:01:18+00:00",
-  "run": "49824180708",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-16T15:07:58+00:00",
   "run": "49824180708",
   "step": "footage",
@@ -8168,6 +8130,41 @@
  {
   "t": "2026-12-17T16:06:05+00:00",
   "run": "50096071003",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T16:28:37+00:00",
+  "run": "50101206363",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T16:28:37+00:00",
+  "run": "50101206363",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T16:28:37+00:00",
+  "run": "50101206363",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 9 recent videos: 582 views in total"
+ },
+ {
+  "t": "2026-12-17T16:28:37+00:00",
+  "run": "50101206363",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T16:28:37+00:00",
+  "run": "50101206363",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
