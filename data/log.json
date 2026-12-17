@@ -1,38 +1,5 @@
 [
  {
-  "t": "2026-12-15T12:11:11+00:00",
-  "run": "49536505497",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4558 tokens in, 1453 out"
- },
- {
-  "t": "2026-12-15T12:11:11+00:00",
-  "run": "49536505497",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Shah Rukh Khan and Suhana Khan's on-screen pairing in King\" (score 95, trend: KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26)"
- },
- {
-  "t": "2026-12-15T12:11:12+00:00",
-  "run": "49536505497",
-  "step": "research",
-  "level": "warn",
-  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
- },
- {
-  "t": "2026-12-15T12:11:12+00:00",
-  "run": "49536505497",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 1 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "King Trailer: কিং ছবির ট্রেলার মুক্তি, বাবা-মেয়ের জবরদস্ত জুটি, নজর কাড়ল অনিল-অভিষেকের লুক! - News18 Bengali"
-   ]
-  }
- },
- {
   "t": "2026-12-15T12:11:12+00:00",
   "run": "49536505497",
   "step": "analyse",
@@ -8189,6 +8156,34 @@
  {
   "t": "2026-12-17T00:14:48+00:00",
   "run": "49939363392",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T00:23:28+00:00",
+  "run": "49940759111",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T00:23:28+00:00",
+  "run": "49940759111",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T00:23:29+00:00",
+  "run": "49940759111",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T00:23:29+00:00",
+  "run": "49940759111",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
