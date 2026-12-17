@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-15T16:35:37+00:00",
-  "run": "49591124259",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-15T16:35:37+00:00",
-  "run": "49591124259",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-15T16:35:37+00:00",
-  "run": "49591124259",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-15T16:35:37+00:00",
-  "run": "49591124259",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "প্রতিমন্ত্রী (2,000+)",
-    "al-hazem vs al qadsiah (1,000+)",
-    "শাবনূর (500+)",
-    "skydive chatgpt (500+)",
-    "new nissan skyline gtr (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T16:35:38+00:00",
-  "run": "49591124259",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (4,219,257/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (992,165/h)",
-    "GTA 6 Without Breaking Any Laws! (271,491/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (214,207/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (137,218/h)"
-   ]
-  }
- },
- {
   "t": "2026-12-15T16:41:38+00:00",
   "run": "49591124259",
   "step": "analyse",
@@ -8102,6 +8046,41 @@
  {
   "t": "2026-12-17T03:06:46+00:00",
   "run": "49964788424",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T03:15:40+00:00",
+  "run": "49966005945",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T03:15:40+00:00",
+  "run": "49966005945",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T03:15:42+00:00",
+  "run": "49966005945",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-17T03:15:42+00:00",
+  "run": "49966005945",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T03:15:42+00:00",
+  "run": "49966005945",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
