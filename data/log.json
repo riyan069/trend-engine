@@ -1,76 +1,5 @@
 [
  {
-  "t": "2026-12-16T17:07:03+00:00",
-  "run": "49853345605",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4884 tokens in, 191 out"
- },
- {
-  "t": "2026-12-16T17:07:03+00:00",
-  "run": "49853345605",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 286
-   },
-   "approved": {
-    "0": [
-     "pb103462",
-     "pb8502",
-     "pb141074",
-     "pb158633"
-    ],
-    "1": [
-     "pb10827",
-     "pb158633",
-     "pb202759",
-     "pb147704"
-    ],
-    "2": [
-     "pb158633",
-     "pb147704",
-     "pb5264",
-     "pb202749"
-    ],
-    "3": [
-     "pb158633",
-     "pb201009",
-     "pb203937",
-     "pb10827"
-    ],
-    "4": [
-     "pb201013",
-     "pb201011",
-     "pb8140"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-16T17:07:41+00:00",
-  "run": "49853345605",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (38s so far, 5 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-16T17:08:02+00:00",
-  "run": "49853345605",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 38.4s"
- },
- {
-  "t": "2026-12-16T17:08:03+00:00",
-  "run": "49853345605",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 38 seconds, 18.7 MB"
- },
- {
   "t": "2026-12-16T17:08:05+00:00",
   "run": "49853345605",
   "step": "plan",
@@ -8023,6 +7952,41 @@
  {
   "t": "2026-12-17T19:37:40+00:00",
   "run": "50140217368",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T19:57:07+00:00",
+  "run": "50141948607",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T19:57:07+00:00",
+  "run": "50141948607",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T19:57:09+00:00",
+  "run": "50141948607",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-17T19:57:09+00:00",
+  "run": "50141948607",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T19:57:09+00:00",
+  "run": "50141948607",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
