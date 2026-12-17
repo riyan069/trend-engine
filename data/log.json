@@ -1,49 +1,5 @@
 [
  {
-  "t": "2026-12-16T14:48:59+00:00",
-  "run": "49824180708",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 16 views in total"
- },
- {
-  "t": "2026-12-16T14:49:01+00:00",
-  "run": "49824180708",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-16T14:49:01+00:00",
-  "run": "49824180708",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "নাহিদ রানা (2,000+)",
-    "pavan rathnayake (1,000+)",
-    "বিদ্যালয় (1,000+)",
-    "pathum nissanka (1,000+)",
-    "al fateh vs al kholood (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T14:49:01+00:00",
-  "run": "49824180708",
-  "step": "plan",
-  "level": "info",
-  "msg": "Breakout trend just appeared: \"pavan rathnayake\" (1,000+ searches). Making a video now to be first",
-  "detail": {
-   "new": [
-    "pavan rathnayake",
-    "বিদ্যালয়",
-    "al fateh vs al kholood"
-   ]
-  }
- },
- {
   "t": "2026-12-16T14:49:01+00:00",
   "run": "49824180708",
   "step": "analyse",
@@ -8263,6 +8219,34 @@
  {
   "t": "2026-12-17T15:30:49+00:00",
   "run": "50089092077",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T15:39:57+00:00",
+  "run": "50091024071",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T15:39:57+00:00",
+  "run": "50091024071",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T15:39:57+00:00",
+  "run": "50091024071",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T15:39:57+00:00",
+  "run": "50091024071",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
