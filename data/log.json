@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-15T12:14:13+00:00",
-  "run": "49536505497",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-15T12:15:15+00:00",
-  "run": "49536505497",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/7 ready (37s so far, 2 real photos, 3 AI pictures)"
- },
- {
-  "t": "2026-12-15T12:15:21+00:00",
-  "run": "49536505497",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 7/7 ready (52s so far, 4 real photos, 3 AI pictures)"
- },
- {
-  "t": "2026-12-15T12:15:36+00:00",
-  "run": "49536505497",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 52 seconds, 7.5 MB"
- },
- {
-  "t": "2026-12-15T12:15:42+00:00",
-  "run": "49536505497",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-15T14:00:00+00:00"
- },
- {
   "t": "2026-12-15T12:15:42+00:00",
   "run": "49536505497",
   "step": "end",
@@ -8174,6 +8139,41 @@
  {
   "t": "2026-12-17T00:32:10+00:00",
   "run": "49942140039",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T00:40:58+00:00",
+  "run": "49943505010",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T00:40:58+00:00",
+  "run": "49943505010",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T00:40:59+00:00",
+  "run": "49943505010",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 44 views in total"
+ },
+ {
+  "t": "2026-12-17T00:40:59+00:00",
+  "run": "49943505010",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T00:40:59+00:00",
+  "run": "49943505010",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
