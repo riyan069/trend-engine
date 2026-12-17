@@ -1,65 +1,5 @@
 [
  {
-  "t": "2026-12-16T17:00:56+00:00",
-  "run": "49853345605",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (2,476,165/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (838,434/h)",
-    "GTA 6 Without Breaking Any Laws! (251,016/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (188,315/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (131,081/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T17:00:56+00:00",
-  "run": "49853345605",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বিজয় দিবস (বাংলাদেশ) (3,764)",
-    "স্থূল অভ্যন্তরীণ উৎপাদন (1,219)",
-    "ফ্যামিলি কার্ড (782)",
-    "বাংলাদেশ (733)",
-    "পরীমনি (720)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T17:00:57+00:00",
-  "run": "49853345605",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "al-fayha vs al-nassr": 10,
-    "psg vs mamelodi sundowns": 4,
-    "psg": 10,
-    "jason holder": 10,
-    "ferran torres": 10,
-    "ঢাকা বিশ্ববিদ্যালয় কেন্দ্রীয় ছাত্র সংসদ": 4,
-    "কুয়াশা": 10,
-    "bailapudi yeswanth cricketer": 3,
-    "ekta kapoor": 10,
-    "মোহাম্মদ আশরাফুল": 10
-   }
-  }
- },
- {
-  "t": "2026-12-16T17:00:57+00:00",
-  "run": "49853345605",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-16T17:01:18+00:00",
   "run": "49853345605",
   "step": "analyse",
@@ -8090,6 +8030,34 @@
  {
   "t": "2026-12-17T18:53:32+00:00",
   "run": "50131232100",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T19:02:30+00:00",
+  "run": "50133071388",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T19:02:30+00:00",
+  "run": "50133071388",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T19:02:30+00:00",
+  "run": "50133071388",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T19:02:30+00:00",
+  "run": "50133071388",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
