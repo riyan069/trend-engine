@@ -1,250 +1,5 @@
 [
  {
-  "t": "2026-12-15T23:43:17+00:00",
-  "run": "49675652022",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 49 seconds, 9.2 MB"
- },
- {
-  "t": "2026-12-15T23:43:19+00:00",
-  "run": "49675652022",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-16T08:00:00+00:00"
- },
- {
-  "t": "2026-12-15T23:43:19+00:00",
-  "run": "49675652022",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T00:03:53+00:00",
-  "run": "49679731142",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T00:03:53+00:00",
-  "run": "49679731142",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T00:03:54+00:00",
-  "run": "49679731142",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 37 views in total"
- },
- {
-  "t": "2026-12-16T00:03:55+00:00",
-  "run": "49679731142",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-16T00:03:55+00:00",
-  "run": "49679731142",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (1 still to make today)"
- },
- {
-  "t": "2026-12-16T00:03:55+00:00",
-  "run": "49679731142",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T00:24:26+00:00",
-  "run": "49682989585",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T00:24:26+00:00",
-  "run": "49682989585",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T00:24:26+00:00",
-  "run": "49682989585",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (1 still to make today)"
- },
- {
-  "t": "2026-12-16T00:24:26+00:00",
-  "run": "49682989585",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T00:45:35+00:00",
-  "run": "49686240908",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T00:45:35+00:00",
-  "run": "49686240908",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T00:45:36+00:00",
-  "run": "49686240908",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 10 views in total"
- },
- {
-  "t": "2026-12-16T00:45:36+00:00",
-  "run": "49686240908",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (1 still to make today)"
- },
- {
-  "t": "2026-12-16T00:45:36+00:00",
-  "run": "49686240908",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T01:06:13+00:00",
-  "run": "49689570974",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T01:06:13+00:00",
-  "run": "49689570974",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T01:06:14+00:00",
-  "run": "49689570974",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (1 still to make today)"
- },
- {
-  "t": "2026-12-16T01:06:14+00:00",
-  "run": "49689570974",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T01:27:11+00:00",
-  "run": "49692727557",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T01:27:11+00:00",
-  "run": "49692727557",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T01:27:11+00:00",
-  "run": "49692727557",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (1 still to make today)"
- },
- {
-  "t": "2026-12-16T01:27:11+00:00",
-  "run": "49692727557",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T01:47:50+00:00",
-  "run": "49695796854",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T01:47:50+00:00",
-  "run": "49695796854",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T01:47:51+00:00",
-  "run": "49695796854",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 45 views in total"
- },
- {
-  "t": "2026-12-16T01:47:51+00:00",
-  "run": "49695796854",
-  "step": "plan",
-  "level": "info",
-  "msg": "Last video was made under 3.0h ago, spacing them out (1 still to make today)"
- },
- {
-  "t": "2026-12-16T01:47:51+00:00",
-  "run": "49695796854",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T02:08:34+00:00",
-  "run": "49698773389",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T02:08:34+00:00",
-  "run": "49698773389",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T02:08:40+00:00",
-  "run": "49698773389",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/MKFzJAWole4 (public)"
- },
- {
-  "t": "2026-12-16T02:08:41+00:00",
-  "run": "49698773389",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'tech'"
- },
- {
   "t": "2026-12-16T02:08:41+00:00",
   "run": "49698773389",
   "step": "upload",
@@ -7969,6 +7724,455 @@
  {
   "t": "2026-12-17T07:58:42+00:00",
   "run": "50005454986",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T08:07:32+00:00",
+  "run": "50006833095",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T08:07:32+00:00",
+  "run": "50006833095",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T08:07:54+00:00",
+  "run": "50006833095",
+  "step": "playbook",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 8740 tokens in, 1052 out"
+ },
+ {
+  "t": "2026-12-17T08:07:54+00:00",
+  "run": "50006833095",
+  "step": "learn",
+  "level": "info",
+  "msg": "Studied 75 viral videos: Viral videos in Bangladesh right now dominate through high-arousal emotions like absurdity, extreme anticipation (mega-budget film trailers like SRK's KING), high-stakes comparisons, and rapid visual ",
+  "detail": {
+   "gap": "Our videos sound like flat news reports about niche topics, while viral videos are fast-paced, high-emotion spectacles that provoke instant curiosity, humor, or shock within the first two seconds."
+  }
+ },
+ {
+  "t": "2026-12-17T08:07:54+00:00",
+  "run": "50006833095",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-17T08:07:55+00:00",
+  "run": "50006833095",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "england vs south africa (5,000+)",
+    "daryl mitchell (2,000+)",
+    "hobart hurricanes vs brisbane heat match scorecard (1,000+)",
+    "avengers doomsday movie (1,000+)",
+    "dan lawrence (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T08:07:55+00:00",
+  "run": "50006833095",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,852,457/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (764,920/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (175,173/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (93,019/h)",
+    "Avengers: Doomsday | In Theaters December 18 (79,013/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T08:07:55+00:00",
+  "run": "50006833095",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বিজয় দিবস (বাংলাদেশ) (4,255)",
+    "বাংলা সালতানাত (2,762)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
+    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
+    "বাংলাদেশ (746)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T08:07:56+00:00",
+  "run": "50006833095",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "england vs south africa": 10,
+    "daryl mitchell": 10,
+    "hobart hurricanes vs brisbane heat match scorecard": 3,
+    "avengers doomsday movie": 10,
+    "dan lawrence": 10,
+    "asa tribe": 10,
+    "rachin ravindra": 10,
+    "central provident fund": 6,
+    "অবকাশ": 10,
+    "আমদানি": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T08:08:58+00:00",
+  "run": "50006833095",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 6834 tokens in, 1388 out"
+ },
+ {
+  "t": "2026-12-17T08:08:58+00:00",
+  "run": "50006833095",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"The bizarre viral phenomenon of Sheru Bhai mobile game simulators\" (score 92, trend: Sheru Bhai Life Simulator Gameplay)"
+ },
+ {
+  "t": "2026-12-17T08:08:58+00:00",
+  "run": "50006833095",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 1 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Sensor Tower: Roblox, Gossip Harbor and Monopoly Go top November grossing charts - Pocket Gamer.biz"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T08:08:58+00:00",
+  "run": "50006833095",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"The bizarre viral phenomenon of Sheru Bhai mobile game simulators\" for a long video (score 92)",
+  "detail": {
+   "why": "It is an explosive homegrown viral gaming trend with zero quality explainers explaining the meme origin.",
+   "audience": "Bangladeshi gamers, teenagers, and Gen Z meme/mobile gaming fans (huge mass reach)"
+  }
+ },
+ {
+  "t": "2026-12-17T08:08:58+00:00",
+  "run": "50006833095",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Sensor Tower: Roblox, Gossip Harbor and Monopoly Go top November grossing charts - Pocket Gamer.biz (Pocket Gamer.biz, Tue, 15 Dec 2026)"
+  }
+ },
+ {
+  "t": "2026-12-17T08:08:58+00:00",
+  "run": "50006833095",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "sheru bhai life simulator gameplay",
+    "sheru bhai life simulator gameplay video",
+    "sheru bhai life simulator gameplay tamil",
+    "sheru bhai life simulator game gameplay",
+    "sheru bhai rich life simulator gameplay",
+    "sheru bhai life simulator 3d gameplay",
+    "sheru bhai life simulator game gameplay video",
+    "sheru bhai life simulator full gameplay",
+    "sheru bhai life simulator game ka gameplay",
+    "stb gaming"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T08:09:54+00:00",
+  "run": "50006833095",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 3754 tokens in, 4511 out"
+ },
+ {
+  "t": "2026-12-17T08:09:54+00:00",
+  "run": "50006833095",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 20 scenes",
+  "detail": {
+   "title": "Sheru Bhai life simulator gameplay আসল রহস্য কী? 😱"
+  }
+ },
+ {
+  "t": "2026-12-17T08:10:52+00:00",
+  "run": "50006833095",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-17T08:14:16+00:00",
+  "run": "50006833095",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-17T08:14:35+00:00",
+  "run": "50006833095",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T08:14:57+00:00",
+  "run": "50006833095",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T08:18:19+00:00",
+  "run": "50006833095",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 18137 tokens in, 766 out"
+ },
+ {
+  "t": "2026-12-17T08:18:19+00:00",
+  "run": "50006833095",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 20 of 20 scenes have clips that really fit (320 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 1454,
+    "Wikimedia Commons": 8
+   },
+   "approved": {
+    "0": [
+     "pb26619",
+     "pb61298",
+     "pb1360",
+     "pb202987"
+    ],
+    "1": [
+     "pb53701",
+     "pb145609",
+     "pb2294",
+     "pb374686"
+    ],
+    "2": [
+     "pb126730",
+     "pb51927",
+     "pb10847",
+     "pb25102"
+    ],
+    "3": [
+     "pb1643",
+     "pb32287",
+     "pb21782",
+     "pb3627"
+    ],
+    "4": [
+     "pb311698",
+     "pb82667",
+     "pb381515",
+     "pb233204"
+    ],
+    "5": [
+     "pb201676",
+     "pb385618",
+     "pb27465",
+     "pb112468"
+    ],
+    "6": [
+     "pb209854",
+     "pb130650",
+     "pb187690",
+     "pb154833"
+    ],
+    "7": [
+     "pb203251",
+     "pb174003",
+     "pb154835",
+     "pb202987"
+    ],
+    "8": [
+     "pb180776",
+     "pb46688",
+     "pb8064",
+     "pb6387"
+    ],
+    "9": [
+     "pb27706",
+     "pb5364",
+     "pb847",
+     "pb4733"
+    ],
+    "10": [
+     "pb131506",
+     "pb44438",
+     "pb83874",
+     "pb129427"
+    ],
+    "11": [
+     "pb1643",
+     "pb47023",
+     "pb95185",
+     "pb21782"
+    ],
+    "12": [
+     "pb168343",
+     "pb214736",
+     "pb3176",
+     "pb202987"
+    ],
+    "13": [
+     "pb3180",
+     "pb735",
+     "pb2294",
+     "pb3172"
+    ],
+    "14": [
+     "pb164381",
+     "pb212632",
+     "pb130645",
+     "pb130646"
+    ],
+    "15": [
+     "pb6840",
+     "pb14708",
+     "pb10822",
+     "pb3145"
+    ],
+    "16": [
+     "pb1021",
+     "pb23355",
+     "pb8252",
+     "pb2340"
+    ],
+    "17": [
+     "pb220493",
+     "pb80660",
+     "pb697",
+     "pb55026"
+    ],
+    "18": [
+     "pb202987",
+     "pb148493",
+     "pb204526",
+     "pb204527"
+    ],
+    "19": [
+     "pb148473",
+     "pb173874",
+     "pb124358",
+     "pb120302"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T08:18:57+00:00",
+  "run": "50006833095",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip could not be used (Pixabay): 'utf-8' codec can't decode byte 0xe9 in position 2449: invalid continuation byte"
+ },
+ {
+  "t": "2026-12-17T08:19:01+00:00",
+  "run": "50006833095",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/20 ready (81s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-17T08:19:48+00:00",
+  "run": "50006833095",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 10/20 ready (160s so far, 10 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-17T08:20:27+00:00",
+  "run": "50006833095",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 15/20 ready (240s so far, 15 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-17T08:21:00+00:00",
+  "run": "50006833095",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 20/20 ready (312s so far, 20 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-17T08:23:02+00:00",
+  "run": "50006833095",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 311.7s"
+ },
+ {
+  "t": "2026-12-17T08:23:03+00:00",
+  "run": "50006833095",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 312 seconds, 105.4 MB"
+ },
+ {
+  "t": "2026-12-17T08:23:08+00:00",
+  "run": "50006833095",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: posting right now, while the trend is fresh"
+ },
+ {
+  "t": "2026-12-17T08:23:19+00:00",
+  "run": "50006833095",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/r5tQit0NjY0 (public)"
+ },
+ {
+  "t": "2026-12-17T08:23:24+00:00",
+  "run": "50006833095",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'tech'"
+ },
+ {
+  "t": "2026-12-17T08:23:24+00:00",
+  "run": "50006833095",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-17T08:23:24+00:00",
+  "run": "50006833095",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
