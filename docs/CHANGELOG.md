@@ -225,3 +225,6 @@ first seconds. Of the first 27 views YouTube has counted, 11 came from the chann
   - The voice sounded robotic and didn't match the pictures, so the Gemini voice and per-sentence AI pictures were added.
   - The first upload went to the wrong channel (Gmail A), so the login was redone with Gmail B.
   - Duplicate uploads happened, so cycles now use the latest code and check titles already on the channel.
+
+- **Posting window 2:30 PM-10 PM Dhaka** (fixed slots): `auto_posting: "slots"`, `post_hours` [14.5, 15.75, 17, 18.25, 19.5, 20.75, 22] (7 videos, every 75 min).
+  `post_hours` now accepts fractions (14.5 = 14:30) in the engine and the dashboard. `catchup_minutes` 30. Old one-day `boost` removed.

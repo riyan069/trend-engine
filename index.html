@@ -352,7 +352,7 @@ $('#runnow').addEventListener('click',async()=>{try{if(!KEY){toast('Add your Git
 for(const m of ['approval','auto'])$('#m-'+m).addEventListener('click',async()=>{$('#m-'+m).textContent='Saving…';try{await editControl(c=>c.mode=m,'Mode '+m);renderTop();toast(m==='auto'?'Auto mode: videos post by themselves at your posting hours.':'Approval mode: you approve every video.')}catch(e){if(e.message!=='no key')toast('Could not change: '+e.message,1)}finally{$('#m-'+m).textContent=m==='auto'?'Auto':'Approval'}});
 $('#sf').addEventListener('submit',async e=>{e.preventDefault();
   try{await editControl(c=>{c.region=$('#s-region').value;c.language=$('#s-language').value;c.voice=$('#s-voice').value;c.shorts_per_day=+$('#s-shorts').value;c.long_per_day=+$('#s-long').value;c.long_minutes=+$('#s-min').value;
-    c.post_hours=$('#s-hours').value.split(',').map(x=>parseInt(x)).filter(x=>x>=0&&x<24);c.timezone=$('#s-tz').value.trim()||'UTC';c.max_waiting=+$('#s-wait').value||6;
+    c.post_hours=$('#s-hours').value.split(',').map(x=>parseFloat(x)).filter(x=>x>=0&&x<24);c.timezone=$('#s-tz').value.trim()||'UTC';c.max_waiting=+$('#s-wait').value||6;
     c.platforms={youtube:$('#s-yt').value==='1',facebook:$('#s-fb').value==='1'};c.youtube_privacy=$('#s-priv').value;c.voice_engine=$('#s-vengine').value;c.gemini_voice=$('#s-gvoice').value;c.visual_style=$('#s-visual').value;c.avoid=$('#s-avoid').value},'Update settings');toast('Settings saved.')}
   catch(err){if(err.message!=='no key')toast('Could not save: '+err.message,1)}});
 $('#kf').addEventListener('submit',e=>{e.preventDefault();KEY=$('#key').value.trim();ls('te-key',KEY||null);$('#key').value='';toast('Key saved on this device.');load()});

@@ -547,7 +547,8 @@ def post_time(ctl, videos):
         b = ctl.get("boost") or {}
         hours = b.get("post_hours") if b.get("date") == day.isoformat() and b.get("post_hours") else ctl.get("post_hours")
         for hr in sorted(hours or [18]):
-            t = dt.datetime(day.year, day.month, day.day, int(hr), tzinfo=zone)
+            h = float(hr)   # hours may be fractional: 14.5 = 14:30
+            t = dt.datetime(day.year, day.month, day.day, int(h), int(round((h % 1) * 60)), tzinfo=zone)
             # a slot missed by up to 90 minutes (e.g. a video was removed or Gemini was busy) is still used: post ASAP
             if t > local - grace and iso(t.astimezone(dt.timezone.utc)) not in taken:
                 return iso(t.astimezone(dt.timezone.utc))
