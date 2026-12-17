@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-16T13:56:20+00:00",
-  "run": "49813213398",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বিজয় দিবস (বাংলাদেশ) (3,764)",
-    "স্থূল অভ্যন্তরীণ উৎপাদন (1,219)",
-    "ফ্যামিলি কার্ড (782)",
-    "বাংলাদেশ (733)",
-    "পরীমনি (720)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T13:56:20+00:00",
-  "run": "49813213398",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "pathum nissanka": 10,
-    "nahid rana": 10,
-    "নাহিদ রানা": 10,
-    "দৈনিক প্রথম আলো": 8,
-    "adelaide strikers vs sydney thunder standings": 1,
-    "জেলা প্রশাসক": 10,
-    "বিমানবন্দর": 10,
-    "বম": 10,
-    "nandita thakur": 6,
-    "gurnoor brar": 10
-   }
-  }
- },
- {
-  "t": "2026-12-16T13:58:18+00:00",
-  "run": "49813213398",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6772 tokens in, 1695 out"
- },
- {
-  "t": "2026-12-16T13:58:18+00:00",
-  "run": "49813213398",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Breakout trend first: Pathum Nissanka's batting technique and meteoric ICC ODI rise"
- },
- {
   "t": "2026-12-16T13:58:18+00:00",
   "run": "49813213398",
   "step": "analyse",
@@ -8356,6 +8305,34 @@
  {
   "t": "2026-12-17T13:43:49+00:00",
   "run": "50066868756",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T13:52:30+00:00",
+  "run": "50068549766",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T13:52:30+00:00",
+  "run": "50068549766",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T13:52:30+00:00",
+  "run": "50068549766",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T13:52:30+00:00",
+  "run": "50068549766",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
