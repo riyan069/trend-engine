@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-15T17:03:06+00:00",
-  "run": "49597168294",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-15T17:03:07+00:00",
-  "run": "49597168294",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "শাবনূর (1,000+)",
-    "skydive chatgpt (500+)",
-    "al-ahli vs al-ettifaq (200+)",
-    "new nissan skyline gtr (200+)",
-    "manchester united f.c. (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T17:03:07+00:00",
-  "run": "49597168294",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (5,203,143/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (988,821/h)",
-    "GTA 6 Without Breaking Any Laws! (271,109/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (213,690/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (136,739/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T17:05:32+00:00",
-  "run": "49597168294",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4547 tokens in, 1449 out"
- },
- {
-  "t": "2026-12-15T17:05:32+00:00",
-  "run": "49597168294",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"OpenAI's Voice-Controlled PC Automation\" (score 92, trend: skydive chatgpt)"
- },
- {
   "t": "2026-12-15T17:05:33+00:00",
   "run": "49597168294",
   "step": "research",
@@ -8078,6 +8022,41 @@
  {
   "t": "2026-12-17T03:33:29+00:00",
   "run": "49968485387",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T03:42:14+00:00",
+  "run": "49969726968",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T03:42:14+00:00",
+  "run": "49969726968",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T03:42:14+00:00",
+  "run": "49969726968",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 44 views in total"
+ },
+ {
+  "t": "2026-12-17T03:42:14+00:00",
+  "run": "49969726968",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T03:42:14+00:00",
+  "run": "49969726968",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
