@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-16T13:13:57+00:00",
-  "run": "49804973045",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "adelaide strikers vs sydney thunder standings": 1,
-    "tarique rahman": 10,
-    "নাহিদ রানা": 10,
-    "বম": 10,
-    "বিমানবন্দর": 10,
-    "দৈনিক প্রথম আলো": 8,
-    "জাহ্নবী কাপুর": 6,
-    "dasun shanaka": 10,
-    "redmi note 18 pro max": 10,
-    "nandita thakur": 6
-   }
-  }
- },
- {
-  "t": "2026-12-16T13:14:41+00:00",
-  "run": "49804973045",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6769 tokens in, 1348 out"
- },
- {
-  "t": "2026-12-16T13:14:41+00:00",
-  "run": "49804973045",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Breakout trend first: Dasun Shanaka's late-order power hitting and death-over rescue masterclasses"
- },
- {
-  "t": "2026-12-16T13:14:41+00:00",
-  "run": "49804973045",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Dasun Shanaka's late-order power hitting and death-over rescue masterclasses\" (score 80, trend: dasun shanaka)"
- },
- {
-  "t": "2026-12-16T13:14:41+00:00",
-  "run": "49804973045",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 14 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "India Sri Lanka Cricket - GazetteXtra",
-    "Dasun Shanaka stats: Test, ODI, T20I and IPL record, and the 46 sixes he has hit in 2026 - SportsAdda",
-    "IPL Auction 2027 Live: Real-Time Updates on Bids, RTM, Sold & Unsold Players - CricTracker",
-    "Dasun Shanaka to Nitish Reddy, out Caught by Dilshan Madushanka - Cricbuzz",
-    "Dasun Shanaka to Ishan Kishan FOUR - Cricbuzz"
-   ]
-  }
- },
- {
   "t": "2026-12-16T13:14:41+00:00",
   "run": "49804973045",
   "step": "analyse",
@@ -8442,6 +8384,41 @@
  {
   "t": "2026-12-17T12:18:11+00:00",
   "run": "50049509934",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T12:26:49+00:00",
+  "run": "50052510094",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T12:26:49+00:00",
+  "run": "50052510094",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T12:26:50+00:00",
+  "run": "50052510094",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 22 views in total"
+ },
+ {
+  "t": "2026-12-17T12:26:50+00:00",
+  "run": "50052510094",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T12:26:50+00:00",
+  "run": "50052510094",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
