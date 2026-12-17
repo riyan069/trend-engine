@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-15T12:11:12+00:00",
-  "run": "49536505497",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Shah Rukh Khan and Suhana Khan's on-screen pairing in King\" for a short video (score 95)",
-  "detail": {
-   "why": "Massive instantaneous hype in Bangladesh with immense social media sharing potential for quick bite-sized movie trivia.",
-   "audience": "Bollywood fans, pop-culture followers, and youth across Bangladesh and West Bengal (millions)."
-  }
- },
- {
-  "t": "2026-12-15T12:11:12+00:00",
-  "run": "49536505497",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- King Trailer: কিং ছবির ট্রেলার মুক্তি, বাবা-মেয়ের জবরদস্ত জুটি, নজর কাড়ল অনিল-অভিষেকের লুক! - News18 Bengali (News18 Bengali, Tue, 15 Dec 2026)"
-  }
- },
- {
-  "t": "2026-12-15T12:13:02+00:00",
-  "run": "49536505497",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2224 tokens in, 1370 out"
- },
- {
-  "t": "2026-12-15T12:13:02+00:00",
-  "run": "49536505497",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 7 scenes",
-  "detail": {
-   "title": "King ছবিতে শাহরুখ ও সুহানা জুটির চমক!"
-  }
- },
- {
   "t": "2026-12-15T12:14:13+00:00",
   "run": "49536505497",
   "step": "voice",
@@ -8184,6 +8146,34 @@
  {
   "t": "2026-12-17T00:23:29+00:00",
   "run": "49940759111",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T00:32:10+00:00",
+  "run": "49942140039",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T00:32:10+00:00",
+  "run": "49942140039",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T00:32:10+00:00",
+  "run": "49942140039",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T00:32:10+00:00",
+  "run": "49942140039",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
