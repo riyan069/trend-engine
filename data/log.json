@@ -1,42 +1,5 @@
 [
  {
-  "t": "2026-12-16T14:54:44+00:00",
-  "run": "49824180708",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6835 tokens in, 1615 out"
- },
- {
-  "t": "2026-12-16T14:54:44+00:00",
-  "run": "49824180708",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Breakout trend first: Pavan Rathnayake's aggressive batting technique and sudden ICC ranking climb"
- },
- {
-  "t": "2026-12-16T14:54:44+00:00",
-  "run": "49824180708",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Pavan Rathnayake's aggressive batting technique and sudden ICC ranking climb\" (score 81, trend: pavan rathnayake)"
- },
- {
-  "t": "2026-12-16T14:54:45+00:00",
-  "run": "49824180708",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Kohli, Rathnayake and Kusal progress in ODI rankings for batters - Cricinfo",
-    "Pavan Rathnayake Auction Price & Team - IPL 2027 - Cricbuzz",
-    "5 innings vs 13! Sri Lanka's Pavan Rathnayake equals Virat Kohli's big ODI record - Yahoo Sports",
-    "India Sri Lanka Cricket - GazetteXtra",
-    "Mendis, Rathnayake share 243-run stand as Sri Lanka beats India in 1st cricket ODI despite Kohli ton - New Haven Register"
-   ]
-  }
- },
- {
   "t": "2026-12-16T14:54:45+00:00",
   "run": "49824180708",
   "step": "analyse",
@@ -8203,6 +8166,34 @@
  {
   "t": "2026-12-17T15:48:44+00:00",
   "run": "50092990682",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T15:57:26+00:00",
+  "run": "50094854143",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T15:57:26+00:00",
+  "run": "50094854143",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T15:57:26+00:00",
+  "run": "50094854143",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T15:57:26+00:00",
+  "run": "50094854143",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
