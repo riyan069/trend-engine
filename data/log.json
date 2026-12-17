@@ -1,53 +1,5 @@
 [
  {
-  "t": "2026-12-16T15:14:59+00:00",
-  "run": "49824180708",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4824 tokens in, 61 out"
- },
- {
-  "t": "2026-12-16T15:14:59+00:00",
-  "run": "49824180708",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 2 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 339
-   },
-   "approved": {
-    "0": [
-     "pb189845"
-    ],
-    "2": [
-     "pb189845"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-16T15:15:41+00:00",
-  "run": "49824180708",
-  "step": "images",
-  "level": "warn",
-  "msg": "Cloudflare picture failed: Cloudflare free daily image allowance used up, using the backup picture service for the rest of this cycle"
- },
- {
-  "t": "2026-12-16T15:16:36+00:00",
-  "run": "49824180708",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (44s so far, 1 video clips, 3 real photos, 1 AI pictures)"
- },
- {
-  "t": "2026-12-16T15:16:51+00:00",
-  "run": "49824180708",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 43.8s"
- },
- {
   "t": "2026-12-16T15:16:51+00:00",
   "run": "49824180708",
   "step": "render",
@@ -8165,6 +8117,52 @@
  {
   "t": "2026-12-17T16:46:06+00:00",
   "run": "50104983209",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T16:54:51+00:00",
+  "run": "50106819433",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T16:54:51+00:00",
+  "run": "50106819433",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T16:54:52+00:00",
+  "run": "50106819433",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 9 videos, 69 views, 2 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "channel page": 32,
+    "Shorts feed": 16,
+    "other YouTube pages": 13,
+    "links outside YouTube": 4,
+    "subscribers": 2,
+    "YouTube search": 2,
+    "direct or unknown": 0
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T16:54:52+00:00",
+  "run": "50106819433",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T16:54:52+00:00",
+  "run": "50106819433",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
