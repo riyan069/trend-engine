@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-16T02:49:52+00:00",
-  "run": "49704790241",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T02:49:52+00:00",
-  "run": "49704790241",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T02:49:52+00:00",
-  "run": "49704790241",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-16T02:49:52+00:00",
-  "run": "49704790241",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "al-ahli saudi fc vs al-ettifaq standings (1,000+)",
-    "লিওনেল মেসি (500+)",
-    "বাংলাদেশ জাতীয় ক্রিকেট দল (500+)",
-    "silver palace redeem codes (200+)",
-    "প্রধান শিক্ষক (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T02:49:53+00:00",
-  "run": "49704790241",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (3,229,477/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (920,778/h)",
-    "GTA 6 Without Breaking Any Laws! (262,719/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (202,593/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (133,985/h)"
-   ]
-  }
- },
- {
   "t": "2026-12-16T02:49:53+00:00",
   "run": "49704790241",
   "step": "analyse",
@@ -8173,6 +8117,41 @@
  {
   "t": "2026-12-17T08:40:46+00:00",
   "run": "50012393320",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T08:49:33+00:00",
+  "run": "50013854483",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T08:49:33+00:00",
+  "run": "50013854483",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T08:49:33+00:00",
+  "run": "50013854483",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 6 recent videos: 76 views in total"
+ },
+ {
+  "t": "2026-12-17T08:49:33+00:00",
+  "run": "50013854483",
+  "step": "plan",
+  "level": "info",
+  "msg": "Fast mode: next short video from 15:53 (5 still to make before the 2 PM reset, one every 1.5 h)"
+ },
+ {
+  "t": "2026-12-17T08:49:33+00:00",
+  "run": "50013854483",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
