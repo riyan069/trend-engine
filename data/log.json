@@ -1,350 +1,5 @@
 [
  {
-  "t": "2026-12-16T10:45:14+00:00",
-  "run": "49774647955",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T10:45:39+00:00",
-  "run": "49774647955",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T10:46:20+00:00",
-  "run": "49774647955",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T10:46:23+00:00",
-  "run": "49774647955",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T10:46:47+00:00",
-  "run": "49774647955",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T10:47:33+00:00",
-  "run": "49774647955",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T10:47:33+00:00",
-  "run": "49774647955",
-  "step": "error",
-  "level": "error",
-  "msg": "RuntimeError: Gemini unavailable: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-  "detail": {
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 627, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 532, in generate\n    script = ai.write_script(ctl, pick, kind, facts, learn_notes(videos, yp, feedback), searches)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 296, in write_script\n    return gemini(prompt, ctl.get(\"gemini_model\"), step=\"script\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 61, in gemini\n    raise RuntimeError(f\"Gemini unavailable: {last}\")\nRuntimeError: Gemini unavailable: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n\n"
-  }
- },
- {
-  "t": "2026-12-16T10:47:33+00:00",
-  "run": "49774647955",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T11:08:05+00:00",
-  "run": "49778902886",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T11:08:05+00:00",
-  "run": "49778902886",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T11:08:05+00:00",
-  "run": "49778902886",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 51 views in total"
- },
- {
-  "t": "2026-12-16T11:08:05+00:00",
-  "run": "49778902886",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:00. The long video for it will be made from 18:20, so its topic is fresh (6 still to make today)"
- },
- {
-  "t": "2026-12-16T11:08:05+00:00",
-  "run": "49778902886",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T11:09:44+00:00",
-  "run": "49782535369",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T11:09:44+00:00",
-  "run": "49782535369",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T11:09:44+00:00",
-  "run": "49782535369",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-16T11:09:44+00:00",
-  "run": "49782535369",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "india national cricket team vs sri lanka national cricket team (20,000+)",
-    "ফেরদৌস আহমেদ (1,000+)",
-    "dan lawrence (200+)",
-    "sonny baker (200+)",
-    "ind vs sri (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T11:09:45+00:00",
-  "run": "49782535369",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (2,838,311/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (870,167/h)",
-    "GTA 6 Without Breaking Any Laws! (255,585/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (193,912/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (132,159/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T11:09:45+00:00",
-  "run": "49782535369",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "india national cricket team vs sri lanka national cricket team": 10,
-    "ফেরদৌস আহমেদ": 10,
-    "dan lawrence": 10,
-    "sonny baker": 10,
-    "ind vs sri": 10,
-    "cameron bancroft": 10,
-    "sam konstas": 10,
-    "mark chapman": 10,
-    "ভারত বনাম শ্রীলঙ্কা": 10,
-    "apple ios 27.3": 10
-   }
-  }
- },
- {
-  "t": "2026-12-16T11:14:16+00:00",
-  "run": "49782535369",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6151 tokens in, 1594 out"
- },
- {
-  "t": "2026-12-16T11:14:16+00:00",
-  "run": "49782535369",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Cameron Bancroft's long redemption journey after the Sandpapergate scandal\" (score 68, trend: cameron bancroft)"
- },
- {
-  "t": "2026-12-16T11:14:16+00:00",
-  "run": "49782535369",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Warner seeks psychological help to deal with 'Sandpapergate' flare-up - RFI",
-    "David Warner reignites issue with CA; talking to psychologist post Sandpapergate - The Indian Express",
-    "'X-factor' Kiwi boost to lead Thunder rebound in BBL|16 - cricket.com.au",
-    "David Warner explains relationship with Pat Cummins after sandpapergate revelations: ‘We’re mates’ - The Independent",
-    "Now playing with ‘freedom’, Bancroft’s set for a big BBL - The West Australian"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T11:14:16+00:00",
-  "run": "49782535369",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Cameron Bancroft's long redemption journey after the Sandpapergate scandal\" for a long video (score 68)",
-  "detail": {
-   "why": "Dramatic redemption narrative that offers deep emotional resonance and high watch time for a 3-5 minute explainer.",
-   "audience": "Serious cricket history fans and sports documentary lovers aged 20-40."
-  }
- },
- {
-  "t": "2026-12-16T11:14:16+00:00",
-  "run": "49782535369",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Warner seeks psychological help to deal with 'Sandpapergate' flare-up - RFI (RFI, Tue, 15 Dec 2026)\n- David Warner reignites issue with CA; talking to psychologist post Sandpapergate - The Indian Express (The Indian Express, Tue, 15 Dec 2026)\n- 'X-factor' Kiwi boost to lead Thunder rebound in BBL|16 - cricket.com.au (cricket.com.au, Tue, 15 Dec 2026)\n- David Warner explains relationship with Pat Cummins after sandpapergate revelations: ‘We’re mates’ - The Independent (The Independent, Tue, 15 Dec 2026)\n- Now playing with ‘freedom’, Bancroft’s set for a big BBL - The West Australian (The West Australian, Tue, 15 Dec 2026)\n- Warner says he and Cummins still 'mates' despite Sandpapergate fallout - The Straits Time"
-  }
- },
- {
-  "t": "2026-12-16T11:14:17+00:00",
-  "run": "49782535369",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "cameron bancroft",
-    "cameron bancroft batting",
-    "cameron bancroft interview",
-    "cameron bancroft sandpaper",
-    "cameron bancroft ball tampering interview",
-    "cameron bancroft now",
-    "cameron bancroft last match",
-    "cameron bancroft full statement",
-    "cameron bancroft after ball tampering",
-    "cameron bancroft bowling",
-    "cameron sentenced to 24 years"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T11:14:18+00:00",
-  "run": "49782535369",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T11:14:40+00:00",
-  "run": "49782535369",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T11:20:49+00:00",
-  "run": "49782535369",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 3895 tokens in, 2770 out"
- },
- {
-  "t": "2026-12-16T11:20:49+00:00",
-  "run": "49782535369",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 20 scenes",
-  "detail": {
-   "title": "Cameron Bancroft ball tampering কাণ্ডের পর কীভাবে ফিরে এলেন? 😱"
-  }
- },
- {
-  "t": "2026-12-16T11:21:29+00:00",
-  "run": "49782535369",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-16T11:22:20+00:00",
-  "run": "49782535369",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/20 ready (27s so far, 3 real photos, 2 AI pictures)"
- },
- {
-  "t": "2026-12-16T11:23:00+00:00",
-  "run": "49782535369",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 10/20 ready (61s so far, 6 real photos, 4 AI pictures)"
- },
- {
-  "t": "2026-12-16T11:23:26+00:00",
-  "run": "49782535369",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 15/20 ready (89s so far, 7 real photos, 8 AI pictures)"
- },
- {
-  "t": "2026-12-16T11:23:59+00:00",
-  "run": "49782535369",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 20/20 ready (124s so far, 7 real photos, 13 AI pictures)"
- },
- {
-  "t": "2026-12-16T11:24:46+00:00",
-  "run": "49782535369",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 124 seconds, 19.0 MB"
- },
- {
-  "t": "2026-12-16T11:24:48+00:00",
-  "run": "49782535369",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-16T11:00:00+00:00"
- },
- {
-  "t": "2026-12-16T11:24:53+00:00",
-  "run": "49782535369",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/nEeN0arSkw4 (public)"
- },
- {
-  "t": "2026-12-16T11:24:56+00:00",
-  "run": "49782535369",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'sports'"
- },
- {
-  "t": "2026-12-16T11:24:57+00:00",
-  "run": "49782535369",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
   "t": "2026-12-16T11:24:57+00:00",
   "run": "49782535369",
   "step": "end",
@@ -8372,6 +8027,404 @@
  {
   "t": "2026-12-17T11:10:44+00:00",
   "run": "50039073695",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T11:19:17+00:00",
+  "run": "50040648702",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T11:19:17+00:00",
+  "run": "50040648702",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T11:19:18+00:00",
+  "run": "50040648702",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "arosa sc vs atlético madrid (2,000+)",
+    "তারা সুতারিয়া (1,000+)",
+    "bevon jacobs (500+)",
+    "siddharth joon cricketer (200+)",
+    "15 (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T11:19:18+00:00",
+  "run": "50040648702",
+  "step": "plan",
+  "level": "info",
+  "msg": "Breakout trend just appeared: \"bevon jacobs\" (500+ searches). Making a video now to be first",
+  "detail": {
+   "new": [
+    "bevon jacobs"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T11:19:18+00:00",
+  "run": "50040648702",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-17T11:19:18+00:00",
+  "run": "50040648702",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "arosa sc vs atlético madrid (2,000+)",
+    "তারা সুতারিয়া (1,000+)",
+    "bevon jacobs (500+)",
+    "siddharth joon cricketer (200+)",
+    "15 (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T11:19:18+00:00",
+  "run": "50040648702",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,766,597/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (750,963/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (172,624/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (91,031/h)",
+    "Testing Secret Minecraft Abandoned Myths That Are Actually R (85,452/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T11:19:18+00:00",
+  "run": "50040648702",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বিজয় দিবস (বাংলাদেশ) (4,255)",
+    "বাংলা সালতানাত (2,762)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
+    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
+    "বাংলাদেশ (746)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T11:19:19+00:00",
+  "run": "50040648702",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "arosa sc vs atlético madrid": 3,
+    "তারা সুতারিয়া": 10,
+    "bevon jacobs": 10,
+    "siddharth joon cricketer": 4,
+    "15": 10,
+    "nvidia ceo jensen huang": 10,
+    "nikhil chaudhary": 10,
+    "marco jansen": 10,
+    "ইরান": 10,
+    "bbl live": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T11:19:21+00:00",
+  "run": "50040648702",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T11:22:25+00:00",
+  "run": "50040648702",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 6861 tokens in, 1446 out"
+ },
+ {
+  "t": "2026-12-17T11:22:25+00:00",
+  "run": "50040648702",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Breakout trend first: Bevon Jacobs' Gravity-Defying Boundary Catch"
+ },
+ {
+  "t": "2026-12-17T11:22:25+00:00",
+  "run": "50040648702",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Bevon Jacobs' Gravity-Defying Boundary Catch\" (score 83, trend: bevon jacobs)"
+ },
+ {
+  "t": "2026-12-17T11:22:25+00:00",
+  "run": "50040648702",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 12 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Bevon Jacobs Auction Price & Team - IPL 2027 - Cricbuzz",
+    "Bevon Jacobs Auction Price & Team - IPL 2026 - Cricbuzz",
+    "Conway, Agarwal, Gurbaz added to IPL 2027 auction; Fraser-McGurk, Mendis, Bracewell pull out after PSL deals - Sportstar",
+    "What's the availability of players in IPL 2027 auction's first set? | To read more | Inshorts - Inshorts",
+    "Bevon Jacobs Auction Price & Team - IPL 2025 - Cricbuzz"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T11:22:25+00:00",
+  "run": "50040648702",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Bevon Jacobs' Gravity-Defying Boundary Catch\" for a short video (score 83)",
+  "detail": {
+   "why": "Viral athletic superhuman moments work exceptionally well in short video formats with slow-mo visual breakdowns.",
+   "audience": "Active BBL followers, cricket highlight searchers, and casual sports viewers."
+  }
+ },
+ {
+  "t": "2026-12-17T11:22:25+00:00",
+  "run": "50040648702",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Bevon Jacobs Auction Price & Team - IPL 2027 - Cricbuzz (Cricbuzz, Thu, 17 Dec 2026)\n- Bevon Jacobs Auction Price & Team - IPL 2026 - Cricbuzz (Cricbuzz, Thu, 17 Dec 2026)\n- Conway, Agarwal, Gurbaz added to IPL 2027 auction; Fraser-McGurk, Mendis, Bracewell pull out after PSL deals - Sportstar (Sportstar, Tue, 15 Dec 2026)\n- What's the availability of players in IPL 2027 auction's first set? | To read more | Inshorts - Inshorts (Inshorts, Tue, 15 Dec 2026)\n- Bevon Jacobs Auction Price & Team - IPL 2025 - Cricbuzz (Cricbuzz, Wed, 16 Dec 2026)\n- IPL 2027 auction: Complete list of players, set-wise breakdown and base prices - The Times of India (The Times of India, Wed, 16 Dec 2026)\n- Mumbai Indians Squad - Auctio"
+  }
+ },
+ {
+  "t": "2026-12-17T11:22:25+00:00",
+  "run": "50040648702",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "bevon jacobs",
+    "bevon jacobs bowling",
+    "bevon jacobs batting",
+    "bevon jacobs 202",
+    "bevon jacobs batting vs india",
+    "bevon jacobs batting today",
+    "bevon jacobs vs india",
+    "bevon jacobs ipl",
+    "bevon jacobs batting ipl",
+    "bevon jacobs bowling action",
+    "bbl catch outside boundary",
+    "best catch glenn phillips"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T11:22:25+00:00",
+  "run": "50040648702",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T11:22:45+00:00",
+  "run": "50040648702",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T11:23:25+00:00",
+  "run": "50040648702",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T11:23:28+00:00",
+  "run": "50040648702",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T11:23:50+00:00",
+  "run": "50040648702",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T11:24:33+00:00",
+  "run": "50040648702",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4187 tokens in, 1123 out"
+ },
+ {
+  "t": "2026-12-17T11:24:33+00:00",
+  "run": "50040648702",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "bevon jacobs এর অসম্ভব ক্যাচটি কীভাবে সম্ভব হলো?"
+  }
+ },
+ {
+  "t": "2026-12-17T11:24:50+00:00",
+  "run": "50040648702",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-17T11:24:53+00:00",
+  "run": "50040648702",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-17T11:24:55+00:00",
+  "run": "50040648702",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T11:25:19+00:00",
+  "run": "50040648702",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T11:26:01+00:00",
+  "run": "50040648702",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T11:26:02+00:00",
+  "run": "50040648702",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4675 tokens in, 150 out"
+ },
+ {
+  "t": "2026-12-17T11:26:02+00:00",
+  "run": "50040648702",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 359
+   },
+   "approved": {
+    "0": [
+     "pb189845",
+     "pb50109",
+     "pb203934"
+    ],
+    "1": [
+     "pb189845",
+     "pb50109"
+    ],
+    "2": [
+     "pb50109",
+     "pb202749",
+     "pb1083",
+     "pb81945"
+    ],
+    "3": [
+     "pb19600",
+     "pb203934"
+    ],
+    "4": [
+     "pb141074",
+     "pb8140",
+     "pb1630",
+     "pb1275"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T11:26:18+00:00",
+  "run": "50040648702",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (26s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-17T11:26:23+00:00",
+  "run": "50040648702",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 25.5s"
+ },
+ {
+  "t": "2026-12-17T11:26:24+00:00",
+  "run": "50040648702",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 26 seconds, 5.0 MB"
+ },
+ {
+  "t": "2026-12-17T11:26:26+00:00",
+  "run": "50040648702",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: posting right now, while the trend is fresh"
+ },
+ {
+  "t": "2026-12-17T11:26:29+00:00",
+  "run": "50040648702",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/MYXHI2uzkuw (public)"
+ },
+ {
+  "t": "2026-12-17T11:26:29+00:00",
+  "run": "50040648702",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-17T11:26:30+00:00",
+  "run": "50040648702",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-17T11:26:30+00:00",
+  "run": "50040648702",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
