@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-15T16:13:52+00:00",
-  "run": "49586232058",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-15T16:14:23+00:00",
-  "run": "49586232058",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-15T16:15:04+00:00",
-  "run": "49586232058",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-15T16:15:04+00:00",
-  "run": "49586232058",
-  "step": "error",
-  "level": "error",
-  "msg": "RuntimeError: Gemini unavailable: model gemini-2.5-flash not found",
-  "detail": {
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 500, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 368, in generate\n    ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 135, in rank_trends\n    return gemini(prompt, ctl.get(\"gemini_model\"), step=\"analyse\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 61, in gemini\n    raise RuntimeError(f\"Gemini unavailable: {last}\")\nRuntimeError: Gemini unavailable: model gemini-2.5-flash not found\n"
-  }
- },
- {
-  "t": "2026-12-15T16:15:04+00:00",
-  "run": "49586232058",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-15T16:35:37+00:00",
   "run": "49591124259",
   "step": "start",
@@ -8105,6 +8067,41 @@
  {
   "t": "2026-12-17T02:58:06+00:00",
   "run": "49963594956",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T03:06:46+00:00",
+  "run": "49964788424",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T03:06:46+00:00",
+  "run": "49964788424",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T03:06:46+00:00",
+  "run": "49964788424",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 18 views in total"
+ },
+ {
+  "t": "2026-12-17T03:06:46+00:00",
+  "run": "49964788424",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T03:06:46+00:00",
+  "run": "49964788424",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
