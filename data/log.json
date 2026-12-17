@@ -1,269 +1,5 @@
 [
  {
-  "t": "2026-12-16T02:49:53+00:00",
-  "run": "49704790241",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T02:50:38+00:00",
-  "run": "49704790241",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4581 tokens in, 1577 out"
- },
- {
-  "t": "2026-12-16T02:50:38+00:00",
-  "run": "49704790241",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Bangladeshi Fast Bowlers Entering the IPL Auction Shortlist\" (score 96, trend: ipl auction 2027)"
- },
- {
-  "t": "2026-12-16T02:50:39+00:00",
-  "run": "49704790241",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "How to watch IPL 2027 mini-auction show: Start time, TV channel, live streaming and broadcast details - Yahoo Sports",
-    "IPL 2027 auction players list - Olympics",
-    "Which team has the biggest purse in IPL 2027 mini auction? - Yahoo Sports",
-    "IPL 2027 auction: Full list of players set to go under the hammer in Goa, with base prices and sets | Cricket - Hindustan Times",
-    "IPL 2027 auction hit by fresh withdrawals! Who's pulled out? - Rediff.com"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T02:50:39+00:00",
-  "run": "49704790241",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Bangladeshi Fast Bowlers Entering the IPL Auction Shortlist\" for a short video (score 96)",
-  "detail": {
-   "why": "Bangladeshi players entering international franchise auctions always generates intense national pride, debate, and rapid viral shares.",
-   "audience": "Bangladeshi cricket fans, IPL followers, sports enthusiasts (est. 1.5M+ potential reach across BD)."
-  }
- },
- {
-  "t": "2026-12-16T02:50:39+00:00",
-  "run": "49704790241",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- How to watch IPL 2027 mini-auction show: Start time, TV channel, live streaming and broadcast details - Yahoo Sports (Yahoo Sports, Tue, 15 Dec 2026)\n- IPL 2027 auction players list - Olympics (Olympics, Mon, 14 Dec 2026)\n- Which team has the biggest purse in IPL 2027 mini auction? - Yahoo Sports (Yahoo Sports, Tue, 15 Dec 2026)\n- IPL 2027 auction: Full list of players set to go under the hammer in Goa, with base prices and sets | Cricket - Hindustan Times (Hindustan Times, Wed, 16 Dec 2026)\n- IPL 2027 auction hit by fresh withdrawals! Who's pulled out? - Rediff.com (Rediff.com, Tue, 15 Dec 2026)\n- IPL 2027 auction: the what, when, where and how - Cricinfo (Cricinfo, Mon, 14 Dec 2026)\n- How to watch IPL 2027 au"
-  }
- },
- {
-  "t": "2026-12-16T02:50:39+00:00",
-  "run": "49704790241",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T02:50:59+00:00",
-  "run": "49704790241",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-16T02:52:19+00:00",
-  "run": "49704790241",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 3108 tokens in, 1282 out"
- },
- {
-  "t": "2026-12-16T02:52:19+00:00",
-  "run": "49704790241",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "IPL Auction-এ নাহিদ ও তাসকিন! ⚡"
-  }
- },
- {
-  "t": "2026-12-16T02:52:37+00:00",
-  "run": "49704790241",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-16T02:53:36+00:00",
-  "run": "49704790241",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (39s so far, 4 real photos, 1 AI pictures)"
- },
- {
-  "t": "2026-12-16T02:53:43+00:00",
-  "run": "49704790241",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (47s so far, 4 real photos, 2 AI pictures)"
- },
- {
-  "t": "2026-12-16T02:54:00+00:00",
-  "run": "49704790241",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 47 seconds, 7.7 MB"
- },
- {
-  "t": "2026-12-16T02:54:03+00:00",
-  "run": "49704790241",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-16T11:00:00+00:00"
- },
- {
-  "t": "2026-12-16T02:54:03+00:00",
-  "run": "49704790241",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T03:14:39+00:00",
-  "run": "49707558099",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T03:14:39+00:00",
-  "run": "49707558099",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T03:14:40+00:00",
-  "run": "49707558099",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 37 views in total"
- },
- {
-  "t": "2026-12-16T03:14:40+00:00",
-  "run": "49707558099",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-16T03:14:40+00:00",
-  "run": "49707558099",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T03:35:12+00:00",
-  "run": "49711166643",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T03:35:12+00:00",
-  "run": "49711166643",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T03:35:12+00:00",
-  "run": "49711166643",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-16T03:35:12+00:00",
-  "run": "49711166643",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T03:55:48+00:00",
-  "run": "49713963634",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T03:55:48+00:00",
-  "run": "49713963634",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T03:55:48+00:00",
-  "run": "49713963634",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 10 views in total"
- },
- {
-  "t": "2026-12-16T03:55:48+00:00",
-  "run": "49713963634",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-16T03:55:48+00:00",
-  "run": "49713963634",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-16T04:16:22+00:00",
-  "run": "49716807925",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-16T04:16:22+00:00",
-  "run": "49716807925",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T04:16:24+00:00",
-  "run": "49716807925",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-16T04:16:24+00:00",
-  "run": "49716807925",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-16T04:16:24+00:00",
-  "run": "49716807925",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-16T04:37:17+00:00",
   "run": "49719608697",
   "step": "start",
@@ -8152,6 +7888,365 @@
  {
   "t": "2026-12-17T08:49:33+00:00",
   "run": "50013854483",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T08:58:19+00:00",
+  "run": "50015342491",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T08:58:19+00:00",
+  "run": "50015342491",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T08:58:20+00:00",
+  "run": "50015342491",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "england vs south africa (20,000+)",
+    "daryl mitchell (2,000+)",
+    "hobart hurricanes vs brisbane heat (1,000+)",
+    "emilio gay (500+)",
+    "dan lawrence (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T08:58:20+00:00",
+  "run": "50015342491",
+  "step": "plan",
+  "level": "info",
+  "msg": "Breakout trend just appeared: \"england vs south africa\" (20,000+ searches). Making a video now to be first",
+  "detail": {
+   "new": [
+    "england vs south africa",
+    "daryl mitchell",
+    "hobart hurricanes vs brisbane heat"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T08:58:20+00:00",
+  "run": "50015342491",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-17T08:58:20+00:00",
+  "run": "50015342491",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "england vs south africa (20,000+)",
+    "daryl mitchell (2,000+)",
+    "hobart hurricanes vs brisbane heat (1,000+)",
+    "emilio gay (500+)",
+    "dan lawrence (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T08:58:20+00:00",
+  "run": "50015342491",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,830,393/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (761,204/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (174,494/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (92,431/h)",
+    "Avengers: Doomsday | In Theaters December 18 (78,955/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T08:58:20+00:00",
+  "run": "50015342491",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বিজয় দিবস (বাংলাদেশ) (4,255)",
+    "বাংলা সালতানাত (2,762)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
+    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
+    "বাংলাদেশ (746)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T08:58:21+00:00",
+  "run": "50015342491",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "england vs south africa": 10,
+    "daryl mitchell": 10,
+    "hobart hurricanes vs brisbane heat": 10,
+    "emilio gay": 10,
+    "dan lawrence": 10,
+    "kling 4.5 preview": 3,
+    "asa tribe": 10,
+    "আমদানি": 10,
+    "দ্য ডেইলি ক্যাম্পাস": 10,
+    "রফতানি": 3
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T08:59:50+00:00",
+  "run": "50015342491",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 6803 tokens in, 1509 out"
+ },
+ {
+  "t": "2026-12-17T08:59:50+00:00",
+  "run": "50015342491",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Breakout trend first: Durban Pace Warfare: Fleming's Tactical Test Setup"
+ },
+ {
+  "t": "2026-12-17T08:59:50+00:00",
+  "run": "50015342491",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Durban Pace Warfare: Fleming's Tactical Test Setup\" (score 70, trend: england vs south africa)"
+ },
+ {
+  "t": "2026-12-17T08:59:51+00:00",
+  "run": "50015342491",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "England cricket tour of South Africa: Venues, dates and squads with three Test matches and three one-day internationals live on Sky Sports - Sky Sports",
+    "How to watch South Africa vs England 2026 1st Test: Free Cricket Streams & TV Channels for Day 1 - TechRadar",
+    "South Africa vs England First Test live commentary, toss and confirmed teams in Johannesburg - talkSPORT",
+    "South Africa v England Test series 2026/27 on radio: BBC, TMS and talkSPORT coverage explained - Radio Times",
+    "How to watch South Africa vs England 1st Test for free in the U.K. — live stream cricket - Tom's Guide"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T08:59:51+00:00",
+  "run": "50015342491",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Durban Pace Warfare: Fleming's Tactical Test Setup\" for a short video (score 70)",
+  "detail": {
+   "why": "Huge search volume where a tactical pitch analysis provides value without encroaching on broadcasting rights or generic news reporting.",
+   "audience": "Mainstream cricket viewers and Test cricket followers (~2M potential reach)."
+  }
+ },
+ {
+  "t": "2026-12-17T08:59:51+00:00",
+  "run": "50015342491",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- England cricket tour of South Africa: Venues, dates and squads with three Test matches and three one-day internationals live on Sky Sports - Sky Sports (Sky Sports, Thu, 17 Dec 2026)\n- How to watch South Africa vs England 2026 1st Test: Free Cricket Streams & TV Channels for Day 1 - TechRadar (TechRadar, Thu, 17 Dec 2026)\n- South Africa vs England First Test live commentary, toss and confirmed teams in Johannesburg - talkSPORT (talkSPORT, Thu, 17 Dec 2026)\n- South Africa v England Test series 2026/27 on radio: BBC, TMS and talkSPORT coverage explained - Radio Times (Radio Times, Thu, 17 Dec 2026)\n- How to watch South Africa vs England 1st Test for free in the U.K. — live stream cricket - Tom's Guide (Tom's Guid"
+  }
+ },
+ {
+  "t": "2026-12-17T08:59:51+00:00",
+  "run": "50015342491",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "england vs south africa",
+    "england vs south africa live",
+    "england vs south africa highlights",
+    "england vs south africa t20 highlights",
+    "england vs south africa live match today",
+    "england vs south africa football",
+    "england vs south africa 2023 world cup",
+    "england vs south africa test",
+    "england vs south africa odi highlights",
+    "england vs south africa odi"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-17T08:59:53+00:00",
+  "run": "50015342491",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T09:00:20+00:00",
+  "run": "50015342491",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T09:01:33+00:00",
+  "run": "50015342491",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T09:01:37+00:00",
+  "run": "50015342491",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4573 tokens in, 976 out"
+ },
+ {
+  "t": "2026-12-17T09:01:37+00:00",
+  "run": "50015342491",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 4 scenes",
+  "detail": {
+   "title": "england vs south africa ডার্বানে গ্রিন টপে পেস ঝড়"
+  }
+ },
+ {
+  "t": "2026-12-17T09:03:13+00:00",
+  "run": "50015342491",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-17T09:03:15+00:00",
+  "run": "50015342491",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-17T09:03:41+00:00",
+  "run": "50015342491",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T09:07:28+00:00",
+  "run": "50015342491",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-17T09:10:44+00:00",
+  "run": "50015342491",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 3898 tokens in, 97 out"
+ },
+ {
+  "t": "2026-12-17T09:10:44+00:00",
+  "run": "50015342491",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 4 of 4 scenes have clips that really fit (64 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 303
+   },
+   "approved": {
+    "0": [
+     "pb189845"
+    ],
+    "1": [
+     "pb189845"
+    ],
+    "2": [
+     "pb189845",
+     "pb110945"
+    ],
+    "3": [
+     "pb189845",
+     "pb110945"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-17T09:11:06+00:00",
+  "run": "50015342491",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 4/4 ready (22s so far, 2 video clips, 0 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-17T09:11:13+00:00",
+  "run": "50015342491",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 22.0s"
+ },
+ {
+  "t": "2026-12-17T09:11:13+00:00",
+  "run": "50015342491",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 22 seconds, 5.3 MB"
+ },
+ {
+  "t": "2026-12-17T09:11:16+00:00",
+  "run": "50015342491",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: posting right now, while the trend is fresh"
+ },
+ {
+  "t": "2026-12-17T09:11:20+00:00",
+  "run": "50015342491",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/K-yeRickAy8 (public)"
+ },
+ {
+  "t": "2026-12-17T09:11:21+00:00",
+  "run": "50015342491",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-17T09:11:21+00:00",
+  "run": "50015342491",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-17T09:11:21+00:00",
+  "run": "50015342491",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
