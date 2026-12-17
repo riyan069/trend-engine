@@ -1,42 +1,5 @@
 [
  {
-  "t": "2026-12-16T08:03:32+00:00",
-  "run": "49749382039",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (3,102,813/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (887,979/h)",
-    "GTA 6 Without Breaking Any Laws! (258,209/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (197,064/h)",
-    "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin (132,792/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T08:03:34+00:00",
-  "run": "49749382039",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T08:03:57+00:00",
-  "run": "49749382039",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-16T08:04:41+00:00",
-  "run": "49749382039",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-16T08:04:41+00:00",
   "run": "49749382039",
   "step": "error",
@@ -8356,6 +8319,34 @@
  {
   "t": "2026-12-17T10:03:01+00:00",
   "run": "50026850902",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T10:11:47+00:00",
+  "run": "50028555562",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T10:11:47+00:00",
+  "run": "50028555562",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T10:11:47+00:00",
+  "run": "50028555562",
+  "step": "plan",
+  "level": "info",
+  "msg": "Fast mode: next short video from 17:23 (3 still to make before the 2 PM reset, one every 1.5 h)"
+ },
+ {
+  "t": "2026-12-17T10:11:47+00:00",
+  "run": "50028555562",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
