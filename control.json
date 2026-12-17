@@ -1,50 +1,50 @@
 {
- "running": true,
- "mode": "auto",
- "region": "BD",
- "language": "Bangla",
- "voice": "bn-BD-NabanitaNeural",
- "shorts_per_day": 5,
- "long_per_day": 1,
- "long_minutes": 6,
- "post_hours": [
-  8,
-  11,
-  14,
-  17,
-  20,
-  23
- ],
- "timezone": "Asia/Dhaka",
- "platforms": {
-  "youtube": true,
-  "facebook": true
- },
- "youtube_privacy": "public",
- "avoid": "politics, politicians, ministers, governments, elections, protests, wars, country-vs-country disputes and boycotts, religion debates",
- "max_waiting": 8,
- "gemini_model": "gemini-flash-latest",
- "facebook_api_version": "v23.0",
- "decisions": {},
- "channel_handle": "@trendbanglabd",
- "playlists": {
-  "sports": "PLQBchItU9X0g",
-  "entertainment": "PLQVgLPvehL3c",
-  "tech": "PLafuLGSAXtZA",
-  "news": "PLbIra88dSMB8"
- },
- "post_comment": true,
- "boost": {
-  "date": "2026-12-14",
+  "running": true,
+  "mode": "auto",
+  "region": "BD",
+  "language": "Bangla",
+  "voice": "bn-BD-NabanitaNeural",
+  "shorts_per_day": 6,
+  "long_per_day": 1,
+  "long_minutes": 6,
   "post_hours": [
-   17,
-   18,
-   19,
-   20,
-   21,
-   22,
-   23
+    8,
+    11,
+    14,
+    17,
+    20,
+    23
   ],
-  "gap_hours": 0.75
- }
+  "timezone": "Asia/Dhaka",
+  "platforms": {
+    "youtube": true,
+    "facebook": true
+  },
+  "youtube_privacy": "public",
+  "avoid": "politics, politicians, ministers, governments, elections, protests, wars, country-vs-country disputes and boycotts, religion debates",
+  "max_waiting": 8,
+  "gemini_model": "gemini-flash-latest",
+  "facebook_api_version": "v23.0",
+  "decisions": {},
+  "channel_handle": "@trendbanglabd",
+  "playlists": {
+    "sports": "PLQBchItU9X0g",
+    "entertainment": "PLQVgLPvehL3c",
+    "tech": "PLafuLGSAXtZA",
+    "news": "PLbIra88dSMB8"
+  },
+  "post_comment": true,
+  "boost": {
+    "date": "2026-12-14",
+    "post_hours": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "gap_hours": 0.75
+  }
 }
