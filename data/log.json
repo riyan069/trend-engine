@@ -1,74 +1,5 @@
 [
  {
-  "t": "2026-12-16T15:52:17+00:00",
-  "run": "49838207406",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-16T15:52:17+00:00",
-  "run": "49838207406",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 55 views in total"
- },
- {
-  "t": "2026-12-16T15:52:18+00:00",
-  "run": "49838207406",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "psg vs mamelodi sundowns (10,000+)",
-    "al-fayha vs al-nassr (5,000+)",
-    "pavan rathnayake (2,000+)",
-    "নাহিদ রানা (2,000+)",
-    "বিদ্যালয় (1,000+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T15:52:18+00:00",
-  "run": "49838207406",
-  "step": "plan",
-  "level": "info",
-  "msg": "Breakout trend just appeared: \"psg vs mamelodi sundowns\" (10,000+ searches). Making a video now to be first",
-  "detail": {
-   "new": [
-    "psg vs mamelodi sundowns",
-    "al-fayha vs al-nassr"
-   ]
-  }
- },
- {
-  "t": "2026-12-16T15:52:18+00:00",
-  "run": "49838207406",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-16T15:52:18+00:00",
-  "run": "49838207406",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "psg vs mamelodi sundowns (10,000+)",
-    "al-fayha vs al-nassr (5,000+)",
-    "pavan rathnayake (2,000+)",
-    "নাহিদ রানা (2,000+)",
-    "বিদ্যালয় (1,000+)"
-   ]
-  }
- },
- {
   "t": "2026-12-16T15:52:19+00:00",
   "run": "49838207406",
   "step": "trends",
@@ -8163,6 +8094,48 @@
  {
   "t": "2026-12-17T17:45:08+00:00",
   "run": "50117436077",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T17:54:01+00:00",
+  "run": "50119200198",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T17:54:01+00:00",
+  "run": "50119200198",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T17:54:01+00:00",
+  "run": "50119200198",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 487 views in total"
+ },
+ {
+  "t": "2026-12-17T17:54:03+00:00",
+  "run": "50119200198",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-17T17:54:03+00:00",
+  "run": "50119200198",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T17:54:03+00:00",
+  "run": "50119200198",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
