@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-16T17:05:54+00:00",
-  "run": "49853345605",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4186 tokens in, 1425 out"
- },
- {
-  "t": "2026-12-16T17:05:54+00:00",
-  "run": "49853345605",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "PSG vs Mamelodi Sundowns ফাইনালে কী ঘটল? 😱"
-  }
- },
- {
-  "t": "2026-12-16T17:06:13+00:00",
-  "run": "49853345605",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-16T17:06:15+00:00",
-  "run": "49853345605",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
   "t": "2026-12-16T17:07:03+00:00",
   "run": "49853345605",
   "step": "footage",
@@ -8026,6 +7995,34 @@
  {
   "t": "2026-12-17T19:28:57+00:00",
   "run": "50138477539",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T19:37:40+00:00",
+  "run": "50140217368",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T19:37:40+00:00",
+  "run": "50140217368",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T19:37:40+00:00",
+  "run": "50140217368",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T19:37:40+00:00",
+  "run": "50140217368",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
