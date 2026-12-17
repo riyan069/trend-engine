@@ -1,42 +1,5 @@
 [
  {
-  "t": "2026-12-15T15:22:04+00:00",
-  "run": "49574740641",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 49 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (4,348,783/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (1,001,438/h)",
-    "GTA 6 Without Breaking Any Laws! (272,602/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (215,650/h)",
-    "KING Trailer Review | Yogi Bolta Hai (144,198/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-15T15:22:20+00:00",
-  "run": "49574740641",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-15T15:23:04+00:00",
-  "run": "49574740641",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-15T15:25:03+00:00",
-  "run": "49574740641",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-15T15:25:04+00:00",
   "run": "49574740641",
   "step": "error",
@@ -8162,6 +8125,34 @@
  {
   "t": "2026-12-17T02:18:57+00:00",
   "run": "49958055339",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-17T02:27:45+00:00",
+  "run": "49959388968",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-17T02:27:45+00:00",
+  "run": "49959388968",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-17T02:27:46+00:00",
+  "run": "49959388968",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-17T02:27:46+00:00",
+  "run": "49959388968",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
