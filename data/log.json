@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-17T10:38:03+00:00",
-  "run": "50031711689",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4159 tokens in, 1426 out"
- },
- {
-  "t": "2026-12-17T10:38:03+00:00",
-  "run": "50031711689",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "তারা সুতারিয়া বনাম জাহ্নবী: আসল রহস্য কী? 😱"
-  }
- },
- {
-  "t": "2026-12-17T10:38:28+00:00",
-  "run": "50031711689",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-17T10:38:30+00:00",
-  "run": "50031711689",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-17T10:38:33+00:00",
-  "run": "50031711689",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-17T10:38:53+00:00",
   "run": "50031711689",
   "step": "footage",
@@ -8086,6 +8048,41 @@
  {
   "t": "2026-12-18T12:31:42+00:00",
   "run": "50295714223",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T12:40:35+00:00",
+  "run": "50297155044",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T12:40:35+00:00",
+  "run": "50297155044",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T12:40:36+00:00",
+  "run": "50297155044",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-18T12:40:36+00:00",
+  "run": "50297155044",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-18T12:40:37+00:00",
+  "run": "50297155044",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
