@@ -10,7 +10,7 @@ from pathlib import Path
 import requests
 
 from .images import scene_image, commons_photo, wiki_photos
-from .thumbs import make_thumbnail
+from .thumbs import make_thumbnail, pick_source
 from .util import log, use, WORK
 from .voice import make_voice
 
@@ -245,13 +245,24 @@ def commons_hits(query, kind):
     return out
 
 
-def find_clips(ctl, topic, items, kind):
+def find_clips(ctl, topic, items, kind, star=""):
     """Search ALL free footage sources for every scene (Pixabay, Pexels, Wikimedia Commons), then let the AI approve
     only clips that truly fit each sentence. Returns {scene index: [approved clips, best first]}."""
     _commons_busy[0] = _pexels_off[0] = False
     cands, by_id, sentences, per_source = {}, {}, {}, {}
+    star_hits = []
+    if star:
+        # free-licensed footage of the famous person themself (Wikimedia Commons), searched once for the whole video
+        star_hits = commons_hits(star, kind)
+        for x in star_hits:
+            x["person"] = True
+            x["about"] = f"[{star}] " + x["about"]
+        if star_hits:
+            log("footage", f"Found {len(star_hits)} free-licensed clips of {star} on Wikimedia Commons")
     for i, sc in enumerate(items):
         found = []
+        if star_hits and (sc.get("visual_type") == "photo" or (sc.get("photo_query") or "").strip().lower() == star.lower()):
+            found.extend(star_hits)
         main_q = sc.get("clip_query") or sc.get("visual")
         searches = [(pixabay_hits, q) for q in (main_q, sc.get("visual"), sc.get("visual_backup")) if q]
         searches += [(pexels_hits, main_q), (commons_hits, sc.get("commons_query") or main_q)]
@@ -538,12 +549,6 @@ def make_video(vid_id, kind, script, ctl):
     if not items:
         raise RuntimeError("Script had no scenes")
     voices = make_voice([sc["narration"].strip() for sc in items], ctl, d)
-    approved = find_clips(ctl, script.get("title_youtube") or script.get("broll", ""), items, kind)
-    style = ctl.get("visual_style", "ai")
-    scenes, used, credits, ai_count, real_count, photos_used, clip_count = [], set(), [], 0, 0, set(), 0
-    offset = 0.0
-    total = len(items)
-    thumb_pics = []   # real photos used, the first one becomes the thumbnail
     star = (script.get("celebrity") or "").strip()
     if star:
         # a famous person is the subject: open on their real photo and come back to it every other scene
@@ -552,6 +557,12 @@ def make_video(vid_id, kind, script, ctl):
                 sc["photo_query"] = star
             if n % 2 == 0:
                 sc["visual_type"] = "photo"
+    approved = find_clips(ctl, script.get("title_youtube") or script.get("broll", ""), items, kind, star)
+    style = ctl.get("visual_style", "ai")
+    scenes, used, credits, ai_count, real_count, photos_used, clip_count = [], set(), [], 0, 0, set(), 0
+    offset = 0.0
+    total = len(items)
+    thumb_pics = []   # real photos used, the first one becomes the thumbnail
     for i, (sc, vo) in enumerate(zip(items, voices)):
         if i == 0:
             # the voice must start at the very first frame: cut any silence before the first word
@@ -568,6 +579,8 @@ def make_video(vid_id, kind, script, ctl):
         done = False
         img = d / f"img{i:02d}.jpg"
         want_photo = sc.get("visual_type") == "photo" and (sc.get("photo_query") or "").strip()
+        if any(x.get("person") for x in approved.get(i, [])):
+            want_photo = False      # real footage of the famous person exists and was approved: show it before photos
 
         def try_clips():
             parts = scene_clips(approved.get(i, []), kind, dur, d, i, used, credits)
@@ -662,18 +675,19 @@ def make_video(vid_id, kind, script, ctl):
     frame = d / "frame.jpg"
     pics = sorted(d.glob("img[0-9][0-9].jpg"))
     try:
-        if thumb_pics:
-            src = thumb_pics[0]      # a real photo of the person/subject makes the best thumbnail
-        elif pics:
-            src = pics[0]
+        if star and not thumb_pics:       # the person's footage replaced the photos: fetch their photo just for the thumbnail
+            thumb_pics.extend(pic for pic, _ in wiki_photos(star, d, "thumb", set(), 3))
+        cands = list(thumb_pics) + [p for p in pics if p not in thumb_pics]
+        if cands:
+            src, face = pick_source(cands)      # real photo with a clear face first: faces lift clicks
         else:
             run(["ffmpeg", "-y", "-ss", str(min(1.5, offset / 2)), "-i", str(d / "video.mp4"), "-frames:v", "1", str(frame)])
-            src = frame
+            src, face = frame, None
         badges = {"sports": "খেলার খবর", "entertainment": "এক্সক্লুসিভ", "tech": "টেক", "news": "ব্রেকিং"}
         badge = (ctl.get("thumb_badges") or badges).get(str(script.get("playlist", "")).lower(), "ট্রেন্ডিং") \
             if font == "Noto Sans Bengali" else "TRENDING"
         make_thumbnail(run, d, src, script.get("thumbnail_text") or script.get("hook_text") or script.get("title_youtube", ""),
-                       font, w, h, badge, ctl.get("channel_name", "Trend Bangla"), thumb)
+                       font, w, h, badge, ctl.get("channel_name", "Trend Bangla"), thumb, face)
     except Exception as e:
         # never lose a video over a thumbnail: fall back to the old plain frame + text
         log("render", f"New thumbnail failed ({str(e)[-200:]}), using the plain one", "warn")

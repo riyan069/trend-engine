@@ -2,6 +2,18 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-18 Dhaka: thumbnails v2 (curiosity + face) and free clips of the famous person (applies to the next videos)
+**Owner's request:** thumbnail clicks are only 1-2%, work very hard on it; also use clips of the related person if possible.
+**Thumbnails (`engine/thumbs.py` rewritten):**
+- Long videos: the person's FACE is found (OpenCV YuNet detector, model in `engine/models/`, `opencv-python-headless` + `numpy<2` added to requirements.txt), zoomed big on the right 58% of the picture with a red circle round it; the left 42% is a near-black panel with a huge 2-3 line headline (white lines, last line bigger and yellow). Red badge top-left, channel name top-right.
+- The thumbnail photo is the first candidate that has a verified face (lead Wikipedia photo first); if none has a face, or for Shorts, the old full-bleed layout with the headline at the bottom is used (face-centred zoom when a face is found).
+- Headline prompt rewritten: must open a curiosity gap and must NOT repeat the title (title = context, thumbnail = mystery/emotion); patterns: shocking number, unanswered question, hidden-truth tease, contrast, reaction.
+- Honest note: Shorts viewers mostly click from the Shorts feed, which ignores thumbnails; the thumbnail matters for long videos, search, channel page and suggested. After 2-3 days of new long videos, compare their impression click-through rate in YouTube Studio with the old 1-2%. Studio's "Test & compare" can A/B two thumbnails on a long video.
+**Clips of the famous person:**
+- When `celebrity` is set, the engine also searches Wikimedia Commons for free-licensed video of that person (e.g. Cristiano Ronaldo has 11; Shah Rukh Khan, Messi, Kohli have none). Found clips are offered to the AI relevance check for the person scenes; approved ones are shown instead of the photo (credited in the description). If none, photos are used as before.
+- Still NOT used: copyrighted film/TV/match/interview footage (Content ID strikes).
+- Tested locally: face detection on 8 real photos, long and Shorts layouts, Commons video search. Not yet seen in a real cloud run.
+
 ## 2026-12-18 Dhaka: real photos of famous people (applies to the next videos)
 **Owner's request:** when a video is about a celebrity or someone everybody knows, show their real photos and clips; recent videos had none.
 **Why it was missing:** the Wikimedia Commons search often finds nothing for famous names (tested: Shah Rukh Khan and Lionel Messi returned 0 results) and is often "busy"; most scenes then fell back to stock clips or AI pictures.

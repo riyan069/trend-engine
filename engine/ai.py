@@ -332,7 +332,7 @@ Return JSON:
 "comment": "a friendly first comment from the channel that asks the same easy question, max 150 chars",
 "tags": ["..."],
 "hashtags": ["#...", "#...", "#..."],
-"thumbnail_text": "2-4 BANGLA words, max 22 characters, the thumbnail headline: a shocking number, a question or a cliffhanger that makes people need to click (e.g. 'এটা কী হলো?', '৯৯% জানে না!'). Never a plain topic name, no clickbait lie",
+"thumbnail_text": "THUMBNAIL HEADLINE, 2-4 Bangla words, max 22 characters, big on a small phone screen. It must open a curiosity gap that only the video closes, and must NOT repeat the title (the title gives context, the thumbnail gives the emotion/mystery). Use one of: a shocking number or record (৯৯১ গোল!), an unanswered question (কেন থামল?), a hidden-truth tease (সত্যিটা কী?), a contrast (হিরো না জিরো?), or a reaction (এটা কী হলো!). Never the plain topic name, never a lie the video does not pay off",
 "playlist": "one of: {', '.join(ctl.get('playlists', {}).keys()) or 'sports, entertainment, tech, news'}",
 "category_id": "YouTube category id number as string, e.g. 24 Entertainment, 25 News, 27 Education, 28 Science & Tech, 17 Sports, 20 Gaming",
 "celebrity": "English Wikipedia name of the ONE famous non-political person (actor, singer, cricketer, footballer, influencer) this video is mainly about, e.g. 'Shah Rukh Khan'; empty string if none",
