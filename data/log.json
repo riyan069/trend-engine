@@ -1,58 +1,5 @@
 [
  {
-  "t": "2026-12-17T09:49:15+00:00",
-  "run": "50024236804",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Nahid Rana joins Rajasthan Royals for INR 15 cr - Daily Observer (Daily Observer, Wed, 16 Dec 2026)\n- ১৫ কোটিতে নাহিদ রানার রেকর্ড, বাংলাদেশের অন্যরা কত টাকা পেয়েছিলেন - প্রথম আলো (প্রথম আলো, Thu, 17 Dec 2026)\n- আইপিএল নিলামে নাহিদ রানা ‘সম্মান’ পাওয়ায় খুশি তামিম - bdnews24.com (bdnews24.com, Thu, 17 Dec 2026)\n- ১৫ কোটি রুপিতে বিক্রি হলেও নাহিদ রানা হাতে পাবেন কত টাকা? জেনে নিন হিসাব - এখন টিভি (এখন টিভি, Thu, 17 Dec 2026)\n- রেকর্ড ১৫ কোটি রূপিতে আইপিএলে নাহিদ রানা - Tsports (Tsports, Wed, 16 Dec 2026)\n- সম্পর্কের বরফ গলবে নাহিদ রানায় - SAMAKAL (SAMAKAL, Thu, 17 Dec 2026)\n- দুই দেশের সম্পর্কের উন্নতিতেই আইপিএলে নাহিদ রানা - Daily Naya Diganta (Daily Naya Diganta, Thu, 17 Dec 2026)\n- পুরো IPL খেলবেন না নাহিদ "
-  }
- },
- {
-  "t": "2026-12-17T09:49:15+00:00",
-  "run": "50024236804",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "নাহিদ রানার নিলাম",
-    "নাহিদ রানা",
-    "নাহিদ রানার আইপিএলের নিলাম",
-    "নাহিদ রানা বোলিং",
-    "নাহিদ রানার নিলাম আইপিএল",
-    "নাহিদ রানার নিলামের ভিডিও",
-    "নাহিদ রানা নিলাম আইপিএল",
-    "নাহিদ রানা আইপিল নিলাম",
-    "নাহিদ রানার আইপিল নিলাম",
-    "নাহিদ রানা আইপিএল নিলাম ভিডিও",
-    "160 km h bowling",
-    "bowling machine 150 kmph",
-    "nahid rana fast bowling",
-    "nahid rana bowling speed",
-    "145 km h bowling"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T09:49:55+00:00",
-  "run": "50024236804",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4175 tokens in, 1370 out"
- },
- {
-  "t": "2026-12-17T09:49:55+00:00",
-  "run": "50024236804",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "নাহিদ রানা বোলিং গতির আসল রহস্য কী? 😱"
-  }
- },
- {
   "t": "2026-12-17T09:51:04+00:00",
   "run": "50024236804",
   "step": "voice",
@@ -8124,6 +8071,34 @@
  {
   "t": "2026-12-18T11:19:38+00:00",
   "run": "50283026292",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T11:28:21+00:00",
+  "run": "50285758917",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T11:28:21+00:00",
+  "run": "50285758917",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T11:28:21+00:00",
+  "run": "50285758917",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:30. The short video for it will be made from 18:20, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-18T11:28:21+00:00",
+  "run": "50285758917",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
