@@ -1,33 +1,5 @@
 [
  {
-  "t": "2026-12-17T18:14:48+00:00",
-  "run": "50122813334",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-17T18:14:55+00:00",
-  "run": "50122813334",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T18:15:15+00:00",
-  "run": "50122813334",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T18:15:55+00:00",
-  "run": "50122813334",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-17T18:15:56+00:00",
   "run": "50122813334",
   "step": "footage",
@@ -7886,6 +7858,34 @@
  {
   "t": "2026-12-18T20:25:23+00:00",
   "run": "50381321117",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T20:34:50+00:00",
+  "run": "50382824987",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T20:34:50+00:00",
+  "run": "50382824987",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T20:34:51+00:00",
+  "run": "50382824987",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-18T20:34:51+00:00",
+  "run": "50382824987",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
