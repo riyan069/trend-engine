@@ -1,53 +1,5 @@
 [
  {
-  "t": "2026-12-17T18:13:06+00:00",
-  "run": "50122813334",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Al Hilal vs. Abha (Dec 17, 2026) Team Stats - ESPN (ESPN, Thu, 17 Dec 2026)\n- Al-Hilal Saudi FC vs Abha - Prediction, where to watch, kick-off time and line-ups 17-12-2026 - OneFootball (OneFootball, Thu, 17 Dec 2026)\n- Al Hilal vs Abha: Earlier Kick-Off as Hilal Chase Al Nassr’s 40 Points - https://houseofsaud.com/ (https://houseofsaud.com/, Thu, 17 Dec 2026)\n- Al Hilal vs. Abha (18 Dec, 2026) Live Score - ESPN Singapore (ESPN Singapore, Thu, 17 Dec 2026)\n- Al Hilal vs Abha: Where to Watch, Kick-off Time, Team News and Live Stream Info - Goal.com (Goal.com, Wed, 16 Dec 2026)\n- Al Hilal vs Abha: Saudi Pro League stats & head-to-head - BBC (BBC, Wed, 16 Dec 2026)\n- Al Hilal - Soccerway (Soccerway, Thu, 17 Dec 20"
-  }
- },
- {
-  "t": "2026-12-17T18:13:06+00:00",
-  "run": "50122813334",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "al hilal",
-    "al nassr afc champions league",
-    "saudi pro league al hilal",
-    "al nassr asian champions league",
-    "al nassr asian champions league final",
-    "al hilal v al nassr"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T18:13:06+00:00",
-  "run": "50122813334",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T18:13:26+00:00",
-  "run": "50122813334",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T18:14:06+00:00",
-  "run": "50122813334",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-17T18:14:08+00:00",
   "run": "50122813334",
   "step": "script",
@@ -7902,6 +7854,41 @@
  {
   "t": "2026-12-18T20:07:38+00:00",
   "run": "50378359667",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T20:16:34+00:00",
+  "run": "50379795268",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T20:16:34+00:00",
+  "run": "50379795268",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T20:16:35+00:00",
+  "run": "50379795268",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 1,013 views in total"
+ },
+ {
+  "t": "2026-12-18T20:16:35+00:00",
+  "run": "50379795268",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-18T20:16:35+00:00",
+  "run": "50379795268",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
