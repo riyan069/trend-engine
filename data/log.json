@@ -1,81 +1,5 @@
 [
  {
-  "t": "2026-12-17T10:38:53+00:00",
-  "run": "50031711689",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T10:42:13+00:00",
-  "run": "50031711689",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5346 tokens in, 217 out"
- },
- {
-  "t": "2026-12-17T10:42:13+00:00",
-  "run": "50031711689",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 413
-   },
-   "approved": {
-    "0": [
-     "pb26774",
-     "pb284254",
-     "pb1630",
-     "pb29322"
-    ],
-    "1": [
-     "pb207436",
-     "pb11720",
-     "pb1630",
-     "pb172"
-    ],
-    "2": [
-     "pb286879",
-     "pb205468",
-     "pb156076",
-     "pb1112"
-    ],
-    "3": [
-     "pb38084",
-     "pb204527",
-     "pb202987",
-     "pb208770"
-    ],
-    "4": [
-     "pb202987",
-     "pb174003",
-     "pb38084",
-     "pb148493"
-    ],
-    "5": [
-     "pb148493",
-     "pb130213"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-17T10:42:57+00:00",
-  "run": "50031711689",
-  "step": "images",
-  "level": "warn",
-  "msg": "Wikimedia is busy, skipped photo File:Tara Sutaria snapped promoting 'Heropanti 2' in Andheri (9).jpg"
- },
- {
-  "t": "2026-12-17T10:43:31+00:00",
-  "run": "50031711689",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (30s so far, 4 video clips, 1 real photos, 0 AI pictures)"
- },
- {
   "t": "2026-12-17T10:43:38+00:00",
   "run": "50031711689",
   "step": "render",
@@ -8083,6 +8007,41 @@
  {
   "t": "2026-12-18T12:40:37+00:00",
   "run": "50297155044",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T12:49:23+00:00",
+  "run": "50298586982",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T12:49:23+00:00",
+  "run": "50298586982",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T12:49:23+00:00",
+  "run": "50298586982",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 470 views in total"
+ },
+ {
+  "t": "2026-12-18T12:49:23+00:00",
+  "run": "50298586982",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-18T12:49:23+00:00",
+  "run": "50298586982",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
