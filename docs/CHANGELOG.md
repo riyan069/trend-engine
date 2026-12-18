@@ -2,6 +2,16 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-18 Dhaka: real photos of famous people (applies to the next videos)
+**Owner's request:** when a video is about a celebrity or someone everybody knows, show their real photos and clips; recent videos had none.
+**Why it was missing:** the Wikimedia Commons search often finds nothing for famous names (tested: Shah Rukh Khan and Lionel Messi returned 0 results) and is often "busy"; most scenes then fell back to stock clips or AI pictures.
+- New `images.wiki_photos()`: finds the person's own Wikipedia article and takes its free-licensed photos (lead picture first, then others whose file name has the person's name; politicians still filtered out). Up to 3 photos per scene, shown one after another. Credits go in the video description. Tested: Shah Rukh Khan, Cristiano Ronaldo, Tara Sutaria, Peter Siddle return real photos. Retries when Wikipedia is busy (429 / non-JSON).
+- The script now has a `celebrity` field. When it is set, scene 1 and every other scene show that person's real photo first (before stock clips).
+- The thumbnail now uses the first real photo when there is one, so the person's face is on the thumbnail.
+- Order for a photo scene: Wikipedia article photos, then Commons search, then stock clip, then AI picture.
+- **Real video clips of celebrities: not added.** Film, TV, match and interview footage is copyrighted (Content ID would claim or strike the channel), so the engine only uses free-licensed footage (Wikimedia Commons, Pixabay, Pexels). Famous people almost never have free footage, so photos with slow zoom are the safe option.
+- Tested locally (photo download + Shorts render of several photos). Not yet seen in a real cloud run.
+
 ## 2026-12-18 Dhaka: eye-catching thumbnails (applies to the next videos)
 **Owner's request:** thumbnails that excite people and make them want to watch.
 - New `engine/thumbs.py`: the thumbnail now starts from a clean scene picture (before, it was a video frame with the subtitles burned in), boosts colour/contrast/sharpness, darkens the edges and the bottom, and puts a huge two-colour headline on it (white top line, yellow bottom line, thick black outline). A red badge (top-left: sports "খেলার খবর", entertainment "এক্সক্লুসিভ", tech "টেক", news "ব্রেকিং", else "ট্রেন্ডিং") and the channel name (top-right) are added. Size follows the video (1920x1080 long, 1080x1920 Shorts); long words shrink so nothing runs off the edge.

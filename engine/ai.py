@@ -335,6 +335,7 @@ Return JSON:
 "thumbnail_text": "2-4 BANGLA words, max 22 characters, the thumbnail headline: a shocking number, a question or a cliffhanger that makes people need to click (e.g. 'এটা কী হলো?', '৯৯% জানে না!'). Never a plain topic name, no clickbait lie",
 "playlist": "one of: {', '.join(ctl.get('playlists', {}).keys()) or 'sports, entertainment, tech, news'}",
 "category_id": "YouTube category id number as string, e.g. 24 Entertainment, 25 News, 27 Education, 28 Science & Tech, 17 Sports, 20 Gaming",
+"celebrity": "English Wikipedia name of the ONE famous non-political person (actor, singer, cricketer, footballer, influencer) this video is mainly about, e.g. 'Shah Rukh Khan'; empty string if none",
 "broll": "2-3 word ENGLISH stock search for the whole topic, very common subject (e.g. cricket stadium)",
 "scenes": [{{"narration": "{'1-2 sentences' if kind == 'short' else '3-4 full sentences (35-55 words)'} spoken in this scene",
   "chapter": "{'empty string' if kind == 'short' else '2-4 word section title on the FIRST scene of each section, otherwise empty string'}",
@@ -351,6 +352,7 @@ Footage rules: MOVING VIDEO holds viewers far better than still pictures, so use
 scenes (at least 60%), and always give a good "clip_query" (also on photo scenes, as a backup). Make the clip match
 the exact moment of the sentence (action, place, emotion), not a generic background. Scene 1 should be the most
 dramatic moving shot. Use "photo" only where seeing the real named person or thing matters.
+Celebrity rule: if the video is about a famous person, set "celebrity" and give that exact name as photo_query on at least every other scene (including scene 1), so viewers see the real person.
 Picture rules: a scene with "photo_query" shows a REAL free-licensed photo of that subject when one exists, so
 give a photo_query on every scene that mentions a specific real person, team, place, film, product or event
 (usually at least half the scenes; vary them so the same subject is not shown again and again). Otherwise, and as a

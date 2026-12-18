@@ -9,7 +9,7 @@ from pathlib import Path
 
 import requests
 
-from .images import scene_image, commons_photo
+from .images import scene_image, commons_photo, wiki_photos
 from .thumbs import make_thumbnail
 from .util import log, use, WORK
 from .voice import make_voice
@@ -543,6 +543,15 @@ def make_video(vid_id, kind, script, ctl):
     scenes, used, credits, ai_count, real_count, photos_used, clip_count = [], set(), [], 0, 0, set(), 0
     offset = 0.0
     total = len(items)
+    thumb_pics = []   # real photos used, the first one becomes the thumbnail
+    star = (script.get("celebrity") or "").strip()
+    if star:
+        # a famous person is the subject: open on their real photo and come back to it every other scene
+        for n, sc in enumerate(items):
+            if n % 2 == 0 and not (sc.get("photo_query") or "").strip():
+                sc["photo_query"] = star
+            if n % 2 == 0:
+                sc["visual_type"] = "photo"
     for i, (sc, vo) in enumerate(zip(items, voices)):
         if i == 0:
             # the voice must start at the very first frame: cut any silence before the first word
@@ -567,12 +576,27 @@ def make_video(vid_id, kind, script, ctl):
             return bool(parts)
 
         def try_photo():
-            if not (sc.get("photo_query") or "").strip():
+            q = (sc.get("photo_query") or "").strip()
+            if not q:
                 return False
-            credit = commons_photo(sc["photo_query"], img, kind, photos_used)
+            # 1) the subject's own Wikipedia article: up to 3 real photos, shown one after another
+            got = wiki_photos(q, d, f"wp{i:02d}", photos_used, 3 if dur > 5 else 1)
+            if got:
+                parts = []
+                for k, (pic, credit) in enumerate(got):
+                    part = d / f"p{i:02d}_{k}.mp4"
+                    shot(pic, dur / len(got), kind, part, i + k)
+                    parts.append(part)
+                    credits.append(credit)
+                    thumb_pics.append(pic)
+                join_parts(parts, seg)
+                return True
+            # 2) Wikimedia Commons search
+            credit = commons_photo(q, img, kind, photos_used)
             if credit:
                 shot(img, dur, kind, seg, i)
                 credits.append(credit)
+                thumb_pics.append(img)
             return bool(credit)
 
         # moving footage first (it holds viewers best); a real photo first only when the named person/thing matters
@@ -638,7 +662,9 @@ def make_video(vid_id, kind, script, ctl):
     frame = d / "frame.jpg"
     pics = sorted(d.glob("img[0-9][0-9].jpg"))
     try:
-        if pics:
+        if thumb_pics:
+            src = thumb_pics[0]      # a real photo of the person/subject makes the best thumbnail
+        elif pics:
             src = pics[0]
         else:
             run(["ffmpeg", "-y", "-ss", str(min(1.5, offset / 2)), "-i", str(d / "video.mp4"), "-frames:v", "1", str(frame)])
