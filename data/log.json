@@ -1,51 +1,5 @@
 [
  {
-  "t": "2026-12-17T16:46:06+00:00",
-  "run": "50104983209",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T16:54:51+00:00",
-  "run": "50106819433",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T16:54:51+00:00",
-  "run": "50106819433",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T16:54:52+00:00",
-  "run": "50106819433",
-  "step": "learn",
-  "level": "info",
-  "msg": "YouTube Analytics: 9 videos, 69 views, 2 subscribers gained since 2026-12-13",
-  "detail": {
-   "traffic": {
-    "channel page": 32,
-    "Shorts feed": 16,
-    "other YouTube pages": 13,
-    "links outside YouTube": 4,
-    "subscribers": 2,
-    "YouTube search": 2,
-    "direct or unknown": 0
-   }
-  }
- },
- {
-  "t": "2026-12-17T16:54:52+00:00",
-  "run": "50106819433",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
   "t": "2026-12-17T16:54:52+00:00",
   "run": "50106819433",
   "step": "end",
@@ -7973,6 +7927,41 @@
  {
   "t": "2026-12-18T18:28:31+00:00",
   "run": "50360657439",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T18:37:59+00:00",
+  "run": "50362321280",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T18:37:59+00:00",
+  "run": "50362321280",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T18:37:59+00:00",
+  "run": "50362321280",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 6 recent videos: 881 views in total"
+ },
+ {
+  "t": "2026-12-18T18:37:59+00:00",
+  "run": "50362321280",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-18T18:37:59+00:00",
+  "run": "50362321280",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
