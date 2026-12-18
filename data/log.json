@@ -1,70 +1,5 @@
 [
  {
-  "t": "2026-12-17T11:01:55+00:00",
-  "run": "50037486208",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T11:10:44+00:00",
-  "run": "50039073695",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T11:10:44+00:00",
-  "run": "50039073695",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T11:10:44+00:00",
-  "run": "50039073695",
-  "step": "plan",
-  "level": "info",
-  "msg": "Fast mode: next short video from 18:13 (2 still to make before the 2 PM reset, one every 1.5 h)"
- },
- {
-  "t": "2026-12-17T11:10:44+00:00",
-  "run": "50039073695",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T11:19:17+00:00",
-  "run": "50040648702",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T11:19:17+00:00",
-  "run": "50040648702",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T11:19:18+00:00",
-  "run": "50040648702",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "arosa sc vs atlético madrid (2,000+)",
-    "তারা সুতারিয়া (1,000+)",
-    "bevon jacobs (500+)",
-    "siddharth joon cricketer (200+)",
-    "15 (200+)"
-   ]
-  }
- },
- {
   "t": "2026-12-17T11:19:18+00:00",
   "run": "50040648702",
   "step": "plan",
@@ -8031,6 +7966,62 @@
  {
   "t": "2026-12-18T13:24:42+00:00",
   "run": "50304399645",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T13:33:44+00:00",
+  "run": "50305861868",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T13:33:44+00:00",
+  "run": "50305861868",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T13:33:52+00:00",
+  "run": "50305861868",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/zkWJa7ApkQA (public)"
+ },
+ {
+  "t": "2026-12-18T13:33:56+00:00",
+  "run": "50305861868",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-18T13:33:57+00:00",
+  "run": "50305861868",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-18T13:33:57+00:00",
+  "run": "50305861868",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-18T13:33:57+00:00",
+  "run": "50305861868",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-18T13:33:57+00:00",
+  "run": "50305861868",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
