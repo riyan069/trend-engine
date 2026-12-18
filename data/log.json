@@ -1,50 +1,5 @@
 [
  {
-  "t": "2026-12-17T08:08:58+00:00",
-  "run": "50006833095",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "sheru bhai life simulator gameplay",
-    "sheru bhai life simulator gameplay video",
-    "sheru bhai life simulator gameplay tamil",
-    "sheru bhai life simulator game gameplay",
-    "sheru bhai rich life simulator gameplay",
-    "sheru bhai life simulator 3d gameplay",
-    "sheru bhai life simulator game gameplay video",
-    "sheru bhai life simulator full gameplay",
-    "sheru bhai life simulator game ka gameplay",
-    "stb gaming"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T08:09:54+00:00",
-  "run": "50006833095",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 3754 tokens in, 4511 out"
- },
- {
-  "t": "2026-12-17T08:09:54+00:00",
-  "run": "50006833095",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 20 scenes",
-  "detail": {
-   "title": "Sheru Bhai life simulator gameplay আসল রহস্য কী? 😱"
-  }
- },
- {
-  "t": "2026-12-17T08:10:52+00:00",
-  "run": "50006833095",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
   "t": "2026-12-17T08:14:16+00:00",
   "run": "50006833095",
   "step": "footage",
@@ -8226,6 +8181,34 @@
  {
   "t": "2026-12-18T09:22:40+00:00",
   "run": "50265439884",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T09:31:29+00:00",
+  "run": "50266892451",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T09:31:29+00:00",
+  "run": "50266892451",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T09:31:29+00:00",
+  "run": "50266892451",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:00. The short video for it will be made from 15:50, so its topic is fresh (5 still to make today)"
+ },
+ {
+  "t": "2026-12-18T09:31:29+00:00",
+  "run": "50266892451",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
