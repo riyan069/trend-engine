@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-17T18:11:41+00:00",
-  "run": "50122813334",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "al-hilal vs abha": 1,
-    "কেএনএফ": 5,
-    "international league t20": 10,
-    "dubai capitals vs mi emirates": 10,
-    "west indies vs pakistan": 10,
-    "al-riyadh vs al-ittihad club standings": 3,
-    "পে স্কেল": 10,
-    "dubai capitals vs mi emirates match scorecard": 3,
-    "সেনাপ্রধান": 10,
-    "টিভিতে আজকের খেলা": 10
-   }
-  }
- },
- {
-  "t": "2026-12-17T18:11:41+00:00",
-  "run": "50122813334",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T18:13:04+00:00",
-  "run": "50122813334",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6917 tokens in, 1399 out"
- },
- {
-  "t": "2026-12-17T18:13:04+00:00",
-  "run": "50122813334",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Minecraft Urban Legends and Hidden Game Mechanics\" (score 88, trend: Testing Secret Minecraft Abandoned Myths That Are Actually Real...)"
- },
- {
   "t": "2026-12-17T18:13:05+00:00",
   "run": "50122813334",
   "step": "research",
@@ -7932,6 +7890,34 @@
  {
   "t": "2026-12-18T19:49:16+00:00",
   "run": "50375290300",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T19:58:45+00:00",
+  "run": "50376773035",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T19:58:45+00:00",
+  "run": "50376773035",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T19:58:45+00:00",
+  "run": "50376773035",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-18T19:58:45+00:00",
+  "run": "50376773035",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
