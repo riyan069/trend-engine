@@ -1,84 +1,5 @@
 [
  {
-  "t": "2026-12-17T08:07:54+00:00",
-  "run": "50006833095",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-17T08:07:55+00:00",
-  "run": "50006833095",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "england vs south africa (5,000+)",
-    "daryl mitchell (2,000+)",
-    "hobart hurricanes vs brisbane heat match scorecard (1,000+)",
-    "avengers doomsday movie (1,000+)",
-    "dan lawrence (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T08:07:55+00:00",
-  "run": "50006833095",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,852,457/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (764,920/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (175,173/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (93,019/h)",
-    "Avengers: Doomsday | In Theaters December 18 (79,013/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T08:07:55+00:00",
-  "run": "50006833095",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বিজয় দিবস (বাংলাদেশ) (4,255)",
-    "বাংলা সালতানাত (2,762)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
-    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
-    "বাংলাদেশ (746)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T08:07:56+00:00",
-  "run": "50006833095",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "england vs south africa": 10,
-    "daryl mitchell": 10,
-    "hobart hurricanes vs brisbane heat match scorecard": 3,
-    "avengers doomsday movie": 10,
-    "dan lawrence": 10,
-    "asa tribe": 10,
-    "rachin ravindra": 10,
-    "central provident fund": 6,
-    "অবকাশ": 10,
-    "আমদানি": 10
-   }
-  }
- },
- {
   "t": "2026-12-17T08:08:58+00:00",
   "run": "50006833095",
   "step": "analyse",
@@ -8282,6 +8203,41 @@
  {
   "t": "2026-12-18T09:04:49+00:00",
   "run": "50261519802",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T09:13:38+00:00",
+  "run": "50263989816",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T09:13:38+00:00",
+  "run": "50263989816",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T09:13:39+00:00",
+  "run": "50263989816",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 1,761 views in total"
+ },
+ {
+  "t": "2026-12-18T09:13:39+00:00",
+  "run": "50263989816",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:00. The short video for it will be made from 15:50, so its topic is fresh (5 still to make today)"
+ },
+ {
+  "t": "2026-12-18T09:13:39+00:00",
+  "run": "50263989816",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
