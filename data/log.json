@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-17T08:18:57+00:00",
-  "run": "50006833095",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip could not be used (Pixabay): 'utf-8' codec can't decode byte 0xe9 in position 2449: invalid continuation byte"
- },
- {
-  "t": "2026-12-17T08:19:01+00:00",
-  "run": "50006833095",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/20 ready (81s so far, 5 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-17T08:19:48+00:00",
-  "run": "50006833095",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 10/20 ready (160s so far, 10 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-17T08:20:27+00:00",
-  "run": "50006833095",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 15/20 ready (240s so far, 15 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-17T08:21:00+00:00",
-  "run": "50006833095",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 20/20 ready (312s so far, 20 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-17T08:23:02+00:00",
-  "run": "50006833095",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 311.7s"
- },
- {
-  "t": "2026-12-17T08:23:03+00:00",
-  "run": "50006833095",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 312 seconds, 105.4 MB"
- },
- {
-  "t": "2026-12-17T08:23:08+00:00",
-  "run": "50006833095",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: posting right now, while the trend is fresh"
- },
- {
   "t": "2026-12-17T08:23:19+00:00",
   "run": "50006833095",
   "step": "upload",
@@ -8081,6 +8025,62 @@
  {
   "t": "2026-12-18T09:40:46+00:00",
   "run": "50268303290",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T09:49:33+00:00",
+  "run": "50269812187",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T09:49:33+00:00",
+  "run": "50269812187",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T09:49:37+00:00",
+  "run": "50269812187",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/ybeLrCdQQBc (public)"
+ },
+ {
+  "t": "2026-12-18T09:49:38+00:00",
+  "run": "50269812187",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-18T09:49:38+00:00",
+  "run": "50269812187",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-18T09:49:38+00:00",
+  "run": "50269812187",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-18T09:49:38+00:00",
+  "run": "50269812187",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:00. The short video for it will be made from 15:50, so its topic is fresh (5 still to make today)"
+ },
+ {
+  "t": "2026-12-18T09:49:38+00:00",
+  "run": "50269812187",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
