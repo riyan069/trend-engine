@@ -1,218 +1,5 @@
 [
  {
-  "t": "2026-12-17T07:14:38+00:00",
-  "run": "49998844697",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T07:14:39+00:00",
-  "run": "49998844697",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 152 views in total"
- },
- {
-  "t": "2026-12-17T07:14:39+00:00",
-  "run": "49998844697",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T07:14:39+00:00",
-  "run": "49998844697",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T07:23:18+00:00",
-  "run": "50000177205",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T07:23:18+00:00",
-  "run": "50000177205",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T07:23:20+00:00",
-  "run": "50000177205",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-17T07:23:20+00:00",
-  "run": "50000177205",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T07:23:20+00:00",
-  "run": "50000177205",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T07:31:55+00:00",
-  "run": "50001472191",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T07:31:55+00:00",
-  "run": "50001472191",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T07:31:55+00:00",
-  "run": "50001472191",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T07:31:55+00:00",
-  "run": "50001472191",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T07:41:17+00:00",
-  "run": "50002758458",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T07:41:17+00:00",
-  "run": "50002758458",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T07:41:17+00:00",
-  "run": "50002758458",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T07:41:17+00:00",
-  "run": "50002758458",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T07:49:58+00:00",
-  "run": "50004165682",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T07:49:58+00:00",
-  "run": "50004165682",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T07:49:58+00:00",
-  "run": "50004165682",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T07:49:58+00:00",
-  "run": "50004165682",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T07:58:41+00:00",
-  "run": "50005454986",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T07:58:41+00:00",
-  "run": "50005454986",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T07:58:42+00:00",
-  "run": "50005454986",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 3 recent videos: 23 views in total"
- },
- {
-  "t": "2026-12-17T07:58:42+00:00",
-  "run": "50005454986",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T07:58:42+00:00",
-  "run": "50005454986",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T08:07:32+00:00",
-  "run": "50006833095",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T08:07:32+00:00",
-  "run": "50006833095",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T08:07:54+00:00",
-  "run": "50006833095",
-  "step": "playbook",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 8740 tokens in, 1052 out"
- },
- {
-  "t": "2026-12-17T08:07:54+00:00",
-  "run": "50006833095",
-  "step": "learn",
-  "level": "info",
-  "msg": "Studied 75 viral videos: Viral videos in Bangladesh right now dominate through high-arousal emotions like absurdity, extreme anticipation (mega-budget film trailers like SRK's KING), high-stakes comparisons, and rapid visual ",
-  "detail": {
-   "gap": "Our videos sound like flat news reports about niche topics, while viral videos are fast-paced, high-emotion spectacles that provoke instant curiosity, humor, or shock within the first two seconds."
-  }
- },
- {
   "t": "2026-12-17T08:07:54+00:00",
   "run": "50006833095",
   "step": "analyse",
@@ -8189,6 +7976,312 @@
  {
   "t": "2026-12-18T08:49:29+00:00",
   "run": "50260204923",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T08:58:17+00:00",
+  "run": "50261519802",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T08:58:17+00:00",
+  "run": "50261519802",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T08:58:17+00:00",
+  "run": "50261519802",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 1,361 views in total"
+ },
+ {
+  "t": "2026-12-18T08:58:17+00:00",
+  "run": "50261519802",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-18T08:58:18+00:00",
+  "run": "50261519802",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "বাংলাদেশের পররাষ্ট্রমন্ত্রী (1,000+)",
+    "ইশরাক হোসেন (1,000+)",
+    "travis head (1,000+)",
+    "adelaide strikers vs melbourne stars (500+)",
+    "honor x90 pro max (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T08:58:18+00:00",
+  "run": "50261519802",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,343,278/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (668,511/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (157,256/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (78,399/h)",
+    "Avengers: Doomsday | In Theaters December 18 (77,580/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T08:58:18+00:00",
+  "run": "50261519802",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "প্রিয়ন্তী উর্বী (898)",
+    "বাংলা ভাষা (805)",
+    "পরীমনি (679)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (650)",
+    "তৃতীয় সহস্রাব্দ (595)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T08:58:19+00:00",
+  "run": "50261519802",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "বাংলাদেশের পররাষ্ট্রমন্ত্রী": 10,
+    "ইশরাক হোসেন": 10,
+    "travis head": 10,
+    "adelaide strikers vs melbourne stars": 10,
+    "honor x90 pro max": 7,
+    "game": 10,
+    "paul walter": 10,
+    "mark zuckerberg": 10,
+    "hadi": 10,
+    "matt renshaw": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T08:58:22+00:00",
+  "run": "50261519802",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T08:58:46+00:00",
+  "run": "50261519802",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T09:01:09+00:00",
+  "run": "50261519802",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7066 tokens in, 1571 out"
+ },
+ {
+  "t": "2026-12-18T09:01:09+00:00",
+  "run": "50261519802",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Paul Walter's 10-Year Struggle to IPL Crorepatty Stardom\" (score 100, trend: paul walter)"
+ },
+ {
+  "t": "2026-12-18T09:01:10+00:00",
+  "run": "50261519802",
+  "step": "research",
+  "level": "warn",
+  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
+ },
+ {
+  "t": "2026-12-18T09:01:10+00:00",
+  "run": "50261519802",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Paul Walter Auction Price & Team - IPL 2027 - Cricbuzz",
+    "Who knew Paul Walter, Sonny Baker? For DC and LSG, they were already ‘family’ - The Indian Express",
+    "Paul Walter Auffermann Obituary (2026) - The Villages, FL - Banks/Page-Theus Funerals and Cremations - Legacy | Obituary",
+    "IPL 2027 Auction | Meet ‘Tall Paul’, the 6ft 7in Englishman who took a decade to reach the IPL - Open Magazine",
+    "Wiaan Mulder signs for 2027 as Essex look to offset Paul Walter loss - Cricinfo"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T09:01:10+00:00",
+  "run": "50261519802",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Paul Walter's 10-Year Struggle to IPL Crorepatty Stardom\" for a short video (score 100)",
+  "detail": {
+   "why": "Bangladeshi cricket fans obsess over overnight IPL auction millionaire backstories, making this dramatic underdog tale an instant engagement driver.",
+   "audience": "Bangladeshi cricket fans, IPL auction followers, youth sports enthusiasts (Very Large)"
+  }
+ },
+ {
+  "t": "2026-12-18T09:01:10+00:00",
+  "run": "50261519802",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Paul Walter Auction Price & Team - IPL 2027 - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026)\n- Who knew Paul Walter, Sonny Baker? For DC and LSG, they were already ‘family’ - The Indian Express (The Indian Express, Thu, 17 Dec 2026)\n- Paul Walter Auffermann Obituary (2026) - The Villages, FL - Banks/Page-Theus Funerals and Cremations - Legacy | Obituary (Legacy | Obituary, Tue, 15 Dec 2026)\n- IPL 2027 Auction | Meet ‘Tall Paul’, the 6ft 7in Englishman who took a decade to reach the IPL - Open Magazine (Open Magazine, Wed, 16 Dec 2026)\n- Wiaan Mulder signs for 2027 as Essex look to offset Paul Walter loss - Cricinfo (Cricinfo, Wed, 16 Dec 2026)\n- Paul Walter Auction Price & Team - SA20 2027 - Cricbuzz (Cricbuzz, Thu, 17 "
+  }
+ },
+ {
+  "t": "2026-12-18T09:01:10+00:00",
+  "run": "50261519802",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "paul walter batting",
+    "paul walter",
+    "paul walter hauser",
+    "paul walter bowling",
+    "paul walter country",
+    "paul walter cricket",
+    "paul walter hauser interview",
+    "paul walter hauser singing",
+    "paul walter t10 highlights",
+    "paul walter hauser emmy",
+    "somoy sports news today"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T09:01:11+00:00",
+  "run": "50261519802",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T09:02:38+00:00",
+  "run": "50261519802",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4203 tokens in, 1439 out"
+ },
+ {
+  "t": "2026-12-18T09:02:38+00:00",
+  "run": "50261519802",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "Paul Walter Cricket লড়াই: ১০ বছর পর কোটিপতি! 😱"
+  }
+ },
+ {
+  "t": "2026-12-18T09:03:13+00:00",
+  "run": "50261519802",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-18T09:03:20+00:00",
+  "run": "50261519802",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-18T09:03:50+00:00",
+  "run": "50261519802",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 5598 tokens in, 81 out"
+ },
+ {
+  "t": "2026-12-18T09:03:50+00:00",
+  "run": "50261519802",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 3 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 439
+   },
+   "approved": {
+    "0": [
+     "pb189845",
+     "pb110945"
+    ],
+    "3": [
+     "pb189845",
+     "pb110945"
+    ],
+    "5": [
+     "pb189845"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T09:04:25+00:00",
+  "run": "50261519802",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (36s so far, 1 video clips, 2 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T09:04:33+00:00",
+  "run": "50261519802",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (43s so far, 1 video clips, 2 real photos, 3 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T09:04:46+00:00",
+  "run": "50261519802",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 42.8s"
+ },
+ {
+  "t": "2026-12-18T09:04:46+00:00",
+  "run": "50261519802",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 43 seconds, 7.8 MB"
+ },
+ {
+  "t": "2026-12-18T09:04:49+00:00",
+  "run": "50261519802",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-18T09:45:00+00:00"
+ },
+ {
+  "t": "2026-12-18T09:04:49+00:00",
+  "run": "50261519802",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
