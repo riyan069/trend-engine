@@ -1,317 +1,5 @@
 [
  {
-  "t": "2026-12-17T11:19:18+00:00",
-  "run": "50040648702",
-  "step": "plan",
-  "level": "info",
-  "msg": "Breakout trend just appeared: \"bevon jacobs\" (500+ searches). Making a video now to be first",
-  "detail": {
-   "new": [
-    "bevon jacobs"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T11:19:18+00:00",
-  "run": "50040648702",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-17T11:19:18+00:00",
-  "run": "50040648702",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "arosa sc vs atlético madrid (2,000+)",
-    "তারা সুতারিয়া (1,000+)",
-    "bevon jacobs (500+)",
-    "siddharth joon cricketer (200+)",
-    "15 (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T11:19:18+00:00",
-  "run": "50040648702",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,766,597/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (750,963/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (172,624/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (91,031/h)",
-    "Testing Secret Minecraft Abandoned Myths That Are Actually R (85,452/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T11:19:18+00:00",
-  "run": "50040648702",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বিজয় দিবস (বাংলাদেশ) (4,255)",
-    "বাংলা সালতানাত (2,762)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
-    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
-    "বাংলাদেশ (746)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T11:19:19+00:00",
-  "run": "50040648702",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "arosa sc vs atlético madrid": 3,
-    "তারা সুতারিয়া": 10,
-    "bevon jacobs": 10,
-    "siddharth joon cricketer": 4,
-    "15": 10,
-    "nvidia ceo jensen huang": 10,
-    "nikhil chaudhary": 10,
-    "marco jansen": 10,
-    "ইরান": 10,
-    "bbl live": 10
-   }
-  }
- },
- {
-  "t": "2026-12-17T11:19:21+00:00",
-  "run": "50040648702",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T11:22:25+00:00",
-  "run": "50040648702",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6861 tokens in, 1446 out"
- },
- {
-  "t": "2026-12-17T11:22:25+00:00",
-  "run": "50040648702",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Breakout trend first: Bevon Jacobs' Gravity-Defying Boundary Catch"
- },
- {
-  "t": "2026-12-17T11:22:25+00:00",
-  "run": "50040648702",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Bevon Jacobs' Gravity-Defying Boundary Catch\" (score 83, trend: bevon jacobs)"
- },
- {
-  "t": "2026-12-17T11:22:25+00:00",
-  "run": "50040648702",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 12 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Bevon Jacobs Auction Price & Team - IPL 2027 - Cricbuzz",
-    "Bevon Jacobs Auction Price & Team - IPL 2026 - Cricbuzz",
-    "Conway, Agarwal, Gurbaz added to IPL 2027 auction; Fraser-McGurk, Mendis, Bracewell pull out after PSL deals - Sportstar",
-    "What's the availability of players in IPL 2027 auction's first set? | To read more | Inshorts - Inshorts",
-    "Bevon Jacobs Auction Price & Team - IPL 2025 - Cricbuzz"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T11:22:25+00:00",
-  "run": "50040648702",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Bevon Jacobs' Gravity-Defying Boundary Catch\" for a short video (score 83)",
-  "detail": {
-   "why": "Viral athletic superhuman moments work exceptionally well in short video formats with slow-mo visual breakdowns.",
-   "audience": "Active BBL followers, cricket highlight searchers, and casual sports viewers."
-  }
- },
- {
-  "t": "2026-12-17T11:22:25+00:00",
-  "run": "50040648702",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Bevon Jacobs Auction Price & Team - IPL 2027 - Cricbuzz (Cricbuzz, Thu, 17 Dec 2026)\n- Bevon Jacobs Auction Price & Team - IPL 2026 - Cricbuzz (Cricbuzz, Thu, 17 Dec 2026)\n- Conway, Agarwal, Gurbaz added to IPL 2027 auction; Fraser-McGurk, Mendis, Bracewell pull out after PSL deals - Sportstar (Sportstar, Tue, 15 Dec 2026)\n- What's the availability of players in IPL 2027 auction's first set? | To read more | Inshorts - Inshorts (Inshorts, Tue, 15 Dec 2026)\n- Bevon Jacobs Auction Price & Team - IPL 2025 - Cricbuzz (Cricbuzz, Wed, 16 Dec 2026)\n- IPL 2027 auction: Complete list of players, set-wise breakdown and base prices - The Times of India (The Times of India, Wed, 16 Dec 2026)\n- Mumbai Indians Squad - Auctio"
-  }
- },
- {
-  "t": "2026-12-17T11:22:25+00:00",
-  "run": "50040648702",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "bevon jacobs",
-    "bevon jacobs bowling",
-    "bevon jacobs batting",
-    "bevon jacobs 202",
-    "bevon jacobs batting vs india",
-    "bevon jacobs batting today",
-    "bevon jacobs vs india",
-    "bevon jacobs ipl",
-    "bevon jacobs batting ipl",
-    "bevon jacobs bowling action",
-    "bbl catch outside boundary",
-    "best catch glenn phillips"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T11:22:25+00:00",
-  "run": "50040648702",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T11:22:45+00:00",
-  "run": "50040648702",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T11:23:25+00:00",
-  "run": "50040648702",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T11:23:28+00:00",
-  "run": "50040648702",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T11:23:50+00:00",
-  "run": "50040648702",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T11:24:33+00:00",
-  "run": "50040648702",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4187 tokens in, 1123 out"
- },
- {
-  "t": "2026-12-17T11:24:33+00:00",
-  "run": "50040648702",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "bevon jacobs এর অসম্ভব ক্যাচটি কীভাবে সম্ভব হলো?"
-  }
- },
- {
-  "t": "2026-12-17T11:24:50+00:00",
-  "run": "50040648702",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-17T11:24:53+00:00",
-  "run": "50040648702",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-17T11:24:55+00:00",
-  "run": "50040648702",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T11:25:19+00:00",
-  "run": "50040648702",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T11:26:01+00:00",
-  "run": "50040648702",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T11:26:02+00:00",
-  "run": "50040648702",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4675 tokens in, 150 out"
- },
- {
-  "t": "2026-12-17T11:26:02+00:00",
-  "run": "50040648702",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 359
-   },
-   "approved": {
-    "0": [
-     "pb189845",
-     "pb50109",
-     "pb203934"
-    ],
-    "1": [
-     "pb189845",
-     "pb50109"
-    ],
-    "2": [
-     "pb50109",
-     "pb202749",
-     "pb1083",
-     "pb81945"
-    ],
-    "3": [
-     "pb19600",
-     "pb203934"
-    ],
-    "4": [
-     "pb141074",
-     "pb8140",
-     "pb1630",
-     "pb1275"
-    ]
-   }
-  }
- },
- {
   "t": "2026-12-17T11:26:18+00:00",
   "run": "50040648702",
   "step": "render",
@@ -8022,6 +7710,299 @@
  {
   "t": "2026-12-18T13:33:57+00:00",
   "run": "50305861868",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T13:42:52+00:00",
+  "run": "50307423263",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T13:42:52+00:00",
+  "run": "50307423263",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T13:42:52+00:00",
+  "run": "50307423263",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-18T13:42:52+00:00",
+  "run": "50307423263",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "পর্যটক (1,000+)",
+    "সাকিব আল হাসান (500+)",
+    "kagiso rabada (200+)",
+    "ভিসা (200+)",
+    "sri lanka women's national cricket team (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T13:42:53+00:00",
+  "run": "50307423263",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,289,886/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (749,470/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (652,828/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (154,238/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (76,547/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T13:42:53+00:00",
+  "run": "50307423263",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "প্রিয়ন্তী উর্বী (898)",
+    "বাংলা ভাষা (805)",
+    "পরীমনি (679)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (650)",
+    "তৃতীয় সহস্রাব্দ (595)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T13:42:53+00:00",
+  "run": "50307423263",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "পর্যটক": 10,
+    "সাকিব আল হাসান": 10,
+    "kagiso rabada": 10,
+    "ভিসা": 10,
+    "sri lanka women's national cricket team": 7,
+    "bcb told stop shakib noc": 3,
+    "17": 10,
+    "roblox replay": 10,
+    "udta teer movie": 10,
+    "wiaan mulder": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T13:45:16+00:00",
+  "run": "50307423263",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7046 tokens in, 1576 out"
+ },
+ {
+  "t": "2026-12-18T13:45:16+00:00",
+  "run": "50307423263",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Kagiso Rabada's explosive strike rate and elite fast-bowling biomechanics\" (score 97, trend: kagiso rabada)"
+ },
+ {
+  "t": "2026-12-18T13:45:17+00:00",
+  "run": "50307423263",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "South Africa England Cricket - Athens Daily Review",
+    "Kagiso Rabada Auction Price & Team - IPL 2027 - Cricbuzz",
+    "South Africa eight down at tea as England dominate Wanderers Test - DNE Africa",
+    "Rickelton and Rabada put South Africa firmly on top in 1st test against Bangladesh - Yakima Herald-Republic",
+    "England reduce South Africa to 125-8 in first innings in Johannesburg - The Straits Times"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T13:45:17+00:00",
+  "run": "50307423263",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Kagiso Rabada's explosive strike rate and elite fast-bowling biomechanics\" for a short video (score 97)",
+  "detail": {
+   "why": "Pace bowling mechanics consistently perform as our highest-engaging content among cricket-crazy Bangladeshi viewers.",
+   "audience": "Bangladeshi cricket fans and fast-bowling purists (800K+)"
+  }
+ },
+ {
+  "t": "2026-12-18T13:45:17+00:00",
+  "run": "50307423263",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- South Africa England Cricket - Athens Daily Review (Athens Daily Review, Fri, 18 Dec 2026): South Africa England Cricket &nbsp;&nbsp; Athens Daily Review\n- Kagiso Rabada Auction Price & Team - IPL 2027 - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026)\n- South Africa eight down at tea as England dominate Wanderers Test - DNE Africa (DNE Africa, Fri, 18 Dec 2026)\n- Rickelton and Rabada put South Africa firmly on top in 1st test against Bangladesh - Yakima Herald-Republic (Yakima Herald-Republic, Wed, 16 Dec 2026)\n- England reduce South Africa to 125-8 in first innings in Johannesburg - The Straits Times (The Straits Times, Fri, 18 Dec 2026)\n- South Africa vs England, 1st Test Day 2 LIVE score: Latest updates, ball-by-ball "
+  }
+ },
+ {
+  "t": "2026-12-18T13:45:17+00:00",
+  "run": "50307423263",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "kagiso rabada bowling",
+    "kagiso rabada",
+    "kagiso rabada bowling action",
+    "kagiso rabada bowling action in slow motion",
+    "kagiso rabada batting",
+    "kagiso rabada press conference",
+    "kagiso rabada debut match",
+    "kagiso rabada bowling today",
+    "kagiso rabada best bowling",
+    "kagiso rabada best wickets"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T13:45:18+00:00",
+  "run": "50307423263",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T13:45:42+00:00",
+  "run": "50307423263",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T13:49:27+00:00",
+  "run": "50307423263",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4373 tokens in, 1511 out"
+ },
+ {
+  "t": "2026-12-18T13:49:27+00:00",
+  "run": "50307423263",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "Kagiso Rabada Bowling Action কেন এত বিধ্বংসী? 😱"
+  }
+ },
+ {
+  "t": "2026-12-18T13:50:00+00:00",
+  "run": "50307423263",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-18T13:50:02+00:00",
+  "run": "50307423263",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-18T13:50:07+00:00",
+  "run": "50307423263",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T13:50:37+00:00",
+  "run": "50307423263",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 5701 tokens in, 80 out"
+ },
+ {
+  "t": "2026-12-18T13:50:37+00:00",
+  "run": "50307423263",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 4 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 438
+   },
+   "approved": {
+    "0": [
+     "pb189845"
+    ],
+    "1": [
+     "pb189845"
+    ],
+    "4": [
+     "pb189845"
+    ],
+    "5": [
+     "pb110945",
+     "pb189845"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T13:51:04+00:00",
+  "run": "50307423263",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (24s so far, 1 video clips, 3 real photos, 1 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T13:51:10+00:00",
+  "run": "50307423263",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (29s so far, 2 video clips, 3 real photos, 1 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T13:51:21+00:00",
+  "run": "50307423263",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 28.5s"
+ },
+ {
+  "t": "2026-12-18T13:51:22+00:00",
+  "run": "50307423263",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 29 seconds, 6.8 MB"
+ },
+ {
+  "t": "2026-12-18T13:51:24+00:00",
+  "run": "50307423263",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-18T14:45:00+00:00"
+ },
+ {
+  "t": "2026-12-18T13:51:24+00:00",
+  "run": "50307423263",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
