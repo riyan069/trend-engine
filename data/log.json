@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-17T18:11:40+00:00",
-  "run": "50122813334",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-17T18:11:41+00:00",
-  "run": "50122813334",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "al-hilal vs abha (2,000+)",
-    "কেএনএফ (1,000+)",
-    "international league t20 (500+)",
-    "dubai capitals vs mi emirates (500+)",
-    "west indies vs pakistan (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T18:11:41+00:00",
-  "run": "50122813334",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,615,752/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (722,835/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (167,465/h)",
-    "Testing Secret Minecraft Abandoned Myths That Are Actually R (94,157/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (87,386/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T18:11:41+00:00",
-  "run": "50122813334",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বিজয় দিবস (বাংলাদেশ) (4,255)",
-    "বাংলা সালতানাত (2,762)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
-    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
-    "বাংলাদেশ (746)"
-   ]
-  }
- },
- {
   "t": "2026-12-17T18:11:41+00:00",
   "run": "50122813334",
   "step": "trends",
@@ -7962,6 +7904,34 @@
  {
   "t": "2026-12-18T19:40:34+00:00",
   "run": "50373734977",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T19:49:16+00:00",
+  "run": "50375290300",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T19:49:16+00:00",
+  "run": "50375290300",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T19:49:16+00:00",
+  "run": "50375290300",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-18T19:49:16+00:00",
+  "run": "50375290300",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
