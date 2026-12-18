@@ -1,14 +1,14 @@
 {
- "time": "2026-12-18T10:03:00+00:00",
- "run": "50271224539",
- "summary": "Audiences in Bangladesh are heavily gravitating toward bizarre real-life local mysteries, cricket heritage moments, and emotional or comedy cinema spectacles. Selecting fresh non-political human-interest anomalies, Bollywood franchise buzz, and viral sports curiosities maximizes reach while keeping production quick and faceless.",
+ "time": "2026-12-18T11:14:08+00:00",
+ "run": "50283026292",
+ "summary": "Cricket pace mechanics and Bollywood/Tollywood blockbuster releases are dominating engagement across Bangladesh, while Wikipedia traffic reflects keen public interest in emerging OTT talent and aviation engineering. Fact-driven sports breakdowns and inspiring true-story cinematic explainers offer the highest viral potential without violating policy guidelines.",
  "google_trends": [
   {
    "title": "ইশরাক হোসেন",
    "searches": 2000,
    "news": [
-    "মন্ত্রিসভার এক বন্ধু আমার লাইফটা শেষ করে দিয়েছে: ইশরাক হোসেন",
-    "মন্ত্রিত্বের সঙ্গে এমপির পদও ছাড়তে চেয়েছিলেন ইশরাক, দেশ ছাড়তে চেয়েছিলেন ৭ দিন"
+    "শুধু মন্ত্রিত্ব না দেশও ছাড়তে চেয়েছিলেন, জানালেন ইশরাক",
+    "মন্ত্রিসভার এক বন্ধু আমার লাইফটা শেষ করে দিয়েছে: ইশরাক হোসেন"
    ],
    "started": "2026-12-18T07:40:00+00:00"
   },
@@ -25,46 +25,55 @@
    "title": "বাংলাদেশের পররাষ্ট্রমন্ত্রী",
    "searches": 1000,
    "news": [
-    "কলকাতায় বাংলাদেশ উপহাইকমিশনে মহান বিজয় দিবস উদ্‌যাপন",
-    "ভারতের সঙ্গে সম্পর্ক আরও সুদৃঢ় করার প্রত্যাশা খলিলুর রহমানের"
+    "জয়শংকরকে ধন্যবাদ জানালেন খলিলুর রহমান",
+    "কলকাতায় বাংলাদেশ উপহাইকমিশনে মহান বিজয় দিবস উদ্‌যাপন"
    ],
    "started": "2026-12-18T08:20:00+00:00"
   },
   {
-   "title": "honor x90 pro max",
-   "searches": 500,
+   "title": "হাঁস",
+   "searches": 200,
    "news": [
-    "Honor X90 Pro Max goes on pre-order - GSMArena.com news",
-    "Honor showcases first look of X90 Pro Max"
+    "একে একে দুটি হাঁসের পেট থেকে বের হলো স্বর্ণ, দোকানে নিয়ে মিলল সত্যতা",
+    "হাঁসের পেট পরিষ্কার করতে গিয়ে মিলল সোনার টুকরো"
    ],
-   "started": "2026-12-18T07:30:00+00:00"
+   "started": "2026-12-18T09:30:00+00:00"
+  },
+  {
+   "title": "ঢাকা",
+   "searches": 200,
+   "news": [
+    "মিল্টন-জাহাঙ্গীরের নেতৃত্বে ঢাকা উত্তর বিএনপির পূর্ণাঙ্গ কমিটি",
+    "ঢাকা মহানগর উত্তর বিএনপির ৮২ সদস্যের পূর্ণাঙ্গ কমিটি অনুমোদন"
+   ],
+   "started": "2026-12-18T09:00:00+00:00"
   },
   {
    "title": "paul walter",
    "searches": 200,
    "news": [
     "IPL 2027 Auction | Meet ‘Tall Paul’, the 6ft 7in Englishman who took a decade to reach the IPL",
-    "IPL 2027 Auction: Paul Walter sold to Delhi Capitals for Rs 5.2 crore"
+    "Who is Paul Walter? Check out T20 stats & records of Delhi Capitals' new signing for IPL 2027"
    ],
    "started": "2026-12-18T08:30:00+00:00"
   },
   {
-   "title": "game",
+   "title": "jofra archer",
    "searches": 200,
    "news": [
-    "76ers 111-108 Mavericks (Dec 17, 2026) Game Recap",
-    "Fantastic Finish: Maxey's late game heroics help snap Sixers skid"
+    "PSL Franchise Under Fire For Sharing Distorted India Map In Mitchell Marsh Video",
+    "Rajasthan Royals Mock Pakistan Super League in IPL 2027 Video"
    ],
-   "started": "2026-12-18T07:40:00+00:00"
+   "started": "2026-12-18T08:20:00+00:00"
   },
   {
-   "title": "হাঁস",
+   "title": "সাকিব আল হাসান",
    "searches": 100,
    "news": [
-    "একে একে দুটি হাঁসের পেট থেকে বের হলো স্বর্ণ, দোকানে নিয়ে মিলল সত্যতা",
-    "হাঁসের পেট পরিষ্কার করতে গিয়ে মিলল সোনার টুকরো"
+    "ফ্র্যাঞ্চাইজি ক্রিকেটে সাকিবকে এনওসি না দিতে সরকারের নির্দেশ",
+    "সাতক্ষীরায় কৃষিতে ৩৩টি নিষিদ্ধ কীটনাশক শনাক্ত, ঝুঁকিতে জনস্বাস্থ্য-পরিবেশ"
    ],
-   "started": "2026-12-18T09:30:00+00:00"
+   "started": "2026-12-18T10:30:00+00:00"
   },
   {
    "title": "peter siddle",
@@ -76,285 +85,276 @@
    "started": "2026-12-18T09:20:00+00:00"
   },
   {
-   "title": "sara duterte",
+   "title": "14",
    "searches": 100,
    "news": [
-    "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes",
-    "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’"
+    "14 migrants, including six children, drown in Lampedusa shipwreck, 32 survive",
+    "If Moscow wants peace, it should prove it by stopping bombing civilians - Meloni"
    ],
    "started": "2026-12-18T09:00:00+00:00"
-  },
-  {
-   "title": "mark zuckerberg",
-   "searches": 100,
-   "news": [
-    "Mark Zuckerberg, Priscilla Chan welcome their fourth child",
-    "Mark Zuckerberg, wife Priscilla Chan welcome first son"
-   ],
-   "started": "2026-12-18T07:20:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 100240354,
-   "views_per_hour": 1332696,
-   "likes_per_1000_views": 7.7,
+   "views": 100703272,
+   "views_per_hour": 1317541,
+   "likes_per_1000_views": 7.6,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 129350496,
-   "views_per_hour": 665147,
+   "views": 129365775,
+   "views_per_hour": 661090,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 660011,
-   "views_per_hour": 245553,
-   "likes_per_1000_views": 99.5,
-   "comments_per_1000_views": 7.5
+   "views": 2353773,
+   "views_per_hour": 602852,
+   "likes_per_1000_views": 38.9,
+   "comments_per_1000_views": 2.9
   },
   {
    "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
    "channel": "Warner Bros.",
-   "views": 36487734,
-   "views_per_hour": 156610,
+   "views": 36496064,
+   "views_per_hour": 155832,
    "likes_per_1000_views": 7.8,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11",
    "channel": "Techno Gamerz",
-   "views": 9863214,
-   "views_per_hour": 77989,
-   "likes_per_1000_views": 28.0,
+   "views": 9902561,
+   "views_per_hour": 77554,
+   "likes_per_1000_views": 27.9,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
    "channel": "ProBoiz 95",
-   "views": 3138913,
-   "views_per_hour": 69786,
-   "likes_per_1000_views": 15.1,
-   "comments_per_1000_views": 1.9
+   "views": 3255248,
+   "views_per_hour": 70466,
+   "likes_per_1000_views": 14.8,
+   "comments_per_1000_views": 1.8
   },
   {
    "title": "KING Trailer Review | Yogi Bolta Hai",
    "channel": "YOGI BOLTA HAI",
-   "views": 1693047,
-   "views_per_hour": 23205,
+   "views": 1697180,
+   "views_per_hour": 22880,
    "likes_per_1000_views": 22.3,
    "comments_per_1000_views": 1.4
   },
   {
-   "title": "[🔴BENGALI] Survival Stage Day 1 || Triple R Asian League II Garena Free Fire II Liquid Esports",
-   "channel": "Liquid Productions",
-   "views": 317293,
-   "views_per_hour": 22408,
-   "likes_per_1000_views": 32.6,
+   "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
+   "channel": "T-Series",
+   "views": 4602720,
+   "views_per_hour": 21340,
+   "likes_per_1000_views": 5.6,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "King Shahrukh Khan Trailer REVIEW | Deeksha Sharma",
    "channel": "Filmi Indian",
-   "views": 1529680,
-   "views_per_hour": 21403,
-   "likes_per_1000_views": 16.0,
+   "views": 1535222,
+   "views_per_hour": 21121,
+   "likes_per_1000_views": 15.9,
    "comments_per_1000_views": 3.8
   },
   {
-   "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
-   "channel": "T-Series",
-   "views": 4585171,
-   "views_per_hour": 21379,
-   "likes_per_1000_views": 5.6,
+   "title": "[🔴BENGALI] Survival Stage Day 1 || Triple R Asian League II Garena Free Fire II Liquid Esports",
+   "channel": "Liquid Productions",
+   "views": 320331,
+   "views_per_hour": 20833,
+   "likes_per_1000_views": 32.4,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "KING Trailer • Reaction",
    "channel": "thePJ",
-   "views": 1552190,
-   "views_per_hour": 20765,
-   "likes_per_1000_views": 28.6,
+   "views": 1555346,
+   "views_per_hour": 20474,
+   "likes_per_1000_views": 28.5,
    "comments_per_1000_views": 2.7
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 2425573,
-   "views_per_hour": 19335,
+   "views": 2445919,
+   "views_per_hour": 19310,
    "likes_per_1000_views": 7.2,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "King Trailer is Shocking!",
    "channel": "FlickVerse",
-   "views": 1250113,
-   "views_per_hour": 17694,
+   "views": 1251211,
+   "views_per_hour": 17409,
    "likes_per_1000_views": 22.5,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 6641872,
-   "views_per_hour": 17097,
+   "views": 6660148,
+   "views_per_hour": 17091,
    "likes_per_1000_views": 2.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Wait… King trailer is actually GOOD?",
    "channel": "BnfTV",
-   "views": 1007552,
-   "views_per_hour": 14567,
+   "views": 1009493,
+   "views_per_hour": 14343,
    "likes_per_1000_views": 26.3,
    "comments_per_1000_views": 2.0
   },
   {
-   "title": "KING Trailer Review",
-   "channel": "PJ Explained",
-   "views": 987093,
-   "views_per_hour": 13804,
-   "likes_per_1000_views": 21.6,
-   "comments_per_1000_views": 1.4
-  },
-  {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 4936924,
-   "views_per_hour": 13772,
+   "views": 4960786,
+   "views_per_hour": 13792,
    "likes_per_1000_views": 3.8,
    "comments_per_1000_views": 0.0
   },
   {
+   "title": "KING Trailer Review",
+   "channel": "PJ Explained",
+   "views": 988727,
+   "views_per_hour": 13595,
+   "likes_per_1000_views": 21.5,
+   "comments_per_1000_views": 1.4
+  },
+  {
    "title": "যে গান শুনে কেঁদেছে হাজারো মানুষ 😭| নিজের চিন্তা নিজে কর Ver 2 |  Joynal Zain",
    "channel": "Joynal Zain",
-   "views": 5243165,
-   "views_per_hour": 12631,
+   "views": 5248172,
+   "views_per_hour": 12606,
    "likes_per_1000_views": 2.2,
+   "comments_per_1000_views": 0.0
+  },
+  {
+   "title": "😱 Moto Doctor Gives Patlu a Painful Injection💉😂 Indian Theft Auto Simulator #gameplay ",
+   "channel": "Offer Games",
+   "views": 4473567,
+   "views_per_hour": 12134,
+   "likes_per_1000_views": 1.8,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Bike Ambulance Dada - Trailer | Dev | Rukmini | Vinay M Mudgil | @NandyMovies | This Christmas",
    "channel": "Dev Entertainment Ventures",
-   "views": 253112,
-   "views_per_hour": 12073,
-   "likes_per_1000_views": 32.2,
+   "views": 262959,
+   "views_per_hour": 11855,
+   "likes_per_1000_views": 31.6,
    "comments_per_1000_views": 2.6
-  },
-  {
-   "title": "😱 Moto Doctor Gives Patlu a Painful Injection💉😂 Indian Theft Auto Simulator #gameplay ",
-   "channel": "Offer Games",
-   "views": 4427806,
-   "views_per_hour": 12049,
-   "likes_per_1000_views": 1.8,
-   "comments_per_1000_views": 0.0
   }
  ],
  "candidates": [
   {
-   "trend": "হাঁস",
-   "topic": "Gold nuggets discovered inside ducks in Bangladesh",
-   "angle": "Explain the biological and geological science behind how riverbed-grazing ducks ingest and trap authentic gold flakes in their gizzards.",
+   "trend": "jofra archer",
+   "topic": "Jofra Archer's Lethal Fast Bowling Action & 150 km/h Return",
+   "angle": "A high-octane 45-second biomechanics breakdown showing why Jofra Archer's effortless, relaxed run-up produces terrifying 150+ km/h bouncers and how his recent form impacts franchise cricket.",
    "best_format": "short",
-   "score": 95,
-   "audience": "Broad general audience, curious youth, and viral video scrollers across BD (5M+ potential reach)",
-   "signals": "Google Trends Bangladesh breakout news item: 'একে একে দুটি হাঁসের পেট থেকে বের হলো স্বর্ণ'",
-   "why": "Bizarre, real-life viral news connecting ordinary village life with treasure creates instant 2-second hook retention and massive Facebook sharing.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
-   "topic": "Golmaal franchise legacy and Rohit Shetty's comedy universe",
-   "angle": "Reveal 3 unbelievable hidden facts and running gags that made Golmaal India's longest-running comedy cinematic universe over 20 years.",
-   "best_format": "short",
-   "score": 88,
-   "audience": "Bollywood comedy lovers and Gen-Z entertainment consumers in Bangladesh (2M+ potential reach)",
-   "signals": "YouTube trending #3 with massive engagement (99.5 likes and 7.5 comments per 1,000 views, 245K VPH)",
-   "why": "Unusually high comment-to-view ratio signals explosive nostalgic passion that guarantees quick watch time and comment section debates.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "peter siddle",
-   "topic": "Peter Siddle's historic Ashes birthday hat-trick",
-   "angle": "How Peter Siddle bowled the most electrifying hat-trick in Test history on his own birthday in front of 70,000 roaring fans.",
-   "best_format": "short",
-   "score": 84,
-   "audience": "Cricket fanatics and sports lovers across Bangladesh (1.5M+ potential reach)",
-   "signals": "Google Trends breakout in BD; specific search terms include 'peter siddle hat trick' and 'peter siddle bowling'",
-   "why": "Fast-bowling masterclasses and legendary cricket records consistently deliver our channel's highest engagement and view counts.",
+   "score": 100,
+   "audience": "Cricket enthusiasts and sports fans across Bangladesh, 1M+ addressable viewers",
+   "signals": "Google Trends Bangladesh + active YouTube search suggestions for 'jofra archer bowling speed' and 'jofra archer bouncer'",
+   "why": "Fast-bowling mechanics videos perform exceptionally well with our audience, matching the winning formula of our previous top-performing pace bowler short.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "Bike Ambulance Dada - Trailer | Dev | Rukmini | Vinay M Mudgil | @NandyMovies | This Christmas",
-   "topic": "The incredible true story of Karimul Haque (Bike Ambulance Dada)",
-   "angle": "The inspiring real-life journey of the tea-garden worker who saved over 4,000 lives on a motorcycle, inspiring Dev's upcoming blockbuster.",
-   "best_format": "long",
-   "score": 81,
-   "audience": "Bengali cinema fans, human-interest enthusiasts, and family viewers in Bangladesh and West Bengal (1M+ potential reach)",
-   "signals": "YouTube trending trailer with high engagement (32.2 likes and 2.6 comments per 1,000 views)",
-   "why": "Biopic explainers revealing the emotional real-life hero behind a superstar's movie drive deep viewer loyalty and emotional comments.",
+   "topic": "The Real Story of Karimul Haque: India's 'Bike Ambulance Dada'",
+   "angle": "An inspiring real-life human interest short detailing how one tea garden worker modified his humble motorcycle into a free ambulance and saved over 5,500 lives.",
+   "best_format": "short",
+   "score": 88,
+   "audience": "Bengali cinema fans and general audience passionate about inspiring real-life heroes, 500k-1M viewers",
+   "signals": "Trending on YouTube Bangladesh with exceptional engagement (31.6 likes per 1000 views)",
+   "why": "Dev's upcoming film trailer has ignited strong curiosity across West Bengal and Bangladesh about the incredible real-life hero behind the screenplay.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "প্রিয়ন্তী উর্বী",
-   "topic": "The sudden rise and OTT stardom of Priyanti Urbi",
-   "angle": "How Priyanti Urbi transformed from pageantry into one of Bangladesh OTT's most demanded breakthrough screen performers.",
+   "trend": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
+   "topic": "The Secret Formula Behind Rohit Shetty's Golmaal Box-Office Empire",
+   "angle": "A snappy explainer recounting how the Golmaal franchise survived two decades to become India's longest-running comedy saga and what crazy stunts make Part 5 unique.",
    "best_format": "short",
-   "score": 78,
-   "audience": "Bangladeshi youth, OTT drama followers, and entertainment gossip watchers (800K+ potential reach)",
-   "signals": "Ranked #1 on Bangla Wikipedia yesterday (898 views), beating all other entertainment personalities",
-   "why": "Wikipedia leading rank shows raw search curiosity in Bangladesh where very few concise biographical explainers currently exist on YouTube.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "adelaide strikers vs melbourne stars",
-   "topic": "Adelaide Strikers vs Melbourne Stars high-octane BBL drama",
-   "angle": "The craziest last-over finishes and explosive Big Bash League rivalries between the Strikers and the Stars.",
-   "best_format": "short",
-   "score": 74,
-   "audience": "T20 cricket fans and evening sports scrollers in BD (1M+ potential reach)",
-   "signals": "1,000+ searches on Google Trends BD with extensive YouTube queries for match prediction and highlights",
-   "why": "Bangladeshi sports viewers ravenously consume short, action-focused T20 trivia and power-hitting breakdowns during BBL season.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "mark zuckerberg",
-   "topic": "Mark Zuckerberg's growing family and tech empire succession rules",
-   "angle": "Inside Mark Zuckerberg's surprising low-tech parenting rules and what the arrival of his first son means for Meta's future.",
-   "best_format": "short",
-   "score": 70,
-   "audience": "Tech enthusiasts, entrepreneurs, and global pop culture followers in BD (700K+ potential reach)",
-   "signals": "Breakout trend on Google Trends BD; consistent YouTube queries for Zuckerberg's personal story and motivation",
-   "why": "Billionaire lifestyle quirks and contrasting strict screen-time parenting rules trigger intense curiosity and parenting debates.",
+   "score": 85,
+   "audience": "Bollywood comedy lovers, youth and casual entertainment consumers, 800k+ viewers",
+   "signals": "YouTube trending video with 600k+ views per hour and massive 38.9 likes per 1000 views",
+   "why": "Golmaal is universally recognized in Bangladesh, making a bite-sized franchise trivia short instantly shareable.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "বোয়িং ৭৮৭ ড্রিমলাইনার",
-   "topic": "Secret engineering marvels of the Boeing 787 Dreamliner",
-   "angle": "4 revolutionary engineering secrets hidden inside Biman Bangladesh's flagship Boeing 787 Dreamliner that passengers never notice.",
+   "topic": "Crazy Engineering Wonders of the Boeing 787 Dreamliner",
+   "angle": "Explaining the 3 mind-blowing features of the Boeing 787 Dreamliner—from composite carbon wings that flex like birds to smart dimming windows without blinds.",
+   "best_format": "short",
+   "score": 81,
+   "audience": "Aviation lovers, tech enthusiasts, and curious general youth, 300k-600k viewers",
+   "signals": "Bangla Wikipedia high-traffic page yesterday (348 pageviews, top non-political technology topic)",
+   "why": "Aviation and luxury aircraft facts consistently trigger deep curiosity and watch-time retention when presented visually with stock footage.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "প্রিয়ন্তী উর্বী",
+   "topic": "The Rapid Rise of Priyonti Urbee in Bangladeshi OTT Content",
+   "angle": "A 50-second journey chronicling Priyonti Urbee's evolution from ramp model to one of the most in-demand web series thriller actresses in Dhaka.",
+   "best_format": "short",
+   "score": 79,
+   "audience": "Bangladeshi OTT web series watchers and Dhallywood pop-culture followers, 300k-500k viewers",
+   "signals": "#1 most-read biography on Bangla Wikipedia yesterday (898 pageviews)",
+   "why": "Her sudden spike in searches indicates strong audience curiosity that existing short Bangla video channels have not yet answered.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "peter siddle",
+   "topic": "Peter Siddle's Iconic Ashes Birthday Hat-Trick Remembered",
+   "angle": "The historic story of Peter Siddle taking an Ashes test hat-trick on his 26th birthday—and why cricket fans are reliving it 16 years later.",
+   "best_format": "short",
+   "score": 85,
+   "audience": "Test cricket buffs and nostalgic sports fans, 200k-400k viewers",
+   "signals": "Rising Google Trends entry and YouTube search interest for 'peter siddle hat trick'",
+   "why": "Iconic cricket hat-tricks evoke intense sports nostalgia, delivering solid organic engagement from passionate cricket enthusiasts.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "adelaide strikers vs melbourne stars",
+   "topic": "BBL Powerplay Carnage: Adelaide Strikers vs Melbourne Stars Rivalry",
+   "angle": "A 60-second analytical recap of the biggest tactical matchups and big hitters that define Adelaide Strikers and Melbourne Stars encounters in the Big Bash.",
+   "best_format": "short",
+   "score": 71,
+   "audience": "T20 cricket fans following international franchise leagues, 200k-350k viewers",
+   "signals": "Google Trends breakout with over 1,000 direct searches in Bangladesh",
+   "why": "Bangladeshi sports enthusiasts track Big Bash League matches closely during winter evenings for T20 entertainment.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "যে গান শুনে কেঁদেছে হাজারো মানুষ 😭| নিজের চিন্তা নিজে কর Ver 2 |  Joynal Zain",
+   "topic": "Why Spiritual Folk Songs Are Taking Over Bangladeshi Social Media",
+   "angle": "A quick psychological look into why raw, emotional Bangla folk melodies like Joynal Zain's viral track trigger millions of shares among everyday listeners.",
    "best_format": "short",
    "score": 67,
-   "audience": "Aviation enthusiasts, diaspora travelers, and technology buffs in Bangladesh (500K+ potential reach)",
-   "signals": "Sustained high pageviews on Bangla Wikipedia (348 views yesterday)",
-   "why": "Aviation explainers about planes operated by Bangladesh's national carrier spark strong national pride and technical wonder without touching politics.",
+   "audience": "Bangla music enthusiasts, emotional clip sharers, 400k+ viewers",
+   "signals": "Over 5.2M views on YouTube trending with steady hourly momentum",
+   "why": "Deconstructing cultural trends taps into grassroots emotional engagement while steering completely clear of religious disputes or political controversy.",
    "risk": "high",
    "from_trends": true,
    "skipped": "political"
   }
  ],
  "made": "short",
- "chosen": "Gold nuggets discovered inside ducks in Bangladesh"
+ "chosen": "Jofra Archer's Lethal Fast Bowling Action & 150 km/h Return"
 }

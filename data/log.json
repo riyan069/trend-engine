@@ -1,244 +1,5 @@
 [
  {
-  "t": "2026-12-17T09:28:58+00:00",
-  "run": "50020792417",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-17T09:28:58+00:00",
-  "run": "50020792417",
-  "step": "plan",
-  "level": "info",
-  "msg": "Fast mode: next short video from 16:41 (4 still to make before the 2 PM reset, one every 1.5 h)"
- },
- {
-  "t": "2026-12-17T09:28:58+00:00",
-  "run": "50020792417",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T09:37:46+00:00",
-  "run": "50022378867",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T09:37:46+00:00",
-  "run": "50022378867",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T09:37:46+00:00",
-  "run": "50022378867",
-  "step": "plan",
-  "level": "info",
-  "msg": "Fast mode: next short video from 16:41 (4 still to make before the 2 PM reset, one every 1.5 h)"
- },
- {
-  "t": "2026-12-17T09:37:46+00:00",
-  "run": "50022378867",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T09:39:23+00:00",
-  "run": "50022543625",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T09:39:23+00:00",
-  "run": "50022543625",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T09:39:23+00:00",
-  "run": "50022543625",
-  "step": "plan",
-  "level": "info",
-  "msg": "Fast mode: next short video from 16:41 (4 still to make before the 2 PM reset, one every 1.5 h)"
- },
- {
-  "t": "2026-12-17T09:39:23+00:00",
-  "run": "50022543625",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T09:47:59+00:00",
-  "run": "50024236804",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T09:47:59+00:00",
-  "run": "50024236804",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T09:48:00+00:00",
-  "run": "50024236804",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "arosa sc vs atlético madrid (1,000+)",
-    "emilio gay (1,000+)",
-    "kling 4.5 preview (500+)",
-    "রফতানি (200+)",
-    "দ্য ডেইলি ক্যাম্পাস (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T09:48:00+00:00",
-  "run": "50024236804",
-  "step": "plan",
-  "level": "info",
-  "msg": "Breakout trend just appeared: \"arosa sc vs atlético madrid\" (1,000+ searches). Making a video now to be first",
-  "detail": {
-   "new": [
-    "arosa sc vs atlético madrid"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T09:48:00+00:00",
-  "run": "50024236804",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-17T09:48:01+00:00",
-  "run": "50024236804",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "arosa sc vs atlético madrid (1,000+)",
-    "emilio gay (1,000+)",
-    "kling 4.5 preview (500+)",
-    "রফতানি (200+)",
-    "দ্য ডেইলি ক্যাম্পাস (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T09:48:01+00:00",
-  "run": "50024236804",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,807,692/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (757,565/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (173,830/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (91,907/h)",
-    "Testing Secret Minecraft Abandoned Myths That Are Actually R (80,367/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T09:48:01+00:00",
-  "run": "50024236804",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বিজয় দিবস (বাংলাদেশ) (4,255)",
-    "বাংলা সালতানাত (2,762)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
-    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
-    "বাংলাদেশ (746)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T09:48:02+00:00",
-  "run": "50024236804",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "arosa sc vs atlético madrid": 3,
-    "emilio gay": 10,
-    "kling 4.5 preview": 3,
-    "রফতানি": 3,
-    "দ্য ডেইলি ক্যাম্পাস": 10,
-    "15": 10,
-    "nvidia ceo jensen huang": 10,
-    "nikhil chaudhary": 10,
-    "mitchell owen": 10,
-    "রজনীকান্ত": 10
-   }
-  }
- },
- {
-  "t": "2026-12-17T09:49:14+00:00",
-  "run": "50024236804",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6813 tokens in, 1437 out"
- },
- {
-  "t": "2026-12-17T09:49:14+00:00",
-  "run": "50024236804",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Nahid Rana's express 150+ km/h bowling mechanics and global rise\" (score 92, trend: নাহিদ রানা)"
- },
- {
-  "t": "2026-12-17T09:49:15+00:00",
-  "run": "50024236804",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 11 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Nahid Rana joins Rajasthan Royals for INR 15 cr - Daily Observer",
-    "১৫ কোটিতে নাহিদ রানার রেকর্ড, বাংলাদেশের অন্যরা কত টাকা পেয়েছিলেন - প্রথম আলো",
-    "আইপিএল নিলামে নাহিদ রানা ‘সম্মান’ পাওয়ায় খুশি তামিম - bdnews24.com",
-    "১৫ কোটি রুপিতে বিক্রি হলেও নাহিদ রানা হাতে পাবেন কত টাকা? জেনে নিন হিসাব - এখন টিভি",
-    "রেকর্ড ১৫ কোটি রূপিতে আইপিএলে নাহিদ রানা - Tsports"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T09:49:15+00:00",
-  "run": "50024236804",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Nahid Rana's express 150+ km/h bowling mechanics and global rise\" for a short video (score 92)",
-  "detail": {
-   "why": "Raw fast bowling is the most viral sporting hook in South Asia, and Nahid Rana is currently the biggest native excitement.",
-   "audience": "Bangladeshi cricket fans, youth, sports enthusiasts (3M+ addressable)"
-  }
- },
- {
   "t": "2026-12-17T09:49:15+00:00",
   "run": "50024236804",
   "step": "research",
@@ -8093,6 +7854,276 @@
  {
   "t": "2026-12-18T11:02:27+00:00",
   "run": "50281590643",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T11:11:11+00:00",
+  "run": "50283026292",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T11:11:11+00:00",
+  "run": "50283026292",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T11:11:12+00:00",
+  "run": "50283026292",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-18T11:11:12+00:00",
+  "run": "50283026292",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "ইশরাক হোসেন (2,000+)",
+    "adelaide strikers vs melbourne stars (1,000+)",
+    "বাংলাদেশের পররাষ্ট্রমন্ত্রী (1,000+)",
+    "হাঁস (200+)",
+    "ঢাকা (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T11:11:12+00:00",
+  "run": "50283026292",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,317,541/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (661,090/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (602,852/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (155,832/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (77,554/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T11:11:12+00:00",
+  "run": "50283026292",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "প্রিয়ন্তী উর্বী (898)",
+    "বাংলা ভাষা (805)",
+    "পরীমনি (679)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (650)",
+    "তৃতীয় সহস্রাব্দ (595)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T11:11:13+00:00",
+  "run": "50283026292",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "ইশরাক হোসেন": 10,
+    "adelaide strikers vs melbourne stars": 10,
+    "বাংলাদেশের পররাষ্ট্রমন্ত্রী": 10,
+    "হাঁস": 10,
+    "ঢাকা": 10,
+    "paul walter": 10,
+    "jofra archer": 10,
+    "সাকিব আল হাসান": 10,
+    "peter siddle": 10,
+    "14": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T11:14:08+00:00",
+  "run": "50283026292",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7154 tokens in, 1646 out"
+ },
+ {
+  "t": "2026-12-18T11:14:08+00:00",
+  "run": "50283026292",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Jofra Archer's Lethal Fast Bowling Action & 150 km/h Return\" (score 100, trend: jofra archer)"
+ },
+ {
+  "t": "2026-12-18T11:14:09+00:00",
+  "run": "50283026292",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 16 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Jofra Archer Auction Price & Team - IPL 2027 - Cricbuzz",
+    "Jofra Archer appears to snub PSL in Rajasthan Royals' cheeky video after IPL 2027 auction - Yahoo Sports",
+    "South Africa England Cricket - dailyrecordnews.com",
+    "Jofra Archer can take his England career to next level if used properly in South Africa | Mark Ramprakash - The Guardian",
+    "South Africa vs England: Temba Bavuma produces an OUTRAGEOUS catch to dismiss Jofra Archer - Sky Sports"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T11:14:09+00:00",
+  "run": "50283026292",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Jofra Archer's Lethal Fast Bowling Action & 150 km/h Return\" for a short video (score 100)",
+  "detail": {
+   "why": "Fast-bowling mechanics videos perform exceptionally well with our audience, matching the winning formula of our previous top-performing pace bowler short.",
+   "audience": "Cricket enthusiasts and sports fans across Bangladesh, 1M+ addressable viewers"
+  }
+ },
+ {
+  "t": "2026-12-18T11:14:09+00:00",
+  "run": "50283026292",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Jofra Archer Auction Price & Team - IPL 2027 - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026)\n- Jofra Archer appears to snub PSL in Rajasthan Royals' cheeky video after IPL 2027 auction - Yahoo Sports (Yahoo Sports, Thu, 17 Dec 2026)\n- South Africa England Cricket - dailyrecordnews.com (dailyrecordnews.com, Fri, 18 Dec 2026): South Africa England Cricket &nbsp;&nbsp; dailyrecordnews.com\n- Jofra Archer can take his England career to next level if used properly in South Africa | Mark Ramprakash - The Guardian (The Guardian, Tue, 15 Dec 2026)\n- South Africa vs England: Temba Bavuma produces an OUTRAGEOUS catch to dismiss Jofra Archer - Sky Sports (Sky Sports, Thu, 17 Dec 2026)\n- England pacers grab four quick wickets to le"
+  }
+ },
+ {
+  "t": "2026-12-18T11:14:09+00:00",
+  "run": "50283026292",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "jofra archer bowling",
+    "jofra archer",
+    "jofra archer bowling action",
+    "jofra archer vs steve smith",
+    "jofra archer bouncer",
+    "jofra archer bowling analysis",
+    "jofra archer vs phillips",
+    "jofra archer vs vaibhav suryavanshi",
+    "jofra archer in bpl",
+    "jofra archer bowling speed",
+    "jofra archer slow motion bowling action",
+    "jofra archer lethal bowling",
+    "jofra archer fastest bowling"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T11:15:21+00:00",
+  "run": "50283026292",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4550 tokens in, 1439 out"
+ },
+ {
+  "t": "2026-12-18T11:15:21+00:00",
+  "run": "50283026292",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Jofra Archer Bowling Action: এত শান্ত দৌড়ে ১৫০ কিমি গতি কীভাবে? 😱"
+  }
+ },
+ {
+  "t": "2026-12-18T11:15:52+00:00",
+  "run": "50283026292",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-18T11:15:57+00:00",
+  "run": "50283026292",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-18T11:18:52+00:00",
+  "run": "50283026292",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4776 tokens in, 83 out"
+ },
+ {
+  "t": "2026-12-18T11:18:52+00:00",
+  "run": "50283026292",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 4 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 319,
+    "Wikimedia Commons": 8
+   },
+   "approved": {
+    "0": [
+     "pb189845"
+    ],
+    "2": [
+     "pb189845"
+    ],
+    "3": [
+     "pb110945",
+     "pb189845"
+    ],
+    "4": [
+     "pb110945",
+     "pb189845"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T11:19:22+00:00",
+  "run": "50283026292",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (33s so far, 2 video clips, 1 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T11:19:35+00:00",
+  "run": "50283026292",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 32.9s"
+ },
+ {
+  "t": "2026-12-18T11:19:36+00:00",
+  "run": "50283026292",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 33 seconds, 8.1 MB"
+ },
+ {
+  "t": "2026-12-18T11:19:38+00:00",
+  "run": "50283026292",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-18T12:15:00+00:00"
+ },
+ {
+  "t": "2026-12-18T11:19:38+00:00",
+  "run": "50283026292",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
