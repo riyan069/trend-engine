@@ -1,70 +1,88 @@
 {
- "time": "2026-12-18T13:45:16+00:00",
- "run": "50307423263",
- "summary": "Entertainment buzz surrounding upcoming blockbusters like Golmaal 5 and Dev's inspiring true-story biopic Bike Ambulance Dada is surging alongside travel curiosity over Azerbaijan granting visa-free access to Bangladeshis. Cricket enthusiasts are actively tracking international Test pace battles and all-round records involving Kagiso Rabada and Wiaan Mulder.",
+ "time": "2026-12-18T15:00:06+00:00",
+ "run": "50320097093",
+ "summary": "Current trends in Bangladesh are heavily driven by massive entertainment trailers, regional cricket updates, and digital lifestyle curiosities. Leveraging these high-interest niches with fresh, local-language explanations will maximize engagement.",
  "google_trends": [
   {
-   "title": "পর্যটক",
+   "title": "ভারত",
    "searches": 1000,
    "news": [
-    "ভারতে ঢুকে ‘ভারতবিরোধী’ মন্তব্য, বাংলাদেশিকে আটক করে পুলিশে দিলেন ট্যাক্সি চালকরা",
-    "ভারতের বিরুদ্ধে মন্তব্য, ফেরত পাঠাল বাংলাদেশিকে"
+    "তারেক রহমানের ভারত সফর নিয়ে আবার আলোচনা, সম্পর্ক স্বাভাবিক করার চেষ্টা",
+    "আবারও আলোচনায় প্রধানমন্ত্রীর ভারত সফর"
    ],
-   "started": "2026-12-18T11:30:00+00:00"
+   "started": "2026-12-18T14:30:00+00:00"
   },
   {
-   "title": "সাকিব আল হাসান",
-   "searches": 500,
+   "title": "জিম্মি",
+   "searches": 1000,
    "news": [
-    "বিদেশি লিগ: সাকিবকে ছাড়পত্র নয়",
-    "ফ্র্যাঞ্চাইজি ক্রিকেটে সাকিবকে এনওসি না দিতে সরকারের নির্দেশ"
+    "জিম্মি উদ্ধারে কখন কাজ করতে পারবে জানালো আইসিআরসি",
+    "‘মুক্ত করার আলোচনা কোন পর্যায়ে’ জানতে চান কেএনএফের হাতে জিম্মি বিজিবি সদস্য"
    ],
-   "started": "2026-12-18T10:30:00+00:00"
+   "started": "2026-12-18T14:20:00+00:00"
   },
   {
    "title": "kagiso rabada",
-   "searches": 200,
+   "searches": 500,
    "news": [
-    "Snorting Nortje lets his 'snor' do the talking, as six-for singes England",
-    "South Africa v England live: scores and updates from first Test day 2"
+    "South Africa vs England LIVE: First Test, day two, Johannesburg - cricket score & updates",
+    "Snorting Nortje lets his 'snor' do the talking, as six-for singes England"
    ],
    "started": "2026-12-18T13:10:00+00:00"
   },
   {
-   "title": "ভিসা",
+   "title": "বরিশাল বিশ্ববিদ্যালয়",
    "searches": 200,
    "news": [
-    "বাংলাদেশসহ ৪ দেশকে ভিসামুক্ত যাতায়াতের সুবিধা দিল আজারবাইজান",
-    "বাংলাদেশসহ ৬ দেশকে ভিসামুক্ত যাতায়াতের সুবিধা দিল আজারবাইজান"
+    "বিজ্ঞপ্তি-পরীক্ষা ছাড়াই ৭ম গ্রেডে ছাত্রদলের সাবেক তিন নেতাকে নিয়োগ",
+    "বিজ্ঞপ্তি ও পরিক্ষা ছাড়াই তিন ছাত্রদল নেতাকে নিয়োগ দিলো বরিশাল বিশ্ববিদ্যালয়"
    ],
-   "started": "2026-12-18T12:40:00+00:00"
+   "started": "2026-12-18T14:30:00+00:00"
   },
   {
-   "title": "sri lanka women's national cricket team",
+   "title": "sri lanka national cricket team",
    "searches": 200,
    "news": [
-    "Hamilton in as Australia bat first in second ODI",
-    "Rain spoils Australia's party after Litchfield, Voll cash in"
+    "Preview: India vs Sri Lanka, 3rd ODI",
+    "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider"
    ],
-   "started": "2026-12-18T12:30:00+00:00"
+   "started": "2026-12-18T14:10:00+00:00"
   },
   {
-   "title": "bcb told stop shakib noc",
+   "title": "সৌদি আরবের যুবরাজ",
    "searches": 200,
    "news": [
-    "Bangladesh government asks BCB to not issue NOC to Shakib",
-    "Shakib Al Hasan's Franchise Cricket Future In Doubt? Bangladesh Government NOC Row Sparks Uncertainty"
+    "বিশ্বের প্রথম বেগুনি স্বর্ণমুদ্রা হাতে পেলেন সৌদি যুবরাজ",
+    "বিশ্বের প্রথম বেগুনি সোনার মুদ্রা পেলেন সৌদি যুবরাজ"
    ],
-   "started": "2026-12-18T12:10:00+00:00"
+   "started": "2026-12-18T14:00:00+00:00"
   },
   {
-   "title": "17",
+   "title": "শিক্ষার্থী",
    "searches": 200,
    "news": [
-    "Hastings Police Department’s activity from Dec. 17",
-    "Hastings Police Department’s activity from Dec. 16"
+    "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, স্বাস্থ্য শিক্ষা অধিদপ্তরের ৫ নির্দেশনা",
+    "২২ জেলা প্রাথমিক শিক্ষা কর্মকর্তাকে বদলি"
    ],
-   "started": "2026-12-18T11:40:00+00:00"
+   "started": "2026-12-18T14:00:00+00:00"
+  },
+  {
+   "title": "nubia z90 ultra",
+   "searches": 100,
+   "news": [
+    "nubia Z90 leak reveals colors and specs, global launch date tipped - GSMArena.com news",
+    "Rumor: Nubia Z90 may launch soon with 200 MP camera, 7,100 mAh battery and Snapdragon 8 Elite Gen 5"
+   ],
+   "started": "2026-12-18T14:40:00+00:00"
+  },
+  {
+   "title": "করণ জোহর",
+   "searches": 100,
+   "news": [
+    "‘কফি উইথ করণ’র ইতি টানার কারণ এল সামনে",
+    "দর্শক-আকর্ষণ কমে যাওয়ার কারণেই কি শেষ হচ্ছে ‘কফি উইথ কর্ণ’? আসল কারণ জানালেন পরিচালক"
+   ],
+   "started": "2026-12-18T13:30:00+00:00"
   },
   {
    "title": "roblox replay",
@@ -74,286 +92,268 @@
     "Roblox’s 2026 Replay: Brookhaven RP leads playtime, ‘shawarma’ searches hit 56 million"
    ],
    "started": "2026-12-18T13:30:00+00:00"
-  },
-  {
-   "title": "udta teer movie",
-   "searches": 100,
-   "news": [
-    "OTT Releases This Weekend: Aakasamlo Oka Tara, Udta Teer, Om, Ramayana, Chor Nikal Ke Bhaga 2 & More To Watch",
-    "India’s $200 Million Fantasy Epic Officially Makes Digital Debut"
-   ],
-   "started": "2026-12-18T13:00:00+00:00"
-  },
-  {
-   "title": "wiaan mulder",
-   "searches": 100,
-   "news": [
-    "Wiaan Mulder Returns to Essex",
-    "Mulder Returns to Essex for 2027"
-   ],
-   "started": "2026-12-18T11:40:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 101850184,
-   "views_per_hour": 1289886,
+   "views": 102314755,
+   "views_per_hour": 1276523,
    "likes_per_1000_views": 7.6,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 4820769,
-   "views_per_hour": 749470,
-   "likes_per_1000_views": 27.3,
-   "comments_per_1000_views": 2.1
+   "views": 5632327,
+   "views_per_hour": 738885,
+   "likes_per_1000_views": 26.1,
+   "comments_per_1000_views": 1.9
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 129399284,
-   "views_per_hour": 652828,
+   "views": 129416658,
+   "views_per_hour": 649017,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
    "channel": "Warner Bros.",
-   "views": 36512721,
-   "views_per_hour": 154238,
+   "views": 36521060,
+   "views_per_hour": 153501,
    "likes_per_1000_views": 7.8,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11",
    "channel": "Techno Gamerz",
-   "views": 9967501,
-   "views_per_hour": 76547,
+   "views": 9993828,
+   "views_per_hour": 76054,
    "likes_per_1000_views": 27.8,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
    "channel": "ProBoiz 95",
-   "views": 3448719,
-   "views_per_hour": 70781,
-   "likes_per_1000_views": 14.4,
-   "comments_per_1000_views": 1.8
+   "views": 3528938,
+   "views_per_hour": 70700,
+   "likes_per_1000_views": 14.3,
+   "comments_per_1000_views": 1.7
   },
   {
    "title": "KING Trailer Review | Yogi Bolta Hai",
    "channel": "YOGI BOLTA HAI",
-   "views": 1703524,
-   "views_per_hour": 22208,
+   "views": 1706343,
+   "views_per_hour": 21905,
    "likes_per_1000_views": 22.2,
-   "comments_per_1000_views": 1.4
+   "comments_per_1000_views": 1.3
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 4635296,
-   "views_per_hour": 21242,
+   "views": 4650954,
+   "views_per_hour": 21198,
    "likes_per_1000_views": 5.6,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "King Shahrukh Khan Trailer REVIEW | Deeksha Sharma",
    "channel": "Filmi Indian",
-   "views": 1545479,
-   "views_per_hour": 20547,
-   "likes_per_1000_views": 15.9,
+   "views": 1549509,
+   "views_per_hour": 20280,
+   "likes_per_1000_views": 15.8,
    "comments_per_1000_views": 3.7
   },
   {
    "title": "KING Trailer • Reaction",
    "channel": "thePJ",
-   "views": 1561461,
-   "views_per_hour": 19893,
-   "likes_per_1000_views": 28.5,
+   "views": 1563873,
+   "views_per_hour": 19626,
+   "likes_per_1000_views": 28.4,
    "comments_per_1000_views": 2.7
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 2476127,
-   "views_per_hour": 19166,
+   "views": 2494397,
+   "views_per_hour": 19131,
    "likes_per_1000_views": 7.1,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "[🔴BENGALI] Survival Stage Day 1 || Triple R Asian League II Garena Free Fire II Liquid Esports",
    "channel": "Liquid Productions",
-   "views": 323966,
-   "views_per_hour": 18094,
-   "likes_per_1000_views": 32.0,
+   "views": 325931,
+   "views_per_hour": 17069,
+   "likes_per_1000_views": 31.9,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 6691486,
-   "views_per_hour": 17060,
+   "views": 6712000,
+   "views_per_hour": 17061,
    "likes_per_1000_views": 2.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "King Trailer is Shocking!",
    "channel": "FlickVerse",
-   "views": 1253051,
-   "views_per_hour": 16842,
+   "views": 1253851,
+   "views_per_hour": 16588,
    "likes_per_1000_views": 22.5,
    "comments_per_1000_views": 1.3
   },
   {
-   "title": "Wait… King trailer is actually GOOD?",
-   "channel": "BnfTV",
-   "views": 1012680,
-   "views_per_hour": 13889,
-   "likes_per_1000_views": 26.2,
-   "comments_per_1000_views": 2.0
-  },
-  {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 5002860,
-   "views_per_hour": 13811,
+   "views": 5020990,
+   "views_per_hour": 13816,
    "likes_per_1000_views": 3.8,
    "comments_per_1000_views": 0.0
   },
   {
+   "title": "Wait… King trailer is actually GOOD?",
+   "channel": "BnfTV",
+   "views": 1013952,
+   "views_per_hour": 13683,
+   "likes_per_1000_views": 26.2,
+   "comments_per_1000_views": 2.0
+  },
+  {
    "title": "KING Trailer Review",
    "channel": "PJ Explained",
-   "views": 991297,
-   "views_per_hour": 13173,
+   "views": 992208,
+   "views_per_hour": 12979,
    "likes_per_1000_views": 21.5,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "যে গান শুনে কেঁদেছে হাজারো মানুষ 😭| নিজের চিন্তা নিজে কর Ver 2 |  Joynal Zain",
    "channel": "Joynal Zain",
-   "views": 5256658,
-   "views_per_hour": 12550,
+   "views": 5262593,
+   "views_per_hour": 12528,
    "likes_per_1000_views": 2.2,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 Moto Doctor Gives Patlu a Painful Injection💉😂 Indian Theft Auto Simulator #gameplay ",
    "channel": "Offer Games",
-   "views": 4545932,
-   "views_per_hour": 12246,
+   "views": 4578663,
+   "views_per_hour": 12295,
    "likes_per_1000_views": 1.8,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Bike Ambulance Dada - Trailer | Dev | Rukmini | Vinay M Mudgil | @NandyMovies | This Christmas",
    "channel": "Dev Entertainment Ventures",
-   "views": 278368,
-   "views_per_hour": 11266,
-   "likes_per_1000_views": 30.5,
-   "comments_per_1000_views": 2.5
+   "views": 285326,
+   "views_per_hour": 11016,
+   "likes_per_1000_views": 30.1,
+   "comments_per_1000_views": 2.4
   }
  ],
  "candidates": [
   {
-   "trend": "ভিসা",
-   "topic": "Azerbaijan's visa-free access announcement for Bangladeshi passport holders",
-   "angle": "Explaining the sudden announcement granting Bangladeshi passport holders visa-free travel to Azerbaijan, key travel requirements, and what it means for passport mobility.",
-   "best_format": "short",
-   "score": 94,
-   "audience": "Broad Bangladeshi youth, travelers, students, and general public (millions)",
-   "signals": "Google Trends Bangladesh breakout trend with 200+ searches and national news coverage; high YouTube search intent for visa rules",
-   "why": "Visa and passport updates directly impact thousands of young Bangladeshis dreaming of foreign travel and always drive massive organic shares.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
-   "topic": "The 20-year legacy of Rohit Shetty's Golmaal comedy universe",
-   "angle": "Why the Golmaal franchise remains South Asia's longest-running comedy juggernaut and the secret behind its enduring multi-starrer slapstick formula.",
-   "best_format": "short",
-   "score": 90,
-   "audience": "Bollywood fans and comedy lovers across Bangladesh (1M+ potential viewers)",
-   "signals": "Trending #2 on YouTube with 4.8M views in just hours and 749K views/hour velocity",
-   "why": "Golmaal is universally beloved across Bengal; a fast-paced nostalgia-driven breakdown captures the massive trailer hype immediately.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "Bike Ambulance Dada - Trailer | Dev | Rukmini | Vinay M Mudgil | @NandyMovies | This Christmas",
-   "topic": "The real-life hero Karimul Haque behind Dev's upcoming biopic",
-   "angle": "The inspiring true story of Padma Shri Karimul Haque, who converted his motorbike into a free emergency ambulance and saved over 4,000 lives in rural Bengal.",
-   "best_format": "short",
-   "score": 87,
-   "audience": "Bengali cinema fans, Dev followers, and human-interest story lovers (500K+)",
-   "signals": "YouTube trending video with extraordinary engagement (30.5 likes per 1000 views) and 11.2K views/hour",
-   "why": "Dev has a massive fan base in Bangladesh, and real-life humanitarian triumph stories generate tremendous emotional resonance and viral sharing.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
    "trend": "kagiso rabada",
-   "topic": "Kagiso Rabada's explosive strike rate and elite fast-bowling biomechanics",
-   "angle": "How Kagiso Rabada maintains one of the greatest bowling strike rates in Test cricket history through wrist position and extreme shoulder snap.",
+   "topic": "Kagiso Rabada's terrifying bowling speeds and strike rates in Test cricket",
+   "angle": "কাগিসো রাবাদার ভয়ংকর গতির রহস্য: কেন তাকে সামলানো বিশ্বের সেরা ব্যাটারদের জন্যও দুঃস্বপ্ন?",
    "best_format": "short",
-   "score": 97,
-   "audience": "Bangladeshi cricket fans and fast-bowling purists (800K+)",
-   "signals": "Google Trends breakout with active YouTube searches for bowling action and slow-motion replays",
-   "why": "Pace bowling mechanics consistently perform as our highest-engaging content among cricket-crazy Bangladeshi viewers.",
+   "score": 100,
+   "audience": "Bangladeshi cricket fans and sports youth, huge potential audience of over 500k",
+   "signals": "High search volume on Google Trends and strong previous success with cricket performance breakdowns",
+   "why": "Cricket player analysis and speed mechanics perform exceptionally well and attract high engagement in Bangladesh.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "প্রিয়ন্তী উর্বী",
-   "topic": "Priyontee Urbee's rapid rise in Bangladeshi OTT and web thrillers",
-   "angle": "How Priyontee Urbee broke past conventional natok stereotypes to become one of the most sought-after dark-thriller faces in Bangladesh's OTT space.",
+   "trend": "sri lanka national cricket team",
+   "topic": "Sri Lanka national cricket team's historic turnaround in ODI series",
+   "angle": "শ্রীলঙ্কা ক্রিকেট দলের এই অবিশ্বাস্য রূপান্তরের পেছনে আসল রহস্য কী?",
    "best_format": "short",
-   "score": 81,
-   "audience": "Bangladeshi OTT viewers, youth drama fans, and pop-culture followers (400K+)",
-   "signals": "#1 most-read individual biography on Bangla Wikipedia yesterday with nearly 900 views",
-   "why": "Audiences are actively researching her background online, creating an unfilled curiosity gap for a punchy biographical explainer.",
+   "score": 100,
+   "audience": "Cricket enthusiasts across Bangladesh, numbering in the hundreds of thousands",
+   "signals": "Active Google Trends surge and related news on current international series matches",
+   "why": "International cricket series updates always draw massive immediate interest from Bangladeshi sports fans.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "বোয়িং ৭৮৭ ড্রিমলাইনার",
-   "topic": "Cutting-edge aviation engineering inside the Boeing 787 Dreamliner",
-   "angle": "Three mind-blowing engineering facts about the Boeing 787 Dreamliner (carbon-fiber wings, silent raked wingtips, electrochromic windows) that Biman passengers experience.",
+   "trend": "সৌদি আরবের যুবরাজ",
+   "topic": "The discovery and significance of the world's first purple gold coin gifted to the Saudi Crown Prince",
+   "angle": "বিশ্বের প্রথম বেগুনি সোনার মুদ্রাটি দেখতে কেমন এবং এর রহস্য কী?",
    "best_format": "short",
+   "score": 85,
+   "audience": "Curious general audiences, tech and luxury enthusiasts, potential audience of 300k+",
+   "signals": "Trending on Google with specific local news coverage about the unique gold coin",
+   "why": "Unusual global luxury facts and rare items capture high curiosity and view-through rates.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "করণ জোহর",
+   "topic": "The real reasons behind the ending of popular chat shows like Koffee with Karan",
+   "angle": "কেন হঠাৎ বন্ধ হয়ে যাচ্ছে জনপ্রিয় শো 'কফি উইথ করণ'? আসল কারণ জানলে অবাক হবেন!",
+   "best_format": "long",
+   "score": 82,
+   "audience": "Bollywood movie fans and pop-culture followers in Bangladesh",
+   "signals": "Google Trends spike and related entertainment news headlines",
+   "why": "Bollywood gossip and behind-the-scenes industry shifts have a proven track record of strong watch time.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "nubia z90 ultra",
+   "topic": "Nubia Z90 Ultra leak with 200MP camera and Snapdragon 8 Elite Gen 5 specs",
+   "angle": "নুবিয়া জেড৯০ আল্ট্রাঃ বাজারে আসার আগেই কেন টেক প্রেমীদের ঘুম হারাম করে দিয়েছে এই ফোন?",
+   "best_format": "long",
    "score": 78,
-   "audience": "Tech, travel, aviation, and science geeks in Bangladesh (300K+)",
-   "signals": "Featured prominently on Bangla Wikipedia top-read pages (348 views yesterday)",
-   "why": "Since Biman Bangladesh operates Dreamliners, ordinary travelers love discovering the hidden high-tech secrets of the plane they see at Dhaka airport.",
+   "audience": "Tech-savvy youth and smartphone buyers in Bangladesh",
+   "signals": "Fresh Google Trends appearance and high global tech leak news",
+   "why": "Cutting-edge smartphone leaks satisfy tech curiosity and appeal strongly to gadget enthusiasts.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "wiaan mulder",
-   "topic": "Wiaan Mulder's meteoric evolution into an elite international all-rounder",
-   "angle": "How South Africa's understated seamer-batter transformed his game across English county and Test cricket to become an indispensable match-winner.",
-   "best_format": "short",
-   "score": 84,
-   "audience": "Hardcore cricket analytics fans and sports followers (250K+)",
-   "signals": "Google Trends spike with specific YouTube search queries on his batting, bowling, and county stats",
-   "why": "Cricket stories carry high baseline engagement in Bangladesh, especially dissecting underrated player turnarounds.",
+   "trend": "পরীমনি",
+   "topic": "Porimoni's recent life updates and persistent high interest on Bangla Wikipedia",
+   "angle": "পরীমনিকে নিয়ে কেন এখনো এত আলোচনা? উইকিপিডিয়ায় তার পাতা সবচেয়ে বেশি পড়ার রহস্য",
+   "best_format": "long",
+   "score": 75,
+   "audience": "General entertainment and celebrity news consumers in Bangladesh",
+   "signals": "Top ranking on Bangla Wikipedia daily views list",
+   "why": "High organic search interest on Wikipedia proves sustained public curiosity about local entertainment icons.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "udta teer movie",
-   "topic": "The surprise OTT surge and digital debut of Indian fantasy cinema",
-   "angle": "Why the mega-budget Indian fantasy spectacle Udta Teer is triggering curious search spikes upon landing on OTT streaming platforms.",
+   "trend": "নাহিদ রানা",
+   "topic": "Nahid Rana's continuous impact and record-breaking pace development",
+   "angle": "নাহিদ রানার গতির ঝড়: কীভাবে তিনি বিশ্ব ক্রিকেটে বাংলাদেশের নতুন পেস সেনসেশন হয়ে উঠলেন?",
    "best_format": "short",
-   "score": 68,
-   "audience": "South Asian movie streaming fans and OTT binge-watchers (200K+)",
-   "signals": "Google Trends breakout trend; YouTube search queries specifically asking for Bangla and Hindi movie explanations",
-   "why": "Bangladeshi OTT streamers heavily consume Indian fantasy cinema and seek quick bite-sized plot rundowns before watching.",
+   "score": 83,
+   "audience": "Hardcore cricket fans looking for local hero breakdowns",
+   "signals": "High Wikipedia views combined with our past successful short format videos on him",
+   "why": "Our previous video on Nahid Rana was a proven winner; capitalizing on his ongoing legacy drives quick engagement.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "roblox replay",
+   "topic": "The massive global player searches and hidden features inside Roblox Replay 2026",
+   "angle": "রোবলক্স রিপ্লে ২০২৬: গেমারদের জন্য নতুন এই ফিচারে কী এমন আছে যা সবাই খুঁজছে?",
+   "best_format": "short",
+   "score": 24,
+   "audience": "Young gamers and Roblox players in Bangladesh",
+   "signals": "Google Trends rising interest and related gaming feature news",
+   "why": "Gaming trends have lower baseline viewership for us, but specific feature breakdowns still attract niche youth gamers.",
    "risk": "low",
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Kagiso Rabada's explosive strike rate and elite fast-bowling biomechanics"
+ "chosen": "Kagiso Rabada's terrifying bowling speeds and strike rates in Test cricket"
 }

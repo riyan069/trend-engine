@@ -1,530 +1,5 @@
 [
  {
-  "t": "2026-12-17T12:01:40+00:00",
-  "run": "50047942365",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T12:10:20+00:00",
-  "run": "50049509934",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T12:10:20+00:00",
-  "run": "50049509934",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T12:10:20+00:00",
-  "run": "50049509934",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "arosa sc vs atlético madrid (2,000+)",
-    "beau webster (500+)",
-    "siddharth joon cricketer (500+)",
-    "mumbai city vs mohun bagan (200+)",
-    "খলিলুর রহমান (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T12:10:20+00:00",
-  "run": "50049509934",
-  "step": "plan",
-  "level": "info",
-  "msg": "Breakout trend just appeared: \"beau webster\" (500+ searches). Making a video now to be first",
-  "detail": {
-   "new": [
-    "beau webster"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T12:10:20+00:00",
-  "run": "50049509934",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-17T12:10:21+00:00",
-  "run": "50049509934",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "arosa sc vs atlético madrid (2,000+)",
-    "beau webster (500+)",
-    "siddharth joon cricketer (500+)",
-    "mumbai city vs mohun bagan (200+)",
-    "খলিলুর রহমান (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T12:10:21+00:00",
-  "run": "50049509934",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,745,718/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (747,318/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (171,962/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (90,611/h)",
-    "Testing Secret Minecraft Abandoned Myths That Are Actually R (89,295/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T12:10:21+00:00",
-  "run": "50049509934",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বিজয় দিবস (বাংলাদেশ) (4,255)",
-    "বাংলা সালতানাত (2,762)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
-    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
-    "বাংলাদেশ (746)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T12:10:22+00:00",
-  "run": "50049509934",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "arosa sc vs atlético madrid": 3,
-    "beau webster": 10,
-    "siddharth joon cricketer": 4,
-    "mumbai city vs mohun bagan": 10,
-    "খলিলুর রহমান": 10,
-    "marco jansen": 10,
-    "ইরান": 10,
-    "তারা সুতারিয়া": 10,
-    "bbl live": 10,
-    "railway ticket": 10
-   }
-  }
- },
- {
-  "t": "2026-12-17T12:12:57+00:00",
-  "run": "50049509934",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T12:13:17+00:00",
-  "run": "50049509934",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T12:13:59+00:00",
-  "run": "50049509934",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T12:14:04+00:00",
-  "run": "50049509934",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 6923 tokens in, 1332 out"
- },
- {
-  "t": "2026-12-17T12:14:04+00:00",
-  "run": "50049509934",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Breakout trend first: Beau Webster's unique dual-threat dominance as an off-spinner and hard-hitting all-rounder in the Big Bash League"
- },
- {
-  "t": "2026-12-17T12:14:04+00:00",
-  "run": "50049509934",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Beau Webster's unique dual-threat dominance as an off-spinner and hard-hitting all-rounder in the Big Bash League\" (score 88, trend: beau webster)"
- },
- {
-  "t": "2026-12-17T12:14:05+00:00",
-  "run": "50049509934",
-  "step": "research",
-  "level": "warn",
-  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
- },
- {
-  "t": "2026-12-17T12:14:05+00:00",
-  "run": "50049509934",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2026-12-17T12:14:05+00:00",
-  "run": "50049509934",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"beau webster\", trying the next idea"
- },
- {
-  "t": "2026-12-17T12:14:05+00:00",
-  "run": "50049509934",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Tara Sutaria's recent viral social media controversies and Bollywood comeback buzz\" (score 82, trend: তারা সুতারিয়া)"
- },
- {
-  "t": "2026-12-17T12:14:05+00:00",
-  "run": "50049509934",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "যে কারণে জাহ্নবীকে খোঁচা দিলেন তারা সুতারিয়া - Bhorer Kagoj",
-    "‘ভাই তুই নিজেরটা সামলা’, জাহ্নবীকে খোঁচা! মঞ্চে এপী ঢিল্লোঁর সঙ্গে ‘ঘনিষ্ঠতা’ নিয়েও মুখ খুললেন তারা সুতারিয়া - Anandabazar Patrika",
-    "‘পরিকল্পিতভাবে চরিত্রহননের চেষ্টা করা হয়, দাবি তারা সুতারিয়ার - দেশ রূপান্তর",
-    "এপি ধিলোঁকে চুমু খাওয়ায় জাহ্নবীর কটাক্ষ, নিজের চরকায় তেল দে, পালটা তারা সুতারিয়ার, বলিউডে ফের কেচ্ছা! - Sangbad Pratidin",
-    "কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা - প্রথম আলো"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T12:14:05+00:00",
-  "run": "50049509934",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Tara Sutaria's recent viral social media controversies and Bollywood comeback buzz\" for a short video (score 82)",
-  "detail": {
-   "why": "Bollywood gossip and viral celebrity moments pull massive immediate attention from youth audiences.",
-   "audience": "Bollywood fans and pop-culture scrollers in Bangladesh"
-  }
- },
- {
-  "t": "2026-12-17T12:14:05+00:00",
-  "run": "50049509934",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- যে কারণে জাহ্নবীকে খোঁচা দিলেন তারা সুতারিয়া - Bhorer Kagoj (Bhorer Kagoj, Thu, 17 Dec 2026)\n- ‘ভাই তুই নিজেরটা সামলা’, জাহ্নবীকে খোঁচা! মঞ্চে এপী ঢিল্লোঁর সঙ্গে ‘ঘনিষ্ঠতা’ নিয়েও মুখ খুললেন তারা সুতারিয়া - Anandabazar Patrika (Anandabazar Patrika, Thu, 17 Dec 2026)\n- ‘পরিকল্পিতভাবে চরিত্রহননের চেষ্টা করা হয়, দাবি তারা সুতারিয়ার - দেশ রূপান্তর (দেশ রূপান্তর, Thu, 17 Dec 2026)\n- এপি ধিলোঁকে চুমু খাওয়ায় জাহ্নবীর কটাক্ষ, নিজের চরকায় তেল দে, পালটা তারা সুতারিয়ার, বলিউডে ফের কেচ্ছা! - Sangbad Pratidin (Sangbad Pratidin, Thu, 17 Dec 2026)\n- কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা - প্রথম আলো (প্রথম আলো, Thu, 17 Dec 2026)\n- ‘কনসার্ট’ বিতর্কে জাহ্নবীকে কী পরামর্শ দিলেন তারা? - Risingbd.com (R"
-  }
- },
- {
-  "t": "2026-12-17T12:14:05+00:00",
-  "run": "50049509934",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "তারা সুতারিয়া",
-    "তারা সুতারিয়া মুভি",
-    "তারা সুতারিয়া গান",
-    "tara sutaria",
-    "tara sutaria hot",
-    "tara sutaria songs",
-    "tara sutaria and ap dhillon",
-    "tara sutaria movies",
-    "tara sutaria interview",
-    "tara sutaria toxic",
-    "tara sutaria controversy",
-    "tara controversy",
-    "tara sutaria viral video"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T12:14:39+00:00",
-  "run": "50049509934",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4158 tokens in, 1348 out"
- },
- {
-  "t": "2026-12-17T12:14:39+00:00",
-  "run": "50049509934",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "tara sutaria controversy: জাহ্নবীকে তুলোধোনা করে কী বললেন? 😱"
-  }
- },
- {
-  "t": "2026-12-17T12:15:18+00:00",
-  "run": "50049509934",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-17T12:15:26+00:00",
-  "run": "50049509934",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-17T12:15:28+00:00",
-  "run": "50049509934",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T12:17:12+00:00",
-  "run": "50049509934",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4502 tokens in, 225 out"
- },
- {
-  "t": "2026-12-17T12:17:12+00:00",
-  "run": "50049509934",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 331,
-    "Wikimedia Commons": 20
-   },
-   "approved": {
-    "0": [
-     "pb135569",
-     "pb11720",
-     "pb135570",
-     "pb207436"
-    ],
-    "1": [
-     "pb26536",
-     "pb3180",
-     "pb174003",
-     "pb202987"
-    ],
-    "2": [
-     "pb26531",
-     "pb205468"
-    ],
-    "3": [
-     "pb395951",
-     "pb61879",
-     "pb146472",
-     "pb216568"
-    ],
-    "4": [
-     "pb161887",
-     "pb5129",
-     "pb197970",
-     "pb320"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-17T12:17:51+00:00",
-  "run": "50049509934",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (28s so far, 3 video clips, 2 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-17T12:18:04+00:00",
-  "run": "50049509934",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 27.6s"
- },
- {
-  "t": "2026-12-17T12:18:04+00:00",
-  "run": "50049509934",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 28 seconds, 6.5 MB"
- },
- {
-  "t": "2026-12-17T12:18:07+00:00",
-  "run": "50049509934",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: posting right now, while the trend is fresh"
- },
- {
-  "t": "2026-12-17T12:18:11+00:00",
-  "run": "50049509934",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/IV6_zNPO03k (public)"
- },
- {
-  "t": "2026-12-17T12:18:11+00:00",
-  "run": "50049509934",
-  "step": "upload",
-  "level": "info",
-  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
- },
- {
-  "t": "2026-12-17T12:18:11+00:00",
-  "run": "50049509934",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T12:26:49+00:00",
-  "run": "50052510094",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T12:26:49+00:00",
-  "run": "50052510094",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T12:26:50+00:00",
-  "run": "50052510094",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 22 views in total"
- },
- {
-  "t": "2026-12-17T12:26:50+00:00",
-  "run": "50052510094",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T12:26:50+00:00",
-  "run": "50052510094",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T12:35:32+00:00",
-  "run": "50054072697",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T12:35:32+00:00",
-  "run": "50054072697",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T12:35:32+00:00",
-  "run": "50054072697",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T12:35:32+00:00",
-  "run": "50054072697",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T12:44:39+00:00",
-  "run": "50055657720",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T12:44:39+00:00",
-  "run": "50055657720",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T12:44:39+00:00",
-  "run": "50055657720",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T12:44:39+00:00",
-  "run": "50055657720",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T12:53:25+00:00",
-  "run": "50057311509",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T12:53:25+00:00",
-  "run": "50057311509",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T12:53:25+00:00",
-  "run": "50057311509",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T12:53:25+00:00",
-  "run": "50057311509",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T13:02:11+00:00",
-  "run": "50058917046",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-17T13:02:11+00:00",
   "run": "50058917046",
   "step": "setup",
@@ -7994,6 +7469,498 @@
  {
   "t": "2026-12-18T14:44:35+00:00",
   "run": "50318451393",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T14:54:08+00:00",
+  "run": "50320097093",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T14:54:08+00:00",
+  "run": "50320097093",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T14:54:15+00:00",
+  "run": "50320097093",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/oFFGMIrCn6s (public)"
+ },
+ {
+  "t": "2026-12-18T14:54:18+00:00",
+  "run": "50320097093",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-18T14:54:18+00:00",
+  "run": "50320097093",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-18T14:54:18+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-18T14:54:18+00:00",
+  "run": "50320097093",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "ভারত (1,000+)",
+    "জিম্মি (1,000+)",
+    "kagiso rabada (500+)",
+    "বরিশাল বিশ্ববিদ্যালয় (200+)",
+    "sri lanka national cricket team (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T14:54:18+00:00",
+  "run": "50320097093",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,276,523/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (738,885/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (649,017/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (153,501/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (76,054/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T14:54:18+00:00",
+  "run": "50320097093",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "প্রিয়ন্তী উর্বী (898)",
+    "বাংলা ভাষা (805)",
+    "পরীমনি (679)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (650)",
+    "তৃতীয় সহস্রাব্দ (595)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T14:54:19+00:00",
+  "run": "50320097093",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "ভারত": 10,
+    "জিম্মি": 10,
+    "kagiso rabada": 10,
+    "বরিশাল বিশ্ববিদ্যালয়": 10,
+    "sri lanka national cricket team": 10,
+    "সৌদি আরবের যুবরাজ": 4,
+    "শিক্ষার্থী": 10,
+    "nubia z90 ultra": 10,
+    "করণ জোহর": 10,
+    "roblox replay": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T14:54:19+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T14:54:40+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T14:55:20+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T14:55:21+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T14:55:45+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T14:56:26+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T14:56:26+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T14:56:46+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T14:57:26+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T14:57:26+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
+ },
+ {
+  "t": "2026-12-18T14:58:56+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T14:59:17+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T14:59:57+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:00:06+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7191 tokens in, 1295 out"
+ },
+ {
+  "t": "2026-12-18T15:00:06+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Kagiso Rabada's terrifying bowling speeds and strike rates in Test cricket\" (score 100, trend: kagiso rabada)"
+ },
+ {
+  "t": "2026-12-18T15:00:06+00:00",
+  "run": "50320097093",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "South Africa England Cricket - dailyrecordnews.com",
+    "Kagiso Rabada Auction Price & Team - IPL 2027 - Cricbuzz",
+    "South Africa eight down at tea as England dominate Wanderers Test - DNE Africa",
+    "Rickelton and Rabada put South Africa firmly on top in 1st test against Bangladesh - Yakima Herald-Republic",
+    "Kagiso Rabada Auction Price & Team - IPL 2025 - Cricbuzz"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T15:00:06+00:00",
+  "run": "50320097093",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Kagiso Rabada's terrifying bowling speeds and strike rates in Test cricket\" for a short video (score 100)",
+  "detail": {
+   "why": "Cricket player analysis and speed mechanics perform exceptionally well and attract high engagement in Bangladesh.",
+   "audience": "Bangladeshi cricket fans and sports youth, huge potential audience of over 500k"
+  }
+ },
+ {
+  "t": "2026-12-18T15:00:06+00:00",
+  "run": "50320097093",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- South Africa England Cricket - dailyrecordnews.com (dailyrecordnews.com, Fri, 18 Dec 2026): South Africa England Cricket &nbsp;&nbsp; dailyrecordnews.com\n- Kagiso Rabada Auction Price & Team - IPL 2027 - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026)\n- South Africa eight down at tea as England dominate Wanderers Test - DNE Africa (DNE Africa, Fri, 18 Dec 2026)\n- Rickelton and Rabada put South Africa firmly on top in 1st test against Bangladesh - Yakima Herald-Republic (Yakima Herald-Republic, Wed, 16 Dec 2026)\n- Kagiso Rabada Auction Price & Team - IPL 2025 - Cricbuzz (Cricbuzz, Thu, 17 Dec 2026)\n- Kagiso Rabada Auction Price & Team - IPL 2026 - Cricbuzz (Cricbuzz, Thu, 17 Dec 2026)\n- Kagiso Rabada Auction Price & Team "
+  }
+ },
+ {
+  "t": "2026-12-18T15:00:06+00:00",
+  "run": "50320097093",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "kagiso rabada bowling",
+    "kagiso rabada",
+    "kagiso rabada bowling action",
+    "kagiso rabada bowling action in slow motion",
+    "kagiso rabada batting",
+    "kagiso rabada press conference",
+    "kagiso rabada debut match",
+    "kagiso rabada bowling today",
+    "kagiso rabada best bowling",
+    "kagiso rabada best wickets",
+    "kagiso rabada test bowling",
+    "kagiso rabada swing bowling",
+    "kagiso rabada bowling speed",
+    "kagiso rabada bowling analysis"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T15:00:07+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:00:27+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:01:07+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:01:08+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:01:30+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:02:15+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:02:15+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:02:35+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:03:15+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:03:15+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
+ },
+ {
+  "t": "2026-12-18T15:04:45+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:05:05+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:05:46+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:05:53+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4399 tokens in, 1003 out"
+ },
+ {
+  "t": "2026-12-18T15:05:53+00:00",
+  "run": "50320097093",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Kagiso Rabada বোলিং গতির ভয়ংকর রহস্য!"
+  }
+ },
+ {
+  "t": "2026-12-18T15:06:11+00:00",
+  "run": "50320097093",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-18T15:06:21+00:00",
+  "run": "50320097093",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-18T15:06:22+00:00",
+  "run": "50320097093",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:06:43+00:00",
+  "run": "50320097093",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:07:23+00:00",
+  "run": "50320097093",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T15:07:24+00:00",
+  "run": "50320097093",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4727 tokens in, 62 out"
+ },
+ {
+  "t": "2026-12-18T15:07:24+00:00",
+  "run": "50320097093",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 3 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 334,
+    "Wikimedia Commons": 12
+   },
+   "approved": {
+    "2": [
+     "pb189845"
+    ],
+    "3": [
+     "pb110945",
+     "pb189845"
+    ],
+    "4": [
+     "pb110945",
+     "pb189845"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T15:08:08+00:00",
+  "run": "50320097093",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (28s so far, 1 video clips, 4 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T15:08:17+00:00",
+  "run": "50320097093",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 27.6s"
+ },
+ {
+  "t": "2026-12-18T15:08:17+00:00",
+  "run": "50320097093",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 28 seconds, 7.0 MB"
+ },
+ {
+  "t": "2026-12-18T15:08:19+00:00",
+  "run": "50320097093",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-18T16:00:00+00:00"
+ },
+ {
+  "t": "2026-12-18T15:08:19+00:00",
+  "run": "50320097093",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
