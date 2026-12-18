@@ -1,280 +1,5 @@
 [
  {
-  "t": "2026-12-17T10:11:47+00:00",
-  "run": "50028555562",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T10:11:47+00:00",
-  "run": "50028555562",
-  "step": "plan",
-  "level": "info",
-  "msg": "Fast mode: next short video from 17:23 (3 still to make before the 2 PM reset, one every 1.5 h)"
- },
- {
-  "t": "2026-12-17T10:11:47+00:00",
-  "run": "50028555562",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T10:20:28+00:00",
-  "run": "50030145054",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T10:20:28+00:00",
-  "run": "50030145054",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T10:20:28+00:00",
-  "run": "50030145054",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 167 views in total"
- },
- {
-  "t": "2026-12-17T10:20:28+00:00",
-  "run": "50030145054",
-  "step": "plan",
-  "level": "info",
-  "msg": "Fast mode: next short video from 17:23 (3 still to make before the 2 PM reset, one every 1.5 h)"
- },
- {
-  "t": "2026-12-17T10:20:28+00:00",
-  "run": "50030145054",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T10:29:14+00:00",
-  "run": "50031711689",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T10:29:14+00:00",
-  "run": "50031711689",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T10:29:15+00:00",
-  "run": "50031711689",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "arosa sc vs atlético madrid (2,000+)",
-    "তারা সুতারিয়া (1,000+)",
-    "kling 4.5 preview (500+)",
-    "15 (200+)",
-    "nvidia ceo jensen huang (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T10:29:15+00:00",
-  "run": "50031711689",
-  "step": "plan",
-  "level": "info",
-  "msg": "Breakout trend just appeared: \"তারা সুতারিয়া\" (1,000+ searches). Making a video now to be first",
-  "detail": {
-   "new": [
-    "তারা সুতারিয়া"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T10:29:15+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-17T10:29:15+00:00",
-  "run": "50031711689",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "arosa sc vs atlético madrid (2,000+)",
-    "তারা সুতারিয়া (1,000+)",
-    "kling 4.5 preview (500+)",
-    "15 (200+)",
-    "nvidia ceo jensen huang (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T10:29:15+00:00",
-  "run": "50031711689",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,788,461/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (754,572/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (173,284/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (91,496/h)",
-    "Testing Secret Minecraft Abandoned Myths That Are Actually R (82,338/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T10:29:15+00:00",
-  "run": "50031711689",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বিজয় দিবস (বাংলাদেশ) (4,255)",
-    "বাংলা সালতানাত (2,762)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
-    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
-    "বাংলাদেশ (746)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T10:29:16+00:00",
-  "run": "50031711689",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "arosa sc vs atlético madrid": 3,
-    "তারা সুতারিয়া": 10,
-    "kling 4.5 preview": 3,
-    "15": 10,
-    "nvidia ceo jensen huang": 10,
-    "nikhil chaudhary": 10,
-    "রফতানি": 3,
-    "দ্য ডেইলি ক্যাম্পাস": 10,
-    "siddharth joon cricketer": 4,
-    "রজনীকান্ত": 10
-   }
-  }
- },
- {
-  "t": "2026-12-17T10:29:17+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T10:29:40+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T10:30:21+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T10:30:21+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T10:30:44+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T10:31:25+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T10:31:25+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T10:31:45+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T10:32:25+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-17T10:32:25+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
- },
- {
-  "t": "2026-12-17T10:33:59+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T10:36:03+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6817 tokens in, 1459 out"
- },
- {
-  "t": "2026-12-17T10:36:03+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Breakout trend first: Tara Sutaria's Music Video Buzz & Social Media Storm"
- },
- {
-  "t": "2026-12-17T10:36:03+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Tara Sutaria's Music Video Buzz & Social Media Storm\" (score 82, trend: তারা সুতারিয়া)"
- },
- {
   "t": "2026-12-17T10:36:03+00:00",
   "run": "50031711689",
   "step": "research",
@@ -8074,6 +7799,325 @@
  {
   "t": "2026-12-18T12:12:35+00:00",
   "run": "50292659238",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T12:21:46+00:00",
+  "run": "50294092194",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T12:21:46+00:00",
+  "run": "50294092194",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T12:21:50+00:00",
+  "run": "50294092194",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/uwsYtGHf7nk (public)"
+ },
+ {
+  "t": "2026-12-18T12:21:54+00:00",
+  "run": "50294092194",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-18T12:21:54+00:00",
+  "run": "50294092194",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-18T12:21:54+00:00",
+  "run": "50294092194",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 1,773 views in total"
+ },
+ {
+  "t": "2026-12-18T12:21:54+00:00",
+  "run": "50294092194",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-18T12:21:54+00:00",
+  "run": "50294092194",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "সাকিব আল হাসান (1,000+)",
+    "temba bavuma (1,000+)",
+    "পর্যটক (500+)",
+    "হাঁস (500+)",
+    "17 (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T12:21:55+00:00",
+  "run": "50294092194",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,304,630/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (709,966/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (657,217/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (155,084/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (77,115/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T12:21:55+00:00",
+  "run": "50294092194",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "প্রিয়ন্তী উর্বী (898)",
+    "বাংলা ভাষা (805)",
+    "পরীমনি (679)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (650)",
+    "তৃতীয় সহস্রাব্দ (595)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T12:21:56+00:00",
+  "run": "50294092194",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "সাকিব আল হাসান": 10,
+    "temba bavuma": 10,
+    "পর্যটক": 10,
+    "হাঁস": 10,
+    "17": 10,
+    "dan lawrence": 10,
+    "peter siddle": 10,
+    "ঢাকা": 10,
+    "wiaan mulder": 10,
+    "marco jansen": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T12:23:40+00:00",
+  "run": "50294092194",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 6996 tokens in, 1729 out"
+ },
+ {
+  "t": "2026-12-18T12:23:40+00:00",
+  "run": "50294092194",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Peter Siddle's Iconic Ashes Birthday Hat-Trick Legacy\" (score 98, trend: peter siddle)"
+ },
+ {
+  "t": "2026-12-18T12:23:40+00:00",
+  "run": "50294092194",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Toyota recreates Peter Siddle’s Ashes birthday hat-trick in new ‘Legendary Moments’ campaign via Gemba - Campaign Brief",
+    "Toyota Recreates Peter Siddle’s Birthday Hat-Trick In Fun Spot - B&T",
+    "Peter Siddle Auction Price & Team - IPL 2018 - Cricbuzz",
+    "Peter Siddle Leads Melbourne Stars After Stoinis Injury - www.suaralandak.co.id",
+    "Peter Siddle's birthday hat-trick immortalised in ad - 7NEWS"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T12:23:40+00:00",
+  "run": "50294092194",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Peter Siddle's Iconic Ashes Birthday Hat-Trick Legacy\" for a short video (score 98)",
+  "detail": {
+   "why": "Our past channel winners are all cricket fast-bowling mechanics and stunning moments, making this legendary bowling feat an ideal fit.",
+   "audience": "Cricket enthusiasts, pace bowling aficionados, and Ashes nostalgia followers in BD (2M+ demographic)"
+  }
+ },
+ {
+  "t": "2026-12-18T12:23:40+00:00",
+  "run": "50294092194",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Toyota recreates Peter Siddle’s Ashes birthday hat-trick in new ‘Legendary Moments’ campaign via Gemba - Campaign Brief (Campaign Brief, Thu, 17 Dec 2026)\n- Toyota Recreates Peter Siddle’s Birthday Hat-Trick In Fun Spot - B&T (B&T, Thu, 17 Dec 2026)\n- Peter Siddle Auction Price & Team - IPL 2018 - Cricbuzz (Cricbuzz, Thu, 17 Dec 2026)\n- Peter Siddle Leads Melbourne Stars After Stoinis Injury - www.suaralandak.co.id (www.suaralandak.co.id, Fri, 18 Dec 2026)\n- Peter Siddle's birthday hat-trick immortalised in ad - 7NEWS (7NEWS, Thu, 17 Dec 2026)\n- Big blow for Melbourne Stars! Marcus Stoinis ruled out of BBL 2026/27 - Yahoo Sports (Yahoo Sports, Tue, 15 Dec 2026)\n- 'Need help' - Peter Siddle on leading Melbourne "
+  }
+ },
+ {
+  "t": "2026-12-18T12:23:41+00:00",
+  "run": "50294092194",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "peter siddle bowling",
+    "peter siddle",
+    "peter siddle hat trick",
+    "peter siddle bowling action",
+    "peter siddle best bowling",
+    "peter siddle bowling speed",
+    "peter siddle bowling psl",
+    "peter siddle banana",
+    "peter siddle fastest ball",
+    "peter siddle ashes 2019",
+    "peter siddle birthday hat trick"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T12:25:52+00:00",
+  "run": "50294092194",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4276 tokens in, 1347 out"
+ },
+ {
+  "t": "2026-12-18T12:25:52+00:00",
+  "run": "50294092194",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Peter Siddle Hat Trick: জন্মদিনের ঐতিহাসিক হ্যাটট্রিক! 😱"
+  }
+ },
+ {
+  "t": "2026-12-18T12:26:10+00:00",
+  "run": "50294092194",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-18T12:26:15+00:00",
+  "run": "50294092194",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-18T12:26:18+00:00",
+  "run": "50294092194",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T12:26:43+00:00",
+  "run": "50294092194",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T12:27:24+00:00",
+  "run": "50294092194",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T12:27:26+00:00",
+  "run": "50294092194",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4837 tokens in, 69 out"
+ },
+ {
+  "t": "2026-12-18T12:27:26+00:00",
+  "run": "50294092194",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 320,
+    "Wikimedia Commons": 10
+   },
+   "approved": {
+    "0": [
+     "pb189845"
+    ],
+    "1": [
+     "pb110945",
+     "pb189845"
+    ],
+    "2": [
+     "pb189845"
+    ],
+    "3": [
+     "pb189845"
+    ],
+    "4": [
+     "pb189845"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T12:27:55+00:00",
+  "run": "50294092194",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (39s so far, 2 video clips, 2 real photos, 1 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T12:28:05+00:00",
+  "run": "50294092194",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 38.9s"
+ },
+ {
+  "t": "2026-12-18T12:28:05+00:00",
+  "run": "50294092194",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 39 seconds, 8.7 MB"
+ },
+ {
+  "t": "2026-12-18T12:28:08+00:00",
+  "run": "50294092194",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-18T13:30:00+00:00"
+ },
+ {
+  "t": "2026-12-18T12:28:08+00:00",
+  "run": "50294092194",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
