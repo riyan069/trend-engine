@@ -1,72 +1,5 @@
 [
  {
-  "t": "2026-12-17T10:36:03+00:00",
-  "run": "50031711689",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "যে কারণে জাহ্নবীকে খোঁচা দিলেন তারা সুতারিয়া - Bhorer Kagoj",
-    "‘ভাই তুই নিজেরটা সামলা’, জাহ্নবীকে খোঁচা! মঞ্চে এপী ঢিল্লোঁর সঙ্গে ‘ঘনিষ্ঠতা’ নিয়েও মুখ খুললেন তারা সুতারিয়া - Anandabazar Patrika",
-    "‘পরিকল্পিতভাবে চরিত্রহননের চেষ্টা করা হয়, দাবি তারা সুতারিয়ার - দেশ রূপান্তর",
-    "এপি ধিলোঁকে চুমু খাওয়ায় জাহ্নবীর কটাক্ষ, নিজের চরকায় তেল দে, পালটা তারা সুতারিয়ার, বলিউডে ফের কেচ্ছা! - Sangbad Pratidin",
-    "কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা - প্রথম আলো"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T10:36:03+00:00",
-  "run": "50031711689",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Tara Sutaria's Music Video Buzz & Social Media Storm\" for a short video (score 82)",
-  "detail": {
-   "why": "Celebrity pop-culture gossip and music video controversies consistently drive huge short-form views.",
-   "audience": "Pop culture fans, Bollywood followers, and Gen Z social media scrollers (~1.2M viewers)."
-  }
- },
- {
-  "t": "2026-12-17T10:36:03+00:00",
-  "run": "50031711689",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- যে কারণে জাহ্নবীকে খোঁচা দিলেন তারা সুতারিয়া - Bhorer Kagoj (Bhorer Kagoj, Thu, 17 Dec 2026)\n- ‘ভাই তুই নিজেরটা সামলা’, জাহ্নবীকে খোঁচা! মঞ্চে এপী ঢিল্লোঁর সঙ্গে ‘ঘনিষ্ঠতা’ নিয়েও মুখ খুললেন তারা সুতারিয়া - Anandabazar Patrika (Anandabazar Patrika, Thu, 17 Dec 2026)\n- ‘পরিকল্পিতভাবে চরিত্রহননের চেষ্টা করা হয়, দাবি তারা সুতারিয়ার - দেশ রূপান্তর (দেশ রূপান্তর, Thu, 17 Dec 2026)\n- এপি ধিলোঁকে চুমু খাওয়ায় জাহ্নবীর কটাক্ষ, নিজের চরকায় তেল দে, পালটা তারা সুতারিয়ার, বলিউডে ফের কেচ্ছা! - Sangbad Pratidin (Sangbad Pratidin, Thu, 17 Dec 2026)\n- কয়েক সেকেন্ডের ভিডিও নিয়ে তুমুল বিতর্ক, এক বছর পর মুখ খুললেন তারা - প্রথম আলো (প্রথম আলো, Thu, 17 Dec 2026)\n- কনসার্টের ভিডিও প্রসঙ্গে তারা সুতারিয়ার ব্যাখ্যা, ‘শুধু আলিঙ্গন’ দা"
-  }
- },
- {
-  "t": "2026-12-17T10:36:04+00:00",
-  "run": "50031711689",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "তারা সুতারিয়া",
-    "তারা সুতারিয়া মুভি",
-    "তারা সুতারিয়া গান",
-    "tara sutaria",
-    "tara sutaria songs",
-    "tara sutaria and ap dhillon",
-    "tara sutaria movies",
-    "tara sutaria interview",
-    "tara sutaria toxic",
-    "tara sutaria song",
-    "tara sutaria fashion show",
-    "tara sutaria youtube channel"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T10:36:04+00:00",
-  "run": "50031711689",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-17T10:38:03+00:00",
   "run": "50031711689",
   "step": "script",
@@ -8118,6 +8051,41 @@
  {
   "t": "2026-12-18T12:28:08+00:00",
   "run": "50294092194",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T12:31:42+00:00",
+  "run": "50295714223",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T12:31:42+00:00",
+  "run": "50295714223",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T12:31:42+00:00",
+  "run": "50295714223",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 6 recent videos: 880 views in total"
+ },
+ {
+  "t": "2026-12-18T12:31:42+00:00",
+  "run": "50295714223",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-18T12:31:42+00:00",
+  "run": "50295714223",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
