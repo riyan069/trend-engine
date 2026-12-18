@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-17T09:01:37+00:00",
-  "run": "50015342491",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4573 tokens in, 976 out"
- },
- {
-  "t": "2026-12-17T09:01:37+00:00",
-  "run": "50015342491",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 4 scenes",
-  "detail": {
-   "title": "england vs south africa ডার্বানে গ্রিন টপে পেস ঝড়"
-  }
- },
- {
-  "t": "2026-12-17T09:03:13+00:00",
-  "run": "50015342491",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-17T09:03:15+00:00",
-  "run": "50015342491",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-17T09:03:41+00:00",
-  "run": "50015342491",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-17T09:07:28+00:00",
   "run": "50015342491",
   "step": "footage",
@@ -8105,6 +8067,41 @@
  {
   "t": "2026-12-18T10:26:59+00:00",
   "run": "50275932678",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T10:36:05+00:00",
+  "run": "50277353682",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T10:36:05+00:00",
+  "run": "50277353682",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T10:36:07+00:00",
+  "run": "50277353682",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-18T10:36:07+00:00",
+  "run": "50277353682",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 18:15. The short video for it will be made from 17:05, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-18T10:36:07+00:00",
+  "run": "50277353682",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
