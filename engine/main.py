@@ -555,8 +555,40 @@ def post_time(ctl, videos):
     return iso()
 
 
+_STOP = {"the", "and", "of", "in", "a", "to", "for", "vs", "s", "his", "her", "its", "is", "on", "with", "how", "why"}
+
+
+def _words(text):
+    return {w for w in re.findall(r"[a-z0-9]+|[\u0980-\u09ff]+", (text or "").lower()) if len(w) > 2 and w not in _STOP}
+
+
+_GENERIC = {"bangladesh", "india", "pakistan", "england", "australia", "cricket", "football", "premier", "league", "world", "series",
+            "test", "team", "bollywood", "hollywood", "marvel", "khan", "match", "final", "india's", "tigers", "ipl", "fifa", "asia"}
+
+
+def _names(text):
+    return {w.lower() for w in re.findall(r"\b[A-Z][a-z]{3,}\b", text or "")} - _GENERIC
+
+
+def is_repeat(cand, past):
+    """Same subject as a recent video? Gemini rewords topics, so compare the trend name and shared key words."""
+    ct, cw = (cand.get("trend") or "").lower().strip(), _words(cand.get("topic", "") + " " + (cand.get("trend") or ""))
+    for p in past:
+        pt = (p.get("trend") or "").lower().strip()
+        if ct and pt and (ct == pt or ct in pt or pt in ct):
+            return True
+        if _names(cand.get("topic", "")) & _names(p.get("topic", "")):   # same person/club/film in the last 3 days
+            return True
+        pw = _words(p.get("topic", "") + " " + (p.get("trend") or ""))
+        if cw and pw and len(cw & pw) >= 2 and len(cw & pw) / min(len(cw), len(pw)) >= 0.4:
+            return True
+    return False
+
+
 def generate(ctl, videos, yt, kind):
     recent = [v["topic"] for v in sorted(videos.values(), key=lambda v: v["created"])[-40:]]
+    past = [v for v in videos.values() if v.get("status") != "failed"
+            and (parse_iso(v.get("created", "")) or now_utc()) > now_utc() - dt.timedelta(days=3)]
     log("analyse", "Scanning trends", region=ctl["region"])
     gt = trends.google_trends(ctl["region"])
     yp = trends.youtube_popular(yt, ctl["region"])
@@ -586,7 +618,8 @@ def generate(ctl, videos, yt, kind):
         if POLITICAL_TOPIC.search(" ".join(str(c.get(k, "")) for k in ("trend", "topic", "angle", "why"))):
             c["risk"] = "high"
             c["skipped"] = "political"
-    valid = [ai.adjust_score(c) for c in cands if c["from_trends"] and c.get("risk") != "high" and c["topic"] not in recent]
+    valid = [ai.adjust_score(c) for c in cands if c["from_trends"] and c.get("risk") != "high" and c["topic"] not in recent
+             and not is_repeat(c, past)]
     valid.sort(key=lambda c: -(c.get("score") or 0))   # stable: gaming sinks, sports/Bollywood rise
     bo = load("radar.json", {}).get("breakout") or {}
     first = []
@@ -633,7 +666,7 @@ def generate(ctl, videos, yt, kind):
     shutil.copy(out["thumb_small"], DATA / "thumbs" / f"{vid_id}.jpg")
 
     v = {
-        "id": vid_id, "type": kind, "created": iso(), "topic": pick["topic"], "angle": pick.get("angle"),
+        "id": vid_id, "type": kind, "created": iso(), "topic": pick["topic"], "trend": pick.get("trend"), "angle": pick.get("angle"),
         "score": pick.get("score"), "why": pick.get("why"), "audience": pick.get("audience"),
         "title_youtube": script.get("title_youtube", pick["topic"]),
         "title_facebook": script.get("title_facebook") or script.get("title_youtube", pick["topic"]),

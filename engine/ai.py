@@ -185,7 +185,13 @@ answer, and (d) the topic connects to Bangladesh or to things Bangladeshi youth 
 Indian films and stars, Hollywood blockbusters, gaming, phones and tech, amazing facts). Avoid topics that only a
 live stream, a trailer or a match highlight can satisfy (people want the clip, not an explainer). Our data shows sports (cricket, football) and Bollywood/celebrity
 stories get 10-50x more views for us than gaming or random viral clips, so rank those highest; give video-game
-and gameplay topics a low score unless a game is itself a big news story. Prefer topics that are rising, broad,
+and gameplay topics a low score unless a game is itself a big news story.
+DEBATE ANGLE (our growth lever): for Bollywood, film and celebrity topics, prefer a debate framing that splits the
+audience and makes people comment, e.g. "who is the bigger star", "overrated or underrated", "remake vs original",
+"box-office clash: who really won", "nepotism debate", "hit or flop: honest verdict". Build it only on public, verifiable
+facts from the news (box office numbers, public statements, awards, records). Never repeat rumours, private-life gossip or
+unproven accusations about a real person, and never touch politics or religion. End the idea with a question for viewers.
+Give such debate-style Bollywood/celebrity ideas a higher score. Prefer topics that are rising, broad,
 searchable and still fresh for 1-3 days. BE FIRST: we post within minutes, so a brand-new trend that big channels
 have not covered yet (just appeared in Google Trends, few or no YouTube videos about it in the trending list) is worth
 more than an old one everybody already made videos about. For each give a unique angle we can make in 1-10 minutes.

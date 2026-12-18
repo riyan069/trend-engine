@@ -2,6 +2,13 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-18 Dhaka: duplicate videos fixed + Bollywood debate angle (applies to the next videos)
+**Owner's report:** the engine built the same video twice (Kagiso Rabada: posted 13:51 UTC, built again 15:08 UTC; earlier also Tara Sutaria, Shah Rukh Khan, Doctor Doom).
+**Cause:** `generate()` only skipped a candidate when its topic text was EXACTLY equal to a recent topic; Gemini words the same subject differently each time ("explosive strike rate" vs "terrifying bowling speeds").
+**Fix (`engine/main.py`):** new `is_repeat()` compares each candidate with videos of the last 3 days (not failed ones): same trend name, OR a shared proper name (person/club/film, generic words like Bangladesh/cricket/Khan ignored), OR strong word overlap. `trend` is now stored on each video. Tested on the real topic strings: Rabada, Tara Sutaria, ducks/gold, Shah Rukh Khan are blocked; different players (Archer, Nahid Rana) pass. Side effect: the same star can't be covered twice within 3 days.
+**Debate angle (`engine/ai.py`):** Bollywood/celebrity ideas now prefer a debate framing (who is bigger, overrated?, remake vs original, box-office verdict) that ends with a question to viewers, built only on public verifiable facts; no rumours, private gossip, unproven accusations, politics or religion.
+**Channel analysis (13 posted videos with data, 2026-12-18):** cricket 14 videos / 4,922 views (avg 352); football 5 / 2,137 (avg 427); Bollywood+film 8 / 2,288 (avg 286, Tara Sutaria Shorts ~950 each); news 2 / 749 (one oddity Short 734); tech 3 / 43; gaming 1 / 14. Traffic: channel page 98, Shorts feed 21, search 6. Total 157 views in the analytics window, +3 subscribers.
+
 ## 2026-12-18 Dhaka: thumbnails v2 (curiosity + face) and free clips of the famous person (applies to the next videos)
 **Owner's request:** thumbnail clicks are only 1-2%, work very hard on it; also use clips of the related person if possible.
 **Thumbnails (`engine/thumbs.py` rewritten):**
