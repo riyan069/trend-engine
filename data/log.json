@@ -1,275 +1,5 @@
 [
  {
-  "t": "2026-12-17T08:23:19+00:00",
-  "run": "50006833095",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/r5tQit0NjY0 (public)"
- },
- {
-  "t": "2026-12-17T08:23:24+00:00",
-  "run": "50006833095",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'tech'"
- },
- {
-  "t": "2026-12-17T08:23:24+00:00",
-  "run": "50006833095",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-17T08:23:24+00:00",
-  "run": "50006833095",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T08:32:04+00:00",
-  "run": "50010934091",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T08:32:04+00:00",
-  "run": "50010934091",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T08:32:04+00:00",
-  "run": "50010934091",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2026-12-17T08:32:04+00:00",
-  "run": "50010934091",
-  "step": "plan",
-  "level": "info",
-  "msg": "Fast mode: next short video from 15:53 (5 still to make before the 2 PM reset, one every 1.5 h)"
- },
- {
-  "t": "2026-12-17T08:32:04+00:00",
-  "run": "50010934091",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T08:40:45+00:00",
-  "run": "50012393320",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T08:40:45+00:00",
-  "run": "50012393320",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T08:40:46+00:00",
-  "run": "50012393320",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 5 views in total"
- },
- {
-  "t": "2026-12-17T08:40:46+00:00",
-  "run": "50012393320",
-  "step": "plan",
-  "level": "info",
-  "msg": "Fast mode: next short video from 15:53 (5 still to make before the 2 PM reset, one every 1.5 h)"
- },
- {
-  "t": "2026-12-17T08:40:46+00:00",
-  "run": "50012393320",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T08:49:33+00:00",
-  "run": "50013854483",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T08:49:33+00:00",
-  "run": "50013854483",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T08:49:33+00:00",
-  "run": "50013854483",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 6 recent videos: 76 views in total"
- },
- {
-  "t": "2026-12-17T08:49:33+00:00",
-  "run": "50013854483",
-  "step": "plan",
-  "level": "info",
-  "msg": "Fast mode: next short video from 15:53 (5 still to make before the 2 PM reset, one every 1.5 h)"
- },
- {
-  "t": "2026-12-17T08:49:33+00:00",
-  "run": "50013854483",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T08:58:19+00:00",
-  "run": "50015342491",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T08:58:19+00:00",
-  "run": "50015342491",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T08:58:20+00:00",
-  "run": "50015342491",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "england vs south africa (20,000+)",
-    "daryl mitchell (2,000+)",
-    "hobart hurricanes vs brisbane heat (1,000+)",
-    "emilio gay (500+)",
-    "dan lawrence (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T08:58:20+00:00",
-  "run": "50015342491",
-  "step": "plan",
-  "level": "info",
-  "msg": "Breakout trend just appeared: \"england vs south africa\" (20,000+ searches). Making a video now to be first",
-  "detail": {
-   "new": [
-    "england vs south africa",
-    "daryl mitchell",
-    "hobart hurricanes vs brisbane heat"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T08:58:20+00:00",
-  "run": "50015342491",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-17T08:58:20+00:00",
-  "run": "50015342491",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "england vs south africa (20,000+)",
-    "daryl mitchell (2,000+)",
-    "hobart hurricanes vs brisbane heat (1,000+)",
-    "emilio gay (500+)",
-    "dan lawrence (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T08:58:20+00:00",
-  "run": "50015342491",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,830,393/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (761,204/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (174,494/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (92,431/h)",
-    "Avengers: Doomsday | In Theaters December 18 (78,955/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T08:58:20+00:00",
-  "run": "50015342491",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বিজয় দিবস (বাংলাদেশ) (4,255)",
-    "বাংলা সালতানাত (2,762)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (789)",
-    "পাকিস্তানের আত্মসমর্পণের দলিল (783)",
-    "বাংলাদেশ (746)"
-   ]
-  }
- },
- {
-  "t": "2026-12-17T08:58:21+00:00",
-  "run": "50015342491",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "england vs south africa": 10,
-    "daryl mitchell": 10,
-    "hobart hurricanes vs brisbane heat": 10,
-    "emilio gay": 10,
-    "dan lawrence": 10,
-    "kling 4.5 preview": 3,
-    "asa tribe": 10,
-    "আমদানি": 10,
-    "দ্য ডেইলি ক্যাম্পাস": 10,
-    "রফতানি": 3
-   }
-  }
- },
- {
-  "t": "2026-12-17T08:59:50+00:00",
-  "run": "50015342491",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6803 tokens in, 1509 out"
- },
- {
-  "t": "2026-12-17T08:59:50+00:00",
-  "run": "50015342491",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Breakout trend first: Durban Pace Warfare: Fleming's Tactical Test Setup"
- },
- {
   "t": "2026-12-17T08:59:50+00:00",
   "run": "50015342491",
   "step": "analyse",
@@ -8081,6 +7811,330 @@
  {
   "t": "2026-12-18T09:49:38+00:00",
   "run": "50269812187",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T09:58:12+00:00",
+  "run": "50271224539",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T09:58:12+00:00",
+  "run": "50271224539",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T09:58:12+00:00",
+  "run": "50271224539",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 1,317 views in total"
+ },
+ {
+  "t": "2026-12-18T09:58:12+00:00",
+  "run": "50271224539",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-18T09:58:13+00:00",
+  "run": "50271224539",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "ইশরাক হোসেন (2,000+)",
+    "adelaide strikers vs melbourne stars (1,000+)",
+    "বাংলাদেশের পররাষ্ট্রমন্ত্রী (1,000+)",
+    "honor x90 pro max (500+)",
+    "paul walter (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T09:58:13+00:00",
+  "run": "50271224539",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,332,696/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (665,147/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (245,553/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (156,610/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (77,989/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T09:58:13+00:00",
+  "run": "50271224539",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "প্রিয়ন্তী উর্বী (898)",
+    "বাংলা ভাষা (805)",
+    "পরীমনি (679)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (650)",
+    "তৃতীয় সহস্রাব্দ (595)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T09:58:13+00:00",
+  "run": "50271224539",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "ইশরাক হোসেন": 10,
+    "adelaide strikers vs melbourne stars": 10,
+    "বাংলাদেশের পররাষ্ট্রমন্ত্রী": 10,
+    "honor x90 pro max": 7,
+    "paul walter": 10,
+    "game": 10,
+    "হাঁস": 10,
+    "peter siddle": 10,
+    "sara duterte": 10,
+    "mark zuckerberg": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T10:03:00+00:00",
+  "run": "50271224539",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7119 tokens in, 1566 out"
+ },
+ {
+  "t": "2026-12-18T10:03:00+00:00",
+  "run": "50271224539",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Gold nuggets discovered inside ducks in Bangladesh\" (score 95, trend: হাঁস)"
+ },
+ {
+  "t": "2026-12-18T10:03:01+00:00",
+  "run": "50271224539",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "হাঁসের পেট পরিষ্কার করতে গিয়ে মিলল সোনার টুকরো - RTV News",
+    "হাঁস-মুরগি, মাছ ও গবাদিপশুর খামারের আয়ে করহার কমল, প্রজ্ঞাপন জারি - bdnews24.com",
+    "ভিয়েতনামে হাঁসের গিলায় মিলল স্বর্ণ, বিস্মিত স্থানীয়রা - AwaazBD",
+    "হাঁসের পেটে মিলল স্বর্ণের টুকরো, নেটদুনিয়ায় তোলপাড় - Jugantor",
+    "হাঁসের পেট পরিষ্কার করতে গিয়ে মিলল স্বর্ণের টুকরো - Dhaka Prokash"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T10:03:01+00:00",
+  "run": "50271224539",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Gold nuggets discovered inside ducks in Bangladesh\" for a short video (score 95)",
+  "detail": {
+   "why": "Bizarre, real-life viral news connecting ordinary village life with treasure creates instant 2-second hook retention and massive Facebook sharing.",
+   "audience": "Broad general audience, curious youth, and viral video scrollers across BD (5M+ potential reach)"
+  }
+ },
+ {
+  "t": "2026-12-18T10:03:01+00:00",
+  "run": "50271224539",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- হাঁসের পেট পরিষ্কার করতে গিয়ে মিলল সোনার টুকরো - RTV News (RTV News, Thu, 17 Dec 2026)\n- হাঁস-মুরগি, মাছ ও গবাদিপশুর খামারের আয়ে করহার কমল, প্রজ্ঞাপন জারি - bdnews24.com (bdnews24.com, Thu, 17 Dec 2026)\n- ভিয়েতনামে হাঁসের গিলায় মিলল স্বর্ণ, বিস্মিত স্থানীয়রা - AwaazBD (AwaazBD, Fri, 18 Dec 2026)\n- হাঁসের পেটে মিলল স্বর্ণের টুকরো, নেটদুনিয়ায় তোলপাড় - Jugantor (Jugantor, Thu, 17 Dec 2026)\n- হাঁসের পেট পরিষ্কার করতে গিয়ে মিলল স্বর্ণের টুকরো - Dhaka Prokash (Dhaka Prokash, Thu, 17 Dec 2026)\n- রাসায়নিকমুক্ত ডিম ও মাংস পেতে অর্গানিক খামার - bvnews24 (bvnews24, Fri, 18 Dec 2026)\n- হাঁসের পেটে মিলল সোনা, নেটদুনিয়ায় তুমুল আলোচনা - Bangla TV (Bangla TV, Thu, 17 Dec 2026)\n- একে একে দুটি হাঁসের পেট থেকে বের হলো"
+  }
+ },
+ {
+  "t": "2026-12-18T10:03:01+00:00",
+  "run": "50271224539",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "হাঁস",
+    "হাঁসের কাটুন",
+    "হাঁসের বাচ্চা",
+    "হাঁসের খামার",
+    "হাঁস কাটুন",
+    "হাঁসের মাংস রান্নার রেসিপি",
+    "হাসির নাটক",
+    "হাঁস মুরগি",
+    "হাঁসের",
+    "হাসির ভিডিও",
+    "discovery gold mining hindi",
+    "man found gold in desert",
+    "gold found discovery",
+    "discovery gold rush bangla"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T10:03:22+00:00",
+  "run": "50271224539",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4195 tokens in, 1345 out"
+ },
+ {
+  "t": "2026-12-18T10:03:22+00:00",
+  "run": "50271224539",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "হাঁসের পেটে মিলল খাঁটি সোনা! আসল রহস্য কী? 😱"
+  }
+ },
+ {
+  "t": "2026-12-18T10:03:58+00:00",
+  "run": "50271224539",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-18T10:04:07+00:00",
+  "run": "50271224539",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Pixabay search failed for 'gold nugget sparkling light': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-18T10:04:29+00:00",
+  "run": "50271224539",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Pixabay search failed for 'gold flakes': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-18T10:04:31+00:00",
+  "run": "50271224539",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-18T10:05:12+00:00",
+  "run": "50271224539",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Pixabay search failed for 'underwater river gravel': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-18T10:05:12+00:00",
+  "run": "50271224539",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Pixabay search failed for 'riverbed pebbles': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-18T10:05:22+00:00",
+  "run": "50271224539",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Pixabay search failed for 'flock of ducks wetland sunrise': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-18T10:08:22+00:00",
+  "run": "50271224539",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4853 tokens in, 207 out"
+ },
+ {
+  "t": "2026-12-18T10:08:22+00:00",
+  "run": "50271224539",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 267
+   },
+   "approved": {
+    "0": [
+     "pb208675",
+     "pb204923",
+     "pb199541",
+     "pb204888"
+    ],
+    "1": [
+     "pb26368"
+    ],
+    "2": [
+     "pb933",
+     "pb278312",
+     "pb98504",
+     "pb297939"
+    ],
+    "3": [
+     "pb38419",
+     "pb213038",
+     "pb23839",
+     "pb133920"
+    ],
+    "4": [
+     "pb265501",
+     "pb217302",
+     "pb233610"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T10:08:51+00:00",
+  "run": "50271224539",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (32s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T10:09:06+00:00",
+  "run": "50271224539",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 32.2s"
+ },
+ {
+  "t": "2026-12-18T10:09:07+00:00",
+  "run": "50271224539",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 32 seconds, 22.8 MB"
+ },
+ {
+  "t": "2026-12-18T10:09:10+00:00",
+  "run": "50271224539",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-18T11:00:00+00:00"
+ },
+ {
+  "t": "2026-12-18T10:09:10+00:00",
+  "run": "50271224539",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
