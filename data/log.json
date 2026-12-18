@@ -1,236 +1,5 @@
 [
  {
-  "t": "2026-12-17T05:28:40+00:00",
-  "run": "49983831312",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T05:37:20+00:00",
-  "run": "49985075642",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T05:37:20+00:00",
-  "run": "49985075642",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T05:37:21+00:00",
-  "run": "49985075642",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 5 views in total"
- },
- {
-  "t": "2026-12-17T05:37:21+00:00",
-  "run": "49985075642",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T05:37:21+00:00",
-  "run": "49985075642",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T05:46:40+00:00",
-  "run": "49986243864",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T05:46:40+00:00",
-  "run": "49986243864",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T05:46:41+00:00",
-  "run": "49986243864",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 6 recent videos: 76 views in total"
- },
- {
-  "t": "2026-12-17T05:46:41+00:00",
-  "run": "49986243864",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T05:46:41+00:00",
-  "run": "49986243864",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T05:55:18+00:00",
-  "run": "49987506352",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T05:55:18+00:00",
-  "run": "49987506352",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T05:55:18+00:00",
-  "run": "49987506352",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T05:55:18+00:00",
-  "run": "49987506352",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T06:04:01+00:00",
-  "run": "49988681221",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T06:04:01+00:00",
-  "run": "49988681221",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T06:04:01+00:00",
-  "run": "49988681221",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T06:04:01+00:00",
-  "run": "49988681221",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T06:12:49+00:00",
-  "run": "49989930828",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T06:12:49+00:00",
-  "run": "49989930828",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T06:12:49+00:00",
-  "run": "49989930828",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 18 views in total"
- },
- {
-  "t": "2026-12-17T06:12:49+00:00",
-  "run": "49989930828",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T06:12:49+00:00",
-  "run": "49989930828",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T06:21:28+00:00",
-  "run": "49991189318",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T06:21:28+00:00",
-  "run": "49991189318",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T06:21:28+00:00",
-  "run": "49991189318",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T06:21:28+00:00",
-  "run": "49991189318",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T06:30:08+00:00",
-  "run": "49992417375",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-17T06:30:08+00:00",
-  "run": "49992417375",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-17T06:30:08+00:00",
-  "run": "49992417375",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (5 shorts, 1 long; 1 rejected ones were already replaced). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-17T06:30:08+00:00",
-  "run": "49992417375",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-17T06:39:02+00:00",
-  "run": "49993677648",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-17T06:39:02+00:00",
   "run": "49993677648",
   "step": "setup",
@@ -7989,6 +7758,437 @@
  {
   "t": "2026-12-18T07:55:38+00:00",
   "run": "50252066250",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T08:04:29+00:00",
+  "run": "50253329946",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T08:04:29+00:00",
+  "run": "50253329946",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T08:04:29+00:00",
+  "run": "50253329946",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-18T08:04:29+00:00",
+  "run": "50253329946",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "বাংলাদেশ প্রতিদিন (1,000+)",
+    "jacob duffy (1,000+)",
+    "australia vs sri lanka (1,000+)",
+    "পদ্মা সেতু (500+)",
+    "redmi pad 3 (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T08:04:30+00:00",
+  "run": "50253329946",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,353,191/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (671,562/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (157,843/h)",
+    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (78,808/h)",
+    "Avengers: Doomsday | In Theaters December 18 (77,665/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T08:04:30+00:00",
+  "run": "50253329946",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "প্রিয়ন্তী উর্বী (898)",
+    "বাংলা ভাষা (805)",
+    "পরীমনি (679)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (650)",
+    "তৃতীয় সহস্রাব্দ (595)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T08:04:31+00:00",
+  "run": "50253329946",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "বাংলাদেশ প্রতিদিন": 10,
+    "jacob duffy": 10,
+    "australia vs sri lanka": 10,
+    "পদ্মা সেতু": 10,
+    "redmi pad 3": 10,
+    "ইশরাক হোসেন": 10,
+    "honor x90 pro max": 7,
+    "travis head": 10,
+    "ক্রিস্তিয়ানো রোনালদো": 10,
+    "australia women's national cricket team vs sri lanka women's national cricket team match scorecard": 4
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T08:06:10+00:00",
+  "run": "50253329946",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7205 tokens in, 1616 out"
+ },
+ {
+  "t": "2026-12-18T08:06:10+00:00",
+  "run": "50253329946",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Cristiano Ronaldo's 991st career goal and all-time header record\" (score 100, trend: ক্রিস্তিয়ানো রোনালদো)"
+ },
+ {
+  "t": "2026-12-18T08:06:10+00:00",
+  "run": "50253329946",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 7 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "রোনালদোর বিরুদ্ধে বর্ণবৈষম্যের অভিযোগ - Tsports",
+    "জোড়া গোলের নৈপুণ্যে উদ্ভাসিত রোনালদো - Bangla Tribune",
+    "৯৯১ গোলের মাইলফলকে রোনালদো, ছুঁলেন হেডে সর্বোচ্চ গোলের বিশ্বরেকর্ড - দ্য ডেইলি স্টার বাংলা",
+    "নিরাপত্তাকর্মীকে কি সত্যিই ‘বেঁটে ও মোটা’ বলে অপমান করেছেন রোনালদো - Risingbd.com",
+    "রোনালদোর বিরুদ্ধে বর্ণবৈষম্যের অভিযোগ - Times Today"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T08:06:10+00:00",
+  "run": "50253329946",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Cristiano Ronaldo's 991st career goal and all-time header record\" for a long video (score 100)",
+  "detail": {
+   "why": "Sports milestones featuring global icons like Ronaldo consistently achieve the highest retention and viral sharing among Bangladeshi youth.",
+   "audience": "Massive football fans, CR7 loyalists, and general sports viewers in Bangladesh (est. 5M+ addressable market)."
+  }
+ },
+ {
+  "t": "2026-12-18T08:06:10+00:00",
+  "run": "50253329946",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- রোনালদোর বিরুদ্ধে বর্ণবৈষম্যের অভিযোগ - Tsports (Tsports, Thu, 17 Dec 2026)\n- জোড়া গোলের নৈপুণ্যে উদ্ভাসিত রোনালদো - Bangla Tribune (Bangla Tribune, Thu, 17 Dec 2026)\n- ৯৯১ গোলের মাইলফলকে রোনালদো, ছুঁলেন হেডে সর্বোচ্চ গোলের বিশ্বরেকর্ড - দ্য ডেইলি স্টার বাংলা (দ্য ডেইলি স্টার বাংলা, Thu, 17 Dec 2026)\n- নিরাপত্তাকর্মীকে কি সত্যিই ‘বেঁটে ও মোটা’ বলে অপমান করেছেন রোনালদো - Risingbd.com (Risingbd.com, Thu, 17 Dec 2026)\n- রোনালদোর বিরুদ্ধে বর্ণবৈষম্যের অভিযোগ - Times Today (Times Today, Thu, 17 Dec 2026)\n- নিরাপত্তাকর্মীকে ‘বেটে’ ‘মোটা’ বলে বিপাকে রোনালদো - দৈনিক আগামীর সময় (দৈনিক আগামীর সময়, Thu, 17 Dec 2026)\n- জোড়া গোলে হাজারের আরও কাছে রোনালদো - Tsports (Tsports, Thu, 17 Dec 2026)"
+  }
+ },
+ {
+  "t": "2026-12-18T08:06:10+00:00",
+  "run": "50253329946",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "ক্রিস্তিয়ানো রোনালদো",
+    "ক্রিস্তিয়ানো রোনালদো গোল",
+    "ক্রিস্টিয়ানো রোনালদো",
+    "ক্রিস্টিয়ানো রোনালদোর খেলা",
+    "ক্রিস্টিয়ানো রোনালদোর গান",
+    "ক্রিস্টিয়ানো রোনালদোর ভিডিও",
+    "ক্রিস্টিয়ানো রোনালদো ইউটিউব চ্যানেল",
+    "ক্রিস্টিয়ানো রোনালদো ফুটবল খেলা",
+    "ক্রিস্টিয়ানো রোনালদো তিক্তক",
+    "ক্রিস্টিয়ানো রোনালদো গান",
+    "cristiano ronaldo best career goals",
+    "cr7 career goals",
+    "cristiano ronaldo biggest key to success",
+    "cristiano ronaldo every year goals",
+    "cristiano ronaldo starting career"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-18T08:06:11+00:00",
+  "run": "50253329946",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T08:06:34+00:00",
+  "run": "50253329946",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T08:08:27+00:00",
+  "run": "50253329946",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4131 tokens in, 4520 out"
+ },
+ {
+  "t": "2026-12-18T08:08:27+00:00",
+  "run": "50253329946",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 22 scenes",
+  "detail": {
+   "title": "ক্রিস্তিয়ানো রোনালদো গোল: ৯৯১তম মাইলফলক আর হেডের নতুন বিশ্বরেকর্ড! 😱🔥"
+  }
+ },
+ {
+  "t": "2026-12-18T08:09:54+00:00",
+  "run": "50253329946",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-18T08:13:00+00:00",
+  "run": "50253329946",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-18T08:19:14+00:00",
+  "run": "50253329946",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-18T08:19:29+00:00",
+  "run": "50253329946",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T08:20:11+00:00",
+  "run": "50253329946",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-18T08:20:14+00:00",
+  "run": "50253329946",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 20296 tokens in, 899 out"
+ },
+ {
+  "t": "2026-12-18T08:20:14+00:00",
+  "run": "50253329946",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 22 of 22 scenes have clips that really fit (352 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 1371,
+    "Wikimedia Commons": 11
+   },
+   "approved": {
+    "0": [
+     "pb202749",
+     "pb203934",
+     "pb203933"
+    ],
+    "1": [
+     "pb141074",
+     "pb8140",
+     "pb1630"
+    ],
+    "2": [
+     "pb202749",
+     "pb203934",
+     "pb10783"
+    ],
+    "3": [
+     "pb52177",
+     "pb55626",
+     "pb158633"
+    ],
+    "4": [
+     "pb12963",
+     "pb65162",
+     "pb109413"
+    ],
+    "5": [
+     "pb52177",
+     "pb147704",
+     "pb122965"
+    ],
+    "6": [
+     "pb3180",
+     "pb38084",
+     "pb103"
+    ],
+    "7": [
+     "pb205468",
+     "pb251587",
+     "pb50176"
+    ],
+    "8": [
+     "pb202749",
+     "pb10827",
+     "pb141074"
+    ],
+    "9": [
+     "pb140210",
+     "pb147704",
+     "pb5264"
+    ],
+    "10": [
+     "pb202749",
+     "pb208387",
+     "pb141074"
+    ],
+    "11": [
+     "pb141074",
+     "pb202749",
+     "pb205193"
+    ],
+    "12": [
+     "pb140346",
+     "pb201013",
+     "pb201011"
+    ],
+    "13": [
+     "pb140210",
+     "pb202749",
+     "pb141074"
+    ],
+    "14": [
+     "pb31098",
+     "pb10350",
+     "pb43613"
+    ],
+    "15": [
+     "pb5264",
+     "pb158633",
+     "pb141074"
+    ],
+    "16": [
+     "pb120450",
+     "pb15748",
+     "pb120682"
+    ],
+    "17": [
+     "pb209665",
+     "pb83005",
+     "pb83004"
+    ],
+    "18": [
+     "pb5264",
+     "pb55626",
+     "pb141074"
+    ],
+    "19": [
+     "pb202749",
+     "pb5264",
+     "pb147704"
+    ],
+    "20": [
+     "pb202987",
+     "pb38084",
+     "pb736"
+    ],
+    "21": [
+     "pb326677",
+     "pb694",
+     "pb225661"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-18T08:20:33+00:00",
+  "run": "50253329946",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/22 ready (61s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T08:20:54+00:00",
+  "run": "50253329946",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 10/22 ready (125s so far, 9 video clips, 1 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T08:21:14+00:00",
+  "run": "50253329946",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 15/22 ready (190s so far, 10 video clips, 4 real photos, 1 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T08:21:40+00:00",
+  "run": "50253329946",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 20/22 ready (252s so far, 13 video clips, 5 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T08:21:47+00:00",
+  "run": "50253329946",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 22/22 ready (272s so far, 15 video clips, 5 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-18T08:22:48+00:00",
+  "run": "50253329946",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 272.0s"
+ },
+ {
+  "t": "2026-12-18T08:22:48+00:00",
+  "run": "50253329946",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 272 seconds, 96.7 MB"
+ },
+ {
+  "t": "2026-12-18T08:22:55+00:00",
+  "run": "50253329946",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-18T08:30:00+00:00"
+ },
+ {
+  "t": "2026-12-18T08:22:55+00:00",
+  "run": "50253329946",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
