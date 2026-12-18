@@ -1,168 +1,5 @@
 [
  {
-  "t": "2026-12-17T08:14:16+00:00",
-  "run": "50006833095",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-17T08:14:35+00:00",
-  "run": "50006833095",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T08:14:57+00:00",
-  "run": "50006833095",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-17T08:18:19+00:00",
-  "run": "50006833095",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 18137 tokens in, 766 out"
- },
- {
-  "t": "2026-12-17T08:18:19+00:00",
-  "run": "50006833095",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 20 of 20 scenes have clips that really fit (320 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 1454,
-    "Wikimedia Commons": 8
-   },
-   "approved": {
-    "0": [
-     "pb26619",
-     "pb61298",
-     "pb1360",
-     "pb202987"
-    ],
-    "1": [
-     "pb53701",
-     "pb145609",
-     "pb2294",
-     "pb374686"
-    ],
-    "2": [
-     "pb126730",
-     "pb51927",
-     "pb10847",
-     "pb25102"
-    ],
-    "3": [
-     "pb1643",
-     "pb32287",
-     "pb21782",
-     "pb3627"
-    ],
-    "4": [
-     "pb311698",
-     "pb82667",
-     "pb381515",
-     "pb233204"
-    ],
-    "5": [
-     "pb201676",
-     "pb385618",
-     "pb27465",
-     "pb112468"
-    ],
-    "6": [
-     "pb209854",
-     "pb130650",
-     "pb187690",
-     "pb154833"
-    ],
-    "7": [
-     "pb203251",
-     "pb174003",
-     "pb154835",
-     "pb202987"
-    ],
-    "8": [
-     "pb180776",
-     "pb46688",
-     "pb8064",
-     "pb6387"
-    ],
-    "9": [
-     "pb27706",
-     "pb5364",
-     "pb847",
-     "pb4733"
-    ],
-    "10": [
-     "pb131506",
-     "pb44438",
-     "pb83874",
-     "pb129427"
-    ],
-    "11": [
-     "pb1643",
-     "pb47023",
-     "pb95185",
-     "pb21782"
-    ],
-    "12": [
-     "pb168343",
-     "pb214736",
-     "pb3176",
-     "pb202987"
-    ],
-    "13": [
-     "pb3180",
-     "pb735",
-     "pb2294",
-     "pb3172"
-    ],
-    "14": [
-     "pb164381",
-     "pb212632",
-     "pb130645",
-     "pb130646"
-    ],
-    "15": [
-     "pb6840",
-     "pb14708",
-     "pb10822",
-     "pb3145"
-    ],
-    "16": [
-     "pb1021",
-     "pb23355",
-     "pb8252",
-     "pb2340"
-    ],
-    "17": [
-     "pb220493",
-     "pb80660",
-     "pb697",
-     "pb55026"
-    ],
-    "18": [
-     "pb202987",
-     "pb148493",
-     "pb204526",
-     "pb204527"
-    ],
-    "19": [
-     "pb148473",
-     "pb173874",
-     "pb124358",
-     "pb120302"
-    ]
-   }
-  }
- },
- {
   "t": "2026-12-17T08:18:57+00:00",
   "run": "50006833095",
   "step": "footage",
@@ -8209,6 +8046,41 @@
  {
   "t": "2026-12-18T09:31:29+00:00",
   "run": "50266892451",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-18T09:40:45+00:00",
+  "run": "50268303290",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-18T09:40:45+00:00",
+  "run": "50268303290",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-18T09:40:45+00:00",
+  "run": "50268303290",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 379 views in total"
+ },
+ {
+  "t": "2026-12-18T09:40:46+00:00",
+  "run": "50268303290",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:00. The short video for it will be made from 15:50, so its topic is fresh (5 still to make today)"
+ },
+ {
+  "t": "2026-12-18T09:40:46+00:00",
+  "run": "50268303290",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
