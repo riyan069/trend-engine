@@ -102,7 +102,7 @@ def youtube_upload(yt, v, file, thumb, privacy):
     use("yt_units", 1600)
     vid = res["id"]
     log("upload", f"YouTube upload done: https://youtu.be/{vid} ({res['status']['privacyStatus']})")
-    if v["type"] == "long" and thumb:
+    if thumb:
         try:
             yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb))).execute()
             use("yt_units", 50)

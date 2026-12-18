@@ -2,6 +2,15 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-18 Dhaka: eye-catching thumbnails (applies to the next videos)
+**Owner's request:** thumbnails that excite people and make them want to watch.
+- New `engine/thumbs.py`: the thumbnail now starts from a clean scene picture (before, it was a video frame with the subtitles burned in), boosts colour/contrast/sharpness, darkens the edges and the bottom, and puts a huge two-colour headline on it (white top line, yellow bottom line, thick black outline). A red badge (top-left: sports "খেলার খবর", entertainment "এক্সক্লুসিভ", tech "টেক", news "ব্রেকিং", else "ট্রেন্ডিং") and the channel name (top-right) are added. Size follows the video (1920x1080 long, 1080x1920 Shorts); long words shrink so nothing runs off the edge.
+- Headline wording: the script prompt now asks for a curiosity headline (a shocking number, a question or a cliffhanger, 2-4 Bangla words, max 22 characters) instead of a plain topic name. No false clickbait.
+- Shorts thumbnails are now uploaded too (before: long videos only). Costs 50 YouTube units each.
+- If the new thumbnail fails for any reason, the old plain frame + text is used, so a video is never lost.
+- Optional settings in control.json: `thumb_badges` (playlist name -> badge text), `channel_name`.
+- Tested locally (long and Shorts layouts, Bangla text, headline split). Not yet seen in a real cloud run; videos already uploaded keep their old thumbnails.
+
 ## 2026-12-18 Dhaka: clean titles + favour sports/Bollywood over gaming (applies to the next videos)
 **Why:** titles like "al hilal ক্লাব…" looked unprofessional; gaming Shorts got 7-10 views while sports/Bollywood got 500+.
 - Titles: the script prompt now asks for proper capitalisation of English names and no English-phrase-then-colon openings. `ai.fix_title()` also capitalises English words in `title_youtube`, `title_facebook` and `title_options` after Gemini writes them (Bangla and ALL-CAPS words untouched; "vs", "x" stay lowercase).

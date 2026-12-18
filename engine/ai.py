@@ -332,7 +332,7 @@ Return JSON:
 "comment": "a friendly first comment from the channel that asks the same easy question, max 150 chars",
 "tags": ["..."],
 "hashtags": ["#...", "#...", "#..."],
-"thumbnail_text": "2-4 words, huge, emotional",
+"thumbnail_text": "2-4 BANGLA words, max 22 characters, the thumbnail headline: a shocking number, a question or a cliffhanger that makes people need to click (e.g. 'এটা কী হলো?', '৯৯% জানে না!'). Never a plain topic name, no clickbait lie",
 "playlist": "one of: {', '.join(ctl.get('playlists', {}).keys()) or 'sports, entertainment, tech, news'}",
 "category_id": "YouTube category id number as string, e.g. 24 Entertainment, 25 News, 27 Education, 28 Science & Tech, 17 Sports, 20 Gaming",
 "broll": "2-3 word ENGLISH stock search for the whole topic, very common subject (e.g. cricket stadium)",

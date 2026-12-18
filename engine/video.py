@@ -10,6 +10,7 @@ from pathlib import Path
 import requests
 
 from .images import scene_image, commons_photo
+from .thumbs import make_thumbnail
 from .util import log, use, WORK
 from .voice import make_voice
 
@@ -632,16 +633,31 @@ def make_video(vid_id, kind, script, ctl):
 
     check_video(out, offset)
 
-    # thumbnail: a frame + big text
-    frame = d / "frame.jpg"
-    run(["ffmpeg", "-y", "-ss", str(min(1.5, offset / 2)), "-i", str(out), "-frames:v", "1", str(frame)])
-    tass = d / "thumb.ass"
-    tsize = 150 if kind == "short" else 130
-    Path(tass).write_text(ass_header(kind, font, tsize, 5, 0) +
-                          f"Dialogue: 0,0:00:00.00,0:00:10.00,Hot,,0,0,0,,{_clean(script.get('thumbnail_text', ''))}",
-                          encoding="utf-8")
+    # thumbnail: clean scene picture (no burned-in captions) + punched-up colours + huge two-colour headline + badge
     thumb = d / "thumb.jpg"
-    run(["ffmpeg", "-y", "-i", str(frame), "-vf", f"ass={_esc_filter_path(tass)}", "-frames:v", "1", "-q:v", "3", str(thumb)])
+    frame = d / "frame.jpg"
+    pics = sorted(d.glob("img[0-9][0-9].jpg"))
+    try:
+        if pics:
+            src = pics[0]
+        else:
+            run(["ffmpeg", "-y", "-ss", str(min(1.5, offset / 2)), "-i", str(d / "video.mp4"), "-frames:v", "1", str(frame)])
+            src = frame
+        badges = {"sports": "খেলার খবর", "entertainment": "এক্সক্লুসিভ", "tech": "টেক", "news": "ব্রেকিং"}
+        badge = (ctl.get("thumb_badges") or badges).get(str(script.get("playlist", "")).lower(), "ট্রেন্ডিং") \
+            if font == "Noto Sans Bengali" else "TRENDING"
+        make_thumbnail(run, d, src, script.get("thumbnail_text") or script.get("hook_text") or script.get("title_youtube", ""),
+                       font, w, h, badge, ctl.get("channel_name", "Trend Bangla"), thumb)
+    except Exception as e:
+        # never lose a video over a thumbnail: fall back to the old plain frame + text
+        log("render", f"New thumbnail failed ({str(e)[-200:]}), using the plain one", "warn")
+        run(["ffmpeg", "-y", "-ss", str(min(1.5, offset / 2)), "-i", str(out), "-frames:v", "1", str(frame)])
+        tass = d / "thumb.ass"
+        tsize = 150 if kind == "short" else 130
+        Path(tass).write_text(ass_header(kind, font, tsize, 5, 0) +
+                              f"Dialogue: 0,0:00:00.00,0:00:10.00,Hot,,0,0,0,,{_clean(script.get('thumbnail_text', ''))}",
+                              encoding="utf-8")
+        run(["ffmpeg", "-y", "-i", str(frame), "-vf", f"ass={_esc_filter_path(tass)}", "-frames:v", "1", "-q:v", "3", str(thumb)])
     small = d / "thumb_small.jpg"
     run(["ffmpeg", "-y", "-i", str(thumb), "-vf", "scale=360:-2", "-q:v", "5", str(small)])
     log("render", f"Video rendered: {offset:.0f} seconds, {out.stat().st_size / 1e6:.1f} MB")
