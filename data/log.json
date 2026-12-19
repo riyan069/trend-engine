@@ -1,65 +1,5 @@
 [
  {
-  "t": "2026-12-18T14:54:18+00:00",
-  "run": "50320097093",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,276,523/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (738,885/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (649,017/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (153,501/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (76,054/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T14:54:18+00:00",
-  "run": "50320097093",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "প্রিয়ন্তী উর্বী (898)",
-    "বাংলা ভাষা (805)",
-    "পরীমনি (679)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (650)",
-    "তৃতীয় সহস্রাব্দ (595)"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T14:54:19+00:00",
-  "run": "50320097093",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "ভারত": 10,
-    "জিম্মি": 10,
-    "kagiso rabada": 10,
-    "বরিশাল বিশ্ববিদ্যালয়": 10,
-    "sri lanka national cricket team": 10,
-    "সৌদি আরবের যুবরাজ": 4,
-    "শিক্ষার্থী": 10,
-    "nubia z90 ultra": 10,
-    "করণ জোহর": 10,
-    "roblox replay": 10
-   }
-  }
- },
- {
-  "t": "2026-12-18T14:54:19+00:00",
-  "run": "50320097093",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-18T14:54:40+00:00",
   "run": "50320097093",
   "step": "analyse",
@@ -8031,6 +7971,34 @@
  {
   "t": "2026-12-19T15:05:53+00:00",
   "run": "50502622555",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T15:15:03+00:00",
+  "run": "50503530167",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T15:15:03+00:00",
+  "run": "50503530167",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T15:15:03+00:00",
+  "run": "50503530167",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-19T15:15:03+00:00",
+  "run": "50503530167",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
