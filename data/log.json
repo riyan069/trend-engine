@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-18T13:42:52+00:00",
-  "run": "50307423263",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-18T13:42:52+00:00",
-  "run": "50307423263",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "পর্যটক (1,000+)",
-    "সাকিব আল হাসান (500+)",
-    "kagiso rabada (200+)",
-    "ভিসা (200+)",
-    "sri lanka women's national cricket team (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T13:42:53+00:00",
-  "run": "50307423263",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,289,886/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (749,470/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (652,828/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (154,238/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (76,547/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T13:42:53+00:00",
-  "run": "50307423263",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "প্রিয়ন্তী উর্বী (898)",
-    "বাংলা ভাষা (805)",
-    "পরীমনি (679)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (650)",
-    "তৃতীয় সহস্রাব্দ (595)"
-   ]
-  }
- },
- {
   "t": "2026-12-18T13:42:53+00:00",
   "run": "50307423263",
   "step": "trends",
@@ -8018,6 +7960,34 @@
  {
   "t": "2026-12-19T14:07:18+00:00",
   "run": "50496790708",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T14:16:03+00:00",
+  "run": "50497677511",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T14:16:03+00:00",
+  "run": "50497677511",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T14:16:03+00:00",
+  "run": "50497677511",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-19T14:16:03+00:00",
+  "run": "50497677511",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
