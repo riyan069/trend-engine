@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-18T12:21:55+00:00",
-  "run": "50294092194",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "প্রিয়ন্তী উর্বী (898)",
-    "বাংলা ভাষা (805)",
-    "পরীমনি (679)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (650)",
-    "তৃতীয় সহস্রাব্দ (595)"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T12:21:56+00:00",
-  "run": "50294092194",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "সাকিব আল হাসান": 10,
-    "temba bavuma": 10,
-    "পর্যটক": 10,
-    "হাঁস": 10,
-    "17": 10,
-    "dan lawrence": 10,
-    "peter siddle": 10,
-    "ঢাকা": 10,
-    "wiaan mulder": 10,
-    "marco jansen": 10
-   }
-  }
- },
- {
-  "t": "2026-12-18T12:23:40+00:00",
-  "run": "50294092194",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6996 tokens in, 1729 out"
- },
- {
-  "t": "2026-12-18T12:23:40+00:00",
-  "run": "50294092194",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Peter Siddle's Iconic Ashes Birthday Hat-Trick Legacy\" (score 98, trend: peter siddle)"
- },
- {
   "t": "2026-12-18T12:23:40+00:00",
   "run": "50294092194",
   "step": "research",
@@ -7998,6 +7947,34 @@
  {
   "t": "2026-12-19T13:03:52+00:00",
   "run": "50490693069",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T13:07:39+00:00",
+  "run": "50491022033",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T13:07:39+00:00",
+  "run": "50491022033",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T13:07:39+00:00",
+  "run": "50491022033",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-19T13:07:39+00:00",
+  "run": "50491022033",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
