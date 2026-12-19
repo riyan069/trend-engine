@@ -80,25 +80,34 @@
    "cf_images": 9
   },
   "2026-12-19": {
-   "yt_units": 108,
-   "runs": 96,
-   "minutes": 1.54
+   "yt_units": 109,
+   "runs": 97,
+   "minutes": 14.21,
+   "suggest_calls": 12,
+   "gemini_calls": 4,
+   "gemini_in": 30242,
+   "gemini_out": 19150,
+   "gemini_tts_calls": 3,
+   "tts_chars": 3839,
+   "pixabay_calls": 54,
+   "commons_calls": 11,
+   "cf_images": 9
   }
  },
  "totals": {
-  "gemini_calls": 299,
-  "gemini_in": 536288,
-  "gemini_out": 375295,
-  "tts_chars": 49177,
-  "pixabay_calls": 409,
-  "runs": 571,
-  "minutes": 487.38,
-  "yt_units": 63035,
-  "gemini_tts_calls": 57,
-  "cf_images": 152,
-  "commons_calls": 204,
+  "gemini_calls": 303,
+  "gemini_in": 566530,
+  "gemini_out": 394445,
+  "tts_chars": 53016,
+  "pixabay_calls": 463,
+  "runs": 572,
+  "minutes": 500.05,
+  "yt_units": 63036,
+  "gemini_tts_calls": 60,
+  "cf_images": 161,
+  "commons_calls": 215,
   "pollinations_calls": 81,
-  "suggest_calls": 264
+  "suggest_calls": 276
  },
  "limits": {
   "gemini_calls": 250,
@@ -111,7 +120,7 @@
  },
  "cost_usd": 0,
  "yt_quota": {
-  "day": "2026-12-18",
-  "units": 12150
+  "day": "2026-12-19",
+  "units": 1
  }
 }
