@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-18T12:21:54+00:00",
-  "run": "50294092194",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-18T12:21:54+00:00",
-  "run": "50294092194",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 1,773 views in total"
- },
- {
-  "t": "2026-12-18T12:21:54+00:00",
-  "run": "50294092194",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-18T12:21:54+00:00",
-  "run": "50294092194",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "সাকিব আল হাসান (1,000+)",
-    "temba bavuma (1,000+)",
-    "পর্যটক (500+)",
-    "হাঁস (500+)",
-    "17 (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T12:21:55+00:00",
-  "run": "50294092194",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,304,630/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (709,966/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (657,217/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (155,084/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (77,115/h)"
-   ]
-  }
- },
- {
   "t": "2026-12-18T12:21:55+00:00",
   "run": "50294092194",
   "step": "trends",
@@ -8019,6 +7963,41 @@
  {
   "t": "2026-12-19T12:55:04+00:00",
   "run": "50489855094",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T13:03:51+00:00",
+  "run": "50490693069",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T13:03:51+00:00",
+  "run": "50490693069",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T13:03:52+00:00",
+  "run": "50490693069",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 10 recent videos: 2,713 views in total"
+ },
+ {
+  "t": "2026-12-19T13:03:52+00:00",
+  "run": "50490693069",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-19T13:03:52+00:00",
+  "run": "50490693069",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
