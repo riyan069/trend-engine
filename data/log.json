@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-18T15:05:53+00:00",
-  "run": "50320097093",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4399 tokens in, 1003 out"
- },
- {
-  "t": "2026-12-18T15:05:53+00:00",
-  "run": "50320097093",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Kagiso Rabada বোলিং গতির ভয়ংকর রহস্য!"
-  }
- },
- {
-  "t": "2026-12-18T15:06:11+00:00",
-  "run": "50320097093",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-18T15:06:21+00:00",
-  "run": "50320097093",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
   "t": "2026-12-18T15:06:22+00:00",
   "run": "50320097093",
   "step": "footage",
@@ -7965,6 +7934,34 @@
  {
   "t": "2026-12-19T16:09:45+00:00",
   "run": "50509110663",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T16:18:43+00:00",
+  "run": "50510075185",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T16:18:43+00:00",
+  "run": "50510075185",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T16:18:43+00:00",
+  "run": "50510075185",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-19T16:18:43+00:00",
+  "run": "50510075185",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
