@@ -1,305 +1,5 @@
 [
  {
-  "t": "2026-12-18T13:50:07+00:00",
-  "run": "50307423263",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-18T13:50:37+00:00",
-  "run": "50307423263",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5701 tokens in, 80 out"
- },
- {
-  "t": "2026-12-18T13:50:37+00:00",
-  "run": "50307423263",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 4 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 438
-   },
-   "approved": {
-    "0": [
-     "pb189845"
-    ],
-    "1": [
-     "pb189845"
-    ],
-    "4": [
-     "pb189845"
-    ],
-    "5": [
-     "pb110945",
-     "pb189845"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-18T13:51:04+00:00",
-  "run": "50307423263",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (24s so far, 1 video clips, 3 real photos, 1 AI pictures)"
- },
- {
-  "t": "2026-12-18T13:51:10+00:00",
-  "run": "50307423263",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (29s so far, 2 video clips, 3 real photos, 1 AI pictures)"
- },
- {
-  "t": "2026-12-18T13:51:21+00:00",
-  "run": "50307423263",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 28.5s"
- },
- {
-  "t": "2026-12-18T13:51:22+00:00",
-  "run": "50307423263",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 29 seconds, 6.8 MB"
- },
- {
-  "t": "2026-12-18T13:51:24+00:00",
-  "run": "50307423263",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-18T14:45:00+00:00"
- },
- {
-  "t": "2026-12-18T13:51:24+00:00",
-  "run": "50307423263",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T14:00:09+00:00",
-  "run": "50310364144",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T14:00:09+00:00",
-  "run": "50310364144",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T14:00:09+00:00",
-  "run": "50310364144",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 9 recent videos: 2,680 views in total"
- },
- {
-  "t": "2026-12-18T14:00:09+00:00",
-  "run": "50310364144",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
- },
- {
-  "t": "2026-12-18T14:00:09+00:00",
-  "run": "50310364144",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T14:08:56+00:00",
-  "run": "50311953206",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T14:08:56+00:00",
-  "run": "50311953206",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T14:08:57+00:00",
-  "run": "50311953206",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 734 views in total"
- },
- {
-  "t": "2026-12-18T14:08:57+00:00",
-  "run": "50311953206",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
- },
- {
-  "t": "2026-12-18T14:08:57+00:00",
-  "run": "50311953206",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T14:17:44+00:00",
-  "run": "50313543392",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T14:17:44+00:00",
-  "run": "50313543392",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T14:17:45+00:00",
-  "run": "50313543392",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
- },
- {
-  "t": "2026-12-18T14:17:45+00:00",
-  "run": "50313543392",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T14:26:43+00:00",
-  "run": "50315169276",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T14:26:43+00:00",
-  "run": "50315169276",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T14:26:43+00:00",
-  "run": "50315169276",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
- },
- {
-  "t": "2026-12-18T14:26:43+00:00",
-  "run": "50315169276",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T14:35:39+00:00",
-  "run": "50316812605",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T14:35:39+00:00",
-  "run": "50316812605",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T14:35:39+00:00",
-  "run": "50316812605",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
- },
- {
-  "t": "2026-12-18T14:35:39+00:00",
-  "run": "50316812605",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T14:44:33+00:00",
-  "run": "50318451393",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T14:44:33+00:00",
-  "run": "50318451393",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T14:44:34+00:00",
-  "run": "50318451393",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 925 views in total"
- },
- {
-  "t": "2026-12-18T14:44:35+00:00",
-  "run": "50318451393",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-18T14:44:35+00:00",
-  "run": "50318451393",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
- },
- {
-  "t": "2026-12-18T14:44:35+00:00",
-  "run": "50318451393",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T14:54:08+00:00",
-  "run": "50320097093",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T14:54:08+00:00",
-  "run": "50320097093",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T14:54:15+00:00",
-  "run": "50320097093",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/oFFGMIrCn6s (public)"
- },
- {
   "t": "2026-12-18T14:54:18+00:00",
   "run": "50320097093",
   "step": "upload",
@@ -7941,6 +7641,408 @@
  {
   "t": "2026-12-19T14:42:52+00:00",
   "run": "50500349658",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T14:51:43+00:00",
+  "run": "50501203968",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T14:51:43+00:00",
+  "run": "50501203968",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T14:51:51+00:00",
+  "run": "50501203968",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/x1gobGAXERo (public)"
+ },
+ {
+  "t": "2026-12-19T14:51:54+00:00",
+  "run": "50501203968",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-19T14:51:54+00:00",
+  "run": "50501203968",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 1,021 views in total"
+ },
+ {
+  "t": "2026-12-19T14:51:54+00:00",
+  "run": "50501203968",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-19T14:51:55+00:00",
+  "run": "50501203968",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "man city vs hull (10,000+)",
+    "bournemouth vs coventry (1,000+)",
+    "leeds vs fulham (1,000+)",
+    "marques ackerman (1,000+)",
+    "valencia vs espanyol (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T14:51:55+00:00",
+  "run": "50501203968",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,089,094/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (580,413/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (384,617/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (140,103/h)",
+    "Testing Secret Minecraft Abandoned Myths That Are Actually R (59,620/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T14:51:55+00:00",
+  "run": "50501203968",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বাংলা ভাষা (931)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (792)",
+    "বুলু ফিল্ম (757)",
+    "ওসমান হাদি (753)",
+    "কাজী নজরুল ইসলাম (703)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T14:51:56+00:00",
+  "run": "50501203968",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "man city vs hull": 10,
+    "bournemouth vs coventry": 2,
+    "leeds vs fulham": 8,
+    "marques ackerman": 10,
+    "valencia vs espanyol": 8,
+    "leverkusen vs eintracht frankfurt": 8,
+    "mainz vs köln": 2,
+    "পদ্মা সেতু": 10,
+    "augsburg vs paderborn": 1,
+    "প্রধান বিচারপতি": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-19T14:52:01+00:00",
+  "run": "50501203968",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T14:52:23+00:00",
+  "run": "50501203968",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T14:53:03+00:00",
+  "run": "50501203968",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T14:53:07+00:00",
+  "run": "50501203968",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7202 tokens in, 1293 out"
+ },
+ {
+  "t": "2026-12-19T14:53:07+00:00",
+  "run": "50501203968",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Man City's tactical approach against Hull City\" (score 100, trend: man city vs hull)"
+ },
+ {
+  "t": "2026-12-19T14:53:08+00:00",
+  "run": "50501203968",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 13 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Premier League Soccer: Stream Man City vs. Hull Live From Anywhere - CNET",
+    "How to Watch Manchester City vs. Hull City for Free - PCMag",
+    "Man City vs. Hull Predictions: Why Key Absentee Is Likely to Hurt Tigers - Sports Illustrated",
+    "There's a sneaky way to watch Man City vs Hull City for *FREE* - TechRadar",
+    "Predicted lineups for Manchester City vs Hull City today in 2026-27 Premier League on December 19 - Bolavip US"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T14:53:08+00:00",
+  "run": "50501203968",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Man City's tactical approach against Hull City\" for a short video (score 100)",
+  "detail": {
+   "why": "Football tactical breakdowns perform exceptionally well with young Bangladeshi sports enthusiasts.",
+   "audience": "Football fans and Premier League followers in Bangladesh (approx. 3.5M youth)"
+  }
+ },
+ {
+  "t": "2026-12-19T14:53:08+00:00",
+  "run": "50501203968",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Premier League Soccer: Stream Man City vs. Hull Live From Anywhere - CNET (CNET, Sat, 19 Dec 2026)\n- How to Watch Manchester City vs. Hull City for Free - PCMag (PCMag, Sat, 19 Dec 2026)\n- Man City vs. Hull Predictions: Why Key Absentee Is Likely to Hurt Tigers - Sports Illustrated (Sports Illustrated, Sat, 19 Dec 2026)\n- There's a sneaky way to watch Man City vs Hull City for *FREE* - TechRadar (TechRadar, Sat, 19 Dec 2026)\n- Predicted lineups for Manchester City vs Hull City today in 2026-27 Premier League on December 19 - Bolavip US (Bolavip US, Sat, 19 Dec 2026)\n- Man City vs Hull City LIVE! Premier League match updates, news and score - Sky Sports (Sky Sports, Sat, 19 Dec 2026)\n- Manchester City vs Hull Ci"
+  }
+ },
+ {
+  "t": "2026-12-19T14:53:08+00:00",
+  "run": "50501203968",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "man city vs hull",
+    "man city vs hull city 2016",
+    "man city vs hull city 2026",
+    "man city vs hull city highlights",
+    "man city vs hull city 2008",
+    "man city vs hull city live",
+    "man united vs hull city",
+    "man vs hull city live today",
+    "man vs hull city today",
+    "man vs hull city today match",
+    "man city attacking movement",
+    "manchester city counter attack"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T14:53:08+00:00",
+  "run": "50501203968",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T14:53:28+00:00",
+  "run": "50501203968",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T14:54:08+00:00",
+  "run": "50501203968",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T14:54:12+00:00",
+  "run": "50501203968",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4521 tokens in, 1233 out"
+ },
+ {
+  "t": "2026-12-19T14:54:12+00:00",
+  "run": "50501203968",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "Man City vs Hull সিটির ট্যাকটিক্স কি পজেশন ফুটবলকে শেষ করছে?"
+  }
+ },
+ {
+  "t": "2026-12-19T14:54:34+00:00",
+  "run": "50501203968",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-19T14:54:36+00:00",
+  "run": "50501203968",
+  "step": "footage",
+  "level": "info",
+  "msg": "Found 2 free-licensed clips of Pep Guardiola on Wikimedia Commons"
+ },
+ {
+  "t": "2026-12-19T14:54:39+00:00",
+  "run": "50501203968",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-19T14:54:42+00:00",
+  "run": "50501203968",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T14:55:02+00:00",
+  "run": "50501203968",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T14:55:42+00:00",
+  "run": "50501203968",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T14:55:42+00:00",
+  "run": "50501203968",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 5519 tokens in, 233 out"
+ },
+ {
+  "t": "2026-12-19T14:55:42+00:00",
+  "run": "50501203968",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 294
+   },
+   "approved": {
+    "0": [
+     "wc165688551",
+     "wc193048498",
+     "pb5264",
+     "pb147704"
+    ],
+    "1": [
+     "pb202749",
+     "pb147704",
+     "pb202759",
+     "pb5264"
+    ],
+    "2": [
+     "wc165688551",
+     "wc193048498",
+     "pb158633",
+     "pb5264"
+    ],
+    "3": [
+     "pb158633",
+     "pb5264",
+     "pb52177",
+     "pb208387"
+    ],
+    "4": [
+     "pb208387",
+     "pb202749",
+     "pb158633",
+     "pb5264"
+    ],
+    "5": [
+     "pb103462",
+     "pb158633",
+     "pb5264",
+     "pb141074"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-19T14:55:43+00:00",
+  "run": "50501203968",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-19T14:55:57+00:00",
+  "run": "50501203968",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-19T14:56:46+00:00",
+  "run": "50501203968",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (24s so far, 2 video clips, 3 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-19T14:56:50+00:00",
+  "run": "50501203968",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (28s so far, 3 video clips, 3 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-19T14:57:02+00:00",
+  "run": "50501203968",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 28.0s"
+ },
+ {
+  "t": "2026-12-19T14:57:02+00:00",
+  "run": "50501203968",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 28 seconds, 7.7 MB"
+ },
+ {
+  "t": "2026-12-19T14:57:05+00:00",
+  "run": "50501203968",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-19T16:00:00+00:00"
+ },
+ {
+  "t": "2026-12-19T14:57:05+00:00",
+  "run": "50501203968",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
