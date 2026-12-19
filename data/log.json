@@ -1,243 +1,5 @@
 [
  {
-  "t": "2026-12-18T12:28:08+00:00",
-  "run": "50294092194",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T12:31:42+00:00",
-  "run": "50295714223",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T12:31:42+00:00",
-  "run": "50295714223",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T12:31:42+00:00",
-  "run": "50295714223",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 6 recent videos: 880 views in total"
- },
- {
-  "t": "2026-12-18T12:31:42+00:00",
-  "run": "50295714223",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-18T12:31:42+00:00",
-  "run": "50295714223",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T12:40:35+00:00",
-  "run": "50297155044",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T12:40:35+00:00",
-  "run": "50297155044",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T12:40:36+00:00",
-  "run": "50297155044",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-18T12:40:36+00:00",
-  "run": "50297155044",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-18T12:40:37+00:00",
-  "run": "50297155044",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T12:49:23+00:00",
-  "run": "50298586982",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T12:49:23+00:00",
-  "run": "50298586982",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T12:49:23+00:00",
-  "run": "50298586982",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 470 views in total"
- },
- {
-  "t": "2026-12-18T12:49:23+00:00",
-  "run": "50298586982",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-18T12:49:23+00:00",
-  "run": "50298586982",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T12:58:09+00:00",
-  "run": "50299980817",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T12:58:09+00:00",
-  "run": "50299980817",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T12:58:09+00:00",
-  "run": "50299980817",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 8 views in total"
- },
- {
-  "t": "2026-12-18T12:58:09+00:00",
-  "run": "50299980817",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-18T12:58:09+00:00",
-  "run": "50299980817",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T13:06:58+00:00",
-  "run": "50301440162",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T13:06:58+00:00",
-  "run": "50301440162",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T13:06:58+00:00",
-  "run": "50301440162",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 1,320 views in total"
- },
- {
-  "t": "2026-12-18T13:06:58+00:00",
-  "run": "50301440162",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-18T13:06:58+00:00",
-  "run": "50301440162",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T13:15:55+00:00",
-  "run": "50302909698",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T13:15:55+00:00",
-  "run": "50302909698",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T13:15:55+00:00",
-  "run": "50302909698",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-18T13:15:55+00:00",
-  "run": "50302909698",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T13:24:42+00:00",
-  "run": "50304399645",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T13:24:42+00:00",
-  "run": "50304399645",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T13:24:42+00:00",
-  "run": "50304399645",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-18T13:24:42+00:00",
-  "run": "50304399645",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-18T13:33:44+00:00",
   "run": "50305861868",
   "step": "start",
@@ -7917,6 +7679,345 @@
  {
   "t": "2026-12-19T13:34:17+00:00",
   "run": "50493619253",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T13:43:04+00:00",
+  "run": "50494465539",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T13:43:04+00:00",
+  "run": "50494465539",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T13:43:04+00:00",
+  "run": "50494465539",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-19T13:43:05+00:00",
+  "run": "50494465539",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "শেখ হাসিনা (2,000+)",
+    "sevilla vs racing santander (2,000+)",
+    "sassuolo vs parma (200+)",
+    "brighton vs chelsea (200+)",
+    "roblox replay 2026 (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T13:43:05+00:00",
+  "run": "50494465539",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,092,812/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (583,382/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (395,968/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (140,693/h)",
+    "Testing Secret Minecraft Abandoned Myths That Are Actually R (59,861/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T13:43:05+00:00",
+  "run": "50494465539",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বাংলা ভাষা (931)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (792)",
+    "বুলু ফিল্ম (757)",
+    "ওসমান হাদি (753)",
+    "কাজী নজরুল ইসলাম (703)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T13:43:05+00:00",
+  "run": "50494465539",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "শেখ হাসিনা": 10,
+    "sevilla vs racing santander": 1,
+    "sassuolo vs parma": 4,
+    "brighton vs chelsea": 10,
+    "roblox replay 2026": 3,
+    "বিনিয়োগ": 10,
+    "ব্র্যাক ব্যাংক": 10,
+    "সামরিক অভিযান": 4,
+    "nitish kumar reddy": 10,
+    "mohammed siraj": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-19T13:43:08+00:00",
+  "run": "50494465539",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T13:45:50+00:00",
+  "run": "50494465539",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T13:46:30+00:00",
+  "run": "50494465539",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T13:46:35+00:00",
+  "run": "50494465539",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7215 tokens in, 1374 out"
+ },
+ {
+  "t": "2026-12-19T13:46:35+00:00",
+  "run": "50494465539",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Nitish Kumar Reddy's rise as India's premier all-rounder and finisher role adaptation\" (score 88, trend: nitish kumar reddy)"
+ },
+ {
+  "t": "2026-12-19T13:46:36+00:00",
+  "run": "50494465539",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 12 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Nitish Kumar Reddy Auction Price & Team - IPL 2026 - Cricbuzz",
+    "Adapting to the finisher role: Nitish Kumar Reddy on India all-rounder duties - Rediff.com",
+    "Nitish Kumar Reddy opens up on all-rounder role for India | Tap to know more | Inshorts - Inshorts",
+    "Nitish Kumar Reddy Auction Price & Team - IPL 2027 - Cricbuzz",
+    "Nitish Kumar Reddy on his role after India’s win over Sri Lanka - The News Mill"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T13:46:36+00:00",
+  "run": "50494465539",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Nitish Kumar Reddy's rise as India's premier all-rounder and finisher role adaptation\" for a short video (score 88)",
+  "detail": {
+   "why": "Bangladeshi viewers love detailed breakdowns of cricket player techniques and sudden career climbs.",
+   "audience": "Cricket-loving youth in Bangladesh who closely follow Indian cricket and rising all-rounders"
+  }
+ },
+ {
+  "t": "2026-12-19T13:46:36+00:00",
+  "run": "50494465539",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Nitish Kumar Reddy Auction Price & Team - IPL 2026 - Cricbuzz (Cricbuzz, Sat, 19 Dec 2026)\n- Adapting to the finisher role: Nitish Kumar Reddy on India all-rounder duties - Rediff.com (Rediff.com, Thu, 17 Dec 2026)\n- Nitish Kumar Reddy opens up on all-rounder role for India | Tap to know more | Inshorts - Inshorts (Inshorts, Thu, 17 Dec 2026)\n- Nitish Kumar Reddy Auction Price & Team - IPL 2027 - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026)\n- Nitish Kumar Reddy on his role after India’s win over Sri Lanka - The News Mill (The News Mill, Thu, 17 Dec 2026)\n- Andhra vs Vidarbha at Rajkot, Vijay Hazare Trophy Elite, 24 Dec 2026 - BCCI (BCCI, Sat, 19 Dec 2026)\n- Shai Hope 'automatic fit' for Travis Head at top: SRH bowling"
+  }
+ },
+ {
+  "t": "2026-12-19T13:46:36+00:00",
+  "run": "50494465539",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "nitish kumar reddy",
+    "nitish kumar reddy batting",
+    "nitish kumar reddy bowling",
+    "nitish kumar reddy century",
+    "nitish kumar reddy batting ipl",
+    "nitish kumar reddy interview",
+    "nitish kumar reddy ipl",
+    "nitish kumar reddy cricketer",
+    "nitish kumar reddy mother",
+    "nitish kumar reddy celebration",
+    "nitish kumar reddy srh"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T13:46:36+00:00",
+  "run": "50494465539",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T13:46:56+00:00",
+  "run": "50494465539",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T13:47:36+00:00",
+  "run": "50494465539",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T13:47:40+00:00",
+  "run": "50494465539",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4521 tokens in, 1235 out"
+ },
+ {
+  "t": "2026-12-19T13:47:40+00:00",
+  "run": "50494465539",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Nitish Kumar Reddy আসলে কী করে ফিনিশার হলেন?"
+  }
+ },
+ {
+  "t": "2026-12-19T13:47:55+00:00",
+  "run": "50494465539",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-19T13:48:01+00:00",
+  "run": "50494465539",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-19T13:48:03+00:00",
+  "run": "50494465539",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T13:48:23+00:00",
+  "run": "50494465539",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T13:49:03+00:00",
+  "run": "50494465539",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T13:49:04+00:00",
+  "run": "50494465539",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4695 tokens in, 69 out"
+ },
+ {
+  "t": "2026-12-19T13:49:04+00:00",
+  "run": "50494465539",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 323
+   },
+   "approved": {
+    "0": [
+     "pb189845"
+    ],
+    "1": [
+     "pb120448"
+    ],
+    "2": [
+     "pb110945",
+     "pb189845"
+    ],
+    "3": [
+     "pb189845"
+    ],
+    "4": [
+     "pb120682"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-19T13:49:29+00:00",
+  "run": "50494465539",
+  "step": "images",
+  "level": "warn",
+  "msg": "Wikipedia photo search failed for 'Nitish Kumar Reddy': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-19T13:49:32+00:00",
+  "run": "50494465539",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (22s so far, 1 video clips, 4 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-19T13:49:42+00:00",
+  "run": "50494465539",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 21.6s"
+ },
+ {
+  "t": "2026-12-19T13:49:42+00:00",
+  "run": "50494465539",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 22 seconds, 6.4 MB"
+ },
+ {
+  "t": "2026-12-19T13:49:45+00:00",
+  "run": "50494465539",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-19T14:45:00+00:00"
+ },
+ {
+  "t": "2026-12-19T13:49:45+00:00",
+  "run": "50494465539",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
