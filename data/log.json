@@ -1,58 +1,5 @@
 [
  {
-  "t": "2026-12-18T15:00:06+00:00",
-  "run": "50320097093",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Kagiso Rabada's terrifying bowling speeds and strike rates in Test cricket\" for a short video (score 100)",
-  "detail": {
-   "why": "Cricket player analysis and speed mechanics perform exceptionally well and attract high engagement in Bangladesh.",
-   "audience": "Bangladeshi cricket fans and sports youth, huge potential audience of over 500k"
-  }
- },
- {
-  "t": "2026-12-18T15:00:06+00:00",
-  "run": "50320097093",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- South Africa England Cricket - dailyrecordnews.com (dailyrecordnews.com, Fri, 18 Dec 2026): South Africa England Cricket &nbsp;&nbsp; dailyrecordnews.com\n- Kagiso Rabada Auction Price & Team - IPL 2027 - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026)\n- South Africa eight down at tea as England dominate Wanderers Test - DNE Africa (DNE Africa, Fri, 18 Dec 2026)\n- Rickelton and Rabada put South Africa firmly on top in 1st test against Bangladesh - Yakima Herald-Republic (Yakima Herald-Republic, Wed, 16 Dec 2026)\n- Kagiso Rabada Auction Price & Team - IPL 2025 - Cricbuzz (Cricbuzz, Thu, 17 Dec 2026)\n- Kagiso Rabada Auction Price & Team - IPL 2026 - Cricbuzz (Cricbuzz, Thu, 17 Dec 2026)\n- Kagiso Rabada Auction Price & Team "
-  }
- },
- {
-  "t": "2026-12-18T15:00:06+00:00",
-  "run": "50320097093",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "kagiso rabada bowling",
-    "kagiso rabada",
-    "kagiso rabada bowling action",
-    "kagiso rabada bowling action in slow motion",
-    "kagiso rabada batting",
-    "kagiso rabada press conference",
-    "kagiso rabada debut match",
-    "kagiso rabada bowling today",
-    "kagiso rabada best bowling",
-    "kagiso rabada best wickets",
-    "kagiso rabada test bowling",
-    "kagiso rabada swing bowling",
-    "kagiso rabada bowling speed",
-    "kagiso rabada bowling analysis"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T15:00:07+00:00",
-  "run": "50320097093",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-18T15:00:27+00:00",
   "run": "50320097093",
   "step": "script",
@@ -7990,6 +7937,34 @@
  {
   "t": "2026-12-19T15:42:18+00:00",
   "run": "50506320986",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T15:51:04+00:00",
+  "run": "50507230227",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T15:51:04+00:00",
+  "run": "50507230227",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T15:51:04+00:00",
+  "run": "50507230227",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-19T15:51:04+00:00",
+  "run": "50507230227",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
