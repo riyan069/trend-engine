@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-18T14:58:56+00:00",
-  "run": "50320097093",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-18T14:59:17+00:00",
-  "run": "50320097093",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-18T14:59:57+00:00",
-  "run": "50320097093",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-18T15:00:06+00:00",
-  "run": "50320097093",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7191 tokens in, 1295 out"
- },
- {
-  "t": "2026-12-18T15:00:06+00:00",
-  "run": "50320097093",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Kagiso Rabada's terrifying bowling speeds and strike rates in Test cricket\" (score 100, trend: kagiso rabada)"
- },
- {
-  "t": "2026-12-18T15:00:06+00:00",
-  "run": "50320097093",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "South Africa England Cricket - dailyrecordnews.com",
-    "Kagiso Rabada Auction Price & Team - IPL 2027 - Cricbuzz",
-    "South Africa eight down at tea as England dominate Wanderers Test - DNE Africa",
-    "Rickelton and Rabada put South Africa firmly on top in 1st test against Bangladesh - Yakima Herald-Republic",
-    "Kagiso Rabada Auction Price & Team - IPL 2025 - Cricbuzz"
-   ]
-  }
- },
- {
   "t": "2026-12-18T15:00:06+00:00",
   "run": "50320097093",
   "step": "analyse",
@@ -7999,6 +7948,48 @@
  {
   "t": "2026-12-19T15:33:18+00:00",
   "run": "50505392100",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T15:42:16+00:00",
+  "run": "50506320986",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T15:42:16+00:00",
+  "run": "50506320986",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T15:42:16+00:00",
+  "run": "50506320986",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 225 views in total"
+ },
+ {
+  "t": "2026-12-19T15:42:18+00:00",
+  "run": "50506320986",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-19T15:42:18+00:00",
+  "run": "50506320986",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-19T15:42:18+00:00",
+  "run": "50506320986",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
