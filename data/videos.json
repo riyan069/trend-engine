@@ -5940,11 +5940,11 @@
   },
   "posted": "2026-12-18T13:33:57+00:00",
   "stats": {
-   "yt_views": 17,
+   "yt_views": 18,
    "yt_likes": 3,
    "yt_comments": 1,
-   "total_views": 17,
-   "checked": "2026-12-19T07:57:05+00:00",
+   "total_views": 18,
+   "checked": "2026-12-19T11:04:08+00:00",
    "history": [
     [
      "2026-12-18T13:33:57+00:00",
@@ -5973,6 +5973,10 @@
     [
      "2026-12-19T07:57:05+00:00",
      17
+    ],
+    [
+     "2026-12-19T11:04:08+00:00",
+     18
     ]
    ]
   }
@@ -6410,7 +6414,26 @@
   "asset": "20261219-1035-3507.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261219-1035-3507.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261219-1035-3507_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-19T11:00:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-19T11:00:00+00:00",
+  "yt_id": "4DZpS5sYEto",
+  "related": {
+   "title": "Pavan Rathnayake batting: ৫ ইনিংসেই বিরাটের রেকর্ড স্পর্শ! কে এই ব্যাটার? 🤯",
+   "yt_id": "1LaIntu1tAk"
+  },
+  "posted": "2026-12-19T11:04:07+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-19T11:04:08+00:00",
+   "history": [
+    [
+     "2026-12-19T11:04:08+00:00",
+     0
+    ]
+   ]
+  }
  }
 }
