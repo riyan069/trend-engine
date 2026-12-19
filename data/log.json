@@ -1,158 +1,5 @@
 [
  {
-  "t": "2026-12-18T08:20:11+00:00",
-  "run": "50253329946",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-18T08:20:14+00:00",
-  "run": "50253329946",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 20296 tokens in, 899 out"
- },
- {
-  "t": "2026-12-18T08:20:14+00:00",
-  "run": "50253329946",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 22 of 22 scenes have clips that really fit (352 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 1371,
-    "Wikimedia Commons": 11
-   },
-   "approved": {
-    "0": [
-     "pb202749",
-     "pb203934",
-     "pb203933"
-    ],
-    "1": [
-     "pb141074",
-     "pb8140",
-     "pb1630"
-    ],
-    "2": [
-     "pb202749",
-     "pb203934",
-     "pb10783"
-    ],
-    "3": [
-     "pb52177",
-     "pb55626",
-     "pb158633"
-    ],
-    "4": [
-     "pb12963",
-     "pb65162",
-     "pb109413"
-    ],
-    "5": [
-     "pb52177",
-     "pb147704",
-     "pb122965"
-    ],
-    "6": [
-     "pb3180",
-     "pb38084",
-     "pb103"
-    ],
-    "7": [
-     "pb205468",
-     "pb251587",
-     "pb50176"
-    ],
-    "8": [
-     "pb202749",
-     "pb10827",
-     "pb141074"
-    ],
-    "9": [
-     "pb140210",
-     "pb147704",
-     "pb5264"
-    ],
-    "10": [
-     "pb202749",
-     "pb208387",
-     "pb141074"
-    ],
-    "11": [
-     "pb141074",
-     "pb202749",
-     "pb205193"
-    ],
-    "12": [
-     "pb140346",
-     "pb201013",
-     "pb201011"
-    ],
-    "13": [
-     "pb140210",
-     "pb202749",
-     "pb141074"
-    ],
-    "14": [
-     "pb31098",
-     "pb10350",
-     "pb43613"
-    ],
-    "15": [
-     "pb5264",
-     "pb158633",
-     "pb141074"
-    ],
-    "16": [
-     "pb120450",
-     "pb15748",
-     "pb120682"
-    ],
-    "17": [
-     "pb209665",
-     "pb83005",
-     "pb83004"
-    ],
-    "18": [
-     "pb5264",
-     "pb55626",
-     "pb141074"
-    ],
-    "19": [
-     "pb202749",
-     "pb5264",
-     "pb147704"
-    ],
-    "20": [
-     "pb202987",
-     "pb38084",
-     "pb736"
-    ],
-    "21": [
-     "pb326677",
-     "pb694",
-     "pb225661"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-18T08:20:33+00:00",
-  "run": "50253329946",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/22 ready (61s so far, 5 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-18T08:20:54+00:00",
-  "run": "50253329946",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 10/22 ready (125s so far, 9 video clips, 1 real photos, 0 AI pictures)"
- },
- {
   "t": "2026-12-18T08:21:14+00:00",
   "run": "50253329946",
   "step": "render",
@@ -8023,6 +7870,41 @@
  {
   "t": "2026-12-19T09:12:59+00:00",
   "run": "50469354063",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T09:21:44+00:00",
+  "run": "50470173876",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T09:21:44+00:00",
+  "run": "50470173876",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T09:21:45+00:00",
+  "run": "50470173876",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-19T09:21:45+00:00",
+  "run": "50470173876",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:00. The short video for it will be made from 15:50, so its topic is fresh (5 still to make today)"
+ },
+ {
+  "t": "2026-12-19T09:21:46+00:00",
+  "run": "50470173876",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
