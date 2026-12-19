@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-18T08:21:14+00:00",
-  "run": "50253329946",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 15/22 ready (190s so far, 10 video clips, 4 real photos, 1 AI pictures)"
- },
- {
-  "t": "2026-12-18T08:21:40+00:00",
-  "run": "50253329946",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 20/22 ready (252s so far, 13 video clips, 5 real photos, 2 AI pictures)"
- },
- {
-  "t": "2026-12-18T08:21:47+00:00",
-  "run": "50253329946",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 22/22 ready (272s so far, 15 video clips, 5 real photos, 2 AI pictures)"
- },
- {
-  "t": "2026-12-18T08:22:48+00:00",
-  "run": "50253329946",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 272.0s"
- },
- {
-  "t": "2026-12-18T08:22:48+00:00",
-  "run": "50253329946",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 272 seconds, 96.7 MB"
- },
- {
   "t": "2026-12-18T08:22:55+00:00",
   "run": "50253329946",
   "step": "plan",
@@ -7905,6 +7870,41 @@
  {
   "t": "2026-12-19T09:21:46+00:00",
   "run": "50470173876",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T09:30:36+00:00",
+  "run": "50470959812",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T09:30:36+00:00",
+  "run": "50470959812",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T09:30:36+00:00",
+  "run": "50470959812",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 225 views in total"
+ },
+ {
+  "t": "2026-12-19T09:30:36+00:00",
+  "run": "50470959812",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:00. The short video for it will be made from 15:50, so its topic is fresh (5 still to make today)"
+ },
+ {
+  "t": "2026-12-19T09:30:36+00:00",
+  "run": "50470959812",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
