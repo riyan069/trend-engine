@@ -1,74 +1,65 @@
 {
- "time": "2026-12-19T08:09:33+00:00",
- "run": "50463227286",
- "summary": "Entertainment and sports discussions dominate regional interest today, driven by massive Bollywood franchise updates and high-octane cricket moments. Tech breakthroughs, including ultra-large smartphone batteries and AI safety controversies, also capture strong inquisitive search intent among youth audiences.",
+ "time": "2026-12-19T08:55:50+00:00",
+ "run": "50467662709",
+ "summary": "Cricket milestones and major Indian cinematic franchise announcements are dominating search interest and video velocity across Bangladesh today. Audiences are reacting intensely to sports showdowns, gold market shifts, and high-engagement pop culture discussions while seeking concise factual explanations.",
  "google_trends": [
   {
-   "title": "michael rae",
-   "searches": 2000,
+   "title": "sri lanka national cricket team vs india national cricket team match scorecard",
+   "searches": 10000,
    "news": [
-    "Who is Australia's greatest slip catcher?",
-    "Australia's Travis Head steady after New Zealand finish with 384 in Adelaide Test"
+    "History beckons! Rohit Sharma eyes record no Indian has ever achieved",
+    "Decoding ODI stats of Rohit Sharma at Narendra Modi Stadium"
    ],
-   "started": "2026-12-19T05:20:00+00:00"
+   "started": "2026-12-19T08:10:00+00:00"
   },
   {
-   "title": "গোয়েন্দা",
+   "title": "sri lanka vs india",
+   "searches": 10000,
+   "news": [
+    "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
+    "Cricbuzz Live: India vs Sri Lanka, 3rd ODI | Pre-match show"
+   ],
+   "started": "2026-12-19T08:00:00+00:00"
+  },
+  {
+   "title": "sydney thunder vs sydney sixers",
    "searches": 1000,
    "news": [
-    "বিদেশি গোয়েন্দা সংস্থার সঙ্গে সম্পৃক্ততার অভিযোগে আটক ৪",
-    "ট্রেনের টিকিট ব্যবস্থাপনায় নতুন উদ্যোগ রেলওয়ের"
+    "Cricket match squads | SYT vs SYS, 6th Match, Big Bash League 2026-27",
+    "Match Predictions: Big Bash League 2026-27 - 6th Match - Sydney Thunder vs Sydney Sixers - December 19th"
    ],
-   "started": "2026-12-19T05:00:00+00:00"
+   "started": "2026-12-19T07:50:00+00:00"
+  },
+  {
+   "title": "বাজুস",
+   "searches": 500,
+   "news": [
+    "দেশে স্বর্ণের দামে বড় পতন, ভরিতে ৩ হাজার ১৫০ টাকা",
+    "দেশের বাজারে আজ সোনার ভরি কত"
+   ],
+   "started": "2026-12-19T06:20:00+00:00"
   },
   {
    "title": "ভাড়াটিয়া",
    "searches": 500,
    "news": [
     "বাসাভাড়া ২৫ হাজারের বেশি হলেই নজর পড়বে সরকারের",
-    "খুলনায় চলতি বছর ৮৮ খুন"
+    "ব্যাংক হিসাব, সম্পদ ও লোকসানের হিসাব খতিয়ে দেখবে এনবিআর"
    ],
    "started": "2026-12-19T05:50:00+00:00"
   },
   {
-   "title": "sydney thunder vs sydney sixers",
+   "title": "nasa",
    "searches": 200,
    "news": [
-    "Match Predictions: Big Bash League 2026-27 - 6th Match - Sydney Thunder vs Sydney Sixers - December 19th",
-    "THU vs SIX Dream11 Prediction Today Match 6, Big Bash League 2026-27"
+    "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
+    "NASA’s Terra satellite was designed for a 6-year mission after its 1999 launch, but by 2018 it had comple"
    ],
-   "started": "2026-12-19T07:50:00+00:00"
-  },
-  {
-   "title": "boruto two blue vortex chapter 40",
-   "searches": 200,
-   "news": [
-    "Boruto: Two Blue Vortex Is Evolving Boruto Uzumaki's Character By Making Him A Villain",
-    "Boruto’s Final Chapter of 2026 Teases a Shocking Truth About Its Hero"
-   ],
-   "started": "2026-12-19T05:50:00+00:00"
-  },
-  {
-   "title": "michael neser",
-   "searches": 200,
-   "news": [
-    "It started as a slap in the face that made Neser furious. Now this bold Aussie move is genius",
-    "Neser Turns Close Wicketkeeping Into a Bowling Weapon"
-   ],
-   "started": "2026-12-19T04:00:00+00:00"
-  },
-  {
-   "title": "কুকি-চিন ন্যাশনাল ফ্রন্ট",
-   "searches": 200,
-   "news": [
-    "ছয় দফা দাবি নিয়ে কেএনএফের নতুন ব্যাখ্যা",
-    "‘বইপাগল’ এক জসিমের জগৎ"
-   ],
-   "started": "2026-12-19T04:00:00+00:00"
+   "started": "2026-12-19T08:30:00+00:00"
   },
   {
    "title": "neel nanda",
-   "searches": 100,
+   "searches": 200,
    "news": [
     "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
     "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast"
@@ -77,7 +68,7 @@
   },
   {
    "title": "সুহানা খান",
-   "searches": 100,
+   "searches": 200,
    "news": [
     "শাহরুখের ‘কিং’ সিনেমার একাধিক দৃশ্য বাদ দিল ভারতীয় সেন্সর বোর্ড! ২২ সেকেন্ডে কী কী ছিল?",
     "নতুন বছরে ফিরছে বিলাল-দুরেফিশান জুটি"
@@ -85,277 +76,286 @@
    "started": "2026-12-19T07:00:00+00:00"
   },
   {
-   "title": "oneplus turbo 7",
+   "title": "bahrain vs bhutan",
    "searches": 100,
    "news": [
-    "OnePlus Turbo 7 is official with a 10,000mAh battery - GSMArena.com news",
-    "OnePlus launches smartphone with 200 MP camera, large 9,000 mAh battery and 185 Hz display"
+    "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
+    "Live Cricket Score, Schedule, Latest News, Stats & Videos"
    ],
-   "started": "2026-12-19T05:10:00+00:00"
+   "started": "2026-12-19T08:40:00+00:00"
+  },
+  {
+   "title": "scott boland",
+   "searches": 100,
+   "news": [
+    "Australia confirm XI for opening Test against New Zealand | ICC World Test Championship",
+    "Justin Langer airs complaint over 'confusing' move with Scott Boland in first cricket Test"
+   ],
+   "started": "2026-12-19T06:40:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 108627205,
-   "views_per_hour": 1115910,
+   "views": 109006871,
+   "views_per_hour": 1110573,
    "likes_per_1000_views": 7.3,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 129597654,
-   "views_per_hour": 598335,
+   "views": 129605538,
+   "views_per_hour": 596144,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 11020183,
-   "views_per_hour": 444080,
-   "likes_per_1000_views": 18.9,
+   "views": 11188332,
+   "views_per_hour": 436612,
+   "likes_per_1000_views": 18.8,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
    "channel": "Warner Bros.",
-   "views": 36646457,
-   "views_per_hour": 143648,
+   "views": 36650947,
+   "views_per_hour": 143211,
    "likes_per_1000_views": 7.8,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
    "channel": "ProBoiz 95",
-   "views": 4030921,
-   "views_per_hour": 60067,
+   "views": 4067536,
+   "views_per_hour": 59890,
    "likes_per_1000_views": 13.4,
    "comments_per_1000_views": 1.6
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 4799223,
-   "views_per_hour": 20284,
+   "views": 4808979,
+   "views_per_hour": 20256,
    "likes_per_1000_views": 5.5,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "KING Trailer Review | Yogi Bolta Hai",
    "channel": "YOGI BOLTA HAI",
-   "views": 1742884,
-   "views_per_hour": 18329,
+   "views": 1745150,
+   "views_per_hour": 18198,
    "likes_per_1000_views": 21.9,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 2606400,
-   "views_per_hour": 17661,
+   "views": 2616836,
+   "views_per_hour": 17635,
    "likes_per_1000_views": 7.0,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "King Shahrukh Khan Trailer REVIEW | Deeksha Sharma",
    "channel": "Filmi Indian",
-   "views": 1605760,
-   "views_per_hour": 17155,
+   "views": 1608715,
+   "views_per_hour": 17040,
    "likes_per_1000_views": 15.4,
    "comments_per_1000_views": 3.6
   },
   {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 6846131,
-   "views_per_hour": 16673,
+   "views": 6857754,
+   "views_per_hour": 16669,
    "likes_per_1000_views": 2.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "KING Trailer • Reaction",
    "channel": "thePJ",
-   "views": 1586552,
-   "views_per_hour": 16377,
+   "views": 1587547,
+   "views_per_hour": 16251,
    "likes_per_1000_views": 28.1,
    "comments_per_1000_views": 2.6
   },
   {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 5236748,
-   "views_per_hour": 13759,
+   "views": 5252669,
+   "views_per_hour": 13771,
    "likes_per_1000_views": 3.7,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "King Trailer is Shocking!",
    "channel": "FlickVerse",
-   "views": 1262603,
-   "views_per_hour": 13608,
+   "views": 1263149,
+   "views_per_hour": 13496,
    "likes_per_1000_views": 22.4,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "😱 Moto Doctor Gives Patlu a Painful Injection💉😂 Indian Theft Auto Simulator #gameplay ",
    "channel": "Offer Games",
-   "views": 4811897,
-   "views_per_hour": 12351,
+   "views": 4832004,
+   "views_per_hour": 12377,
    "likes_per_1000_views": 1.8,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "যে গান শুনে কেঁদেছে হাজারো মানুষ 😭| নিজের চিন্তা নিজে কর Ver 2 |  Joynal Zain",
    "channel": "Joynal Zain",
-   "views": 5311680,
-   "views_per_hour": 12148,
+   "views": 5314358,
+   "views_per_hour": 12132,
    "likes_per_1000_views": 2.2,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Wait… King trailer is actually GOOD?",
    "channel": "BnfTV",
-   "views": 1027984,
-   "views_per_hour": 11260,
+   "views": 1029016,
+   "views_per_hour": 11172,
    "likes_per_1000_views": 25.9,
-   "comments_per_1000_views": 2.0
+   "comments_per_1000_views": 1.9
   },
   {
    "title": "KING Trailer Review",
    "channel": "PJ Explained",
-   "views": 1005901,
-   "views_per_hour": 10742,
+   "views": 1006789,
+   "views_per_hour": 10660,
    "likes_per_1000_views": 21.4,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "Sheru Bhai কে মেরে দিলো কালো সেরু! তারপর যা ঘটলো.. | Indian Theft Auto Simulator Gameplay",
    "channel": "Pro Bangla Gamer",
-   "views": 2184623,
-   "views_per_hour": 10275,
+   "views": 2190583,
+   "views_per_hour": 10264,
    "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.0
   },
   {
-   "title": "[🔴BENGALI] Survival Stage Day 1 || Triple R Asian League II Garena Free Fire II Liquid Esports",
-   "channel": "Liquid Productions",
-   "views": 340309,
-   "views_per_hour": 9378,
-   "likes_per_1000_views": 30.8,
-   "comments_per_1000_views": 0.1
-  },
-  {
    "title": "শেরু ভাইয়ের আসল রহস্য! 😱 | Sheru Bhai Life Story & Game Backstory in Bangla | Sheru Vai |সেরু ভাই |",
    "channel": "FACT WITH NOYON",
-   "views": 219556,
-   "views_per_hour": 9275,
+   "views": 228699,
+   "views_per_hour": 9342,
    "likes_per_1000_views": 5.5,
    "comments_per_1000_views": 0.4
+  },
+  {
+   "title": "[🔴BENGALI] Survival Stage Day 1 || Triple R Asian League II Garena Free Fire II Liquid Esports",
+   "channel": "Liquid Productions",
+   "views": 340643,
+   "views_per_hour": 9182,
+   "likes_per_1000_views": 30.8,
+   "comments_per_1000_views": 0.1
   }
  ],
  "candidates": [
   {
-   "trend": "oneplus turbo 7",
-   "topic": "10,000mAh Battery Smartphone Disruption",
-   "angle": "Can a smartphone really hold a massive 10,000mAh battery without turning into a brick? An ultra-fast breakdown of how OnePlus engineered this battery tech and what it means for mobile gaming and battery life in 2026.",
+   "trend": "sri lanka national cricket team vs india national cricket team match scorecard",
+   "topic": "Rohit Sharma's record-breaking ODI chase against Sri Lanka in Ahmedabad",
+   "angle": "Breakdown of Rohit Sharma's rare world record within reach in the 3rd ODI decider, contrasting his lethal Ahmedabad strike rate with Sri Lanka's tactical bowling trap.",
    "best_format": "short",
-   "score": 37,
-   "audience": "Bangladeshi smartphone buyers, mobile gamers, and tech enthusiasts (very high search demand)",
-   "signals": "Google Trends spike in BD; specific Bangla search queries on YouTube ('oneplus turbo 7 bangla review', 'pubg test')",
-   "why": "Bangladeshi tech audiences love extreme hardware specs like giant batteries, and fresh Bangla coverage on this announced monster phone is virtually non-existent.",
+   "score": 100,
+   "audience": "Massive subcontinental cricket fanbase across Bangladesh, millions of active match followers.",
+   "signals": "Google Trends breakout with 10K+ immediate queries and extensive YouTube search auto-completes in BD.",
+   "why": "Cricket videos consistently pull our channel's highest view rates, and milestone stats provoke rapid debates among cricket fans.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
-   "topic": "The Return of Rohit Shetty's Comedy Legacy",
-   "angle": "Is Golmaal 5 capable of beating the magic of Golmaal 1 and 3, or has Bollywood slapstick humor run out of steam? A punchy retrospective debating whether modern comedy sequels can ever match vintage classics.",
+   "topic": "Golmaal franchise longevity and Rohit Shetty's comedy debate",
+   "angle": "Can pure slapstick comedy out-earn heavy action blockbusters in modern cinema? Dissecting the 20-year box-office dominance of the Golmaal franchise and asking viewers their favorite installment.",
    "best_format": "short",
-   "score": 89,
-   "audience": "Bollywood movie lovers and comedy fans across Bangladesh and West Bengal (millions of viewers)",
-   "signals": "YouTube trending #3 with over 11M views and a very high engagement rate (18.9 likes / 1k views)",
-   "why": "Comedy debates spark massive comment-section engagement without crossing any controversial or political lines.",
-   "risk": "high",
-   "from_trends": true,
-   "skipped": "political"
+   "score": 88,
+   "audience": "Bollywood cinema lovers, youth, and comedy film fans in Bangladesh.",
+   "signals": "YouTube trending with 436K+ views per hour and exceptionally high engagement (18.8 likes per 1000 views).",
+   "why": "Bollywood debates generate instant viewer comments and split audience opinions on whether franchise nostalgia still sells tickets.",
+   "risk": "low",
+   "from_trends": true
   },
   {
-   "trend": "michael neser",
-   "topic": "Genius Cricket Tricks: Close Wicketkeeping Bowling Weapon",
-   "angle": "How Michael Neser turned unusual fielding and bowling tactics into match-winning weapons in Australian cricket, from borderline boundary catches to standing up to the stumps.",
+   "trend": "বাজুস",
+   "topic": "Sudden drop in Bangladesh gold prices by BAJUS",
+   "angle": "Why gold prices plummeted over 3,150 Taka per bhori overnight: explaining the global bullion shift, US dollar fluctuations, and what it means for local buyers.",
    "best_format": "short",
-   "score": 87,
-   "audience": "Cricket lovers and youth players who revere unorthodox fielding and bowling mastery",
-   "signals": "Breakout Google Trends search in BD; YouTube suggestions for 'michael neser catch' and 'bowling action'",
-   "why": "Unbelievable fielding feats and bowling masterclasses historically generate the channel's highest retention and engagement.",
+   "score": 84,
+   "audience": "Broad adult Bangladeshi demographic, jewelry buyers, and curious economic scrollers.",
+   "signals": "500+ Google Trends search spikes and multiple top news headlines across national dailies.",
+   "why": "Gold price fluctuations directly trigger massive curiosity across Bangladeshi families, and our past gold-related short gained over 1,000 views quickly.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "neel nanda",
-   "topic": "The 'AI Chernobyl' Warning from Top Google DeepMind Scientist",
-   "angle": "Why did one of Google DeepMind's top safety researchers suddenly resign warning of an unstoppable disaster? Explaining what 'Mechanistic Interpretability' is and why AI scientists fear we don't understand how neural networks truly think.",
+   "topic": "Google DeepMind top AI safety researcher resigns with 'AI Chernobyl' warning",
+   "angle": "Why did one of the world's brightest mechanistic interpretability researchers resign from Google DeepMind, and what catastrophic safety failure is he warning humanity about?",
    "best_format": "short",
-   "score": 84,
-   "audience": "University students, developers, and tech curious youth intrigued by existential AI risks",
-   "signals": "Google Trends breakout in BD; Wikipedia search spike for কৃত্রিম বুদ্ধিমত্তা (Artificial Intelligence)",
-   "why": "High-suspense explainer about real science that creates deep curiosity in 40 seconds without any political baggage.",
+   "score": 79,
+   "audience": "Tech enthusiasts, students, and curious general viewers fascinated by AI developments.",
+   "signals": "Google Trends breakout with worldwide tech headlines covering his dramatic resignation.",
+   "why": "Explaining complex AI safety drama in simple Bangla fills a clear content vacuum where BD creators haven't posted yet.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "scott boland",
+   "topic": "Scott Boland's historic Test bowling strike-rate and selection paradox",
+   "angle": "The statistical miracle of Scott Boland: analyzing how a bowler with one of the lowest bowling averages in modern Test cricket struggles to find a permanent spot in Australia's starting XI.",
+   "best_format": "short",
+   "score": 76,
+   "audience": "Hardcore cricket analytics lovers and pace bowling fans in Bangladesh.",
+   "signals": "Google Trends rising queries and controversy regarding Australia's team selection in the World Test Championship.",
+   "why": "Our channel's best-performing videos focus heavily on fast bowling mechanics and surprising cricket data.",
    "risk": "high",
    "from_trends": true,
    "skipped": "political"
   },
   {
    "trend": "Bike Ambulance Dada - Trailer | Dev | Rukmini | Vinay M Mudgil | @NandyMovies | This Christmas",
-   "topic": "The Real Story Behind Bike Ambulance Dada",
-   "angle": "The incredible true story of Karimul Haque, the tea garden worker who saved thousands of lives on a motorbike and inspired Dev's grand cinematic tribute.",
-   "best_format": "short",
-   "score": 81,
-   "audience": "Fans of Bengali cinema, Dev followers, and inspirational real-life story buffs across BD and Bengal",
-   "signals": "YouTube trending video with high engagement (27.5 likes and 2.2 comments per 1k views)",
-   "why": "Real-life humanitarian heroism told via cinematic trivia resonates strongly with Bengali audiences and drives emotional shares.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "boruto two blue vortex chapter 40",
-   "topic": "Boruto's Evolution: Hero Turning into a Complex Villain?",
-   "angle": "How Boruto: Two Blue Vortex completely flipped the Naruto universe by turning its titular protagonist into a ruthless rogue ninja, sparking intense debate on whether he has surpassed Naruto's legacy.",
-   "best_format": "short",
-   "score": 79,
-   "audience": "Bangladeshi anime, manga, and gaming fans",
-   "signals": "Google Trends breakout in BD with active YouTube spoiler searches",
-   "why": "Anime audiences in Bangladesh are fiercely passionate commenters who love character comparisons and unexpected plot flips.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "michael rae",
-   "topic": "Australia vs New Zealand Slip Catching Physics",
-   "angle": "What makes an elite slip fielder? A fast-paced breakdown of reaction time, peripheral vision, and the physical science behind jaw-dropping slip catches in modern Test cricket.",
-   "best_format": "short",
-   "score": 87,
-   "audience": "Die-hard cricket fans following international Test cricket and fielding masteries",
-   "signals": "Google Trends #1 spot in BD with over 2,000 searches",
-   "why": "Capitalizes on the #1 Google search trend using pure fielding biomechanics and cricket trivia that fits our top-performing sports niche.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "পরীমনি",
-   "topic": "Dhallywood Screen Presence: Commercial Stardom vs Method Acting",
-   "angle": "Analyzing Pori Moni's cinematic transition from typical commercial masala heroines to gritty OTT and character-driven cinema: Is she underappreciated as an actor? End with an audience vote.",
+   "topic": "The incredible real-life story behind Dev's 'Bike Ambulance Dada'",
+   "angle": "The inspiring true story of Padma Shri Karimul Haque, who saved over 5,000 lives using his motorbike as an ambulance, and how Tollywood adapted his journey.",
    "best_format": "short",
    "score": 73,
-   "audience": "Bangladeshi pop culture and Dhallywood cinema followers",
-   "signals": "High daily traffic on Bangla Wikipedia (625 views yesterday)",
-   "why": "A focused evaluation of filmography and acting performance triggers passionate debates without touching personal lives or sensational gossip.",
-   "risk": "medium",
+   "audience": "Kolkata Bangla cinema fans and emotional real-life hero story consumers in Bangladesh.",
+   "signals": "YouTube trending video with impressive engagement metrics (27.4 likes per 1000 views).",
+   "why": "Human-interest hero stories translated from cinema trailers generate deep emotional resonance and positive shares without touching political friction.",
+   "risk": "high",
+   "from_trends": true,
+   "skipped": "political"
+  },
+  {
+   "trend": "Godzilla x Kong: Supernova | Official Teaser Trailer",
+   "topic": "Monsterverse Supernova lore and Titan hierarchy debate",
+   "angle": "Godzilla vs Kong: who actually commands the Titans in Supernova? Breaking down the visual clues, new subterranean threats, and asking viewers who will stand victorious.",
+   "best_format": "short",
+   "score": 71,
+   "audience": "Pop culture fans, Hollywood blockbuster followers, and young sci-fi enthusiasts.",
+   "signals": "YouTube trending video pulling over 143K views per hour with global teaser virality.",
+   "why": "Monster showdown debates spark enthusiastic comments among teen and young adult audiences who love fantasy power comparisons.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "জামদানি",
+   "topic": "The centuries-old artisanal craft and secret geometry of Dhakai Jamdani",
+   "angle": "Why authentic Dhakai Jamdani takes up to a year to weave and commands exorbitant prices: the lost Mughal technique surviving in Narayanganj.",
+   "best_format": "short",
+   "score": 67,
+   "audience": "Cultural history enthusiasts, handloom admirers, and general Bangladeshi curious viewers.",
+   "signals": "Top-trending cultural article on Bangla Wikipedia yesterday with 337 organic reads.",
+   "why": "Deep heritage curiosity videos deliver strong watch duration and evergreen algorithm retention when presented with crisp visual storytelling.",
+   "risk": "low",
    "from_trends": true
   }
  ],
- "made": "long",
- "chosen": "Australia vs New Zealand Slip Catching Physics"
+ "made": "short",
+ "chosen": "Rohit Sharma's record-breaking ODI chase against Sri Lanka in Ahmedabad"
 }

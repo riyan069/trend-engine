@@ -1,315 +1,5 @@
 [
  {
-  "t": "2026-12-18T07:29:09+00:00",
-  "run": "50248395740",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T07:29:09+00:00",
-  "run": "50248395740",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T07:29:09+00:00",
-  "run": "50248395740",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-18T07:29:09+00:00",
-  "run": "50248395740",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T07:37:55+00:00",
-  "run": "50249627218",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T07:37:55+00:00",
-  "run": "50249627218",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T07:37:55+00:00",
-  "run": "50249627218",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-18T07:37:55+00:00",
-  "run": "50249627218",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T07:46:40+00:00",
-  "run": "50250842778",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T07:46:40+00:00",
-  "run": "50250842778",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T07:46:40+00:00",
-  "run": "50250842778",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 9 recent videos: 2,650 views in total"
- },
- {
-  "t": "2026-12-18T07:46:40+00:00",
-  "run": "50250842778",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-18T07:46:40+00:00",
-  "run": "50250842778",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T07:55:38+00:00",
-  "run": "50252066250",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T07:55:38+00:00",
-  "run": "50252066250",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T07:55:38+00:00",
-  "run": "50252066250",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-18T07:55:38+00:00",
-  "run": "50252066250",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-18T08:04:29+00:00",
-  "run": "50253329946",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-18T08:04:29+00:00",
-  "run": "50253329946",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-18T08:04:29+00:00",
-  "run": "50253329946",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-18T08:04:29+00:00",
-  "run": "50253329946",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "বাংলাদেশ প্রতিদিন (1,000+)",
-    "jacob duffy (1,000+)",
-    "australia vs sri lanka (1,000+)",
-    "পদ্মা সেতু (500+)",
-    "redmi pad 3 (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T08:04:30+00:00",
-  "run": "50253329946",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,353,191/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (671,562/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (157,843/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (78,808/h)",
-    "Avengers: Doomsday | In Theaters December 18 (77,665/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T08:04:30+00:00",
-  "run": "50253329946",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "প্রিয়ন্তী উর্বী (898)",
-    "বাংলা ভাষা (805)",
-    "পরীমনি (679)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (650)",
-    "তৃতীয় সহস্রাব্দ (595)"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T08:04:31+00:00",
-  "run": "50253329946",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "বাংলাদেশ প্রতিদিন": 10,
-    "jacob duffy": 10,
-    "australia vs sri lanka": 10,
-    "পদ্মা সেতু": 10,
-    "redmi pad 3": 10,
-    "ইশরাক হোসেন": 10,
-    "honor x90 pro max": 7,
-    "travis head": 10,
-    "ক্রিস্তিয়ানো রোনালদো": 10,
-    "australia women's national cricket team vs sri lanka women's national cricket team match scorecard": 4
-   }
-  }
- },
- {
-  "t": "2026-12-18T08:06:10+00:00",
-  "run": "50253329946",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7205 tokens in, 1616 out"
- },
- {
-  "t": "2026-12-18T08:06:10+00:00",
-  "run": "50253329946",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Cristiano Ronaldo's 991st career goal and all-time header record\" (score 100, trend: ক্রিস্তিয়ানো রোনালদো)"
- },
- {
-  "t": "2026-12-18T08:06:10+00:00",
-  "run": "50253329946",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 7 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "রোনালদোর বিরুদ্ধে বর্ণবৈষম্যের অভিযোগ - Tsports",
-    "জোড়া গোলের নৈপুণ্যে উদ্ভাসিত রোনালদো - Bangla Tribune",
-    "৯৯১ গোলের মাইলফলকে রোনালদো, ছুঁলেন হেডে সর্বোচ্চ গোলের বিশ্বরেকর্ড - দ্য ডেইলি স্টার বাংলা",
-    "নিরাপত্তাকর্মীকে কি সত্যিই ‘বেঁটে ও মোটা’ বলে অপমান করেছেন রোনালদো - Risingbd.com",
-    "রোনালদোর বিরুদ্ধে বর্ণবৈষম্যের অভিযোগ - Times Today"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T08:06:10+00:00",
-  "run": "50253329946",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Cristiano Ronaldo's 991st career goal and all-time header record\" for a long video (score 100)",
-  "detail": {
-   "why": "Sports milestones featuring global icons like Ronaldo consistently achieve the highest retention and viral sharing among Bangladeshi youth.",
-   "audience": "Massive football fans, CR7 loyalists, and general sports viewers in Bangladesh (est. 5M+ addressable market)."
-  }
- },
- {
-  "t": "2026-12-18T08:06:10+00:00",
-  "run": "50253329946",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- রোনালদোর বিরুদ্ধে বর্ণবৈষম্যের অভিযোগ - Tsports (Tsports, Thu, 17 Dec 2026)\n- জোড়া গোলের নৈপুণ্যে উদ্ভাসিত রোনালদো - Bangla Tribune (Bangla Tribune, Thu, 17 Dec 2026)\n- ৯৯১ গোলের মাইলফলকে রোনালদো, ছুঁলেন হেডে সর্বোচ্চ গোলের বিশ্বরেকর্ড - দ্য ডেইলি স্টার বাংলা (দ্য ডেইলি স্টার বাংলা, Thu, 17 Dec 2026)\n- নিরাপত্তাকর্মীকে কি সত্যিই ‘বেঁটে ও মোটা’ বলে অপমান করেছেন রোনালদো - Risingbd.com (Risingbd.com, Thu, 17 Dec 2026)\n- রোনালদোর বিরুদ্ধে বর্ণবৈষম্যের অভিযোগ - Times Today (Times Today, Thu, 17 Dec 2026)\n- নিরাপত্তাকর্মীকে ‘বেটে’ ‘মোটা’ বলে বিপাকে রোনালদো - দৈনিক আগামীর সময় (দৈনিক আগামীর সময়, Thu, 17 Dec 2026)\n- জোড়া গোলে হাজারের আরও কাছে রোনালদো - Tsports (Tsports, Thu, 17 Dec 2026)"
-  }
- },
- {
-  "t": "2026-12-18T08:06:10+00:00",
-  "run": "50253329946",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "ক্রিস্তিয়ানো রোনালদো",
-    "ক্রিস্তিয়ানো রোনালদো গোল",
-    "ক্রিস্টিয়ানো রোনালদো",
-    "ক্রিস্টিয়ানো রোনালদোর খেলা",
-    "ক্রিস্টিয়ানো রোনালদোর গান",
-    "ক্রিস্টিয়ানো রোনালদোর ভিডিও",
-    "ক্রিস্টিয়ানো রোনালদো ইউটিউব চ্যানেল",
-    "ক্রিস্টিয়ানো রোনালদো ফুটবল খেলা",
-    "ক্রিস্টিয়ানো রোনালদো তিক্তক",
-    "ক্রিস্টিয়ানো রোনালদো গান",
-    "cristiano ronaldo best career goals",
-    "cr7 career goals",
-    "cristiano ronaldo biggest key to success",
-    "cristiano ronaldo every year goals",
-    "cristiano ronaldo starting career"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T08:06:11+00:00",
-  "run": "50253329946",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-18T08:06:34+00:00",
-  "run": "50253329946",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-18T08:08:27+00:00",
-  "run": "50253329946",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4131 tokens in, 4520 out"
- },
- {
   "t": "2026-12-18T08:08:27+00:00",
   "run": "50253329946",
   "step": "script",
@@ -8000,6 +7690,342 @@
  {
   "t": "2026-12-19T08:45:49+00:00",
   "run": "50466857831",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T08:54:27+00:00",
+  "run": "50467662709",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T08:54:27+00:00",
+  "run": "50467662709",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T08:54:27+00:00",
+  "run": "50467662709",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-19T08:54:27+00:00",
+  "run": "50467662709",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "sri lanka national cricket team vs india national cricket team match scorecard (10,000+)",
+    "sri lanka vs india (10,000+)",
+    "sydney thunder vs sydney sixers (1,000+)",
+    "বাজুস (500+)",
+    "ভাড়াটিয়া (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T08:54:28+00:00",
+  "run": "50467662709",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,110,573/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (596,144/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (436,612/h)",
+    "Godzilla x Kong: Supernova | Official Teaser Trailer (143,211/h)",
+    "Testing Secret Minecraft Abandoned Myths That Are Actually R (59,890/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T08:54:28+00:00",
+  "run": "50467662709",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বাংলা ভাষা (931)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (792)",
+    "বুলু ফিল্ম (757)",
+    "ওসমান হাদি (753)",
+    "কাজী নজরুল ইসলাম (703)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T08:54:29+00:00",
+  "run": "50467662709",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "sri lanka national cricket team vs india national cricket team match scorecard": 10,
+    "sri lanka vs india": 10,
+    "sydney thunder vs sydney sixers": 10,
+    "বাজুস": 10,
+    "ভাড়াটিয়া": 10,
+    "nasa": 10,
+    "neel nanda": 10,
+    "সুহানা খান": 10,
+    "bahrain vs bhutan": 8,
+    "scott boland": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-19T08:55:50+00:00",
+  "run": "50467662709",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7508 tokens in, 1543 out"
+ },
+ {
+  "t": "2026-12-19T08:55:50+00:00",
+  "run": "50467662709",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Rohit Sharma's record-breaking ODI chase against Sri Lanka in Ahmedabad\" (score 100, trend: sri lanka national cricket team vs india national cricket team match scorecard)"
+ },
+ {
+  "t": "2026-12-19T08:55:50+00:00",
+  "run": "50467662709",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 8 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Ireland Women Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+    "United Arab Emirates Women Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+    "zimbabwe women - Cricbuzz",
+    "scotland women - Cricbuzz",
+    "No result, পূর্ণাঙ্গ স্কোরকার্ড, ধারাভাষ্য, , ICC Women's World Cup - বিডিক্রিকটাইম"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T08:55:50+00:00",
+  "run": "50467662709",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Rohit Sharma's record-breaking ODI chase against Sri Lanka in Ahmedabad\" for a short video (score 100)",
+  "detail": {
+   "why": "Cricket videos consistently pull our channel's highest view rates, and milestone stats provoke rapid debates among cricket fans.",
+   "audience": "Massive subcontinental cricket fanbase across Bangladesh, millions of active match followers."
+  }
+ },
+ {
+  "t": "2026-12-19T08:55:50+00:00",
+  "run": "50467662709",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Ireland Women Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Sat, 19 Dec 2026)\n- United Arab Emirates Women Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Sat, 19 Dec 2026)\n- zimbabwe women - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026): zimbabwe women &nbsp;&nbsp; Cricbuzz\n- scotland women - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026): scotland women &nbsp;&nbsp; Cricbuzz\n- No result, পূর্ণাঙ্গ স্কোরকার্ড, ধারাভাষ্য, , ICC Women's World Cup - বিডিক্রিকটাইম (বিডিক্রিকটাইম, Thu, 17 Dec 2026)\n- Kuwait won by 3 wickets, পূর্ণাঙ্গ স্কোরকার্ড, ধারাভাষ্য, , ICC Cricket World Cup Qualifier Play off - বিডিক্রিকটাইম (বিডিক্রিকটাইম, Thu, 17 Dec 2026)\n- Sudurpaschim Royals won "
+  }
+ },
+ {
+  "t": "2026-12-19T08:55:51+00:00",
+  "run": "50467662709",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "sri lanka national cricket team vs india national cricket team match scorecard",
+    "rohit sharma 264 odi match",
+    "rohit sharma 209 innings",
+    "rohit sharma 264 batting",
+    "rohit sharma last odi century"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-19T08:55:54+00:00",
+  "run": "50467662709",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-19T08:57:45+00:00",
+  "run": "50467662709",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4353 tokens in, 1358 out"
+ },
+ {
+  "t": "2026-12-19T08:57:45+00:00",
+  "run": "50467662709",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Sri Lanka vs India: আহমেদাবাদে কি বিশ্বরেকর্ড গড়বেন হিটম্যান? 😱"
+  }
+ },
+ {
+  "t": "2026-12-19T08:58:23+00:00",
+  "run": "50467662709",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-19T08:58:25+00:00",
+  "run": "50467662709",
+  "step": "footage",
+  "level": "info",
+  "msg": "Found 6 free-licensed clips of Rohit Sharma on Wikimedia Commons"
+ },
+ {
+  "t": "2026-12-19T09:01:41+00:00",
+  "run": "50467662709",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4799 tokens in, 227 out"
+ },
+ {
+  "t": "2026-12-19T09:01:41+00:00",
+  "run": "50467662709",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 346,
+    "Wikimedia Commons": 5
+   },
+   "approved": {
+    "0": [
+     "wc150273297",
+     "wc150273027",
+     "pb189845"
+    ],
+    "1": [
+     "pb189845",
+     "pb110945"
+    ],
+    "2": [
+     "pb189845",
+     "wc150273297",
+     "wc150273027"
+    ],
+    "3": [
+     "wc150273297",
+     "wc150273027",
+     "pb189845"
+    ],
+    "4": [
+     "wc150273297",
+     "wc150273027",
+     "pb110945",
+     "pb189845"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-19T09:01:41+00:00",
+  "run": "50467662709",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-19T09:01:50+00:00",
+  "run": "50467662709",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-19T09:01:55+00:00",
+  "run": "50467662709",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-19T09:02:26+00:00",
+  "run": "50467662709",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:2015 CWC I v UAE 02-28 Sharma (01) (cropped).JPG: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-19T09:02:56+00:00",
+  "run": "50467662709",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:2015 CWC I v UAE 02-28 Sharma (11) (cropped).JPG: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-19T09:02:58+00:00",
+  "run": "50467662709",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-19T09:03:29+00:00",
+  "run": "50467662709",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:2015 CWC I v UAE 02-28 Sharma (01) (cropped).JPG: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-19T09:03:58+00:00",
+  "run": "50467662709",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:2015 CWC I v UAE 02-28 Sharma (11) (cropped).JPG: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discus"
+ },
+ {
+  "t": "2026-12-19T09:04:04+00:00",
+  "run": "50467662709",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (27s so far, 1 video clips, 4 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-19T09:04:11+00:00",
+  "run": "50467662709",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 27.1s"
+ },
+ {
+  "t": "2026-12-19T09:04:11+00:00",
+  "run": "50467662709",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 27 seconds, 5.4 MB"
+ },
+ {
+  "t": "2026-12-19T09:04:13+00:00",
+  "run": "50467662709",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-19T09:45:00+00:00"
+ },
+ {
+  "t": "2026-12-19T09:04:13+00:00",
+  "run": "50467662709",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
