@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-18T13:42:53+00:00",
-  "run": "50307423263",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "পর্যটক": 10,
-    "সাকিব আল হাসান": 10,
-    "kagiso rabada": 10,
-    "ভিসা": 10,
-    "sri lanka women's national cricket team": 7,
-    "bcb told stop shakib noc": 3,
-    "17": 10,
-    "roblox replay": 10,
-    "udta teer movie": 10,
-    "wiaan mulder": 10
-   }
-  }
- },
- {
-  "t": "2026-12-18T13:45:16+00:00",
-  "run": "50307423263",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7046 tokens in, 1576 out"
- },
- {
-  "t": "2026-12-18T13:45:16+00:00",
-  "run": "50307423263",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Kagiso Rabada's explosive strike rate and elite fast-bowling biomechanics\" (score 97, trend: kagiso rabada)"
- },
- {
-  "t": "2026-12-18T13:45:17+00:00",
-  "run": "50307423263",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "South Africa England Cricket - Athens Daily Review",
-    "Kagiso Rabada Auction Price & Team - IPL 2027 - Cricbuzz",
-    "South Africa eight down at tea as England dominate Wanderers Test - DNE Africa",
-    "Rickelton and Rabada put South Africa firmly on top in 1st test against Bangladesh - Yakima Herald-Republic",
-    "England reduce South Africa to 125-8 in first innings in Johannesburg - The Straits Times"
-   ]
-  }
- },
- {
   "t": "2026-12-18T13:45:17+00:00",
   "run": "50307423263",
   "step": "analyse",
@@ -7988,6 +7937,34 @@
  {
   "t": "2026-12-19T14:16:03+00:00",
   "run": "50497677511",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T14:25:16+00:00",
+  "run": "50498560961",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T14:25:16+00:00",
+  "run": "50498560961",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T14:25:16+00:00",
+  "run": "50498560961",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-19T14:25:16+00:00",
+  "run": "50498560961",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
