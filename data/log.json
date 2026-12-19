@@ -2,46 +2,6 @@
  {
   "t": "2026-12-18T14:54:18+00:00",
   "run": "50320097093",
-  "step": "upload",
-  "level": "info",
-  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
- },
- {
-  "t": "2026-12-18T14:54:18+00:00",
-  "run": "50320097093",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2026-12-18T14:54:18+00:00",
-  "run": "50320097093",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-18T14:54:18+00:00",
-  "run": "50320097093",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "ভারত (1,000+)",
-    "জিম্মি (1,000+)",
-    "kagiso rabada (500+)",
-    "বরিশাল বিশ্ববিদ্যালয় (200+)",
-    "sri lanka national cricket team (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T14:54:18+00:00",
-  "run": "50320097093",
   "step": "trends",
   "level": "info",
   "msg": "YouTube trending BD: 50 videos",
@@ -8043,6 +8003,34 @@
  {
   "t": "2026-12-19T14:57:05+00:00",
   "run": "50501203968",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T15:05:53+00:00",
+  "run": "50502622555",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T15:05:53+00:00",
+  "run": "50502622555",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T15:05:53+00:00",
+  "run": "50502622555",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-19T15:05:53+00:00",
+  "run": "50502622555",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
