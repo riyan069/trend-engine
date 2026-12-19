@@ -1,65 +1,5 @@
 [
  {
-  "t": "2026-12-18T11:11:12+00:00",
-  "run": "50283026292",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,317,541/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (661,090/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (602,852/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (155,832/h)",
-    "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11 (77,554/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T11:11:12+00:00",
-  "run": "50283026292",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "প্রিয়ন্তী উর্বী (898)",
-    "বাংলা ভাষা (805)",
-    "পরীমনি (679)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (650)",
-    "তৃতীয় সহস্রাব্দ (595)"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T11:11:13+00:00",
-  "run": "50283026292",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "ইশরাক হোসেন": 10,
-    "adelaide strikers vs melbourne stars": 10,
-    "বাংলাদেশের পররাষ্ট্রমন্ত্রী": 10,
-    "হাঁস": 10,
-    "ঢাকা": 10,
-    "paul walter": 10,
-    "jofra archer": 10,
-    "সাকিব আল হাসান": 10,
-    "peter siddle": 10,
-    "14": 10
-   }
-  }
- },
- {
-  "t": "2026-12-18T11:14:08+00:00",
-  "run": "50283026292",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7154 tokens in, 1646 out"
- },
- {
   "t": "2026-12-18T11:14:08+00:00",
   "run": "50283026292",
   "step": "analyse",
@@ -8009,6 +7949,34 @@
  {
   "t": "2026-12-19T12:03:12+00:00",
   "run": "50484928899",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T12:11:58+00:00",
+  "run": "50485753230",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T12:11:58+00:00",
+  "run": "50485753230",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T12:11:58+00:00",
+  "run": "50485753230",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:30. The short video for it will be made from 18:20, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-19T12:11:58+00:00",
+  "run": "50485753230",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
