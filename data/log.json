@@ -1,64 +1,5 @@
 [
  {
-  "t": "2026-12-18T12:23:40+00:00",
-  "run": "50294092194",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Toyota recreates Peter Siddle’s Ashes birthday hat-trick in new ‘Legendary Moments’ campaign via Gemba - Campaign Brief",
-    "Toyota Recreates Peter Siddle’s Birthday Hat-Trick In Fun Spot - B&T",
-    "Peter Siddle Auction Price & Team - IPL 2018 - Cricbuzz",
-    "Peter Siddle Leads Melbourne Stars After Stoinis Injury - www.suaralandak.co.id",
-    "Peter Siddle's birthday hat-trick immortalised in ad - 7NEWS"
-   ]
-  }
- },
- {
-  "t": "2026-12-18T12:23:40+00:00",
-  "run": "50294092194",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Peter Siddle's Iconic Ashes Birthday Hat-Trick Legacy\" for a short video (score 98)",
-  "detail": {
-   "why": "Our past channel winners are all cricket fast-bowling mechanics and stunning moments, making this legendary bowling feat an ideal fit.",
-   "audience": "Cricket enthusiasts, pace bowling aficionados, and Ashes nostalgia followers in BD (2M+ demographic)"
-  }
- },
- {
-  "t": "2026-12-18T12:23:40+00:00",
-  "run": "50294092194",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Toyota recreates Peter Siddle’s Ashes birthday hat-trick in new ‘Legendary Moments’ campaign via Gemba - Campaign Brief (Campaign Brief, Thu, 17 Dec 2026)\n- Toyota Recreates Peter Siddle’s Birthday Hat-Trick In Fun Spot - B&T (B&T, Thu, 17 Dec 2026)\n- Peter Siddle Auction Price & Team - IPL 2018 - Cricbuzz (Cricbuzz, Thu, 17 Dec 2026)\n- Peter Siddle Leads Melbourne Stars After Stoinis Injury - www.suaralandak.co.id (www.suaralandak.co.id, Fri, 18 Dec 2026)\n- Peter Siddle's birthday hat-trick immortalised in ad - 7NEWS (7NEWS, Thu, 17 Dec 2026)\n- Big blow for Melbourne Stars! Marcus Stoinis ruled out of BBL 2026/27 - Yahoo Sports (Yahoo Sports, Tue, 15 Dec 2026)\n- 'Need help' - Peter Siddle on leading Melbourne "
-  }
- },
- {
-  "t": "2026-12-18T12:23:41+00:00",
-  "run": "50294092194",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "peter siddle bowling",
-    "peter siddle",
-    "peter siddle hat trick",
-    "peter siddle bowling action",
-    "peter siddle best bowling",
-    "peter siddle bowling speed",
-    "peter siddle bowling psl",
-    "peter siddle banana",
-    "peter siddle fastest ball",
-    "peter siddle ashes 2019",
-    "peter siddle birthday hat trick"
-   ]
-  }
- },
- {
   "t": "2026-12-18T12:25:52+00:00",
   "run": "50294092194",
   "step": "script",
@@ -7975,6 +7916,34 @@
  {
   "t": "2026-12-19T13:07:39+00:00",
   "run": "50491022033",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T13:16:28+00:00",
+  "run": "50491918700",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T13:16:28+00:00",
+  "run": "50491918700",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T13:16:28+00:00",
+  "run": "50491918700",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-19T13:16:28+00:00",
+  "run": "50491918700",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
