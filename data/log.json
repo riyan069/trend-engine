@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-18T12:25:52+00:00",
-  "run": "50294092194",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4276 tokens in, 1347 out"
- },
- {
-  "t": "2026-12-18T12:25:52+00:00",
-  "run": "50294092194",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Peter Siddle Hat Trick: জন্মদিনের ঐতিহাসিক হ্যাটট্রিক! 😱"
-  }
- },
- {
-  "t": "2026-12-18T12:26:10+00:00",
-  "run": "50294092194",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-18T12:26:15+00:00",
-  "run": "50294092194",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
   "t": "2026-12-18T12:26:18+00:00",
   "run": "50294092194",
   "step": "footage",
@@ -7944,6 +7913,34 @@
  {
   "t": "2026-12-19T13:16:28+00:00",
   "run": "50491918700",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T13:25:17+00:00",
+  "run": "50492772121",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T13:25:17+00:00",
+  "run": "50492772121",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T13:25:18+00:00",
+  "run": "50492772121",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:45. The short video for it will be made from 19:35, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-19T13:25:18+00:00",
+  "run": "50492772121",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
