@@ -1,59 +1,5 @@
 [
  {
-  "t": "2026-12-18T15:07:24+00:00",
-  "run": "50320097093",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 3 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 334,
-    "Wikimedia Commons": 12
-   },
-   "approved": {
-    "2": [
-     "pb189845"
-    ],
-    "3": [
-     "pb110945",
-     "pb189845"
-    ],
-    "4": [
-     "pb110945",
-     "pb189845"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-18T15:08:08+00:00",
-  "run": "50320097093",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (28s so far, 1 video clips, 4 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-18T15:08:17+00:00",
-  "run": "50320097093",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 27.6s"
- },
- {
-  "t": "2026-12-18T15:08:17+00:00",
-  "run": "50320097093",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 28 seconds, 7.0 MB"
- },
- {
-  "t": "2026-12-18T15:08:19+00:00",
-  "run": "50320097093",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-18T16:00:00+00:00"
- },
- {
   "t": "2026-12-18T15:08:19+00:00",
   "run": "50320097093",
   "step": "end",
@@ -7962,6 +7908,41 @@
  {
   "t": "2026-12-19T16:27:28+00:00",
   "run": "50511006546",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T16:36:22+00:00",
+  "run": "50511917256",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T16:36:22+00:00",
+  "run": "50511917256",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T16:36:22+00:00",
+  "run": "50511917256",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 1,055 views in total"
+ },
+ {
+  "t": "2026-12-19T16:36:22+00:00",
+  "run": "50511917256",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-19T16:36:22+00:00",
+  "run": "50511917256",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
