@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-18T13:45:42+00:00",
-  "run": "50307423263",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-18T13:49:27+00:00",
-  "run": "50307423263",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4373 tokens in, 1511 out"
- },
- {
-  "t": "2026-12-18T13:49:27+00:00",
-  "run": "50307423263",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "Kagiso Rabada Bowling Action কেন এত বিধ্বংসী? 😱"
-  }
- },
- {
-  "t": "2026-12-18T13:50:00+00:00",
-  "run": "50307423263",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-18T13:50:02+00:00",
-  "run": "50307423263",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
   "t": "2026-12-18T13:50:07+00:00",
   "run": "50307423263",
   "step": "footage",
@@ -7944,6 +7906,41 @@
  {
   "t": "2026-12-19T14:34:06+00:00",
   "run": "50499477196",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-19T14:42:51+00:00",
+  "run": "50500349658",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-19T14:42:51+00:00",
+  "run": "50500349658",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-19T14:42:52+00:00",
+  "run": "50500349658",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 9 recent videos: 2,711 views in total"
+ },
+ {
+  "t": "2026-12-19T14:42:52+00:00",
+  "run": "50500349658",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-19T14:42:52+00:00",
+  "run": "50500349658",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
