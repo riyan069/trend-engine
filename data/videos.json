@@ -5462,11 +5462,11 @@
   },
   "posted": "2026-12-17T18:16:59+00:00",
   "stats": {
-   "yt_views": 705,
-   "yt_likes": 10,
+   "yt_views": 851,
+   "yt_likes": 12,
    "yt_comments": 0,
-   "total_views": 705,
-   "checked": "2026-12-19T10:30:16+00:00",
+   "total_views": 851,
+   "checked": "2026-12-19T13:34:15+00:00",
    "history": [
     [
      "2026-12-17T18:17:32+00:00",
@@ -5523,6 +5523,10 @@
     [
      "2026-12-19T10:30:16+00:00",
      705
+    ],
+    [
+     "2026-12-19T13:34:15+00:00",
+     851
     ]
    ]
   }
@@ -5715,7 +5719,7 @@
    "yt_likes": 5,
    "yt_comments": 1,
    "total_views": 13,
-   "checked": "2026-12-19T10:30:16+00:00",
+   "checked": "2026-12-19T13:34:15+00:00",
    "history": [
     [
      "2026-12-18T09:49:38+00:00",
@@ -5751,6 +5755,10 @@
     ],
     [
      "2026-12-19T10:30:16+00:00",
+     13
+    ],
+    [
+     "2026-12-19T13:34:15+00:00",
      13
     ]
    ]
@@ -6263,11 +6271,11 @@
   },
   "posted": "2026-12-18T16:01:59+00:00",
   "stats": {
-   "yt_views": 96,
-   "yt_likes": 4,
+   "yt_views": 104,
+   "yt_likes": 6,
    "yt_comments": 0,
-   "total_views": 96,
-   "checked": "2026-12-19T10:30:16+00:00",
+   "total_views": 104,
+   "checked": "2026-12-19T13:34:15+00:00",
    "history": [
     [
      "2026-12-18T16:01:59+00:00",
@@ -6296,6 +6304,10 @@
     [
      "2026-12-19T10:30:16+00:00",
      96
+    ],
+    [
+     "2026-12-19T13:34:15+00:00",
+     104
     ]
    ]
   }
@@ -6690,7 +6702,26 @@
   "asset": "20261219-1225-9909.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261219-1225-9909.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261219-1225-9909_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-19T13:30:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-19T13:30:00+00:00",
+  "yt_id": "ZfcYJusifvo",
+  "related": {
+   "title": "Pavan Rathnayake batting: ৫ ইনিংসেই বিরাটের রেকর্ড স্পর্শ! কে এই ব্যাটার? 🤯",
+   "yt_id": "1LaIntu1tAk"
+  },
+  "posted": "2026-12-19T13:34:15+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-19T13:34:15+00:00",
+   "history": [
+    [
+     "2026-12-19T13:34:15+00:00",
+     0
+    ]
+   ]
+  }
  }
 }
