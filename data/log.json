@@ -1,90 +1,5 @@
 [
  {
-  "t": "2026-12-19T14:55:42+00:00",
-  "run": "50501203968",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-19T14:55:42+00:00",
-  "run": "50501203968",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 5519 tokens in, 233 out"
- },
- {
-  "t": "2026-12-19T14:55:42+00:00",
-  "run": "50501203968",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 294
-   },
-   "approved": {
-    "0": [
-     "wc165688551",
-     "wc193048498",
-     "pb5264",
-     "pb147704"
-    ],
-    "1": [
-     "pb202749",
-     "pb147704",
-     "pb202759",
-     "pb5264"
-    ],
-    "2": [
-     "wc165688551",
-     "wc193048498",
-     "pb158633",
-     "pb5264"
-    ],
-    "3": [
-     "pb158633",
-     "pb5264",
-     "pb52177",
-     "pb208387"
-    ],
-    "4": [
-     "pb208387",
-     "pb202749",
-     "pb158633",
-     "pb5264"
-    ],
-    "5": [
-     "pb103462",
-     "pb158633",
-     "pb5264",
-     "pb141074"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-19T14:55:43+00:00",
-  "run": "50501203968",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-19T14:55:57+00:00",
-  "run": "50501203968",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-19T14:56:46+00:00",
-  "run": "50501203968",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (24s so far, 2 video clips, 3 real photos, 0 AI pictures)"
- },
- {
   "t": "2026-12-19T14:56:50+00:00",
   "run": "50501203968",
   "step": "render",
@@ -7762,6 +7677,60 @@
  {
   "t": "2026-12-20T17:33:20+00:00",
   "run": "50657288561",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T17:42:08+00:00",
+  "run": "50658197368",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T17:42:08+00:00",
+  "run": "50658197368",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T17:42:09+00:00",
+  "run": "50658197368",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 6 recent videos: 1,663 views in total"
+ },
+ {
+  "t": "2026-12-20T17:42:10+00:00",
+  "run": "50658197368",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 27 videos, 9283 views, 20 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 8606,
+    "channel page": 281,
+    "YouTube search": 213,
+    "subscribers": 107,
+    "suggested videos": 41,
+    "other YouTube pages": 31,
+    "links outside YouTube": 4,
+    "direct or unknown": 0
+   }
+  }
+ },
+ {
+  "t": "2026-12-20T17:42:10+00:00",
+  "run": "50658197368",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-20T17:42:10+00:00",
+  "run": "50658197368",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
