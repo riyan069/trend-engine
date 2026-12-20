@@ -1,33 +1,5 @@
 [
  {
-  "t": "2026-12-19T14:54:36+00:00",
-  "run": "50501203968",
-  "step": "footage",
-  "level": "info",
-  "msg": "Found 2 free-licensed clips of Pep Guardiola on Wikimedia Commons"
- },
- {
-  "t": "2026-12-19T14:54:39+00:00",
-  "run": "50501203968",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-19T14:54:42+00:00",
-  "run": "50501203968",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-19T14:55:02+00:00",
-  "run": "50501203968",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-19T14:55:42+00:00",
   "run": "50501203968",
   "step": "footage",
@@ -7762,6 +7734,34 @@
  {
   "t": "2026-12-20T17:24:32+00:00",
   "run": "50656306137",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T17:33:19+00:00",
+  "run": "50657288561",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T17:33:19+00:00",
+  "run": "50657288561",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T17:33:20+00:00",
+  "run": "50657288561",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-20T17:33:20+00:00",
+  "run": "50657288561",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
