@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-19T14:51:55+00:00",
-  "run": "50501203968",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বাংলা ভাষা (931)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (792)",
-    "বুলু ফিল্ম (757)",
-    "ওসমান হাদি (753)",
-    "কাজী নজরুল ইসলাম (703)"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T14:51:56+00:00",
-  "run": "50501203968",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "man city vs hull": 10,
-    "bournemouth vs coventry": 2,
-    "leeds vs fulham": 8,
-    "marques ackerman": 10,
-    "valencia vs espanyol": 8,
-    "leverkusen vs eintracht frankfurt": 8,
-    "mainz vs köln": 2,
-    "পদ্মা সেতু": 10,
-    "augsburg vs paderborn": 1,
-    "প্রধান বিচারপতি": 10
-   }
-  }
- },
- {
-  "t": "2026-12-19T14:52:01+00:00",
-  "run": "50501203968",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-19T14:52:23+00:00",
-  "run": "50501203968",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-19T14:53:03+00:00",
   "run": "50501203968",
   "step": "analyse",
@@ -7820,6 +7769,34 @@
  {
   "t": "2026-12-20T16:48:56+00:00",
   "run": "50652492754",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T16:57:46+00:00",
+  "run": "50653450245",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T16:57:46+00:00",
+  "run": "50653450245",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T16:57:46+00:00",
+  "run": "50653450245",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-20T16:57:46+00:00",
+  "run": "50653450245",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
