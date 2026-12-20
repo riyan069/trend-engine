@@ -1,115 +1,5 @@
 [
  {
-  "t": "2026-12-19T11:12:56+00:00",
-  "run": "50480335732",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "স্বাধীনতা (500+)",
-    "pavan rathnayake (500+)",
-    "pathum nissanka (500+)",
-    "শিক্ষার্থী (200+)",
-    "ট্রাভিস হেড (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T11:12:57+00:00",
-  "run": "50480335732",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,102,157/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (589,964/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (419,536/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (141,995/h)",
-    "Testing Secret Minecraft Abandoned Myths That Are Actually R (60,149/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T11:12:57+00:00",
-  "run": "50480335732",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বাংলা ভাষা (931)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (792)",
-    "বুলু ফিল্ম (757)",
-    "ওসমান হাদি (753)",
-    "কাজী নজরুল ইসলাম (703)"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T11:12:57+00:00",
-  "run": "50480335732",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "স্বাধীনতা": 10,
-    "pavan rathnayake": 10,
-    "pathum nissanka": 10,
-    "শিক্ষার্থী": 10,
-    "ট্রাভিস হেড": 4,
-    "wanindu hasaranga": 10,
-    "iphone": 10,
-    "mohamed simakan": 10,
-    "harry brook": 10,
-    "গোপালগঞ্জ জেলা": 10
-   }
-  }
- },
- {
-  "t": "2026-12-19T11:14:04+00:00",
-  "run": "50480335732",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7311 tokens in, 1606 out"
- },
- {
-  "t": "2026-12-19T11:14:04+00:00",
-  "run": "50480335732",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Shah Rukh Khan's action transition: Jawan/Pathaan vs KING\" (score 100, trend: KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26)"
- },
- {
-  "t": "2026-12-19T11:14:05+00:00",
-  "run": "50480335732",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 12 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Shah Rukh Khan Unveils High-Octane King Trailer - X",
-    "Shah Rukh Khan's King opens bookings today, begins December 24 release countdown - India Today",
-    "Shah Rukh Khan announces ‘King’ advance booking date: When and where to book tickets for the December 24 release - The Statesman",
-    "Shah Rukh Khan’s ‘KING’ opens advance bookings; actor teases \"I will also come quietly and watch the festivities\" - ANI News",
-    "Advance bookings open for Shah Rukh Khan’s King - Cinema Express"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T11:14:05+00:00",
-  "run": "50480335732",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Shah Rukh Khan's action transition: Jawan/Pathaan vs KING\" for a short video (score 100)",
-  "detail": {
-   "why": "SRK's massive Bangladeshi fan base combined with an engaging box-office debate hook triggers high comment velocity.",
-   "audience": "Massive Bollywood fans and cinema lovers in Bangladesh, estimated 500k-1M reach."
-  }
- },
- {
   "t": "2026-12-19T11:14:05+00:00",
   "run": "50480335732",
   "step": "research",
@@ -7923,6 +7813,62 @@
  {
   "t": "2026-12-20T12:55:33+00:00",
   "run": "50627852472",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T13:04:20+00:00",
+  "run": "50628749007",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T13:04:20+00:00",
+  "run": "50628749007",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T13:04:25+00:00",
+  "run": "50628749007",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/DYU-IS-Exac (public)"
+ },
+ {
+  "t": "2026-12-20T13:04:29+00:00",
+  "run": "50628749007",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-20T13:04:30+00:00",
+  "run": "50628749007",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-20T13:04:30+00:00",
+  "run": "50628749007",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-20T13:04:30+00:00",
+  "run": "50628749007",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-20T13:04:30+00:00",
+  "run": "50628749007",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
