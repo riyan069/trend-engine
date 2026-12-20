@@ -1,64 +1,5 @@
 [
  {
-  "t": "2026-12-19T12:23:11+00:00",
-  "run": "50486598416",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- India Sri Lanka Cricket - dailyrecordnews.com (dailyrecordnews.com, Sat, 19 Dec 2026): India Sri Lanka Cricket &nbsp;&nbsp; dailyrecordnews.com\n- Washington Sundar Auction Price & Team - IPL 2025 - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026)\n- Mohammed Siraj returns as India make two changes for must-win 2nd ODI against Sri Lanka - Yahoo Sports (Yahoo Sports, Wed, 16 Dec 2026)\n- Washington Sundar Auction Price & Team - IPL 2022 - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026)\n- Washington Sundar Auction Price & Team - IPL 2026 - Cricbuzz (Cricbuzz, Thu, 17 Dec 2026)\n- Washington Sundar Auction Price & Team - IPL 2027 - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026)\n- Sundar clubs it for a boundary! - Cricbuzz (Cricbuzz, Sat, 19 Dec 20"
-  }
- },
- {
-  "t": "2026-12-19T12:23:11+00:00",
-  "run": "50486598416",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "washington sundar",
-    "washington sundar bowling",
-    "washington sundar batting",
-    "washington sundar gaan",
-    "washington sundar bowling action",
-    "washington sundar bowling grip",
-    "washington sundar century",
-    "washington sundar in srh",
-    "washington sundar bowling in test match",
-    "washington sundar songs",
-    "off spinner all variations",
-    "shannon gabriel bowling action",
-    "off spin bowling graeme swann",
-    "in spin off spin"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T12:25:45+00:00",
-  "run": "50486598416",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4727 tokens in, 1490 out"
- },
- {
-  "t": "2026-12-19T12:25:45+00:00",
-  "run": "50486598416",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "Washington Sundar Bowling রহস্য: স্পিন ছাড়া কীভাবে আটকান? 😱"
-  }
- },
- {
-  "t": "2026-12-19T12:26:30+00:00",
-  "run": "50486598416",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
   "t": "2026-12-19T12:26:32+00:00",
   "run": "50486598416",
   "step": "footage",
@@ -7874,6 +7815,41 @@
  {
   "t": "2026-12-20T14:02:59+00:00",
   "run": "50634752915",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T14:11:46+00:00",
+  "run": "50635664987",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T14:11:46+00:00",
+  "run": "50635664987",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T14:11:46+00:00",
+  "run": "50635664987",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 1,088 views in total"
+ },
+ {
+  "t": "2026-12-20T14:11:46+00:00",
+  "run": "50635664987",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-20T14:11:46+00:00",
+  "run": "50635664987",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
