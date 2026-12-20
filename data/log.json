@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-19T14:53:08+00:00",
-  "run": "50501203968",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Man City's tactical approach against Hull City\" for a short video (score 100)",
-  "detail": {
-   "why": "Football tactical breakdowns perform exceptionally well with young Bangladeshi sports enthusiasts.",
-   "audience": "Football fans and Premier League followers in Bangladesh (approx. 3.5M youth)"
-  }
- },
- {
-  "t": "2026-12-19T14:53:08+00:00",
-  "run": "50501203968",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Premier League Soccer: Stream Man City vs. Hull Live From Anywhere - CNET (CNET, Sat, 19 Dec 2026)\n- How to Watch Manchester City vs. Hull City for Free - PCMag (PCMag, Sat, 19 Dec 2026)\n- Man City vs. Hull Predictions: Why Key Absentee Is Likely to Hurt Tigers - Sports Illustrated (Sports Illustrated, Sat, 19 Dec 2026)\n- There's a sneaky way to watch Man City vs Hull City for *FREE* - TechRadar (TechRadar, Sat, 19 Dec 2026)\n- Predicted lineups for Manchester City vs Hull City today in 2026-27 Premier League on December 19 - Bolavip US (Bolavip US, Sat, 19 Dec 2026)\n- Man City vs Hull City LIVE! Premier League match updates, news and score - Sky Sports (Sky Sports, Sat, 19 Dec 2026)\n- Manchester City vs Hull Ci"
-  }
- },
- {
-  "t": "2026-12-19T14:53:08+00:00",
-  "run": "50501203968",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "man city vs hull",
-    "man city vs hull city 2016",
-    "man city vs hull city 2026",
-    "man city vs hull city highlights",
-    "man city vs hull city 2008",
-    "man city vs hull city live",
-    "man united vs hull city",
-    "man vs hull city live today",
-    "man vs hull city today",
-    "man vs hull city today match",
-    "man city attacking movement",
-    "manchester city counter attack"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T14:53:08+00:00",
-  "run": "50501203968",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-19T14:53:28+00:00",
-  "run": "50501203968",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-19T14:54:08+00:00",
   "run": "50501203968",
   "step": "script",
@@ -7788,6 +7730,41 @@
  {
   "t": "2026-12-20T17:06:45+00:00",
   "run": "50654399857",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T17:15:35+00:00",
+  "run": "50655344100",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T17:15:35+00:00",
+  "run": "50655344100",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T17:15:35+00:00",
+  "run": "50655344100",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 1,095 views in total"
+ },
+ {
+  "t": "2026-12-20T17:15:35+00:00",
+  "run": "50655344100",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-20T17:15:35+00:00",
+  "run": "50655344100",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
