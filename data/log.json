@@ -1,55 +1,5 @@
 [
  {
-  "t": "2026-12-19T11:04:08+00:00",
-  "run": "50479501975",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T11:12:55+00:00",
-  "run": "50480335732",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T11:12:55+00:00",
-  "run": "50480335732",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T11:12:56+00:00",
-  "run": "50480335732",
-  "step": "learn",
-  "level": "info",
-  "msg": "YouTube Analytics: 20 videos, 335 views, 4 subscribers gained since 2026-12-13",
-  "detail": {
-   "traffic": {
-    "channel page": 140,
-    "subscribers": 62,
-    "YouTube search": 59,
-    "other YouTube pages": 25,
-    "suggested videos": 23,
-    "Shorts feed": 22,
-    "links outside YouTube": 4,
-    "direct or unknown": 0
-   }
-  }
- },
- {
-  "t": "2026-12-19T11:12:56+00:00",
-  "run": "50480335732",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
   "t": "2026-12-19T11:12:56+00:00",
   "run": "50480335732",
   "step": "trends",
@@ -7938,6 +7888,41 @@
  {
   "t": "2026-12-20T12:46:48+00:00",
   "run": "50626980770",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T12:55:33+00:00",
+  "run": "50627852472",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T12:55:33+00:00",
+  "run": "50627852472",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T12:55:33+00:00",
+  "run": "50627852472",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 1,477 views in total"
+ },
+ {
+  "t": "2026-12-20T12:55:33+00:00",
+  "run": "50627852472",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-20T12:55:33+00:00",
+  "run": "50627852472",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
