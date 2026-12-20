@@ -1,109 +1,5 @@
 [
  {
-  "t": "2026-12-19T08:54:28+00:00",
-  "run": "50467662709",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বাংলা ভাষা (931)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (792)",
-    "বুলু ফিল্ম (757)",
-    "ওসমান হাদি (753)",
-    "কাজী নজরুল ইসলাম (703)"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T08:54:29+00:00",
-  "run": "50467662709",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "sri lanka national cricket team vs india national cricket team match scorecard": 10,
-    "sri lanka vs india": 10,
-    "sydney thunder vs sydney sixers": 10,
-    "বাজুস": 10,
-    "ভাড়াটিয়া": 10,
-    "nasa": 10,
-    "neel nanda": 10,
-    "সুহানা খান": 10,
-    "bahrain vs bhutan": 8,
-    "scott boland": 10
-   }
-  }
- },
- {
-  "t": "2026-12-19T08:55:50+00:00",
-  "run": "50467662709",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7508 tokens in, 1543 out"
- },
- {
-  "t": "2026-12-19T08:55:50+00:00",
-  "run": "50467662709",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Rohit Sharma's record-breaking ODI chase against Sri Lanka in Ahmedabad\" (score 100, trend: sri lanka national cricket team vs india national cricket team match scorecard)"
- },
- {
-  "t": "2026-12-19T08:55:50+00:00",
-  "run": "50467662709",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 8 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Ireland Women Cricket Team matches, scorecards, news and statistics - Cricbuzz",
-    "United Arab Emirates Women Cricket Team matches, scorecards, news and statistics - Cricbuzz",
-    "zimbabwe women - Cricbuzz",
-    "scotland women - Cricbuzz",
-    "No result, পূর্ণাঙ্গ স্কোরকার্ড, ধারাভাষ্য, , ICC Women's World Cup - বিডিক্রিকটাইম"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T08:55:50+00:00",
-  "run": "50467662709",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Rohit Sharma's record-breaking ODI chase against Sri Lanka in Ahmedabad\" for a short video (score 100)",
-  "detail": {
-   "why": "Cricket videos consistently pull our channel's highest view rates, and milestone stats provoke rapid debates among cricket fans.",
-   "audience": "Massive subcontinental cricket fanbase across Bangladesh, millions of active match followers."
-  }
- },
- {
-  "t": "2026-12-19T08:55:50+00:00",
-  "run": "50467662709",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Ireland Women Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Sat, 19 Dec 2026)\n- United Arab Emirates Women Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Sat, 19 Dec 2026)\n- zimbabwe women - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026): zimbabwe women &nbsp;&nbsp; Cricbuzz\n- scotland women - Cricbuzz (Cricbuzz, Fri, 18 Dec 2026): scotland women &nbsp;&nbsp; Cricbuzz\n- No result, পূর্ণাঙ্গ স্কোরকার্ড, ধারাভাষ্য, , ICC Women's World Cup - বিডিক্রিকটাইম (বিডিক্রিকটাইম, Thu, 17 Dec 2026)\n- Kuwait won by 3 wickets, পূর্ণাঙ্গ স্কোরকার্ড, ধারাভাষ্য, , ICC Cricket World Cup Qualifier Play off - বিডিক্রিকটাইম (বিডিক্রিকটাইম, Thu, 17 Dec 2026)\n- Sudurpaschim Royals won "
-  }
- },
- {
-  "t": "2026-12-19T08:55:51+00:00",
-  "run": "50467662709",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "sri lanka national cricket team vs india national cricket team match scorecard",
-    "rohit sharma 264 odi match",
-    "rohit sharma 209 innings",
-    "rohit sharma 264 batting",
-    "rohit sharma last odi century"
-   ]
-  }
- },
- {
   "t": "2026-12-19T08:55:54+00:00",
   "run": "50467662709",
   "step": "script",
@@ -8001,6 +7897,62 @@
  {
   "t": "2026-12-20T09:56:34+00:00",
   "run": "50610265118",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T10:05:21+00:00",
+  "run": "50611109990",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T10:05:21+00:00",
+  "run": "50611109990",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T10:05:26+00:00",
+  "run": "50611109990",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/toDzenB7huM (public)"
+ },
+ {
+  "t": "2026-12-20T10:05:29+00:00",
+  "run": "50611109990",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'entertainment'"
+ },
+ {
+  "t": "2026-12-20T10:05:29+00:00",
+  "run": "50611109990",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-20T10:05:29+00:00",
+  "run": "50611109990",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-20T10:05:29+00:00",
+  "run": "50611109990",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-20T10:05:29+00:00",
+  "run": "50611109990",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
