@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-19T13:49:03+00:00",
-  "run": "50494465539",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-19T13:49:04+00:00",
-  "run": "50494465539",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4695 tokens in, 69 out"
- },
- {
-  "t": "2026-12-19T13:49:04+00:00",
-  "run": "50494465539",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 323
-   },
-   "approved": {
-    "0": [
-     "pb189845"
-    ],
-    "1": [
-     "pb120448"
-    ],
-    "2": [
-     "pb110945",
-     "pb189845"
-    ],
-    "3": [
-     "pb189845"
-    ],
-    "4": [
-     "pb120682"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-19T13:49:29+00:00",
-  "run": "50494465539",
-  "step": "images",
-  "level": "warn",
-  "msg": "Wikipedia photo search failed for 'Nitish Kumar Reddy': Expecting value: line 1 column 1 (char 0)"
- },
- {
   "t": "2026-12-19T13:49:32+00:00",
   "run": "50494465539",
   "step": "render",
@@ -7864,6 +7813,34 @@
  {
   "t": "2026-12-20T15:29:18+00:00",
   "run": "50642146696",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T15:38:06+00:00",
+  "run": "50644922172",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T15:38:06+00:00",
+  "run": "50644922172",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T15:38:07+00:00",
+  "run": "50644922172",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-20T15:38:07+00:00",
+  "run": "50644922172",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
