@@ -2,6 +2,11 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-20 Dhaka: niche tuning (applies to the next videos)
+**Owner's request:** find the best niche. **Data (posted Shorts, views each):** football 5 videos median 802 (avg 538); oddity/news 2 videos 1,015; film/celebrity 10 videos median 285 (best 1,288); cricket 16 videos median 170 (avg 279, best 1,108 for Bangladesh-linked/Sri Lankan-batter stories); tech 2 videos ~14; gaming ~14. Small sample, so treat as a lean, not proof.
+**Change (`engine/ai.py`):** ranking prompt now puts football big-match/star stories, Bangladesh-linked sport, oddities/records and celebrity debates first; new `TECHNIQUE` filter multiplies the score of foreign-cricketer technique explainers ("bowling action", "batting secret") by 0.6 unless Bangladesh is mentioned.
+**Test run:** a manual cycle (run 50590178515) found "Today's target reached (6 shorts, 1 long)": the quota day resets at 14:00 Dhaka, so the creator slot is first exercised in the first cycle after the reset.
+
 ## 2026-12-20 Dhaka: Bangladeshi-creator slot, evening schedule, channel analysis (applies to the next videos)
 **Owner's request:** 10 Shorts a day, all as viral/trending and best quality as possible, 2-3 about Bangladeshi creators' achievements and controversies, post between 2 PM and 12 AM, analyse everything because views are low.
 **Analysis of the channel (41 posted videos, YouTube Analytics 2026-12-20):** 9,283 views in total, 20 subscribers gained. 8,606 of those views (93%) come from the Shorts feed, only 213 from search, 41 from suggested videos, 281 from the channel page. So growth depends on the Shorts feed pushing a video; thumbnails and titles matter little. Long videos got 6-228 views (avg ~40) vs Shorts avg ~400, so dropping them was right. Best Shorts (900-1,300 views): cricket tied to Bangladesh interest (Sri Lankan batters, Nahid Rana, PSG final), celebrity debate (Tara Sutaria vs Janhvi), one oddity (gold inside a duck, 1,015). Many Shorts got only 6-30 views: generic "bowling action" stories on foreign players and gaming/tech topics. Average % watched is 40-50% (viral Shorts need 80%+ or loops), so the first 2 seconds and 18-30 s length matter most.
