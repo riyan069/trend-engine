@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-19T14:54:08+00:00",
-  "run": "50501203968",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-19T14:54:12+00:00",
-  "run": "50501203968",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4521 tokens in, 1233 out"
- },
- {
-  "t": "2026-12-19T14:54:12+00:00",
-  "run": "50501203968",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "Man City vs Hull সিটির ট্যাকটিক্স কি পজেশন ফুটবলকে শেষ করছে?"
-  }
- },
- {
-  "t": "2026-12-19T14:54:34+00:00",
-  "run": "50501203968",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
   "t": "2026-12-19T14:54:36+00:00",
   "run": "50501203968",
   "step": "footage",
@@ -7765,6 +7734,34 @@
  {
   "t": "2026-12-20T17:15:35+00:00",
   "run": "50655344100",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T17:24:32+00:00",
+  "run": "50656306137",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T17:24:32+00:00",
+  "run": "50656306137",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T17:24:32+00:00",
+  "run": "50656306137",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-20T17:24:32+00:00",
+  "run": "50656306137",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
