@@ -9,11 +9,10 @@
   "long_minutes": 6,
   "post_hours": [
     14.5,
-    15.75,
-    17,
-    18.25,
-    19.5,
-    20.75,
+    16,
+    17.5,
+    19,
+    20.5,
     22
   ],
   "timezone": "Asia/Dhaka",
@@ -36,5 +35,6 @@
   },
   "post_comment": true,
   "auto_posting": "slots",
-  "catchup_minutes": 30
+  "catchup_minutes": 30,
+  "creator_per_day": 3
 }

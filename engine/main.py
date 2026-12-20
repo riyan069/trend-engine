@@ -585,6 +585,37 @@ def is_repeat(cand, past):
     return False
 
 
+CREATOR_QUERIES = ["বাংলাদেশি ইউটিউবার", "Bangladeshi YouTuber", "বাংলাদেশি কনটেন্ট ক্রিয়েটর", "টিকটকার বাংলাদেশ",
+                   "ইউটিউবার বিতর্ক", "ইউটিউবার সাফল্য সিলভার প্লে বাটন", "Bangladeshi content creator award"]
+
+
+def creator_slot(ctl, videos):
+    """Every 3rd video of the day (up to creator_per_day, default 3) is about a Bangladeshi creator."""
+    want = int(ctl.get("creator_per_day", 3))
+    if want <= 0:
+        return False
+    pac = ZoneInfo("America/Los_Angeles")
+    day = now_utc().astimezone(pac).date()
+    today = [v for v in videos.values() if parse_iso(v["created"]).astimezone(pac).date() == day
+             and v["status"] not in ("rejected", "failed", "removed")]
+    done = sum(1 for v in today if v.get("creator"))
+    return done < want and len(today) % 3 == 1
+
+
+def creator_candidates(ctl, past, recent):
+    seen, news = set(), []
+    for q in CREATOR_QUERIES:
+        for n in trends.google_news(q, ctl["region"], limit=6, days=7, quiet=True):
+            if n["title"] not in seen:
+                seen.add(n["title"])
+                news.append(n)
+    log("analyse", f"Creator slot: {len(news)} recent headlines about Bangladeshi creators",
+        headlines=[n["title"] for n in news[:6]])
+    if len(news) < 3:
+        return None
+    return ai.rank_creators(ctl, news[:60], recent)
+
+
 def generate(ctl, videos, yt, kind):
     recent = [v["topic"] for v in sorted(videos.values(), key=lambda v: v["created"])[-40:]]
     past = [v for v in videos.values() if v.get("status") != "failed"
@@ -598,8 +629,15 @@ def generate(ctl, videos, yt, kind):
     wiki = trends.wiki_top("bn") if ctl.get("language", "Bangla").lower().startswith("bang") else []
     demand = trends.search_demand([t["title"] for t in gt[:12]], ctl["region"])
     pbk = load("playbook.json", {}).get("playbook") or {}
-    ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback, demand,
-                            {k: pbk.get(k) for k in ("summary", "hot_topic_types", "our_gap")} if pbk else None, wiki)
+    ranked = None
+    if creator_slot(ctl, videos):
+        try:
+            ranked = creator_candidates(ctl, past, recent)
+        except Exception as e:
+            log("analyse", f"Creator slot failed ({str(e)[:120]}), using normal trends", "warn")
+    if not (ranked or {}).get("candidates"):
+        ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback, demand,
+                                {k: pbk.get(k) for k in ("summary", "hot_topic_types", "our_gap")} if pbk else None, wiki)
     cands = ranked.get("candidates", [])
     analysis = {"time": iso(), "run": os.environ.get("GITHUB_RUN_ID", "local"), "summary": ranked.get("summary", ""),
                 "google_trends": gt[:20], "youtube_trending": yp[:20], "candidates": cands, "made": kind}
@@ -607,7 +645,7 @@ def generate(ctl, videos, yt, kind):
 
     def grounded(c):
         tr = (c.get("trend") or "").lower().strip()
-        return bool(tr) and any(tr == t or tr in t or t in tr for t in titles)
+        return c.get("creator") or bool(tr) and any(tr == t or tr in t or t in tr for t in titles)
 
     for c in cands:
         c["from_trends"] = grounded(c)
@@ -634,7 +672,7 @@ def generate(ctl, videos, yt, kind):
     pick, facts = None, ""
     for c in order[:4]:
         log("analyse", f"Checking \"{c['topic']}\" (score {c.get('score')}, trend: {c.get('trend')})")
-        facts = ai.research(ctl, c["topic"], c.get("angle", ""), trends.google_news, query=c.get("trend"))
+        facts = ai.research(ctl, c["topic"], c.get("angle", ""), trends.google_news, query=c.get("query") or c.get("trend"))
         if facts:
             pick = c
             break
@@ -653,6 +691,10 @@ def generate(ctl, videos, yt, kind):
                                   + trends.yt_suggest(pick["topic"][:50], ctl["region"], "en")))[:15]
     if searches:
         log("research", "What people search on YouTube about it", searches=searches)
+    if pick.get("creator"):
+        pick["angle"] = (pick.get("angle", "") + " | SAFETY: a Bangladeshi creator story (" + str(pick.get("kind")) +
+                         "). Use only facts in the fact sheet; neutral and fair tone, no accusations, no private life, "
+                         "no insults; for a controversy give both sides' public statements; end with a question to viewers.")
     script = ai.write_script(ctl, pick, kind, facts, learn_notes(videos, yp, feedback), searches)
     log("script", f"Script ready: {len(script.get('scenes', []))} scenes", title=script.get("title_youtube"))
 
@@ -667,7 +709,7 @@ def generate(ctl, videos, yt, kind):
 
     v = {
         "id": vid_id, "type": kind, "created": iso(), "topic": pick["topic"], "trend": pick.get("trend"), "angle": pick.get("angle"),
-        "score": pick.get("score"), "why": pick.get("why"), "audience": pick.get("audience"),
+        "score": pick.get("score"), "creator": bool(pick.get("creator")), "why": pick.get("why"), "audience": pick.get("audience"),
         "title_youtube": script.get("title_youtube", pick["topic"]),
         "title_facebook": script.get("title_facebook") or script.get("title_youtube", pick["topic"]),
         "description": build_description(ctl, script, kind, out.get("chapters", []), videos),

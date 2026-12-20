@@ -147,13 +147,13 @@ def viral_videos(yt, region="BD", lang="bn", days=4):
     return out
 
 
-def google_news(topic, region, limit=10):
+def google_news(topic, region, limit=10, days=3, quiet=False):
     """Free fact source: recent Google News headlines and snippets for a topic."""
     out = []
     for hl in ("en", "bn") if region == "BD" else ("en",):
         try:
             r = requests.get("https://news.google.com/rss/search",
-                             params={"q": f"{topic} when:3d", "hl": hl, "gl": region, "ceid": f"{region}:{hl}"},
+                             params={"q": f"{topic} when:{days}d", "hl": hl, "gl": region, "ceid": f"{region}:{hl}"},
                              timeout=30, headers={"User-Agent": "Mozilla/5.0"})
             root = ET.fromstring(r.content)
         except Exception as e:
@@ -166,8 +166,9 @@ def google_news(topic, region, limit=10):
             out.append({"title": title, "source": it.findtext("source") or "",
                         "date": (it.findtext("pubDate") or "")[:16],
                         "snippet": "" if snippet.startswith(title[:30]) else snippet[:300]})
-    log("research", f"Found {len(out)} recent news articles about the topic",
-        headlines=[n["title"] for n in out[:5]])
+    if not quiet:
+        log("research", f"Found {len(out)} recent news articles about the topic",
+            headlines=[n["title"] for n in out[:5]])
     return out
 
 

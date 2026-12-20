@@ -205,6 +205,38 @@ Never invent a topic that is not in the lists. Sort by score, highest first."""
     return gemini(prompt, ctl.get("gemini_model"), step="analyse")
 
 
+def rank_creators(ctl, news, recent_topics):
+    """Bangladeshi creator slot: pick achievement / public-controversy stories from real news headlines only."""
+    prompt = f"""You are a viral content strategist for a faceless Bangla YouTube Shorts channel.
+Below are REAL recent news headlines about Bangladeshi YouTubers, TikTokers, streamers, gamers, musicians and other online
+creators (title | source | date | snippet):
+{json.dumps(news, ensure_ascii=False)}
+
+Topics we already covered recently (do not repeat): {recent_topics or 'none'}
+
+{RULES}
+
+Pick up to 6 stories that Bangladeshi youth will most want to watch and argue about, of two kinds:
+1. ACHIEVEMENT: a creator's award, milestone (subscribers, views, play button), record, international recognition, big
+   earning or success story, a comeback.
+2. CONTROVERSY: a publicly reported dispute, backlash, debate or rule-breaking that is widely covered in several news
+   sources. Tell it neutrally and fairly: say what is publicly reported, give each side's public statement if there is one,
+   and end with a question for viewers. Never accuse anyone of a crime, never state unproven claims as facts, never
+   touch private life, family, relationships, health, minors, religion or politics, and no insults or mockery.
+   If the facts are only rumours or one source, set risk to "high".
+Every candidate MUST come from a headline above: copy that headline's title exactly into "trend".
+
+Return JSON: {{"summary": "1-2 sentences", "candidates": [{{"trend": "exact headline title", "topic": "...",
+"angle": "the specific video idea and its opening hook", "query": "the creator's name or the short search phrase to fetch more news",
+"kind": "achievement" or "controversy", "best_format": "short", "score": 0-100 (expected views), "audience": "...",
+"why": "one sentence", "risk": "low|medium|high"}}]}}. Sort by score, highest first."""
+    res = gemini(prompt, ctl.get("gemini_model"), step="creators")
+    for c in (res or {}).get("candidates", []):
+        c["creator"] = True
+        c["best_format"] = "short"
+    return res
+
+
 def viral_playbook(ctl, vids, ours):
     """Study what makes today's most-viewed Bangla videos spread, and turn it into rules for our videos."""
     prompt = f"""You are a YouTube growth analyst. Below are the most-viewed recent videos watched in {ctl['region']}
