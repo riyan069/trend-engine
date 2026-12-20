@@ -1,53 +1,5 @@
 [
  {
-  "t": "2026-12-19T11:14:05+00:00",
-  "run": "50480335732",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Shah Rukh Khan Unveils High-Octane King Trailer - X (X, Thu, 17 Dec 2026)\n- Shah Rukh Khan's King opens bookings today, begins December 24 release countdown - India Today (India Today, Fri, 18 Dec 2026)\n- Shah Rukh Khan announces ‘King’ advance booking date: When and where to book tickets for the December 24 release - The Statesman (The Statesman, Fri, 18 Dec 2026)\n- Shah Rukh Khan’s ‘KING’ opens advance bookings; actor teases \"I will also come quietly and watch the festivities\" - ANI News (ANI News, Fri, 18 Dec 2026)\n- Advance bookings open for Shah Rukh Khan’s King - Cinema Express (Cinema Express, Fri, 18 Dec 2026)\n- 'Reserve Your Throne': Shah Rukh Khan Announces King Advance Bookings Open Tomorrow - NDTV ("
-  }
- },
- {
-  "t": "2026-12-19T11:14:05+00:00",
-  "run": "50480335732",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "shah rukh khan abs",
-    "srk body in pathan",
-    "shah rukh khan jawan edit"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T11:14:38+00:00",
-  "run": "50480335732",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4480 tokens in, 1481 out"
- },
- {
-  "t": "2026-12-19T11:14:38+00:00",
-  "run": "50480335732",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "Shah Rukh Khan Jawan Edit নাকি King? কে জিতবে? 🤯"
-  }
- },
- {
-  "t": "2026-12-19T11:14:53+00:00",
-  "run": "50480335732",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
   "t": "2026-12-19T11:15:08+00:00",
   "run": "50480335732",
   "step": "footage",
@@ -7869,6 +7821,41 @@
  {
   "t": "2026-12-20T13:04:30+00:00",
   "run": "50628749007",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T13:13:20+00:00",
+  "run": "50629673350",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T13:13:20+00:00",
+  "run": "50629673350",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T13:13:20+00:00",
+  "run": "50629673350",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 3 views in total"
+ },
+ {
+  "t": "2026-12-20T13:13:20+00:00",
+  "run": "50629673350",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-20T13:13:20+00:00",
+  "run": "50629673350",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
