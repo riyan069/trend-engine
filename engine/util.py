@@ -28,7 +28,7 @@ DEFAULT_CONTROL = {
     "gemini_voice": "Puck",
     "visual_style": "ai",
     "shorts_per_day": 3,
-    "long_per_day": 1,
+    "long_per_day": 0,
     "long_minutes": 6,
     "post_hours": [9, 13, 18, 21],
     "timezone": "Asia/Dhaka",

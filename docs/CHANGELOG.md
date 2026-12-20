@@ -2,6 +2,11 @@
 
 Every change to the engine, newest first, with what happened and why. Times are Dhaka time unless marked UTC.
 
+## 2026-12-20 Dhaka: Shorts only, no more long videos
+**Owner's request:** make everything Shorts (reels); no long videos.
+**Change:** `control.json` `long_per_day` 1 -> 0 (and the default in `engine/util.py`). `shorts_per_day` stays 6 (YouTube's 10k daily units / 1600 per upload = max 6 uploads). The scheduler already handles 0 long videos; dashboard setting "long per day" can be changed back any time. Videos already made/posted are unaffected.
+**Monetization note:** Shorts alone can qualify for the YouTube Partner Program (1,000 subs + 10M public Shorts views in 90 days, or 4,000 public watch hours; fan-funding tier at 500 subs + 3M Shorts views / 3,000 hours). Shorts ad revenue per view is low, and YouTube may reject mass-produced repetitive content, so quality/variety matters.
+
 ## 2026-12-18 Dhaka: duplicate videos fixed + Bollywood debate angle (applies to the next videos)
 **Owner's report:** the engine built the same video twice (Kagiso Rabada: posted 13:51 UTC, built again 15:08 UTC; earlier also Tara Sutaria, Shah Rukh Khan, Doctor Doom).
 **Cause:** `generate()` only skipped a candidate when its topic text was EXACTLY equal to a recent topic; Gemini words the same subject differently each time ("explosive strike rate" vs "terrifying bowling speeds").
