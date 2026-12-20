@@ -1,42 +1,5 @@
 [
  {
-  "t": "2026-12-19T14:53:03+00:00",
-  "run": "50501203968",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-19T14:53:07+00:00",
-  "run": "50501203968",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7202 tokens in, 1293 out"
- },
- {
-  "t": "2026-12-19T14:53:07+00:00",
-  "run": "50501203968",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Man City's tactical approach against Hull City\" (score 100, trend: man city vs hull)"
- },
- {
-  "t": "2026-12-19T14:53:08+00:00",
-  "run": "50501203968",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 13 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Premier League Soccer: Stream Man City vs. Hull Live From Anywhere - CNET",
-    "How to Watch Manchester City vs. Hull City for Free - PCMag",
-    "Man City vs. Hull Predictions: Why Key Absentee Is Likely to Hurt Tigers - Sports Illustrated",
-    "There's a sneaky way to watch Man City vs Hull City for *FREE* - TechRadar",
-    "Predicted lineups for Manchester City vs Hull City today in 2026-27 Premier League on December 19 - Bolavip US"
-   ]
-  }
- },
- {
   "t": "2026-12-19T14:53:08+00:00",
   "run": "50501203968",
   "step": "analyse",
@@ -7797,6 +7760,34 @@
  {
   "t": "2026-12-20T16:57:46+00:00",
   "run": "50653450245",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T17:06:45+00:00",
+  "run": "50654399857",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T17:06:45+00:00",
+  "run": "50654399857",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T17:06:45+00:00",
+  "run": "50654399857",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-20T17:06:45+00:00",
+  "run": "50654399857",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
