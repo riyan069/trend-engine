@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-19T09:58:04+00:00",
-  "run": "50473399918",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T09:58:04+00:00",
-  "run": "50473399918",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 10 recent videos: 2,713 views in total"
- },
- {
-  "t": "2026-12-19T09:58:04+00:00",
-  "run": "50473399918",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-19T09:58:05+00:00",
-  "run": "50473399918",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "sri lanka vs india (50,000+)",
-    "sydney thunder vs sydney sixers (1,000+)",
-    "neel nanda (500+)",
-    "kusal mendis (200+)",
-    "নাসা (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T09:58:05+00:00",
-  "run": "50473399918",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,107,144/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (593,295/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (429,046/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (142,650/h)",
-    "Testing Secret Minecraft Abandoned Myths That Are Actually R (59,986/h)"
-   ]
-  }
- },
- {
   "t": "2026-12-19T09:58:05+00:00",
   "run": "50473399918",
   "step": "trends",
@@ -8040,6 +7984,41 @@
  {
   "t": "2026-12-20T10:59:50+00:00",
   "run": "50616334703",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T11:08:55+00:00",
+  "run": "50617239626",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T11:08:55+00:00",
+  "run": "50617239626",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T11:08:56+00:00",
+  "run": "50617239626",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 1,085 views in total"
+ },
+ {
+  "t": "2026-12-20T11:08:56+00:00",
+  "run": "50617239626",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-20T11:08:56+00:00",
+  "run": "50617239626",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
