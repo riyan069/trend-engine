@@ -1,222 +1,5 @@
 [
  {
-  "t": "2026-12-19T06:06:21+00:00",
-  "run": "50452313170",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T06:15:04+00:00",
-  "run": "50453177533",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T06:15:04+00:00",
-  "run": "50453177533",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T06:15:04+00:00",
-  "run": "50453177533",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-19T06:15:04+00:00",
-  "run": "50453177533",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T06:23:50+00:00",
-  "run": "50454006918",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T06:23:50+00:00",
-  "run": "50454006918",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T06:23:51+00:00",
-  "run": "50454006918",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 225 views in total"
- },
- {
-  "t": "2026-12-19T06:23:51+00:00",
-  "run": "50454006918",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-19T06:23:51+00:00",
-  "run": "50454006918",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T06:32:36+00:00",
-  "run": "50454833950",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T06:32:36+00:00",
-  "run": "50454833950",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T06:32:36+00:00",
-  "run": "50454833950",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-19T06:32:36+00:00",
-  "run": "50454833950",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T06:41:19+00:00",
-  "run": "50455637314",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T06:41:19+00:00",
-  "run": "50455637314",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T06:41:20+00:00",
-  "run": "50455637314",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 3 recent videos: 1,359 views in total"
- },
- {
-  "t": "2026-12-19T06:41:20+00:00",
-  "run": "50455637314",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-19T06:41:20+00:00",
-  "run": "50455637314",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T06:50:05+00:00",
-  "run": "50456419445",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T06:50:05+00:00",
-  "run": "50456419445",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T06:50:05+00:00",
-  "run": "50456419445",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 1,831 views in total"
- },
- {
-  "t": "2026-12-19T06:50:05+00:00",
-  "run": "50456419445",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-19T06:50:05+00:00",
-  "run": "50456419445",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T06:54:42+00:00",
-  "run": "50456826108",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T06:54:42+00:00",
-  "run": "50456826108",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T06:54:43+00:00",
-  "run": "50456826108",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 6 recent videos: 882 views in total"
- },
- {
-  "t": "2026-12-19T06:54:43+00:00",
-  "run": "50456826108",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-19T06:54:43+00:00",
-  "run": "50456826108",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T07:04:03+00:00",
-  "run": "50457605833",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T07:04:03+00:00",
-  "run": "50457605833",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2026-12-19T07:04:04+00:00",
   "run": "50457605833",
   "step": "plan",
@@ -7943,6 +7726,341 @@
  {
   "t": "2026-12-20T07:55:50+00:00",
   "run": "50598895376",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T08:04:59+00:00",
+  "run": "50599673141",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T08:04:59+00:00",
+  "run": "50599673141",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T08:05:00+00:00",
+  "run": "50599673141",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 1,084 views in total"
+ },
+ {
+  "t": "2026-12-20T08:05:27+00:00",
+  "run": "50599673141",
+  "step": "playbook",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 9140 tokens in, 1144 out"
+ },
+ {
+  "t": "2026-12-20T08:05:27+00:00",
+  "run": "50599673141",
+  "step": "learn",
+  "level": "info",
+  "msg": "Studied 75 viral videos: Mass audiences are gravitating heavily towards high-stakes decision dilemmas, pop-culture rivalries/trivia, and bizarre curiosity-driven micro-stories. Content that triggers rapid emotional reactions—",
+  "detail": {
+   "gap": "আমাদের ভিডিওগুলো খেলাধুলার নীরস টেকনিক্যাল বিশ্লেষণে আটকে আছে, যেখানে ভাইরাল ভিডিওগুলো সরাসরি দর্শকের আবেগ, চরম কৌতূহল এবং সিদ্ধান্তহীনতার ওপর দ্রুতগতির ড্রামা তৈরি করছে।"
+  }
+ },
+ {
+  "t": "2026-12-20T08:05:27+00:00",
+  "run": "50599673141",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-20T08:05:27+00:00",
+  "run": "50599673141",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "glenn phillips (1,000+)",
+    "don pettit (1,000+)",
+    "hobart hurricanes vs perth scorchers (500+)",
+    "বিনোদন (500+)",
+    "পাকিস্তান (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T08:05:27+00:00",
+  "run": "50599673141",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,005,511/h)",
+    "$100 Every Second You Survive 6 Stars (695,885/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (539,144/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (266,381/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (193,563/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T08:05:27+00:00",
+  "run": "50599673141",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বাংলা ভাষা (1,291)",
+    "রবীন্দ্রনাথ ঠাকুর (963)",
+    "কাজী নজরুল ইসলাম (881)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (841)",
+    "পরীমনি (652)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T08:05:27+00:00",
+  "run": "50599673141",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "glenn phillips": 10,
+    "don pettit": 10,
+    "hobart hurricanes vs perth scorchers": 10,
+    "বিনোদন": 10,
+    "পাকিস্তান": 10,
+    "nathan smith": 10,
+    "ট্রাভিস হেড": 4,
+    "আয়কর": 10,
+    "passport": 10,
+    "জো রুট": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-20T08:06:00+00:00",
+  "run": "50599673141",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7405 tokens in, 1607 out"
+ },
+ {
+  "t": "2026-12-20T08:06:00+00:00",
+  "run": "50599673141",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"NASA Astronaut Captures Bangladesh's Rivers from Space\" (score 92, trend: don pettit)"
+ },
+ {
+  "t": "2026-12-20T08:06:01+00:00",
+  "run": "50599673141",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "NASA Astronaut Don Pettit Shares Space Station View of Moonlit Rivers in Bangladesh - 재경일보",
+    "NASA Astronaut Don Pettit shares stunning space photo of moonlight turning Bangladesh's rivers silver... - Moneycontrol.com",
+    "NASA astronaut captures moonlit rivers near Rangpur from space - New Age BD",
+    "NASA astronaut shares space photo of ‘moonlight reflecting off the rivers of Bangladesh’ | Trending - Hindustan Times",
+    "Nasa astronaut captures Bangladesh's rivers shimmering like silver from space - The Business Standard"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T08:06:01+00:00",
+  "run": "50599673141",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"NASA Astronaut Captures Bangladesh's Rivers from Space\" for a short video (score 92)",
+  "detail": {
+   "why": "Combines national pride with breathtaking visual curiosity, fitting our channel's highest-performing oddity format.",
+   "audience": "Bangladeshi mass audience, nature lovers, space & science enthusiasts (~5M+ reachable)"
+  }
+ },
+ {
+  "t": "2026-12-20T08:06:01+00:00",
+  "run": "50599673141",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- NASA Astronaut Don Pettit Shares Space Station View of Moonlit Rivers in Bangladesh - 재경일보 (재경일보, Sun, 20 Dec 2026)\n- NASA Astronaut Don Pettit shares stunning space photo of moonlight turning Bangladesh's rivers silver... - Moneycontrol.com (Moneycontrol.com, Sat, 19 Dec 2026)\n- NASA astronaut captures moonlit rivers near Rangpur from space - New Age BD (New Age BD, Sat, 19 Dec 2026)\n- NASA astronaut shares space photo of ‘moonlight reflecting off the rivers of Bangladesh’ | Trending - Hindustan Times (Hindustan Times, Sat, 19 Dec 2026)\n- Nasa astronaut captures Bangladesh's rivers shimmering like silver from space - The Business Standard (The Business Standard, Sat, 19 Dec 2026)\n- Nasa astronaut captures rive"
+  }
+ },
+ {
+  "t": "2026-12-20T08:06:01+00:00",
+  "run": "50599673141",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "don pettit",
+    "don pettit photography",
+    "don pettit astronaut",
+    "don pettit angry birds",
+    "don pettit song",
+    "don pettit nasa interview",
+    "don pettit nasa",
+    "ডন এ",
+    "pace tv",
+    "de paul"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T08:06:50+00:00",
+  "run": "50599673141",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4939 tokens in, 1325 out"
+ },
+ {
+  "t": "2026-12-20T08:06:50+00:00",
+  "run": "50599673141",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Don Pettit দেখলেন মহাকাশে রূপালী বাংলাদেশ! 🌊"
+  }
+ },
+ {
+  "t": "2026-12-20T08:07:41+00:00",
+  "run": "50599673141",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-20T08:07:43+00:00",
+  "run": "50599673141",
+  "step": "footage",
+  "level": "info",
+  "msg": "Found 6 free-licensed clips of Don Pettit on Wikimedia Commons"
+ },
+ {
+  "t": "2026-12-20T08:07:51+00:00",
+  "run": "50599673141",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-20T08:07:52+00:00",
+  "run": "50599673141",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-20T08:08:35+00:00",
+  "run": "50599673141",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 5014 tokens in, 210 out"
+ },
+ {
+  "t": "2026-12-20T08:08:35+00:00",
+  "run": "50599673141",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 321,
+    "Wikimedia Commons": 17
+   },
+   "approved": {
+    "0": [
+     "pb204738",
+     "pb135988",
+     "pb732",
+     "pb232050"
+    ],
+    "1": [
+     "wc184053501",
+     "wc187632612",
+     "wc187716508",
+     "pb219056"
+    ],
+    "2": [
+     "pb85763",
+     "pb110513",
+     "pb173201",
+     "pb174979"
+    ],
+    "3": [
+     "pb147996",
+     "pb6435",
+     "pb175794",
+     "pb153956"
+    ],
+    "4": [
+     "pb83628",
+     "pb145367",
+     "pb189455",
+     "pb216981"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-20T08:08:40+00:00",
+  "run": "50599673141",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-20T08:08:40+00:00",
+  "run": "50599673141",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-20T08:09:04+00:00",
+  "run": "50599673141",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (41s so far, 1 video clips, 4 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-20T08:09:16+00:00",
+  "run": "50599673141",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 40.9s"
+ },
+ {
+  "t": "2026-12-20T08:09:16+00:00",
+  "run": "50599673141",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 41 seconds, 8.9 MB"
+ },
+ {
+  "t": "2026-12-20T08:09:20+00:00",
+  "run": "50599673141",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-20T08:30:00+00:00"
+ },
+ {
+  "t": "2026-12-20T08:09:20+00:00",
+  "run": "50599673141",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
