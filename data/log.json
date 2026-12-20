@@ -1,248 +1,5 @@
 [
  {
-  "t": "2026-12-19T09:01:41+00:00",
-  "run": "50467662709",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4799 tokens in, 227 out"
- },
- {
-  "t": "2026-12-19T09:01:41+00:00",
-  "run": "50467662709",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 346,
-    "Wikimedia Commons": 5
-   },
-   "approved": {
-    "0": [
-     "wc150273297",
-     "wc150273027",
-     "pb189845"
-    ],
-    "1": [
-     "pb189845",
-     "pb110945"
-    ],
-    "2": [
-     "pb189845",
-     "wc150273297",
-     "wc150273027"
-    ],
-    "3": [
-     "wc150273297",
-     "wc150273027",
-     "pb189845"
-    ],
-    "4": [
-     "wc150273297",
-     "wc150273027",
-     "pb110945",
-     "pb189845"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-19T09:01:41+00:00",
-  "run": "50467662709",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-19T09:01:50+00:00",
-  "run": "50467662709",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-19T09:01:55+00:00",
-  "run": "50467662709",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-19T09:02:26+00:00",
-  "run": "50467662709",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:2015 CWC I v UAE 02-28 Sharma (01) (cropped).JPG: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-19T09:02:56+00:00",
-  "run": "50467662709",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:2015 CWC I v UAE 02-28 Sharma (11) (cropped).JPG: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-19T09:02:58+00:00",
-  "run": "50467662709",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-19T09:03:29+00:00",
-  "run": "50467662709",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:2015 CWC I v UAE 02-28 Sharma (01) (cropped).JPG: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-19T09:03:58+00:00",
-  "run": "50467662709",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:2015 CWC I v UAE 02-28 Sharma (11) (cropped).JPG: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discus"
- },
- {
-  "t": "2026-12-19T09:04:04+00:00",
-  "run": "50467662709",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (27s so far, 1 video clips, 4 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-19T09:04:11+00:00",
-  "run": "50467662709",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 27.1s"
- },
- {
-  "t": "2026-12-19T09:04:11+00:00",
-  "run": "50467662709",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 27 seconds, 5.4 MB"
- },
- {
-  "t": "2026-12-19T09:04:13+00:00",
-  "run": "50467662709",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-19T09:45:00+00:00"
- },
- {
-  "t": "2026-12-19T09:04:13+00:00",
-  "run": "50467662709",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T09:12:58+00:00",
-  "run": "50469354063",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T09:12:58+00:00",
-  "run": "50469354063",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T09:12:59+00:00",
-  "run": "50469354063",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 947 views in total"
- },
- {
-  "t": "2026-12-19T09:12:59+00:00",
-  "run": "50469354063",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:00. The short video for it will be made from 15:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-19T09:12:59+00:00",
-  "run": "50469354063",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T09:21:44+00:00",
-  "run": "50470173876",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T09:21:44+00:00",
-  "run": "50470173876",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T09:21:45+00:00",
-  "run": "50470173876",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-19T09:21:45+00:00",
-  "run": "50470173876",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:00. The short video for it will be made from 15:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-19T09:21:46+00:00",
-  "run": "50470173876",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T09:30:36+00:00",
-  "run": "50470959812",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T09:30:36+00:00",
-  "run": "50470959812",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T09:30:36+00:00",
-  "run": "50470959812",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 225 views in total"
- },
- {
-  "t": "2026-12-19T09:30:36+00:00",
-  "run": "50470959812",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:00. The short video for it will be made from 15:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-19T09:30:36+00:00",
-  "run": "50470959812",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-19T09:39:20+00:00",
   "run": "50471786690",
   "step": "start",
@@ -7950,6 +7707,339 @@
  {
   "t": "2026-12-20T10:14:34+00:00",
   "run": "50612006123",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T10:23:25+00:00",
+  "run": "50612903497",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T10:23:25+00:00",
+  "run": "50612903497",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T10:23:28+00:00",
+  "run": "50612903497",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-20T10:23:28+00:00",
+  "run": "50612903497",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-20T10:23:28+00:00",
+  "run": "50612903497",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "hobart hurricanes vs perth scorchers (2,000+)",
+    "ভরি (500+)",
+    "সীমান্ত (500+)",
+    "শাবনাজ (200+)",
+    "lhuan-dre pretorius (100+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T10:23:28+00:00",
+  "run": "50612903497",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (997,224/h)",
+    "$100 Every Second You Survive 6 Stars (719,304/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (534,086/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (257,859/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (198,839/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T10:23:28+00:00",
+  "run": "50612903497",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বাংলা ভাষা (1,291)",
+    "রবীন্দ্রনাথ ঠাকুর (963)",
+    "কাজী নজরুল ইসলাম (881)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (841)",
+    "পরীমনি (652)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T10:23:28+00:00",
+  "run": "50612903497",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "hobart hurricanes vs perth scorchers": 10,
+    "ভরি": 10,
+    "সীমান্ত": 10,
+    "শাবনাজ": 10,
+    "lhuan-dre pretorius": 10,
+    "wiaan mulder": 10,
+    "প্রশিক্ষণ": 10,
+    "kylie minogue": 10,
+    "redmi note 18 pro max": 10,
+    "glenn phillips": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-20T10:23:31+00:00",
+  "run": "50612903497",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-20T10:23:54+00:00",
+  "run": "50612903497",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-20T10:26:36+00:00",
+  "run": "50612903497",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7639 tokens in, 1686 out"
+ },
+ {
+  "t": "2026-12-20T10:26:36+00:00",
+  "run": "50612903497",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Sudden drop in gold prices per bhori in Bangladesh\" (score 85, trend: ভরি)"
+ },
+ {
+  "t": "2026-12-20T10:26:36+00:00",
+  "run": "50612903497",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 12 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Gold price cut to Tk 203,653 per bhori in Bangladesh - bdglobaltimes.com",
+    "Gold price drops by Tk 3,149 a bhari - New Age BD",
+    "আজকের স্বর্ণের দাম: ২০ ডিসেম্বর ২০২৬ - Jugantor",
+    "বড় পতনের পর দেশের বাজারে আজ যে দামে বিক্রি হচ্ছে সোনার ভরি - The Daily Campus",
+    "পতনের পর আজ যে দামে মিলছে স্বর্ণের ভরি - Ntvbd"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T10:26:36+00:00",
+  "run": "50612903497",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Sudden drop in gold prices per bhori in Bangladesh\" for a short video (score 85)",
+  "detail": {
+   "why": "Gold price changes trigger instant emotional panic or buying interest, making it a guaranteed hook for mass Bangladeshi viewers.",
+   "audience": "General public, middle-class consumers, wedding shoppers across Bangladesh (~400k+ reach)"
+  }
+ },
+ {
+  "t": "2026-12-20T10:26:36+00:00",
+  "run": "50612903497",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Gold price cut to Tk 203,653 per bhori in Bangladesh - bdglobaltimes.com (bdglobaltimes.com, Sat, 19 Dec 2026)\n- Gold price drops by Tk 3,149 a bhari - New Age BD (New Age BD, Sat, 19 Dec 2026)\n- আজকের স্বর্ণের দাম: ২০ ডিসেম্বর ২০২৬ - Jugantor (Jugantor, Sun, 20 Dec 2026)\n- বড় পতনের পর দেশের বাজারে আজ যে দামে বিক্রি হচ্ছে সোনার ভরি - The Daily Campus (The Daily Campus, Sun, 20 Dec 2026)\n- পতনের পর আজ যে দামে মিলছে স্বর্ণের ভরি - Ntvbd (Ntvbd, Sun, 20 Dec 2026)\n- দাম কমার পর দেশে আজ সোনার ভরি কত? - সুনামগঞ্জের খবর (সুনামগঞ্জের খবর, Sun, 20 Dec 2026)\n- দাম কমার পর আজ সোনার ভরি কত - কালের কণ্ঠ (কালের কণ্ঠ, Sun, 20 Dec 2026): দাম কমার পর আজ সোনার ভরি কত &nbsp;&nbsp; কালের কণ্ঠ\n- দাম কমে দেশের বাজারে স্বর্ণের ভরি কত"
+  }
+ },
+ {
+  "t": "2026-12-20T10:26:37+00:00",
+  "run": "50612903497",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "ভরি",
+    "ভরিকোনাজল",
+    "ভরিকেয়ার 200 দাম কত",
+    "ভরি 50",
+    "ভরি দে",
+    "ভরি কত",
+    "ভরি দে গান",
+    "ভরি 200",
+    "ভরিফাস্ট",
+    "ভরিকোনাজল ট্যাবলেট",
+    "gold price will increase or decrease",
+    "gold price will decrease",
+    "why gold rate is decreasing now"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T10:30:11+00:00",
+  "run": "50612903497",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4569 tokens in, 1428 out"
+ },
+ {
+  "t": "2026-12-20T10:30:11+00:00",
+  "run": "50612903497",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "ভরি কত আজ? ৮ দিন পর সোনার দামে বড় পতন!"
+  }
+ },
+ {
+  "t": "2026-12-20T10:30:24+00:00",
+  "run": "50612903497",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-20T10:30:26+00:00",
+  "run": "50612903497",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-20T10:30:29+00:00",
+  "run": "50612903497",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-20T10:30:50+00:00",
+  "run": "50612903497",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-20T10:32:15+00:00",
+  "run": "50612903497",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 5533 tokens in, 295 out"
+ },
+ {
+  "t": "2026-12-20T10:32:15+00:00",
+  "run": "50612903497",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 321
+   },
+   "approved": {
+    "0": [
+     "pb165407",
+     "pb175735",
+     "pb11289",
+     "pb35575"
+    ],
+    "1": [
+     "pb165407",
+     "pb220029",
+     "pb5132",
+     "pb26368"
+    ],
+    "2": [
+     "pb172894",
+     "pb174007",
+     "pb109146",
+     "pb172891"
+    ],
+    "3": [
+     "pb33805",
+     "pb166289",
+     "pb5372",
+     "pb307615"
+    ],
+    "4": [
+     "pb11289",
+     "pb219228",
+     "pb35575",
+     "pb55744"
+    ],
+    "5": [
+     "pb202987",
+     "pb174003",
+     "pb204527",
+     "pb736"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-20T10:32:42+00:00",
+  "run": "50612903497",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (28s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-20T10:32:49+00:00",
+  "run": "50612903497",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (34s so far, 6 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-20T10:33:04+00:00",
+  "run": "50612903497",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 34.4s"
+ },
+ {
+  "t": "2026-12-20T10:33:05+00:00",
+  "run": "50612903497",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 34 seconds, 8.0 MB"
+ },
+ {
+  "t": "2026-12-20T10:33:07+00:00",
+  "run": "50612903497",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-20T11:30:00+00:00"
+ },
+ {
+  "t": "2026-12-20T10:33:07+00:00",
+  "run": "50612903497",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
