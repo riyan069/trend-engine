@@ -1,288 +1,5 @@
 [
  {
-  "t": "2026-12-19T10:15:27+00:00",
-  "run": "50473399918",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (29s so far, 3 video clips, 2 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-19T10:15:32+00:00",
-  "run": "50473399918",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (36s so far, 4 video clips, 2 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-19T10:15:43+00:00",
-  "run": "50473399918",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 35.7s"
- },
- {
-  "t": "2026-12-19T10:15:43+00:00",
-  "run": "50473399918",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 36 seconds, 5.3 MB"
- },
- {
-  "t": "2026-12-19T10:16:45+00:00",
-  "run": "50473399918",
-  "step": "error",
-  "level": "error",
-  "msg": "RuntimeError: Post \"https://api.github.com/repos/riyan069/trend-engine/releases\": dial tcp 20.29.134.17:443: i/o timeout",
-  "detail": {
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 42, in ensure_release\n    gh(\"release\", \"view\", RELEASE)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 32, in gh\n    raise RuntimeError(p.stderr.strip()[-400:])\nRuntimeError: Get \"https://api.github.com/repos/riyan069/trend-engine/releases/tags/videos\": dial tcp 20.29.134.17:443: i/o timeout\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 752, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 661, in generate\n    ensure_release()\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 44, in ensure_release\n    gh(\"release\", \"create\", RELEASE, \"--title\", \"Generated videos\",\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 32, in gh\n    raise RuntimeError(p.stderr.strip()[-400:])\nRuntimeError: Post \"https://api.github.com/repos/riyan069/trend-engine/releases\": dial tcp 20.29.134.17:443: i/o timeout\n"
-  }
- },
- {
-  "t": "2026-12-19T10:16:45+00:00",
-  "run": "50473399918",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T10:30:16+00:00",
-  "run": "50476424142",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T10:30:16+00:00",
-  "run": "50476424142",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T10:30:16+00:00",
-  "run": "50476424142",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 3 recent videos: 814 views in total"
- },
- {
-  "t": "2026-12-19T10:30:16+00:00",
-  "run": "50476424142",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-19T10:30:16+00:00",
-  "run": "50476424142",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "pavan rathnayake (500+)",
-    "kusal mendis (500+)",
-    "pathum nissanka (500+)",
-    "স্বাধীনতা (200+)",
-    "শিক্ষার্থী (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T10:30:17+00:00",
-  "run": "50476424142",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,104,578/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (591,858/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (424,728/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (142,366/h)",
-    "Testing Secret Minecraft Abandoned Myths That Are Actually R (60,020/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T10:30:17+00:00",
-  "run": "50476424142",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বাংলা ভাষা (931)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (792)",
-    "বুলু ফিল্ম (757)",
-    "ওসমান হাদি (753)",
-    "কাজী নজরুল ইসলাম (703)"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T10:30:17+00:00",
-  "run": "50476424142",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "pavan rathnayake": 10,
-    "kusal mendis": 10,
-    "pathum nissanka": 10,
-    "স্বাধীনতা": 10,
-    "শিক্ষার্থী": 10,
-    "jasprit bumrah": 10,
-    "ট্রাভিস হেড": 4,
-    "mohamed simakan": 10,
-    "harry brook": 10,
-    "গোপালগঞ্জ জেলা": 10
-   }
-  }
- },
- {
-  "t": "2026-12-19T10:34:15+00:00",
-  "run": "50476424142",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7321 tokens in, 1588 out"
- },
- {
-  "t": "2026-12-19T10:34:15+00:00",
-  "run": "50476424142",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Travis Head's historic 5 consecutive Test centuries at Adelaide Oval\" (score 100, trend: ট্রাভিস হেড)"
- },
- {
-  "t": "2026-12-19T10:34:15+00:00",
-  "run": "50476424142",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Travis Head Record: অ্য়াডলেডে সেঞ্চুরি হাঁকাতেই নতুন বিশ্বরেকর্ড ট্রাভিস হেডের, ছুঁলেন - ABP Ananda",
-    "সেঞ্চুরি করে ক্রিজে চুমু খেলেন ট্রাভিস হেড - The Daily Campus",
-    "অ্যাডিলেডে অনন্য কীর্তি গড়লেন ট্রাভিস হেড - RTV News",
-    "অ্যাডিলেইডে টানা ৫ টেস্টে সেঞ্চুরি, ইতিহাস গড়লেন ট্রাভিস হেড - Gramer Kagoj News",
-    "টেস্টে টানা পাঁচ সেঞ্চুরি করে ইতিহাস গড়লেন ট্রাভিস হেড! - দৈনিক দেশেরপত্র"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T10:34:15+00:00",
-  "run": "50476424142",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Travis Head's historic 5 consecutive Test centuries at Adelaide Oval\" for a short video (score 100)",
-  "detail": {
-   "why": "Cricket records and aggressive batting breakdowns consistently produce our highest retention and engagement rates.",
-   "audience": "Bangladeshi cricket fans, Test & IPL enthusiasts (approx. 2-3M reachable audience)"
-  }
- },
- {
-  "t": "2026-12-19T10:34:15+00:00",
-  "run": "50476424142",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Travis Head Record: অ্য়াডলেডে সেঞ্চুরি হাঁকাতেই নতুন বিশ্বরেকর্ড ট্রাভিস হেডের, ছুঁলেন - ABP Ananda (ABP Ananda, Sat, 19 Dec 2026)\n- সেঞ্চুরি করে ক্রিজে চুমু খেলেন ট্রাভিস হেড - The Daily Campus (The Daily Campus, Sat, 19 Dec 2026)\n- অ্যাডিলেডে অনন্য কীর্তি গড়লেন ট্রাভিস হেড - RTV News (RTV News, Sat, 19 Dec 2026)\n- অ্যাডিলেইডে টানা ৫ টেস্টে সেঞ্চুরি, ইতিহাস গড়লেন ট্রাভিস হেড - Gramer Kagoj News (Gramer Kagoj News, Sat, 19 Dec 2026)\n- টেস্টে টানা পাঁচ সেঞ্চুরি করে ইতিহাস গড়লেন ট্রাভিস হেড! - দৈনিক দেশেরপত্র (দৈনিক দেশেরপত্র, Sat, 19 Dec 2026)\n- অ্যাডিলেডে টানা পঞ্চম সেঞ্চুরির দেখা পেলেন ট্রাভিস হেড - Jamuna Television (Jamuna Television, Sat, 19 Dec 2026)\n- অ্যাডিলেডে টানা ৫ সেঞ্চুরিতে হেডের অবিশ্বাস্য রেকর্"
-  }
- },
- {
-  "t": "2026-12-19T10:34:15+00:00",
-  "run": "50476424142",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "ট্রাভিস হেড",
-    "ট্রাভিস হেড আইপিএল",
-    "travis head",
-    "অটো হেডফোন",
-    "travis head test century",
-    "travis head century today"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T10:35:16+00:00",
-  "run": "50476424142",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4426 tokens in, 1497 out"
- },
- {
-  "t": "2026-12-19T10:35:16+00:00",
-  "run": "50476424142",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "ট্রাভিস হেড টেস্টে টানা ৫ সেঞ্চুরির অতিমানবীয় রেকর্ড! 🤯"
-  }
- },
- {
-  "t": "2026-12-19T10:35:31+00:00",
-  "run": "50476424142",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-19T10:35:33+00:00",
-  "run": "50476424142",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-19T10:36:13+00:00",
-  "run": "50476424142",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5587 tokens in, 106 out"
- },
- {
-  "t": "2026-12-19T10:36:13+00:00",
-  "run": "50476424142",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 399
-   },
-   "approved": {
-    "0": [
-     "pb189845"
-    ],
-    "1": [
-     "pb110945",
-     "pb189845"
-    ],
-    "3": [
-     "pb10853"
-    ],
-    "4": [
-     "pb110945",
-     "pb189845"
-    ],
-    "5": [
-     "pb110945",
-     "pb189845"
-    ]
-   }
-  }
- },
- {
   "t": "2026-12-19T10:36:41+00:00",
   "run": "50476424142",
   "step": "render",
@@ -7941,6 +7658,286 @@
  {
   "t": "2026-12-20T11:44:39+00:00",
   "run": "50620668552",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T11:53:33+00:00",
+  "run": "50621560626",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T11:53:33+00:00",
+  "run": "50621560626",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T11:53:34+00:00",
+  "run": "50621560626",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-20T11:53:34+00:00",
+  "run": "50621560626",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "fiorentina vs bologna (2,000+)",
+    "মেডিকেল ভর্তি পরীক্ষার রেজাল্ট (1,000+)",
+    "শাবনাজ (1,000+)",
+    "সম্মিলিত ইসলামী ব্যাংক (500+)",
+    "lance morris (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T11:53:34+00:00",
+  "run": "50621560626",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (991,276/h)",
+    "$100 Every Second You Survive 6 Stars (746,448/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (530,852/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (253,534/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (210,399/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T11:53:34+00:00",
+  "run": "50621560626",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বাংলা ভাষা (1,291)",
+    "রবীন্দ্রনাথ ঠাকুর (963)",
+    "কাজী নজরুল ইসলাম (881)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (841)",
+    "পরীমনি (652)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T11:53:35+00:00",
+  "run": "50621560626",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "fiorentina vs bologna": 3,
+    "মেডিকেল ভর্তি পরীক্ষার রেজাল্ট": 1,
+    "শাবনাজ": 10,
+    "সম্মিলিত ইসলামী ব্যাংক": 10,
+    "lance morris": 10,
+    "মাহিয়া মাহি": 10,
+    "দ্য ডেইলি ক্যাম্পাস": 10,
+    "lhuan-dre pretorius": 10,
+    "wiaan mulder": 10,
+    "israel": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-20T11:53:36+00:00",
+  "run": "50621560626",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-20T11:55:56+00:00",
+  "run": "50621560626",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7424 tokens in, 1564 out"
+ },
+ {
+  "t": "2026-12-20T11:55:56+00:00",
+  "run": "50621560626",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"The rise of 150+ km/h tearaway pacer Lance Morris\" (score 100, trend: lance morris)"
+ },
+ {
+  "t": "2026-12-20T11:55:56+00:00",
+  "run": "50621560626",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Lance Morris celebrates a wicket with Ashton Turner - Cricinfo",
+    "Morris monsters Hobart with sizzling spell - Howl.link",
+    "Lance Morris’s 5-fer vs HH | BBL 2026-27 - Cricbuzz",
+    "Morris monsters Hobart with sizzling spell - cricket.com.au",
+    "Lance Morris Takes Five Wickets as Perth Defeat Hobart - cwibc.co.id"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T11:55:56+00:00",
+  "run": "50621560626",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"The rise of 150+ km/h tearaway pacer Lance Morris\" for a short video (score 100)",
+  "detail": {
+   "why": "Our past data proves extreme fast-bowling mechanics (Nahid Rana) generate our highest retention and subscriber conversion.",
+   "audience": "Cricket enthusiasts and fast-bowling fans in BD (our historical top-performing niche)"
+  }
+ },
+ {
+  "t": "2026-12-20T11:55:56+00:00",
+  "run": "50621560626",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Lance Morris celebrates a wicket with Ashton Turner - Cricinfo (Cricinfo, Sun, 20 Dec 2026)\n- Morris monsters Hobart with sizzling spell - Howl.link (Howl.link, Sun, 20 Dec 2026)\n- Lance Morris’s 5-fer vs HH | BBL 2026-27 - Cricbuzz (Cricbuzz, Sun, 20 Dec 2026)\n- Morris monsters Hobart with sizzling spell - cricket.com.au (cricket.com.au, Sun, 20 Dec 2026)\n- Lance Morris Takes Five Wickets as Perth Defeat Hobart - cwibc.co.id (cwibc.co.id, Sun, 20 Dec 2026)\n- Wild Thing stars for Scorchers. Is Test call-up next? - South Coast Register (South Coast Register, Sun, 20 Dec 2026)\n- Big Bash League: Perth Scorchers to bowl first against Hobart Hurricanes in first home game of season - The West Australian (The West Au"
+  }
+ },
+ {
+  "t": "2026-12-20T11:55:56+00:00",
+  "run": "50621560626",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "lance morris bowling",
+    "lance morris bowling speed",
+    "lance morris bowling 2026",
+    "lance morris bowling action slow motion",
+    "lance morris batting",
+    "lance morris bowling ipl",
+    "lance morris bowling vs pakistan",
+    "lance morris pace",
+    "lance morris vs england",
+    "lance morris bowling bbl",
+    "tymal mills fastest ball",
+    "tymal mills bowling action"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T11:56:00+00:00",
+  "run": "50621560626",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-20T11:58:08+00:00",
+  "run": "50621560626",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4497 tokens in, 1392 out"
+ },
+ {
+  "t": "2026-12-20T11:58:08+00:00",
+  "run": "50621560626",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Lance Morris Bowling Speed: ১৫০ কিমি গতির তাণ্ডব! 😱"
+  }
+ },
+ {
+  "t": "2026-12-20T11:58:30+00:00",
+  "run": "50621560626",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-20T11:58:32+00:00",
+  "run": "50621560626",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-20T12:01:44+00:00",
+  "run": "50621560626",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4714 tokens in, 65 out"
+ },
+ {
+  "t": "2026-12-20T12:01:44+00:00",
+  "run": "50621560626",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 4 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 351
+   },
+   "approved": {
+    "0": [
+     "pb189845"
+    ],
+    "1": [
+     "pb189845"
+    ],
+    "2": [
+     "pb189845"
+    ],
+    "3": [
+     "pb189845"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-20T12:02:16+00:00",
+  "run": "50621560626",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (34s so far, 1 video clips, 4 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-20T12:02:27+00:00",
+  "run": "50621560626",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 34.2s"
+ },
+ {
+  "t": "2026-12-20T12:02:27+00:00",
+  "run": "50621560626",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 34 seconds, 6.6 MB"
+ },
+ {
+  "t": "2026-12-20T12:02:29+00:00",
+  "run": "50621560626",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-20T13:00:00+00:00"
+ },
+ {
+  "t": "2026-12-20T12:02:29+00:00",
+  "run": "50621560626",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
