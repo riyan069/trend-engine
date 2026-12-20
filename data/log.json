@@ -1,417 +1,5 @@
 [
  {
-  "t": "2026-12-19T07:48:06+00:00",
-  "run": "50461635739",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T07:48:06+00:00",
-  "run": "50461635739",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T07:48:06+00:00",
-  "run": "50461635739",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-19T07:48:06+00:00",
-  "run": "50461635739",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T07:57:04+00:00",
-  "run": "50462404905",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T07:57:04+00:00",
-  "run": "50462404905",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T07:57:05+00:00",
-  "run": "50462404905",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 17 views in total"
- },
- {
-  "t": "2026-12-19T07:57:05+00:00",
-  "run": "50462404905",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-19T07:57:05+00:00",
-  "run": "50462404905",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-19T08:05:52+00:00",
-  "run": "50463227286",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-19T08:05:52+00:00",
-  "run": "50463227286",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-19T08:05:52+00:00",
-  "run": "50463227286",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-19T08:05:53+00:00",
-  "run": "50463227286",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "michael rae (2,000+)",
-    "গোয়েন্দা (1,000+)",
-    "ভাড়াটিয়া (500+)",
-    "sydney thunder vs sydney sixers (200+)",
-    "boruto two blue vortex chapter 40 (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T08:05:53+00:00",
-  "run": "50463227286",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,115,910/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (598,335/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (444,080/h)",
-    "Godzilla x Kong: Supernova | Official Teaser Trailer (143,648/h)",
-    "Testing Secret Minecraft Abandoned Myths That Are Actually R (60,067/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T08:05:53+00:00",
-  "run": "50463227286",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বাংলা ভাষা (931)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (792)",
-    "বুলু ফিল্ম (757)",
-    "ওসমান হাদি (753)",
-    "কাজী নজরুল ইসলাম (703)"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T08:05:54+00:00",
-  "run": "50463227286",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "michael rae": 10,
-    "গোয়েন্দা": 10,
-    "ভাড়াটিয়া": 10,
-    "sydney thunder vs sydney sixers": 10,
-    "boruto two blue vortex chapter 40": 9,
-    "michael neser": 10,
-    "কুকি-চিন ন্যাশনাল ফ্রন্ট": 3,
-    "neel nanda": 10,
-    "সুহানা খান": 10,
-    "oneplus turbo 7": 10
-   }
-  }
- },
- {
-  "t": "2026-12-19T08:07:42+00:00",
-  "run": "50463227286",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-19T08:09:33+00:00",
-  "run": "50463227286",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7406 tokens in, 1555 out"
- },
- {
-  "t": "2026-12-19T08:09:33+00:00",
-  "run": "50463227286",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Australia vs New Zealand Slip Catching Physics\" (score 87, trend: michael rae)"
- },
- {
-  "t": "2026-12-19T08:09:34+00:00",
-  "run": "50463227286",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Australia New Zealand Cricket - WV News",
-    "Australia New Zealand Cricket - Corsicana Daily Sun",
-    "Cricket-Smith hits back for New Zealand after Head scores 150 - Devdiscourse",
-    "Aus vs NZ 2nd Tets 20260-27 - New Zealand bat first, play four quicks; Swepson, Neser in for Australia - ESPN",
-    "Michael Rae’s 4-fer vs AUS | 2nd Test - Cricbuzz"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T08:09:34+00:00",
-  "run": "50463227286",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Australia vs New Zealand Slip Catching Physics\" for a long video (score 87)",
-  "detail": {
-   "why": "Capitalizes on the #1 Google search trend using pure fielding biomechanics and cricket trivia that fits our top-performing sports niche.",
-   "audience": "Die-hard cricket fans following international Test cricket and fielding masteries"
-  }
- },
- {
-  "t": "2026-12-19T08:09:34+00:00",
-  "run": "50463227286",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Australia New Zealand Cricket - WV News (WV News, Sat, 19 Dec 2026)\n- Australia New Zealand Cricket - Corsicana Daily Sun (Corsicana Daily Sun, Sat, 19 Dec 2026)\n- Cricket-Smith hits back for New Zealand after Head scores 150 - Devdiscourse (Devdiscourse, Sat, 19 Dec 2026)\n- Aus vs NZ 2nd Tets 20260-27 - New Zealand bat first, play four quicks; Swepson, Neser in for Australia - ESPN (ESPN, Thu, 17 Dec 2026)\n- Michael Rae’s 4-fer vs AUS | 2nd Test - Cricbuzz (Cricbuzz, Sat, 19 Dec 2026)\n- Live: Black Caps v Australia - second test, day three - RNZ (RNZ, Sat, 19 Dec 2026)\n- Heartbreak as Inglis falls for 99 - CODE Sports (CODE Sports, Sat, 19 Dec 2026)\n- New Zealand reaches 71-0 at lunch after Latham wins toss in"
-  }
- },
- {
-  "t": "2026-12-19T08:09:34+00:00",
-  "run": "50463227286",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "michael rae bowling",
-    "michael rae",
-    "michael raedecker",
-    "michael raelert",
-    "michael salehpour",
-    "michael reggae",
-    "michael reaction",
-    "michael raeder",
-    "michael rae cloverdale",
-    "michael rae sin nombre"
-   ]
-  }
- },
- {
-  "t": "2026-12-19T08:11:03+00:00",
-  "run": "50463227286",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4379 tokens in, 4150 out"
- },
- {
-  "t": "2026-12-19T08:11:03+00:00",
-  "run": "50463227286",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 18 scenes",
-  "detail": {
-   "title": "Michael Rae Bowling স্পিডে স্লিপ ক্যাচের আসল বিজ্ঞান জানলে চমকে যাবেন! 😱"
-  }
- },
- {
-  "t": "2026-12-19T08:11:32+00:00",
-  "run": "50463227286",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-19T08:13:00+00:00",
-  "run": "50463227286",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-19T08:14:37+00:00",
-  "run": "50463227286",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 17132 tokens in, 354 out"
- },
- {
-  "t": "2026-12-19T08:14:37+00:00",
-  "run": "50463227286",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 16 of 18 scenes have clips that really fit (288 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 1211,
-    "Wikimedia Commons": 50
-   },
-   "approved": {
-    "0": [
-     "pb189845"
-    ],
-    "2": [
-     "pb189845"
-    ],
-    "3": [
-     "pb143567",
-     "pb201906",
-     "pb126687",
-     "pb119670"
-    ],
-    "4": [
-     "pb110945",
-     "pb189845"
-    ],
-    "5": [
-     "pb110945",
-     "pb189845"
-    ],
-    "6": [
-     "pb189845"
-    ],
-    "7": [
-     "pb189845"
-    ],
-    "8": [
-     "pb6851",
-     "pb91698",
-     "pb199039",
-     "pb188722"
-    ],
-    "10": [
-     "pb110945",
-     "pb189845",
-     "pb39549"
-    ],
-    "11": [
-     "pb189845"
-    ],
-    "12": [
-     "pb856"
-    ],
-    "13": [
-     "pb63039",
-     "pb3844"
-    ],
-    "14": [
-     "pb110945",
-     "pb189845"
-    ],
-    "15": [
-     "pb189845"
-    ],
-    "16": [
-     "pb189845"
-    ],
-    "17": [
-     "pb110945",
-     "pb189845"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-19T08:15:16+00:00",
-  "run": "50463227286",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/18 ready (73s so far, 3 video clips, 0 real photos, 2 AI pictures)"
- },
- {
-  "t": "2026-12-19T08:15:49+00:00",
-  "run": "50463227286",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 10/18 ready (144s so far, 4 video clips, 1 real photos, 5 AI pictures)"
- },
- {
-  "t": "2026-12-19T08:16:42+00:00",
-  "run": "50463227286",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Australia cricket team 1878.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-19T08:16:51+00:00",
-  "run": "50463227286",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 15/18 ready (216s so far, 7 video clips, 2 real photos, 6 AI pictures)"
- },
- {
-  "t": "2026-12-19T08:17:10+00:00",
-  "run": "50463227286",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 18/18 ready (260s so far, 7 video clips, 2 real photos, 9 AI pictures)"
- },
- {
-  "t": "2026-12-19T08:18:27+00:00",
-  "run": "50463227286",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 260.5s"
- },
- {
-  "t": "2026-12-19T08:18:28+00:00",
-  "run": "50463227286",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 260 seconds, 67.8 MB"
- },
- {
-  "t": "2026-12-19T08:18:32+00:00",
-  "run": "50463227286",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-19T08:30:00+00:00"
- },
- {
-  "t": "2026-12-19T08:18:32+00:00",
-  "run": "50463227286",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-19T08:27:33+00:00",
   "run": "50465213166",
   "step": "start",
@@ -8061,6 +7649,379 @@
  {
   "t": "2026-12-20T08:42:59+00:00",
   "run": "50603221381",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-20T08:51:45+00:00",
+  "run": "50604075205",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-20T08:51:45+00:00",
+  "run": "50604075205",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-20T08:51:45+00:00",
+  "run": "50604075205",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-20T08:51:46+00:00",
+  "run": "50604075205",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "hobart hurricanes vs perth scorchers (2,000+)",
+    "বিনোদন (1,000+)",
+    "সীমান্ত (200+)",
+    "apple (200+)",
+    "পাকিস্তান (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T08:51:46+00:00",
+  "run": "50604075205",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,003,407/h)",
+    "$100 Every Second You Survive 6 Stars (700,908/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (537,434/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (263,390/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (193,985/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T08:51:46+00:00",
+  "run": "50604075205",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বাংলা ভাষা (1,291)",
+    "রবীন্দ্রনাথ ঠাকুর (963)",
+    "কাজী নজরুল ইসলাম (881)",
+    "বাংলাদেশের স্বাধীনতা যুদ্ধ (841)",
+    "পরীমনি (652)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T08:51:46+00:00",
+  "run": "50604075205",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "hobart hurricanes vs perth scorchers": 10,
+    "বিনোদন": 10,
+    "সীমান্ত": 10,
+    "apple": 10,
+    "পাকিস্তান": 10,
+    "nathan smith": 10,
+    "ট্রাভিস হেড": 4,
+    "আয়কর": 10,
+    "redmi note 18 pro max": 10,
+    "জো রুট": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-20T08:51:50+00:00",
+  "run": "50604075205",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 28 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post",
+    "ফের সস্ত্রীক বাংলাদেশ সফরে আসছেন দাউদ কিম - The Daily Campus",
+    "ইউটিউবে বেশি দেখা শীর্ষ ১০ মুক্তিযুদ্ধের সিনেমা - প্রথম আলো",
+    "ঈদে সস্ত্রীক বাংলাদেশে আসছেন দাউদ কিম - Jugantor",
+    "মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune",
+    "বাংলাদেশ-ভারত ম্যাচসহ টিভিতে আজকের খেলা - CZN24"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T08:51:52+00:00",
+  "run": "50604075205",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-20T08:52:58+00:00",
+  "run": "50604075205",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2738 tokens in, 1050 out"
+ },
+ {
+  "t": "2026-12-20T08:52:58+00:00",
+  "run": "50604075205",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"‘Dushtu Kokil’ closing in on Arman Alif’s ‘Oporadhi’ all-time YouTube view record\" (score 94, trend: ‘Dushtu Kokil’ trails Arman Alif’s ‘Oporadhi’ by just 1.7m views - Daily Times Of Bangladesh)"
+ },
+ {
+  "t": "2026-12-20T08:52:59+00:00",
+  "run": "50604075205",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 0 recent news articles about the topic",
+  "detail": {
+   "headlines": []
+  }
+ },
+ {
+  "t": "2026-12-20T08:52:59+00:00",
+  "run": "50604075205",
+  "step": "research",
+  "level": "warn",
+  "msg": "No recent news found for \"‘Dushtu Kokil’ trails Arman Alif’s ‘Oporadhi’ by just 1.7m views - Daily Times Of Bangladesh\", trying the next idea"
+ },
+ {
+  "t": "2026-12-20T08:52:59+00:00",
+  "run": "50604075205",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Korean YouTuber Daud Kim visiting Bangladesh with his wife\" (score 88, trend: এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post)"
+ },
+ {
+  "t": "2026-12-20T08:52:59+00:00",
+  "run": "50604075205",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 1 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Daud Kim announces Eid trip to Bangladesh - Daily Observer"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-20T08:52:59+00:00",
+  "run": "50604075205",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Korean YouTuber Daud Kim visiting Bangladesh with his wife\" for a short video (score 88)",
+  "detail": {
+   "why": "Daud Kim has a massive fan base in Bangladesh, making his travel updates consistently viral among local audiences.",
+   "audience": "Travel vlog followers, Daud Kim fans, youth curious about international creators in BD"
+  }
+ },
+ {
+  "t": "2026-12-20T08:52:59+00:00",
+  "run": "50604075205",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Daud Kim announces Eid trip to Bangladesh - Daily Observer (Daily Observer, Sat, 19 Dec 2026)"
+  }
+ },
+ {
+  "t": "2026-12-20T08:56:20+00:00",
+  "run": "50604075205",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4038 tokens in, 1253 out"
+ },
+ {
+  "t": "2026-12-20T08:56:20+00:00",
+  "run": "50604075205",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Daud Kim বাংলাদেশে আসছেন পরিবার নিয়ে!"
+  }
+ },
+ {
+  "t": "2026-12-20T08:56:54+00:00",
+  "run": "50604075205",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-20T08:56:57+00:00",
+  "run": "50604075205",
+  "step": "footage",
+  "level": "info",
+  "msg": "Found 2 free-licensed clips of Daud Kim on Wikimedia Commons"
+ },
+ {
+  "t": "2026-12-20T08:57:01+00:00",
+  "run": "50604075205",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-20T08:57:07+00:00",
+  "run": "50604075205",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-20T08:59:03+00:00",
+  "run": "50604075205",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4731 tokens in, 186 out"
+ },
+ {
+  "t": "2026-12-20T08:59:03+00:00",
+  "run": "50604075205",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 312
+   },
+   "approved": {
+    "0": [
+     "wc98273795",
+     "wc154288556"
+    ],
+    "1": [
+     "pb32945",
+     "pb283",
+     "pb29804",
+     "pb264862"
+    ],
+    "2": [
+     "wc98273795",
+     "wc154288556",
+     "pb1630",
+     "pb1643"
+    ],
+    "3": [
+     "pb30876",
+     "pb30875",
+     "pb30870",
+     "pb30872"
+    ],
+    "4": [
+     "pb363550",
+     "pb52849",
+     "pb48898",
+     "pb361729"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-20T08:59:03+00:00",
+  "run": "50604075205",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-20T08:59:03+00:00",
+  "run": "50604075205",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-20T08:59:44+00:00",
+  "run": "50604075205",
+  "step": "images",
+  "level": "warn",
+  "msg": "Wikimedia is busy, skipped photo File:Daud Kim singing 2024.jpg"
+ },
+ {
+  "t": "2026-12-20T08:59:59+00:00",
+  "run": "50604075205",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-20T08:59:59+00:00",
+  "run": "50604075205",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-20T09:00:39+00:00",
+  "run": "50604075205",
+  "step": "images",
+  "level": "warn",
+  "msg": "Wikimedia is busy, skipped photo File:Daud Kim singing 2024.jpg"
+ },
+ {
+  "t": "2026-12-20T09:11:17+00:00",
+  "run": "50604075205",
+  "step": "images",
+  "level": "warn",
+  "msg": "Wikimedia is busy, skipped photo File:Daud Kim singing 2024.jpg"
+ },
+ {
+  "t": "2026-12-20T09:12:04+00:00",
+  "run": "50604075205",
+  "step": "images",
+  "level": "warn",
+  "msg": "Wikimedia is busy, skipped photo File:Daud Kim singing 2024.jpg"
+ },
+ {
+  "t": "2026-12-20T09:12:12+00:00",
+  "run": "50604075205",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (36s so far, 3 video clips, 0 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-20T09:12:27+00:00",
+  "run": "50604075205",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 35.7s"
+ },
+ {
+  "t": "2026-12-20T09:12:28+00:00",
+  "run": "50604075205",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 36 seconds, 9.9 MB"
+ },
+ {
+  "t": "2026-12-20T09:12:30+00:00",
+  "run": "50604075205",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-20T10:00:00+00:00"
+ },
+ {
+  "t": "2026-12-20T09:12:30+00:00",
+  "run": "50604075205",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
