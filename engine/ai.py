@@ -109,6 +109,7 @@ def fix_title(t):
 
 GAMING = re.compile(r"\b(gameplay|video ?game|gaming|simulator|roblox|minecraft|fortnite|gta|pubg|free fire|playstation|"
                     r"xbox|steam|esports?|walkthrough|mod apk)\b|গেমপ্লে|গেমিং", re.I)
+TECHNIQUE = re.compile(r"bowling action|batting (secret|technique)|action|technique|বোলিং অ্যাকশন|রহস্য", re.I)
 BOOST = re.compile(r"cricket|football|fifa|premier league|la liga|champions league|ipl|bpl|world cup|bollywood|"
                    r"shah rukh|salman|messi|ronaldo|ক্রিকেট|ফুটবল|বলিউড|সিনেমা", re.I)
 
@@ -119,6 +120,8 @@ def adjust_score(c):
     sc = c.get("score") or 0
     if GAMING.search(text):
         sc *= 0.4
+    elif TECHNIQUE.search(text) and not re.search(r"bangladesh|টাইগার|বাংলাদেশ|মুস্তাফিজ|সাকিব|তামিম|নাহিদ", text, re.I):
+        sc *= 0.6          # foreign-cricketer technique explainers flopped (median ~170 views)
     elif BOOST.search(text):
         sc = min(100, sc * 1.15)
     c["score"] = round(sc)
@@ -183,9 +186,12 @@ big channels on huge global topics, so prefer topics where (a) Bangladeshi viewe
 search suggestions), (b) a Bangla explanation is rare or missing, (c) there is a curiosity gap a 30-second video can
 answer, and (d) the topic connects to Bangladesh or to things Bangladeshi youth love (cricket, football, Bangla and
 Indian films and stars, Hollywood blockbusters, gaming, phones and tech, amazing facts). Avoid topics that only a
-live stream, a trailer or a match highlight can satisfy (people want the clip, not an explainer). Our data shows sports (cricket, football) and Bollywood/celebrity
-stories get 10-50x more views for us than gaming or random viral clips, so rank those highest; give video-game
-and gameplay topics a low score unless a game is itself a big news story.
+live stream, a trailer or a match highlight can satisfy (people want the clip, not an explainer). Our data (41 videos) ranks niches by typical views per Short: football (famous clubs and stars, finals, big
+matches: median ~800), strange-but-true oddity stories (~1,000), Bollywood/celebrity debates (~300, best ~1,300) and
+BANGLADESH cricket or cricketers Bangladeshis follow (best ~1,100). Weak: explainers on foreign cricketers' technique
+("bowling action", "batting secret": median ~170, many under 30 views), gaming and tech (under 20). So rank highest:
+football big-match/star stories, Bangladesh-linked sport, oddities and records, celebrity debates; give foreign-cricketer
+technique explainers and video-game topics a low score unless there is a huge news hook.
 DEBATE ANGLE (our growth lever): for Bollywood, film and celebrity topics, prefer a debate framing that splits the
 audience and makes people comment, e.g. "who is the bigger star", "overrated or underrated", "remake vs original",
 "box-office clash: who really won", "nepotism debate", "hit or flop: honest verdict". Build it only on public, verifiable
