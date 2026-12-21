@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-20T05:34:50+00:00",
-  "run": "50586594245",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 428 views in total"
- },
- {
-  "t": "2026-12-20T05:34:51+00:00",
-  "run": "50586594245",
-  "step": "learn",
-  "level": "info",
-  "msg": "YouTube Analytics: 27 videos, 9283 views, 20 subscribers gained since 2026-12-13",
-  "detail": {
-   "traffic": {
-    "Shorts feed": 8606,
-    "channel page": 281,
-    "YouTube search": 213,
-    "subscribers": 107,
-    "suggested videos": 41,
-    "other YouTube pages": 31,
-    "links outside YouTube": 4,
-    "direct or unknown": 0
-   }
-  }
- },
- {
-  "t": "2026-12-20T05:34:51+00:00",
-  "run": "50586594245",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 1 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-20T05:34:51+00:00",
-  "run": "50586594245",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-20T05:43:41+00:00",
   "run": "50587339748",
   "step": "start",
@@ -7831,6 +7791,34 @@
  {
   "t": "2026-12-21T08:38:30+00:00",
   "run": "50761779356",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T08:46:15+00:00",
+  "run": "50762962574",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T08:46:15+00:00",
+  "run": "50762962574",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T08:46:15+00:00",
+  "run": "50762962574",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
+ },
+ {
+  "t": "2026-12-21T08:46:15+00:00",
+  "run": "50762962574",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
