@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-20T15:15:15+00:00",
-  "run": "50640371064",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Ajay Devgn at Tezz promotional bus ride (4).jpg: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discus"
- },
- {
-  "t": "2026-12-20T15:15:44+00:00",
-  "run": "50640371064",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Ajay Devgn and Rakul Preet Singh at the second trailer launch of Runway 34 in Delhi (2) (cropped).jpg: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discus"
- },
- {
-  "t": "2026-12-20T15:16:14+00:00",
-  "run": "50640371064",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Ajay Devgn and Rohit Shetty.jpg: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discus"
- },
- {
-  "t": "2026-12-20T15:26:44+00:00",
-  "run": "50640371064",
-  "step": "images",
-  "level": "warn",
-  "msg": "Wikimedia is busy, skipped photo File:Ajay Devgn .jpg"
- },
- {
-  "t": "2026-12-20T15:26:49+00:00",
-  "run": "50640371064",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (26s so far, 5 video clips, 0 real photos, 0 AI pictures)"
- },
- {
   "t": "2026-12-20T15:27:00+00:00",
   "run": "50640371064",
   "step": "render",
@@ -7685,6 +7650,41 @@
  {
   "t": "2026-12-21T19:11:38+00:00",
   "run": "50877353368",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T19:20:25+00:00",
+  "run": "50879131149",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T19:20:25+00:00",
+  "run": "50879131149",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T19:20:25+00:00",
+  "run": "50879131149",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 129 views in total"
+ },
+ {
+  "t": "2026-12-21T19:20:25+00:00",
+  "run": "50879131149",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-21T19:20:25+00:00",
+  "run": "50879131149",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
