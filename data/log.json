@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-20T14:56:18+00:00",
-  "run": "50640371064",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "celta vs atlético": 7,
-    "ol vs as nancy lorraine": 5,
-    "মহাপরিচালক": 9,
-    "থাইল্যান্ড": 10,
-    "freiburg vs vfb stuttgart": 2,
-    "প্রধান শিক্ষক": 10,
-    "castanet vs marseille": 1,
-    "venezia vs monza": 5,
-    "valenciennes vs losc": 3,
-    "শুভশ্রী গঙ্গোপাধ্যায়": 4
-   }
-  }
- },
- {
-  "t": "2026-12-20T14:56:18+00:00",
-  "run": "50640371064",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-20T14:56:38+00:00",
-  "run": "50640371064",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-20T14:57:19+00:00",
-  "run": "50640371064",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-20T14:57:23+00:00",
-  "run": "50640371064",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7197 tokens in, 1347 out"
- },
- {
   "t": "2026-12-20T14:57:23+00:00",
   "run": "50640371064",
   "step": "analyse",
@@ -7754,6 +7705,53 @@
  {
   "t": "2026-12-21T18:16:31+00:00",
   "run": "50867149369",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T18:25:13+00:00",
+  "run": "50868793702",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T18:25:13+00:00",
+  "run": "50868793702",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T18:25:14+00:00",
+  "run": "50868793702",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 34 videos, 11190 views, 24 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 10365,
+    "channel page": 320,
+    "YouTube search": 252,
+    "subscribers": 158,
+    "suggested videos": 51,
+    "other YouTube pages": 31,
+    "links outside YouTube": 4,
+    "direct or unknown": 0
+   }
+  }
+ },
+ {
+  "t": "2026-12-21T18:25:14+00:00",
+  "run": "50868793702",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-21T18:25:14+00:00",
+  "run": "50868793702",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
