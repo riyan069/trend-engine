@@ -1,257 +1,5 @@
 [
  {
-  "t": "2026-12-20T12:02:16+00:00",
-  "run": "50621560626",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (34s so far, 1 video clips, 4 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-20T12:02:27+00:00",
-  "run": "50621560626",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 34.2s"
- },
- {
-  "t": "2026-12-20T12:02:27+00:00",
-  "run": "50621560626",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 34 seconds, 6.6 MB"
- },
- {
-  "t": "2026-12-20T12:02:29+00:00",
-  "run": "50621560626",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-20T13:00:00+00:00"
- },
- {
-  "t": "2026-12-20T12:02:29+00:00",
-  "run": "50621560626",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-20T12:11:37+00:00",
-  "run": "50623323214",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-20T12:11:37+00:00",
-  "run": "50623323214",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-20T12:11:37+00:00",
-  "run": "50623323214",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-20T12:11:37+00:00",
-  "run": "50623323214",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-20T12:20:28+00:00",
-  "run": "50624270016",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-20T12:20:28+00:00",
-  "run": "50624270016",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-20T12:20:28+00:00",
-  "run": "50624270016",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-20T12:20:28+00:00",
-  "run": "50624270016",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-20T12:29:08+00:00",
-  "run": "50625170583",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-20T12:29:08+00:00",
-  "run": "50625170583",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-20T12:29:09+00:00",
-  "run": "50625170583",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 12 recent videos: 3,968 views in total"
- },
- {
-  "t": "2026-12-20T12:29:10+00:00",
-  "run": "50625170583",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-20T12:29:10+00:00",
-  "run": "50625170583",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-20T12:29:10+00:00",
-  "run": "50625170583",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-20T12:38:00+00:00",
-  "run": "50626081410",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-20T12:38:00+00:00",
-  "run": "50626081410",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-20T12:38:00+00:00",
-  "run": "50626081410",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-20T12:38:00+00:00",
-  "run": "50626081410",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-20T12:46:48+00:00",
-  "run": "50626980770",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-20T12:46:48+00:00",
-  "run": "50626980770",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-20T12:46:48+00:00",
-  "run": "50626980770",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-20T12:46:48+00:00",
-  "run": "50626980770",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-20T12:55:33+00:00",
-  "run": "50627852472",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-20T12:55:33+00:00",
-  "run": "50627852472",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-20T12:55:33+00:00",
-  "run": "50627852472",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 3 recent videos: 1,477 views in total"
- },
- {
-  "t": "2026-12-20T12:55:33+00:00",
-  "run": "50627852472",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-20T12:55:33+00:00",
-  "run": "50627852472",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-20T13:04:20+00:00",
-  "run": "50628749007",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-20T13:04:20+00:00",
-  "run": "50628749007",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-20T13:04:25+00:00",
-  "run": "50628749007",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/DYU-IS-Exac (public)"
- },
- {
-  "t": "2026-12-20T13:04:29+00:00",
-  "run": "50628749007",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'sports'"
- },
- {
   "t": "2026-12-20T13:04:30+00:00",
   "run": "50628749007",
   "step": "upload",
@@ -7792,6 +7540,369 @@
  {
   "t": "2026-12-21T14:47:37+00:00",
   "run": "50825964937",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T14:56:25+00:00",
+  "run": "50827674312",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T14:56:25+00:00",
+  "run": "50827674312",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T14:56:25+00:00",
+  "run": "50827674312",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-21T14:56:25+00:00",
+  "run": "50827674312",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "al-riyadh vs al-hilal (2,000+)",
+    "bangladesh banking cyberattacks (1,000+)",
+    "এম. এ. মান্নান (500+)",
+    "কুকি চিন ন্যাশনাল ফ্রন্ট (200+)",
+    "iphone 18e (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-21T14:56:26+00:00",
+  "run": "50827674312",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (853,111/h)",
+    "$100 Every Second You Survive 6 Stars (596,123/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (478,442/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (184,068/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (158,365/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-21T14:56:26+00:00",
+  "run": "50827674312",
+  "step": "trends",
+  "level": "warn",
+  "msg": "Wikipedia most-read unavailable: 'items'"
+ },
+ {
+  "t": "2026-12-21T14:56:27+00:00",
+  "run": "50827674312",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "al-riyadh vs al-hilal": 10,
+    "bangladesh banking cyberattacks": 4,
+    "এম. এ. মান্নান": 10,
+    "কুকি চিন ন্যাশনাল ফ্রন্ট": 8,
+    "iphone 18e": 10,
+    "coloros 17 oneplus oppo schedule": 4,
+    "নিবন্ধন": 10,
+    "সরকারি ছুটির তালিকা ২০২৭": 4,
+    "আবদুল হান্নান মাসউদ": 8,
+    "e": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-21T14:56:27+00:00",
+  "run": "50827674312",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-21T14:56:48+00:00",
+  "run": "50827674312",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-21T14:57:28+00:00",
+  "run": "50827674312",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-21T14:57:30+00:00",
+  "run": "50827674312",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-21T14:57:51+00:00",
+  "run": "50827674312",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-21T14:58:45+00:00",
+  "run": "50827674312",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7118 tokens in, 1449 out"
+ },
+ {
+  "t": "2026-12-21T14:58:45+00:00",
+  "run": "50827674312",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Al-Hilal's dominant Saudi Pro League run and star player form\" (score 80, trend: al-riyadh vs al-hilal)"
+ },
+ {
+  "t": "2026-12-21T14:58:46+00:00",
+  "run": "50827674312",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 14 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Al-Riyadh vs. Al-Hilal - Live Score - December 21, 2026 - FOX Sports",
+    "Al Hilal vs Al-Riyadh SC Box Score - December 21, 2026 - The Athletic - The New York Times",
+    "Al Riyadh vs Al Hilal kicks off at 5:45pm, with a three-point lead on offer - https://houseofsaud.com/",
+    "WATCH HERE! Al Riyadh vs Al Hilal Saudi Pro League: Live stream, team news, kickoff time - Goal.com",
+    "Preview: Al Riyadh vs Al-Hilal - prediction, team news, lineups - Sports Mole"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-21T14:58:46+00:00",
+  "run": "50827674312",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Al-Hilal's dominant Saudi Pro League run and star player form\" for a short video (score 80)",
+  "detail": {
+   "why": "Football club dominance stories perform consistently well as short-form content for sports-loving viewers in Bangladesh.",
+   "audience": "Football fans and European/Middle Eastern league followers in Bangladesh (~2 million viewers)"
+  }
+ },
+ {
+  "t": "2026-12-21T14:58:46+00:00",
+  "run": "50827674312",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Al-Riyadh vs. Al-Hilal - Live Score - December 21, 2026 - FOX Sports (FOX Sports, Mon, 21 Dec 2026)\n- Al Hilal vs Al-Riyadh SC Box Score - December 21, 2026 - The Athletic - The New York Times (The New York Times, Mon, 21 Dec 2026)\n- Al Riyadh vs Al Hilal kicks off at 5:45pm, with a three-point lead on offer - https://houseofsaud.com/ (https://houseofsaud.com/, Mon, 21 Dec 2026)\n- WATCH HERE! Al Riyadh vs Al Hilal Saudi Pro League: Live stream, team news, kickoff time - Goal.com (Goal.com, Sun, 20 Dec 2026)\n- Preview: Al Riyadh vs Al-Hilal - prediction, team news, lineups - Sports Mole (Sports Mole, Sat, 19 Dec 2026)\n- Al Riyadh vs Al Hilal: Saudi Pro League stats & head-to-head - BBC (BBC, Sun, 20 Dec 2026)\n- "
+  }
+ },
+ {
+  "t": "2026-12-21T14:58:46+00:00",
+  "run": "50827674312",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "al riyadh vs al hilal",
+    "al riyadh vs al hilal live",
+    "al shabab riyadh vs al hilal",
+    "al hilal riyadh vs al shabab live",
+    "al hilal riyadh vs al ain",
+    "al hilal riyadh vs al hazem",
+    "al hilal riyadh vs al ahli jeddah",
+    "al hilal riyadh vs al ittihad jeddah live",
+    "al hilal riyadh vs al ahli doha",
+    "al riyadh al hilal",
+    "al nassr afc champions league",
+    "saudi pro league al hilal",
+    "al nassr asian champions league",
+    "saudi pro league al nassr",
+    "saudi league al nassr"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-21T14:58:46+00:00",
+  "run": "50827674312",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-21T14:59:07+00:00",
+  "run": "50827674312",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-21T14:59:47+00:00",
+  "run": "50827674312",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-21T14:59:50+00:00",
+  "run": "50827674312",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4671 tokens in, 1217 out"
+ },
+ {
+  "t": "2026-12-21T14:59:50+00:00",
+  "run": "50827674312",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Saudi Pro League Al Hilal এর অপ্রতিরুদ্ধ জয়রথ কে থামাবে? 🤯"
+  }
+ },
+ {
+  "t": "2026-12-21T15:00:06+00:00",
+  "run": "50827674312",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-21T15:00:10+00:00",
+  "run": "50827674312",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-21T15:00:12+00:00",
+  "run": "50827674312",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-21T15:00:32+00:00",
+  "run": "50827674312",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-21T15:01:12+00:00",
+  "run": "50827674312",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-21T15:01:14+00:00",
+  "run": "50827674312",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-21T15:01:35+00:00",
+  "run": "50827674312",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4827 tokens in, 201 out"
+ },
+ {
+  "t": "2026-12-21T15:01:35+00:00",
+  "run": "50827674312",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 314,
+    "Wikimedia Commons": 10
+   },
+   "approved": {
+    "0": [
+     "pb141074",
+     "pb8502",
+     "pb361239",
+     "pb103462"
+    ],
+    "1": [
+     "pb141074",
+     "pb27070",
+     "pb115008",
+     "pb52177"
+    ],
+    "2": [
+     "pb202749",
+     "pb203934",
+     "pb202760",
+     "pb208387"
+    ],
+    "3": [
+     "pb141074",
+     "pb55626",
+     "pb5264",
+     "pb168126"
+    ],
+    "4": [
+     "pb141074",
+     "pb201013",
+     "pb205193",
+     "pb326677"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-21T15:01:57+00:00",
+  "run": "50827674312",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (25s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-21T15:02:08+00:00",
+  "run": "50827674312",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 25.1s"
+ },
+ {
+  "t": "2026-12-21T15:02:09+00:00",
+  "run": "50827674312",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 25 seconds, 9.4 MB"
+ },
+ {
+  "t": "2026-12-21T15:02:14+00:00",
+  "run": "50827674312",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-21T16:00:00+00:00"
+ },
+ {
+  "t": "2026-12-21T15:02:14+00:00",
+  "run": "50827674312",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
