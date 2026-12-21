@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-20T14:58:30+00:00",
-  "run": "50640371064",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4348 tokens in, 894 out"
- },
- {
-  "t": "2026-12-20T14:58:30+00:00",
-  "run": "50640371064",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Comedy Hollywood Actor কি এখনও বক্স অফিস কাঁপাচ্ছে?"
-  }
- },
- {
-  "t": "2026-12-20T14:58:47+00:00",
-  "run": "50640371064",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-20T14:58:51+00:00",
-  "run": "50640371064",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
   "t": "2026-12-20T14:58:54+00:00",
   "run": "50640371064",
   "step": "footage",
@@ -7725,6 +7694,34 @@
  {
   "t": "2026-12-21T18:42:55+00:00",
   "run": "50872108345",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T18:52:21+00:00",
+  "run": "50873738883",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T18:52:21+00:00",
+  "run": "50873738883",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T18:52:21+00:00",
+  "run": "50873738883",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-21T18:52:21+00:00",
+  "run": "50873738883",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
