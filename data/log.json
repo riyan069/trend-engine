@@ -1,52 +1,5 @@
 [
  {
-  "t": "2026-12-20T08:52:59+00:00",
-  "run": "50604075205",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Korean YouTuber Daud Kim visiting Bangladesh with his wife\" (score 88, trend: এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post)"
- },
- {
-  "t": "2026-12-20T08:52:59+00:00",
-  "run": "50604075205",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 1 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Daud Kim announces Eid trip to Bangladesh - Daily Observer"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T08:52:59+00:00",
-  "run": "50604075205",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Korean YouTuber Daud Kim visiting Bangladesh with his wife\" for a short video (score 88)",
-  "detail": {
-   "why": "Daud Kim has a massive fan base in Bangladesh, making his travel updates consistently viral among local audiences.",
-   "audience": "Travel vlog followers, Daud Kim fans, youth curious about international creators in BD"
-  }
- },
- {
-  "t": "2026-12-20T08:52:59+00:00",
-  "run": "50604075205",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Daud Kim announces Eid trip to Bangladesh - Daily Observer (Daily Observer, Sat, 19 Dec 2026)"
-  }
- },
- {
-  "t": "2026-12-20T08:56:20+00:00",
-  "run": "50604075205",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4038 tokens in, 1253 out"
- },
- {
   "t": "2026-12-20T08:56:20+00:00",
   "run": "50604075205",
   "step": "script",
@@ -7854,6 +7807,41 @@
  {
   "t": "2026-12-21T11:35:08+00:00",
   "run": "50791556922",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T11:44:20+00:00",
+  "run": "50793091879",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T11:44:20+00:00",
+  "run": "50793091879",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T11:44:20+00:00",
+  "run": "50793091879",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 5 recent videos: 1,111 views in total"
+ },
+ {
+  "t": "2026-12-21T11:44:20+00:00",
+  "run": "50793091879",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-21T11:44:20+00:00",
+  "run": "50793091879",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
