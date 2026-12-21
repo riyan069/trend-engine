@@ -1,70 +1,5 @@
 [
  {
-  "t": "2026-12-20T15:00:21+00:00",
-  "run": "50640371064",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4603 tokens in, 180 out"
- },
- {
-  "t": "2026-12-20T15:00:21+00:00",
-  "run": "50640371064",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 276
-   },
-   "approved": {
-    "0": [
-     "pb197970",
-     "pb1823",
-     "pb5129",
-     "pb55248"
-    ],
-    "1": [
-     "pb7375",
-     "pb1112",
-     "pb8252",
-     "pb6409"
-    ],
-    "2": [
-     "pb649",
-     "pb7375",
-     "pb63842",
-     "pb164381"
-    ],
-    "3": [
-     "pb197970",
-     "pb167939",
-     "pb649",
-     "pb4050"
-    ],
-    "4": [
-     "pb197970",
-     "pb190117",
-     "pb5129",
-     "pb4050"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-20T15:00:52+00:00",
-  "run": "50640371064",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Ajay Devgn at Tezz promotional bus ride (4).jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-20T15:01:21+00:00",
-  "run": "50640371064",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Ajay Devgn and Rakul Preet Singh at the second trailer launch of Runway 34 in Delhi (2) (cropped).jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
   "t": "2026-12-20T15:01:50+00:00",
   "run": "50640371064",
   "step": "images",
@@ -7722,6 +7657,34 @@
  {
   "t": "2026-12-21T18:53:02+00:00",
   "run": "50873753302",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T19:02:11+00:00",
+  "run": "50875615766",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T19:02:11+00:00",
+  "run": "50875615766",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T19:02:11+00:00",
+  "run": "50875615766",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-21T19:02:11+00:00",
+  "run": "50875615766",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
