@@ -1,65 +1,5 @@
 [
  {
-  "t": "2026-12-20T11:53:34+00:00",
-  "run": "50621560626",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (991,276/h)",
-    "$100 Every Second You Survive 6 Stars (746,448/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (530,852/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (253,534/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (210,399/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T11:53:34+00:00",
-  "run": "50621560626",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বাংলা ভাষা (1,291)",
-    "রবীন্দ্রনাথ ঠাকুর (963)",
-    "কাজী নজরুল ইসলাম (881)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (841)",
-    "পরীমনি (652)"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T11:53:35+00:00",
-  "run": "50621560626",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "fiorentina vs bologna": 3,
-    "মেডিকেল ভর্তি পরীক্ষার রেজাল্ট": 1,
-    "শাবনাজ": 10,
-    "সম্মিলিত ইসলামী ব্যাংক": 10,
-    "lance morris": 10,
-    "মাহিয়া মাহি": 10,
-    "দ্য ডেইলি ক্যাম্পাস": 10,
-    "lhuan-dre pretorius": 10,
-    "wiaan mulder": 10,
-    "israel": 10
-   }
-  }
- },
- {
-  "t": "2026-12-20T11:53:36+00:00",
-  "run": "50621560626",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-20T11:55:56+00:00",
   "run": "50621560626",
   "step": "analyse",
@@ -7878,6 +7818,34 @@
  {
   "t": "2026-12-21T14:20:55+00:00",
   "run": "50820805572",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T14:29:51+00:00",
+  "run": "50822532200",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T14:29:51+00:00",
+  "run": "50822532200",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T14:29:51+00:00",
+  "run": "50822532200",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-21T14:29:51+00:00",
+  "run": "50822532200",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
