@@ -1,73 +1,5 @@
 [
  {
-  "t": "2026-12-20T13:23:39+00:00",
-  "run": "50630588536",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2026-12-20T13:23:39+00:00",
-  "run": "50630588536",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"দুই বছর পর দেশে কনটেন্ট ক্রিয়েটর ‘আতিক ভাই’, ফেরার সময় বললেন ‘দেশ ছাড়ার সিদ্ধান্ত ভালো ছিল’ - Bangla Tribune\", trying the next idea"
- },
- {
-  "t": "2026-12-20T13:23:39+00:00",
-  "run": "50630588536",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Ghorer Bioscope 2026 content creator award nominations and anticipation\" (score 88, trend: Ghorer Bioscope 2026: ২২ ডিসেম্বর সেরা কনটেন্ট ক্রিয়েটরের ট্রফি উঠবে কার হাতে? রইল মনোনয়নের তালিকা - TV9 Bangla)"
- },
- {
-  "t": "2026-12-20T13:23:39+00:00",
-  "run": "50630588536",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 9 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Ghorer Bioscope 2026: ২২ ডিসেম্বর সেরা কনটেন্ট ক্রিয়েটরের ট্রফি উঠবে কার হাতে? রইল মনোনয়নের তালিকা - TV9 Bangla",
-    "Ghorer Bioscope 2026: সেরা টেলি অভিনেতার মনোনয়নে কোন ১১ তারকা? দেখে নিন তালিকা - TV9 Bangla",
-    "Ghorer Bioscope 2026: সেরা নন-ফিকশন শোয়ের দৌড়ে কারা? - TV9 Bangla",
-    "Ghorer Bioscope 2026: সেরা ওয়েব সিরিজের লড়াইয়ে এবার রয়েছে কোন কোন সিরিজ? দেখে নিন তালিকা - TV9 Bangla",
-    "Ghorer Bioscope 2026: কে হবেন এবার ওয়েব সিরিজের সেরা পার্শ্ব অভিনেত্রী? দেখে নিন তালিকা - TV9 Bangla"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T13:23:39+00:00",
-  "run": "50630588536",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Ghorer Bioscope 2026 content creator award nominations and anticipation\" for a short video (score 88)",
-  "detail": {
-   "why": "Award predictions and fan voting hype naturally drive massive comment section debates.",
-   "audience": "Pop culture enthusiasts, digital media followers, and creator fans"
-  }
- },
- {
-  "t": "2026-12-20T13:23:39+00:00",
-  "run": "50630588536",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Ghorer Bioscope 2026: ২২ ডিসেম্বর সেরা কনটেন্ট ক্রিয়েটরের ট্রফি উঠবে কার হাতে? রইল মনোনয়নের তালিকা - TV9 Bangla (TV9 Bangla, Sun, 20 Dec 2026)\n- Ghorer Bioscope 2026: সেরা টেলি অভিনেতার মনোনয়নে কোন ১১ তারকা? দেখে নিন তালিকা - TV9 Bangla (TV9 Bangla, Sun, 20 Dec 2026)\n- Ghorer Bioscope 2026: সেরা নন-ফিকশন শোয়ের দৌড়ে কারা? - TV9 Bangla (TV9 Bangla, Sun, 20 Dec 2026)\n- Ghorer Bioscope 2026: সেরা ওয়েব সিরিজের লড়াইয়ে এবার রয়েছে কোন কোন সিরিজ? দেখে নিন তালিকা - TV9 Bangla (TV9 Bangla, Sat, 19 Dec 2026)\n- Ghorer Bioscope 2026: কে হবেন এবার ওয়েব সিরিজের সেরা পার্শ্ব অভিনেত্রী? দেখে নিন তালিকা - TV9 Bangla (TV9 Bangla, Sat, 19 Dec 2026)\n- Ghorer Bioscope 2026: ওয়েব সিরিজে সেরা চরিত্র অভিনেতার লড়াইয়ে রয়েছেন কারা"
-  }
- },
- {
-  "t": "2026-12-20T13:25:23+00:00",
-  "run": "50630588536",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4458 tokens in, 1468 out"
- },
- {
   "t": "2026-12-20T13:25:23+00:00",
   "run": "50630588536",
   "step": "script",
@@ -7846,6 +7778,55 @@
  {
   "t": "2026-12-21T15:56:01+00:00",
   "run": "50839631216",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T16:04:50+00:00",
+  "run": "50841387693",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T16:04:50+00:00",
+  "run": "50841387693",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T16:04:54+00:00",
+  "run": "50841387693",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/dJS1AHm3fyM (public)"
+ },
+ {
+  "t": "2026-12-21T16:04:58+00:00",
+  "run": "50841387693",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-21T16:04:58+00:00",
+  "run": "50841387693",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 92 views in total"
+ },
+ {
+  "t": "2026-12-21T16:04:58+00:00",
+  "run": "50841387693",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-21T16:04:58+00:00",
+  "run": "50841387693",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
