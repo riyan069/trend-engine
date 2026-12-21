@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-20T09:38:56+00:00",
-  "run": "50608610391",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-20T09:47:50+00:00",
-  "run": "50609436046",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-20T09:47:50+00:00",
-  "run": "50609436046",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-20T09:47:50+00:00",
-  "run": "50609436046",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 3 recent videos: 1,420 views in total"
- },
- {
-  "t": "2026-12-20T09:47:50+00:00",
-  "run": "50609436046",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
   "t": "2026-12-20T09:47:50+00:00",
   "run": "50609436046",
   "step": "end",
@@ -7912,6 +7877,53 @@
  {
   "t": "2026-12-21T12:08:36+00:00",
   "run": "50797085620",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T12:17:27+00:00",
+  "run": "50798678931",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T12:17:27+00:00",
+  "run": "50798678931",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T12:17:28+00:00",
+  "run": "50798678931",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 34 videos, 11190 views, 24 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 10365,
+    "channel page": 320,
+    "YouTube search": 252,
+    "subscribers": 158,
+    "suggested videos": 51,
+    "other YouTube pages": 31,
+    "links outside YouTube": 4,
+    "direct or unknown": 0
+   }
+  }
+ },
+ {
+  "t": "2026-12-21T12:17:28+00:00",
+  "run": "50798678931",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-21T12:17:28+00:00",
+  "run": "50798678931",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
