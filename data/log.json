@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-20T08:04:59+00:00",
-  "run": "50599673141",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-20T08:04:59+00:00",
-  "run": "50599673141",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-20T08:05:00+00:00",
-  "run": "50599673141",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 1,084 views in total"
- },
- {
-  "t": "2026-12-20T08:05:27+00:00",
-  "run": "50599673141",
-  "step": "playbook",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 9140 tokens in, 1144 out"
- },
- {
-  "t": "2026-12-20T08:05:27+00:00",
-  "run": "50599673141",
-  "step": "learn",
-  "level": "info",
-  "msg": "Studied 75 viral videos: Mass audiences are gravitating heavily towards high-stakes decision dilemmas, pop-culture rivalries/trivia, and bizarre curiosity-driven micro-stories. Content that triggers rapid emotional reactions—",
-  "detail": {
-   "gap": "আমাদের ভিডিওগুলো খেলাধুলার নীরস টেকনিক্যাল বিশ্লেষণে আটকে আছে, যেখানে ভাইরাল ভিডিওগুলো সরাসরি দর্শকের আবেগ, চরম কৌতূহল এবং সিদ্ধান্তহীনতার ওপর দ্রুতগতির ড্রামা তৈরি করছে।"
-  }
- },
- {
   "t": "2026-12-20T08:05:27+00:00",
   "run": "50599673141",
   "step": "analyse",
@@ -7938,6 +7900,41 @@
  {
   "t": "2026-12-21T10:04:36+00:00",
   "run": "50776235991",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T10:13:59+00:00",
+  "run": "50777797525",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T10:13:59+00:00",
+  "run": "50777797525",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T10:13:59+00:00",
+  "run": "50777797525",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 12 recent videos: 4,049 views in total"
+ },
+ {
+  "t": "2026-12-21T10:13:59+00:00",
+  "run": "50777797525",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-21T10:13:59+00:00",
+  "run": "50777797525",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
