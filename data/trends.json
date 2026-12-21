@@ -1,22 +1,31 @@
 {
- "time": "2026-12-21T11:54:59+00:00",
- "run": "50794592774",
- "summary": "Bollywood blockbuster hype is peaking in Bangladesh with trailers like Sanjay Leela Bhansali's 'Love & War', alongside high interest in local infrastructural milestones such as Bangladesh's first electric train. Audiences are also searching for lifestyle debates, winter weather alerts, and viral inspiring global oddities.",
+ "time": "2026-12-21T13:22:55+00:00",
+ "run": "50809628162",
+ "summary": "This selection highlights inspiring tech and digital breakthroughs by Bangladeshi talent, alongside viral debates in global tech creation and platform accountability.",
  "google_trends": [
   {
-   "title": "শাহজাহান চৌধুরী",
-   "searches": 500,
+   "title": "melbourne stars vs brisbane heat standings",
+   "searches": 5000,
    "news": [
-    "নির্বাচন নিয়ে বক্তব্য, জামায়াতের রুকন পদ হারালেন শাহজাহান চৌধুরী",
-    "প্রধানমন্ত্রীর প্রশংসা করা শাহজাহান চৌধুরীর রুক‌নিয়াত বা‌তিল করল জামায়াত"
+    "Big Bash League 2026-27 Match Predictions: Melbourne Stars vs Brisbane Heat – 21st December",
+    "Vidler, Weibgen shine as Heat outclass Stars"
+   ],
+   "started": "2026-12-21T11:50:00+00:00"
+  },
+  {
+   "title": "তামান্না ভাটিয়া",
+   "searches": 1000,
+   "news": [
+    "৩৭ বছরে তামান্না ভাটিয়া, বাড়ি-গাড়ি ও সম্পদের পরিমাণ জানুন"
    ],
    "started": "2026-12-21T11:10:00+00:00"
   },
   {
-   "title": "তামান্না ভাটিয়া",
-   "searches": 500,
+   "title": "শাহজাহান চৌধুরী",
+   "searches": 1000,
    "news": [
-    "জমকালো কারুকাজ ছাড়াও নজর কাড়া যায়, দেখিয়ে দিলেন তামান্না ভাটিয়া"
+    "প্রধানমন্ত্রীর প্রশংসা করে দলীয় পদ খোয়ালেন জামায়াতের শাহজাহান",
+    "প্রধানমন্ত্রীর প্রশংসা করা শাহজাহান চৌধুরীর রুক‌নিয়াত বা‌তিল করল জামায়াত"
    ],
    "started": "2026-12-21T11:10:00+00:00"
   },
@@ -30,26 +39,17 @@
    "started": "2026-12-21T10:40:00+00:00"
   },
   {
-   "title": "স্বাস্থ্য",
-   "searches": 500,
-   "news": [
-    "হামের উপসর্গ নিয়ে একদিনে ৬ জনের মৃত্যু",
-    "পাঁচ কর্মীর হাত ধরে যাত্রা, আজ দেশীয় শিল্পের পরিচিত নাম মিনিস্টার-মাইওয়ান গ্রুপ"
-   ],
-   "started": "2026-12-21T09:40:00+00:00"
-  },
-  {
-   "title": "দৈনিক কালের কণ্ঠ",
+   "title": "জিয়াউল আহসান",
    "searches": 200,
    "news": [
-    "শৈত্যপ্রবাহ ও শীতের তীব্রতা নিয়ে ৫ দিনের পূর্বাভাসে যা জানা গেল",
-    "ঝুঁকি পুরোপুরি না কাটলে চালু হবে না ব্যাংকের অনলাইন সেবা"
+    "জিয়াউল আহসানের বিপুল পরিমাণ জমি-ফ্ল্যাট ও ব্যাংক হিসাব অবরুদ্ধের নির্দেশ",
+    "সম্পত্তি হস্তান্তর ঠেকাতে জিয়াউল আহসানের সম্পদ ক্রোক"
    ],
-   "started": "2026-12-21T09:40:00+00:00"
+   "started": "2026-12-21T11:50:00+00:00"
   },
   {
    "title": "টেলিযোগাযোগ",
-   "searches": 100,
+   "searches": 200,
    "news": [
     "লিবিয়ায় বড় ধরনের সাইবার হামলা, অচল একাধিক ওয়েবসাইট",
     "অস্ট্রেলিয়ার স্বরাষ্ট্র মন্ত্রণালয়ে সাইবার হামলা, বন্ধ কয়েকটি অনলাইন সেবা"
@@ -57,14 +57,17 @@
    "started": "2026-12-21T11:40:00+00:00"
   },
   {
-   "title": "dainik shiksha",
-   "searches": 100,
-   "news": [],
+   "title": "17",
+   "searches": 200,
+   "news": [
+    "Stock futures climb on Monday, extending last week's 3-day Wall Street rally: Live updates",
+    "US equities and the USD seem to continue to be on the rise"
+   ],
    "started": "2026-12-21T11:40:00+00:00"
   },
   {
    "title": "দৈনিক কালবেলা",
-   "searches": 100,
+   "searches": 200,
    "news": [
     "দেশের ইতিহাসে প্রথমবারের মতো চালু হচ্ছে বৈদ্যুতিক ট্রেন, চলবে যে রুটে",
     "ঢাকা-নারায়ণগঞ্জ-জয়দেবপুর রুটে চালু হচ্ছে বৈদ্যুতিক ট্রেন"
@@ -72,287 +75,273 @@
    "started": "2026-12-21T11:00:00+00:00"
   },
   {
-   "title": "polly weitzman",
+   "title": "e",
    "searches": 100,
    "news": [
-    "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
-    "As a kid, she said she'd show them. As an adult she did"
+    "Dining Guide: Sal E Pepe Contemporary Italian Bistro — Celebrating Over 20 Years of Culinary Excellence in Newtown",
+    "Septal e′ Featured in Models of Post-Infarct Cardiovascular Risk"
    ],
-   "started": "2026-12-21T10:40:00+00:00"
+   "started": "2026-12-21T12:50:00+00:00"
   },
   {
-   "title": "16",
+   "title": "নেপাল",
    "searches": 100,
    "news": [
-    "European investigators to help Serbia establish cause of deadly explosion",
-    "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
+    "নেপালের জাতীয় পরিষদ চেয়ারম্যানের সঙ্গে সংসদীয় প্রতিনিধি দলের সাক্ষাৎ",
+    "বাংলাদেশের সংসদীয় প্রতিনিধি দলের নেপালের জাতীয় পরিষদ চেয়ারম্যানের সঙ্গে সাক্ষাৎ"
    ],
-   "started": "2026-12-21T10:40:00+00:00"
+   "started": "2026-12-21T11:50:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 128957345,
-   "views_per_hour": 864716,
+   "views": 129111459,
+   "views_per_hour": 857364,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 26475615,
-   "views_per_hour": 617355,
-   "likes_per_1000_views": 9.9,
+   "views": 26937567,
+   "views_per_hour": 607466,
+   "likes_per_1000_views": 9.8,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 129852892,
-   "views_per_hour": 483830,
+   "views": 129860150,
+   "views_per_hour": 481241,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 14560203,
-   "views_per_hour": 190070,
+   "views": 14609792,
+   "views_per_hour": 187154,
    "likes_per_1000_views": 16.1,
    "comments_per_1000_views": 1.1
   },
   {
    "title": "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13",
    "channel": "Techno Gamerz",
-   "views": 8040071,
-   "views_per_hour": 162526,
-   "likes_per_1000_views": 27.2,
+   "views": 8187934,
+   "views_per_hour": 160774,
+   "likes_per_1000_views": 26.9,
    "comments_per_1000_views": 1.6
   },
   {
    "title": "নতুন EVO Gun একদম ফ্রিতে?! 😱🔥 | Free Fire",
    "channel": "Garena Free Fire Bangladesh",
-   "views": 1402684,
-   "views_per_hour": 66019,
-   "likes_per_1000_views": 12.1,
+   "views": 1404500,
+   "views_per_hour": 61858,
+   "likes_per_1000_views": 12.0,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
    "channel": "ProBoiz 95",
-   "views": 5444096,
-   "views_per_hour": 45789,
+   "views": 5482101,
+   "views_per_hour": 45549,
    "likes_per_1000_views": 11.6,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 165125,
-   "views_per_hour": 23987,
-   "likes_per_1000_views": 10.1,
-   "comments_per_1000_views": 0.6
+   "views": 196891,
+   "views_per_hour": 23600,
+   "likes_per_1000_views": 9.6,
+   "comments_per_1000_views": 0.5
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 5470305,
-   "views_per_hour": 18968,
+   "views": 5497321,
+   "views_per_hour": 18966,
    "likes_per_1000_views": 5.2,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 7300768,
-   "views_per_hour": 15789,
+   "views": 7315153,
+   "views_per_hour": 15770,
    "likes_per_1000_views": 2.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 2979574,
-   "views_per_hour": 14945,
+   "views": 2990334,
+   "views_per_hour": 14890,
    "likes_per_1000_views": 6.6,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 6010887,
-   "views_per_hour": 13901,
+   "views": 6035560,
+   "views_per_hour": 13911,
    "likes_per_1000_views": 3.7,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "KING Trailer Review | Yogi Bolta Hai",
    "channel": "YOGI BOLTA HAI",
-   "views": 1851385,
-   "views_per_hour": 12605,
-   "likes_per_1000_views": 20.9,
+   "views": 1853265,
+   "views_per_hour": 12493,
+   "likes_per_1000_views": 20.8,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "King Shahrukh Khan Trailer REVIEW | Deeksha Sharma",
    "channel": "Filmi Indian",
-   "views": 1787172,
-   "views_per_hour": 12292,
+   "views": 1790180,
+   "views_per_hour": 12190,
    "likes_per_1000_views": 14.1,
    "comments_per_1000_views": 3.4
   },
   {
    "title": "যে গান শুনে কেঁদেছে হাজারো মানুষ 😭| নিজের চিন্তা নিজে কর Ver 2 |  Joynal Zain",
    "channel": "Joynal Zain",
-   "views": 5466295,
-   "views_per_hour": 11178,
+   "views": 5469524,
+   "views_per_hour": 11151,
    "likes_per_1000_views": 2.2,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "ছোট্ট শেরু স্কুলে গিয়ে এসব কী কাণ্ড শুরু করল! 😱😂 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 359676,
-   "views_per_hour": 11076,
-   "likes_per_1000_views": 3.3,
+   "views": 374093,
+   "views_per_hour": 11025,
+   "likes_per_1000_views": 3.2,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "KING Trailer • Reaction",
    "channel": "thePJ",
-   "views": 1626849,
-   "views_per_hour": 10943,
+   "views": 1627787,
+   "views_per_hour": 10842,
    "likes_per_1000_views": 27.7,
    "comments_per_1000_views": 2.6
   },
   {
    "title": "Sheru Bhai কে মেরে দিলো কালো সেরু! তারপর যা ঘটলো.. | Indian Theft Auto Simulator Gameplay",
    "channel": "Pro Bangla Gamer",
-   "views": 2472619,
-   "views_per_hour": 9352,
+   "views": 2483231,
+   "views_per_hour": 9340,
    "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে এমন কান্ড ঘটালো 😂 জ্যাক তো অবাক! Indian Theft auto simulator gameplay",
    "channel": "BG Real Gamer ",
-   "views": 1105084,
-   "views_per_hour": 8783,
+   "views": 1116999,
+   "views_per_hour": 8776,
    "likes_per_1000_views": 3.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Aisi Deewangi",
    "channel": "Dibya Subba - Topic",
-   "views": 4532663,
-   "views_per_hour": 8555,
+   "views": 4539777,
+   "views_per_hour": 8545,
    "likes_per_1000_views": 1.9,
    "comments_per_1000_views": 0.0
   }
  ],
  "candidates": [
   {
-   "trend": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
-   "topic": "Ranbir Kapoor vs Vicky Kaushal acting face-off in Love & War",
-   "angle": "Box office & acting clash: Will Vicky Kaushal outshine Ranbir Kapoor in Sanjay Leela Bhansali's high-stakes romantic war drama? Honest career verdict and audience debate.",
+   "trend": "দুবাইয়ে ‘এআই গ্র্যান্ডমাস্টার চ্যালেঞ্জ’ জিতলেন সামিন ইয়াসার - জাতীয় অর্থনীতি",
+   "topic": "Bangladeshi youth Samin Yasar wins prestigious AI Grandmaster Challenge in Dubai",
+   "angle": "দুবাইয়ের বিশ্বমঞ্চে বিশ্বসেরা এআই বিশেষজ্ঞদের হারিয়ে শীর্ষ ট্রফি ছিনিয়ে নিলেন বাংলাদেশের তরুণ সামিন ইয়াসার! কীভাবে সম্ভব হলো এই অভাবনীয় সাফল্য?",
+   "query": "Samin Yasar AI Grandmaster Challenge Dubai",
+   "kind": "achievement",
    "best_format": "short",
-   "score": 92,
-   "audience": "Bollywood movie fans and pop-culture enthusiasts in BD, extremely large demographic",
-   "signals": "Trending #3 on YouTube BD with nearly 500k views/hour and massive trailer engagement",
-   "why": "Debate framing around two beloved Bollywood stars creates high comment activity and rapid watch time.",
+   "score": 93,
+   "audience": "Bangladeshi youth, tech enthusiasts, university students, and coding communities",
+   "why": "A proud international tech milestone that directly inspires Bangladeshi students and tech-savvy youth.",
+   "risk": "low",
+   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune",
+   "topic": "Master's graduate builds a 7 lakh BDT monthly income venture learning exclusively from YouTube",
+   "angle": "চাকরির পেছনে না ছুটে ইউটিউবের ভিডিও দেখে আধুনিক উদ্যোগ শুরু করে মাসে ৭ লাখ টাকা আয় করছেন এই মাস্টার্স পাস তরুণ!",
+   "query": "মাস্টার্স পাস করে ইউটিউব দেখে চমক আয় ৭ লাখ",
+   "kind": "achievement",
+   "best_format": "short",
+   "score": 90,
+   "audience": "Job seekers, self-taught creators, aspiring entrepreneurs, and youth",
+   "why": "High-interest self-reliance and online skill monetization story that resonates strongly with young job-seeking demographics.",
+   "risk": "low",
+   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "বর্ষসেরা স্মার্টফোন নির্বাচন নিয়ে বিতর্ক সৃষ্টি করেছেন জনপ্রিয় প্রযুক্তি ইউটিউবার। - Vietnam.vn",
+   "topic": "Global tech YouTuber sparks fierce social media backlash over Smartphone of the Year awards",
+   "angle": "জনপ্রিয় টেক ইউটিউবারের 'স্মার্টফোন অব দ্য ইয়ার' ট্রফি নিয়ে তুঙ্গে বিতর্ক! কেন প্রযুক্তিপ্রেমীরা বলছেন তার বাছাই সম্পূর্ণ পক্ষপাতদুষ্ট?",
+   "query": "tech youtuber smartphone of the year awards controversy",
+   "kind": "controversy",
+   "best_format": "short",
+   "score": 85,
+   "audience": "Gadget geeks, smartphone users, tech followers, and YouTube audience",
+   "why": "Smartphone showdowns and creator review controversies generate massive debate in YouTube comments.",
    "risk": "high",
+   "creator": true,
    "from_trends": true,
    "skipped": "political"
   },
   {
-   "trend": "দৈনিক কালবেলা",
-   "topic": "First electric train launch in Bangladesh",
-   "angle": "দেশের ইতিহাসে প্রথম বৈদ্যুতিক ট্রেন: ঢাকা-নারায়ণগঞ্জ-জয়দেবপুর রুটে কীভাবে চলবে এই ই-ট্রেন এবং ডিজেল ট্রেনের সাথে আসল তফাত কী?",
+   "trend": "দুই বছর পর দেশে কনটেন্ট ক্রিয়েটর ‘আতিক ভাই’, ফেরার সময় বললেন ‘দেশ ছাড়ার সিদ্ধান্ত ভালো ছিল’ - Bangla Tribune",
+   "topic": "Content creator Atik Bhai returns home after two years sparking social media discussion",
+   "angle": "দুই বছর পর দেশে ফিরে এমন মন্তব্য করলেন জনপ্রিয় ক্রিয়েটর আতিক ভাই, যা নিয়ে এখন সোশ্যাল মিডিয়ায় ব্যাপক তর্কবিতর্ক!",
+   "query": "কনটেন্ট ক্রিয়েটর আতিক ভাই দেশ ছাড়ার সিদ্ধান্ত",
+   "kind": "controversy",
    "best_format": "short",
-   "score": 88,
-   "audience": "Bangladeshi youth and commuters interested in domestic mega-projects and tech upgrades",
-   "signals": "Top breakout topic in Google Trends BD under Dainik Kalbela news",
-   "why": "Explaining a historic infrastructural milestone taps directly into patriotic curiosity and shares easily on Facebook.",
-   "risk": "low",
+   "score": 82,
+   "audience": "Bangladeshi social media users and followers of expatriate lifestyle vloggers",
+   "why": "Lifestyle creators' bold remarks about relocation and career prospects trigger high viewer engagement and comments.",
+   "risk": "medium",
+   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "তামান্না ভাটিয়া",
-   "topic": "Tamannaah Bhatia's career transformation",
-   "angle": "ডান্স নাম্বার নাকি অভিনয় প্রতিভা? তামান্না ভাটিয়ার ২০ বছরের ক্যারিয়ারে আসল টার্নিং পয়েন্ট কোনটা? দর্শক বিচারে তিনি কি আন্ডাররেটেড?",
+   "trend": "ইউটিউব ঘেঁটে বিশ্বের অন্যতম বিরল হাঙরের সন্ধান - bd-pratidin.com",
+   "topic": "Marine researchers discover elusive rare shark species by analyzing uploaded YouTube videos",
+   "angle": "কোটি টাকার ল্যাব বা গভীর সমুদ্রে অভিযান নয়, ইউটিউবের সাধারণ ভিডিও ঘেঁটেই বিশ্বের বিরলতম হাঙরের সন্ধান পেলেন গবেষকরা!",
+   "query": "ইউটিউব ঘেঁটে বিরল হাঙরের সন্ধান",
+   "kind": "achievement",
    "best_format": "short",
-   "score": 84,
-   "audience": "Cinema fans and entertainment followers across Bangladesh",
-   "signals": "Google Trends breakout with direct YouTube searches for her dance, songs, and movies",
-   "why": "Splits audience opinion on star status versus acting credibility, sparking comments.",
+   "score": 79,
+   "audience": "Curious viewers, science and wildlife buffs, general YouTube viewers",
+   "why": "A fascinating mystery and science curiosity demonstrating the surprising real-world scientific power of YouTube video archives.",
    "risk": "low",
+   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "দৈনিক কালের কণ্ঠ",
-   "topic": "Severe cold wave 5-day weather forecast in Bangladesh",
-   "angle": "আগামী ৫ দিনে নামছে তাপমাত্রার পারদ: দেশের কোন কোন অঞ্চলে তীব্র শৈত্যপ্রবাহ আঘাত হানতে যাচ্ছে এবং এর পেছনের বায়ুমণ্ডলীয় কারণ কী?",
+   "trend": "টিকটককে ২০০ কোটি ডলার জরিমানা ইইউর - bd-pratidin.com",
+   "topic": "TikTok hit with record $2 billion fine by European Union regulators over data safety rules",
+   "angle": "টিকটককে রেকর্ড ২০০ কোটি ডলার জরিমানা করল ইউরোপীয় ইউনিয়ন! হঠাৎ কেন এই জনপ্রিয় প্ল্যাটফর্মের বিরুদ্ধে এত বড় কঠোর পদক্ষেপ?",
+   "query": "TikTok EU fine billion dollars regulatory action",
+   "kind": "controversy",
    "best_format": "short",
-   "score": 81,
-   "audience": "General public across all divisions of Bangladesh preparing for peak winter",
-   "signals": "Trending in Google Trends BD with high news interest on 5-day weather warnings",
-   "why": "Timely, highly shareable seasonal warning that immediately hooks viewers on Facebook Reels and Shorts.",
+   "score": 75,
+   "audience": "Digital platform users, mobile gamers, content creators, and social media enthusiasts",
+   "why": "Massive corporate fines on beloved social media apps instantly grab the attention of millions of everyday mobile users.",
    "risk": "low",
+   "creator": true,
    "from_trends": true
-  },
-  {
-   "trend": "polly weitzman",
-   "topic": "Viral 1980s BBC schoolgirl who proved skeptics wrong",
-   "angle": "Viral BBC ক্লিপের সেই ছোট্ট মেয়ে, যে সবাইকে ভুল প্রমাণ করে আজ ব্রিটিশ রাজকীয় সম্মানে ভূষিত আইনজীবী: পলি ওয়েটজম্যানের অবিশ্বাস্য ঘুরে দাঁড়ানোর গল্প।",
-   "best_format": "short",
-   "score": 76,
-   "audience": "Curiosity seekers, students, and motivational content lovers",
-   "signals": "Breakout trending topic on Google Trends with international viral news coverage",
-   "why": "Classic oddity and inspirational real-life story that achieves high completion rates.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "স্বাস্থ্য",
-   "topic": "From 5 employees to electronics giant: The rise of Minister Group",
-   "angle": "মাত্র ৫ জন কর্মী নিয়ে শুরু করে কীভাবে গড়ে উঠল শত কোটি টাকার বাংলাদেশি ইলেকট্রনিক্স ব্র্যান্ড মিনিস্টার? দেশীয় ব্যবসার পেছনের অজানা কৌশল।",
-   "best_format": "short",
-   "score": 73,
-   "audience": "Young entrepreneurs, business enthusiasts, and Bangladeshi success story followers",
-   "signals": "Google Trends related news spotlighting the business milestone and history",
-   "why": "Fact-based business case studies of home-grown brands generate strong respect and engagement.",
-   "risk": "high",
-   "from_trends": true,
-   "skipped": "political"
-  },
-  {
-   "trend": "pakistan women's national cricket team vs west indies women",
-   "topic": "Umm-e-Hani and Tuba Hassan's mystery spin bowling web",
-   "angle": "ওয়েস্ট ইন্ডিজকে কাঁপিয়ে দেওয়া পাকিস্তানি নারী স্পিনারদের মিস্ট্রি ডেলিভারি: ক্যারিবীয় ব্যাটিং লাইনআপ কেন খেই হারালো?",
-   "best_format": "short",
-   "score": 80,
-   "audience": "Cricket fans in Bangladesh curious about spin bowling mechanics and upset series wins",
-   "signals": "Google Trends BD cricket search with high regional cricket following",
-   "why": "Presents tactical bowling breakdown similar to our previously successful cricket mechanics Shorts.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "টেলিযোগাযোগ",
-   "topic": "Global telecom infrastructure and government server cyber attacks",
-   "angle": "মাত্র কয়েক সেকেন্ডে অচল একাধিক মন্ত্রণালয় ও টেলিকম নেটওয়ার্ক: আধুনিক সাইবার হামলা আসলে কীভাবে পুরো দেশকে ব্ল্যাকআউট করে দেয়?",
-   "best_format": "short",
-   "score": 67,
-   "audience": "Tech enthusiasts, students, and digital security curious viewers",
-   "signals": "Google Trends BD breakout query regarding international telecom cyber strikes",
-   "why": "Clear tech explainer explaining how large-scale DDoS and server attacks disrupt daily digital services.",
-   "risk": "high",
-   "from_trends": true,
-   "skipped": "political"
   }
  ],
  "made": "short",
- "chosen": "First electric train launch in Bangladesh"
+ "chosen": "Bangladeshi youth Samin Yasar wins prestigious AI Grandmaster Challenge in Dubai"
 }
