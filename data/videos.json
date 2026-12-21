@@ -7954,7 +7954,7 @@
    "yt_likes": 9,
    "yt_comments": 0,
    "total_views": 255,
-   "checked": "2026-12-21T04:57:20+00:00",
+   "checked": "2026-12-21T08:04:29+00:00",
    "history": [
     [
      "2026-12-18T14:54:18+00:00",
@@ -8038,6 +8038,10 @@
     ],
     [
      "2026-12-21T04:57:20+00:00",
+     255
+    ],
+    [
+     "2026-12-21T08:04:29+00:00",
      255
     ]
    ],
@@ -9790,5 +9794,63 @@
     ]
    ]
   }
+ },
+ "20261221-0817-d6b4": {
+  "id": "20261221-0817-d6b4",
+  "type": "short",
+  "created": "2026-12-21T08:20:28+00:00",
+  "topic": "Big Bash League tactical showdown and power-hitting analysis",
+  "trend": "melbourne stars vs brisbane heat",
+  "angle": "Unpacking the key matchups and explosive hitting strategies between Melbourne Stars and Brisbane Heat in the ongoing BBL season.",
+  "score": 82,
+  "creator": false,
+  "why": "Cricket content performs exceptionally well when focused on fast-paced T20 match dynamics.",
+  "audience": "Cricket-obsessed Bangladeshi youth who actively follow international T20 leagues.",
+  "title_youtube": "Melbourne Stars vs Brisbane Heat ম্যাচে বড় ধাক্কা কার?",
+  "title_facebook": "Melbourne Stars vs Brisbane Heat বড় ম্যাচ লড়াই!",
+  "description": "Melbourne Stars vs Brisbane Heat ম্যাচের খুঁটিনাটি। জেনে নিন কোন দলের পাওয়ার-হিটিং স্ট্র্যাটেজি এগিয়ে রাখছে।\n\n🔔 প্রতিদিনের ট্রেন্ড আপডেট পেতে সাবস্ক্রাইব করুন: https://www.youtube.com/@trendbanglabd?sub_confirmation=1\n\n▶️ আরও দেখুন:\nComedy Hollywood Actor কি এখনও বক্স অফিস কাঁপাচ্ছে?: https://youtu.be/A92ZpMEyiZQ\nGhorer Bioscope 2026: সেরা ক্রিয়েটর কে? 🏆: https://youtu.be/4pL9TstPhi8",
+  "facebook_caption": "Melbourne Stars বনাম Brisbane Heat ম্যাচে কে জিতবে আপনার মতে? কমেন্টে জানান!",
+  "title_options": [
+   "Melbourne Stars vs Brisbane Heat ম্যাচে বড় ধাক্কা কার?",
+   "Melbourne Stars vs Brisbane Heat লড়াইয়ে এগিয়ে কে?",
+   "Melbourne Stars vs Brisbane Heat ম্যাচে সেরা হিটার কে?"
+  ],
+  "hook_text": "বড় ধাক্কা Brisbane Heat-এর!",
+  "title_english": "Melbourne Stars vs Brisbane Heat match preview and tactics",
+  "description_english": "Melbourne Stars vs Brisbane Heat Big Bash match breakdown, key matchups, and power-hitting strategies for BBL.",
+  "comment": "আপনার মতে এই ম্যাচে সেরা পারফর্ম করবে কে?",
+  "playlist": "sports",
+  "tags": [
+   "melbourne stars vs brisbane heat",
+   "melbourne stars vs brisbane heat prediction",
+   "big bash league",
+   "bbl",
+   "cricket match",
+   "power hitting",
+   "brisbane heat",
+   "melbourne stars",
+   "bbl prediction",
+   "cricket analysis",
+   "melbourne stars vs brisbane heat live",
+   "big bash match preview"
+  ],
+  "hashtags": [
+   "#BigBashLeague",
+   "#Cricket",
+   "#shorts"
+  ],
+  "thumbnail_text": "বড় ধাক্কা কার?",
+  "category_id": "17",
+  "narration": "Melbourne Stars বনাম Brisbane Heat ম্যাচে বড় ধাক্কা খেয়েছে Brisbane! গুরুত্বপূর্ণ এই ম্যাচের আগে দল থেকে ছিটকে গেছেন তারকা প্লেয়ার। তবে Melbourne Stars দল নিজেদের হোম গ্রাউন্ডে দারুণ পারফর্ম করতে প্রস্তুত। পাওয়ার হিটিংয়ে কে এগিয়ে থাকবে এই ম্যাচে? আপনার মতে এই হাই-ভোল্টেজ ম্যাচে শেষ হাসি হাসবে কোন দল?",
+  "seconds": 20.1,
+  "credits": [],
+  "ai_images": 3,
+  "real_photos": 0,
+  "video_clips": 2,
+  "asset": "20261221-0817-d6b4.mp4",
+  "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261221-0817-d6b4.mp4",
+  "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261221-0817-d6b4_thumb.jpg",
+  "status": "ready",
+  "post_at": "2026-12-21T08:30:00+00:00"
  }
 }
