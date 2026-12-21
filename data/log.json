@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-20T13:23:38+00:00",
-  "run": "50630588536",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Master's graduate achieving massive monthly earnings of 7 lakh BDT through self-taught YouTube skills\" (score 95, trend: মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune)"
- },
- {
-  "t": "2026-12-20T13:23:39+00:00",
-  "run": "50630588536",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2026-12-20T13:23:39+00:00",
-  "run": "50630588536",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune\", trying the next idea"
- },
- {
-  "t": "2026-12-20T13:23:39+00:00",
-  "run": "50630588536",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Content creator 'Atik Bhai' returns to Bangladesh after two years abroad\" (score 90, trend: দুই বছর পর দেশে কনটেন্ট ক্রিয়েটর ‘আতিক ভাই’, ফেরার সময় বললেন ‘দেশ ছাড়ার সিদ্ধান্ত ভালো ছিল’ - Bangla Tribune)"
- },
- {
   "t": "2026-12-20T13:23:39+00:00",
   "run": "50630588536",
   "step": "research",
@@ -7849,6 +7818,34 @@
  {
   "t": "2026-12-21T15:47:12+00:00",
   "run": "50837902491",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T15:56:01+00:00",
+  "run": "50839631216",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T15:56:01+00:00",
+  "run": "50839631216",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T15:56:01+00:00",
+  "run": "50839631216",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-21T15:56:01+00:00",
+  "run": "50839631216",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
