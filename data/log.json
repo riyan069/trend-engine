@@ -1,51 +1,5 @@
 [
  {
-  "t": "2026-12-20T14:57:23+00:00",
-  "run": "50640371064",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Dropped 1 ideas that were not in the trend data",
-  "detail": {
-   "ideas": [
-    "Rabindranath Tagore's literary genius and global musical influence"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T14:57:23+00:00",
-  "run": "50640371064",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"The return of Bollywood's biggest comedy franchise with Golmaal 5\" (score 86, trend: Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.)"
- },
- {
-  "t": "2026-12-20T14:57:24+00:00",
-  "run": "50640371064",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 8 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Golmaal 5 Trailer: Cast, Release Date and Akshay Kumar as Bala Bhau Explained - stupidDOPE",
-    "Shibasish Sarkar Interview, Videos - Bollywood Hungama",
-    "Golmaal 5 trailer reunites Ajay Devgn and Sharman Joshi - UrduPoint",
-    "Golmaal 5 Trailer Out: Ajay Devgn, Akshay Kumar Film Release Date - mamaraazzi.com",
-    "Golmaal 5 Trailer OUT: Ajay Devgn And Akshay Kumar Promise A Laugh Riot Film To Release On January 8 - ABP Live English"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T14:57:24+00:00",
-  "run": "50640371064",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"The return of Bollywood's biggest comedy franchise with Golmaal 5\" for a short video (score 86)",
-  "detail": {
-   "why": "Comedy franchises evoke intense nostalgia and debate among viewers, perfect for short engagement loops.",
-   "audience": "Comedy movie lovers and Bollywood fans across South Asia"
-  }
- },
- {
   "t": "2026-12-20T14:57:24+00:00",
   "run": "50640371064",
   "step": "research",
@@ -7752,6 +7706,34 @@
  {
   "t": "2026-12-21T18:25:14+00:00",
   "run": "50868793702",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T18:34:08+00:00",
+  "run": "50870454473",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T18:34:08+00:00",
+  "run": "50870454473",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T18:34:09+00:00",
+  "run": "50870454473",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-21T18:34:09+00:00",
+  "run": "50870454473",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
