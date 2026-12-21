@@ -1,97 +1,5 @@
 [
  {
-  "t": "2026-12-20T08:51:46+00:00",
-  "run": "50604075205",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বাংলা ভাষা (1,291)",
-    "রবীন্দ্রনাথ ঠাকুর (963)",
-    "কাজী নজরুল ইসলাম (881)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (841)",
-    "পরীমনি (652)"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T08:51:46+00:00",
-  "run": "50604075205",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "hobart hurricanes vs perth scorchers": 10,
-    "বিনোদন": 10,
-    "সীমান্ত": 10,
-    "apple": 10,
-    "পাকিস্তান": 10,
-    "nathan smith": 10,
-    "ট্রাভিস হেড": 4,
-    "আয়কর": 10,
-    "redmi note 18 pro max": 10,
-    "জো রুট": 10
-   }
-  }
- },
- {
-  "t": "2026-12-20T08:51:50+00:00",
-  "run": "50604075205",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Creator slot: 28 recent headlines about Bangladeshi creators",
-  "detail": {
-   "headlines": [
-    "এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post",
-    "ফের সস্ত্রীক বাংলাদেশ সফরে আসছেন দাউদ কিম - The Daily Campus",
-    "ইউটিউবে বেশি দেখা শীর্ষ ১০ মুক্তিযুদ্ধের সিনেমা - প্রথম আলো",
-    "ঈদে সস্ত্রীক বাংলাদেশে আসছেন দাউদ কিম - Jugantor",
-    "মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune",
-    "বাংলাদেশ-ভারত ম্যাচসহ টিভিতে আজকের খেলা - CZN24"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T08:51:52+00:00",
-  "run": "50604075205",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-20T08:52:58+00:00",
-  "run": "50604075205",
-  "step": "creators",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 2738 tokens in, 1050 out"
- },
- {
-  "t": "2026-12-20T08:52:58+00:00",
-  "run": "50604075205",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"‘Dushtu Kokil’ closing in on Arman Alif’s ‘Oporadhi’ all-time YouTube view record\" (score 94, trend: ‘Dushtu Kokil’ trails Arman Alif’s ‘Oporadhi’ by just 1.7m views - Daily Times Of Bangladesh)"
- },
- {
-  "t": "2026-12-20T08:52:59+00:00",
-  "run": "50604075205",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2026-12-20T08:52:59+00:00",
-  "run": "50604075205",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"‘Dushtu Kokil’ trails Arman Alif’s ‘Oporadhi’ by just 1.7m views - Daily Times Of Bangladesh\", trying the next idea"
- },
- {
   "t": "2026-12-20T08:52:59+00:00",
   "run": "50604075205",
   "step": "analyse",
@@ -7890,6 +7798,62 @@
  {
   "t": "2026-12-21T11:25:46+00:00",
   "run": "50790099509",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T11:34:57+00:00",
+  "run": "50791556922",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T11:34:57+00:00",
+  "run": "50791556922",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T11:35:03+00:00",
+  "run": "50791556922",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/_5YQuWBOBlQ (public)"
+ },
+ {
+  "t": "2026-12-21T11:35:07+00:00",
+  "run": "50791556922",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-21T11:35:07+00:00",
+  "run": "50791556922",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-21T11:35:08+00:00",
+  "run": "50791556922",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 16 recent videos: 4,460 views in total"
+ },
+ {
+  "t": "2026-12-21T11:35:08+00:00",
+  "run": "50791556922",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-21T11:35:08+00:00",
+  "run": "50791556922",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
