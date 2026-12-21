@@ -10397,7 +10397,26 @@
   "asset": "20261221-1156-add9.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261221-1156-add9.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261221-1156-add9_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-21T13:00:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-21T13:00:00+00:00",
+  "yt_id": "OYJchQ0SgZw",
+  "related": {
+   "title": "Sheru Bhai life simulator gameplay আসল রহস্য কী? 😱",
+   "yt_id": "r5tQit0NjY0"
+  },
+  "posted": "2026-12-21T13:02:43+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-21T13:02:43+00:00",
+   "history": [
+    [
+     "2026-12-21T13:02:43+00:00",
+     0
+    ]
+   ]
+  }
  }
 }
