@@ -1,320 +1,361 @@
 {
- "time": "2026-12-21T09:03:45+00:00",
- "run": "50764426969",
- "summary": "Selected viral content ideas based on recent trending news about content creators, achievements, and public debates in Bangladesh.",
+ "time": "2026-12-21T10:25:53+00:00",
+ "run": "50779440942",
+ "summary": "Bangladesh trends are currently energized by major Bollywood blockbuster trailers, domestic cricket buzz around the D3 T20 Trophy, and breaking tech discussions surrounding AI safety and online banking security. Entertainment debates and cricket insights provide our highest engagement opportunities while strictly steering clear of political unrest.",
  "google_trends": [
   {
-   "title": "সজীব ওয়াজেদ",
+   "title": "বৈঠক",
    "searches": 5000,
    "news": [
     "শেখ হাসিনা-জয়ের দ্বন্দ্বে বিভক্তির মুখে আওয়ামী লীগ!",
     "‘জয় বাংলা’ কালেমা পড়ে বিষ খাওয়ার ঘোষণা গোপালগঞ্জের নেতাকর্মীদের"
    ],
+   "started": "2026-12-21T09:30:00+00:00"
+  },
+  {
+   "title": "সোনালী ব্যাংক",
+   "searches": 2000,
+   "news": [
+    "কখন চালু হচ্ছে ব্যাংকের অনলাইন সেবা, যা জানালো বাংলাদেশ ব্যাংক",
+    "ডিজিটাল ব্যাংকিং সার্ভার চালু রাখলে অনেক বড় ক্ষতি হতে পারে: অর্থমন্ত্রীর শঙ্কা"
+   ],
    "started": "2026-12-21T08:00:00+00:00"
   },
   {
-   "title": "melbourne stars vs brisbane heat",
-   "searches": 1000,
-   "news": [
-    "Big Bash League 2026-27 Match Predictions: Melbourne Stars vs Brisbane Heat – 21st December",
-    "BBL 2026-27: Match 8, STA vs HEA Match Prediction – Who will win today’s BBL match between Melbourne Stars vs Brisbane Heat?"
-   ],
-   "started": "2026-12-21T07:40:00+00:00"
-  },
-  {
-   "title": "melbourne stars vs brisbane heat match scorecard",
-   "searches": 500,
-   "news": [
-    "Kuhnemann added to Australia's injury list; Rocchiccioli set to miss start of India",
-    "Stars vs Heat: Brisbane dealt late blow ahead of BBL showdown"
-   ],
-   "started": "2026-12-21T07:50:00+00:00"
-  },
-  {
-   "title": "বাংলাদেশী টাকা",
-   "searches": 500,
-   "news": [
-    "ডলার-পাউন্ড-ইউরোর দর বাড়ল",
-    "ডলার থেকে ইউয়ান, বেড়েছে অধিকাংশ মুদ্রার বিনিময় হার"
-   ],
-   "started": "2026-12-21T06:50:00+00:00"
-  },
-  {
-   "title": "jujutsu kaisen season 4 trailer",
+   "title": "স্বাস্থ্য",
    "searches": 200,
    "news": [
-    "‘Jujutsu Kaisen’ season 4 trailer headlines Toho's Jump Festa, ‘Ultimate Exorcist Kiyoshi’ trails line-up",
-    "Jujutsu Kaisen Season 4 The Culling Game Part 2 Trailer Reveals October 2027 Start"
+    "ভিটামিন ‘এ’ প্লাস ক্যাম্পেইন ২৯ ডিসেম্বর, লক্ষ্যমাত্রা ২ কোটি ২৭ লাখ শিশু | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
+    "২৯ ডিসেম্বর ২ কোটি ২৭ লাখ শিশুকে খাওয়ানো হবে ভিটামিন এ ক্যাপসুল"
    ],
-   "started": "2026-12-21T07:40:00+00:00"
+   "started": "2026-12-21T09:40:00+00:00"
   },
   {
-   "title": "michael rae",
+   "title": "15",
    "searches": 200,
    "news": [
-    "APTOPIX Australia New Zealand Cricket",
-    "Australia New Zealand Cricket"
+    "A Drake Maye-Patrick Mahomes showdown would’ve really hit the spot, plus players to watch and a prediction",
+    "Best betting promos and sportsbooks for NFL prop bets [December 21, 2026]"
    ],
-   "started": "2026-12-21T07:40:00+00:00"
+   "started": "2026-12-21T09:40:00+00:00"
   },
   {
-   "title": "13",
+   "title": "neel nanda google",
    "searches": 200,
    "news": [
-    "Shedeur Sanders takes step back as Browns squander opportunity in loss to Giants - The Athletic",
-    "J.J. McCarthy tosses touchdown in win over Browns"
+    "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+    "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing."
    ],
-   "started": "2026-12-21T07:40:00+00:00"
-  },
-  {
-   "title": "চ্যাটজিপিটি",
-   "searches": 200,
-   "news": [
-    "হরমুজে ক্ষেপণাস্ত্র হামলায় আগুন ধরে গেছে দুই জাহাজে: ইউকেএমটিও",
-    "হরমুজ এড়িয়ে ভারতের বন্দরে বাড়ছে জাহাজ চলাচল"
-   ],
-   "started": "2026-12-21T07:10:00+00:00"
+   "started": "2026-12-21T09:00:00+00:00"
   },
   {
    "title": "নেতা",
-   "searches": 100,
+   "searches": 200,
    "news": [
-    "নোয়াখালীতে অপহরণের ৭ দিন পর বিএনপি নেতার মরদেহ উদ্ধার",
+    "ছয় দিন পর নদীতে মিলল নিখোঁজ বিএনপি নেতার মরদেহ",
     "‘মৃত হলেও যেন শেষবারের মতো বাবাকে দেখতে পারি’, অপহৃত বিএনপি নেতার ছেলের আকুতি"
    ],
    "started": "2026-12-21T08:50:00+00:00"
   },
   {
    "title": "d3 t20 trophy",
-   "searches": 100,
+   "searches": 200,
    "news": [
     "D3 Trophy 2026-27: Full Revised Fixtures and Match Timings",
     "Miraz Excited About D-Three Tournament, Walton Boast a Star-Studded Squad"
    ],
    "started": "2026-12-21T08:30:00+00:00"
+  },
+  {
+   "title": "mitchell swepson",
+   "searches": 200,
+   "news": [
+    "Rocchiccioli ruled out of series with broken finger; Kuhnemann, Swepson called up",
+    "After Warne and MacGill, it took 19 years for this type of cricketer to play on Australian soil for hosts"
+   ],
+   "started": "2026-12-21T07:50:00+00:00"
+  },
+  {
+   "title": "দৈনিক কালের কণ্ঠ",
+   "searches": 100,
+   "news": [
+    "ঢাকায় তিন রুটে হবে মনোরেল",
+    "ঢাকায় মনোরেলের তিন রুট চূড়ান্ত: সেতুমন্ত্রী"
+   ],
+   "started": "2026-12-21T09:40:00+00:00"
+  },
+  {
+   "title": "women u19 asia cup",
+   "searches": 100,
+   "news": [
+    "India U19 women refuse trophy from Naqvi after winning Asia Cup",
+    "Final, Under-19 Women's T20 Asia Cup at Dubai, Dec 20 2026"
+   ],
+   "started": "2026-12-21T09:30:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 128615838,
-   "views_per_hour": 879381,
+   "views": 128793850,
+   "views_per_hour": 872177,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 25612099,
-   "views_per_hour": 640138,
+   "views": 26049436,
+   "views_per_hour": 628873,
    "likes_per_1000_views": 9.9,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 129838337,
-   "views_per_hour": 489014,
+   "views": 129845473,
+   "views_per_hour": 486454,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 14461021,
-   "views_per_hour": 196137,
+   "views": 14508781,
+   "views_per_hour": 193087,
    "likes_per_1000_views": 16.2,
    "comments_per_1000_views": 1.1
   },
   {
    "title": "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13",
    "channel": "Techno Gamerz",
-   "views": 7695491,
-   "views_per_hour": 165160,
-   "likes_per_1000_views": 27.9,
-   "comments_per_1000_views": 1.7
+   "views": 7869648,
+   "views_per_hour": 163929,
+   "likes_per_1000_views": 27.6,
+   "comments_per_1000_views": 1.6
   },
   {
    "title": "নতুন EVO Gun একদম ফ্রিতে?! 😱🔥 | Free Fire",
    "channel": "Garena Free Fire Bangladesh",
-   "views": 1397073,
-   "views_per_hour": 76047,
+   "views": 1400336,
+   "views_per_hour": 70784,
    "likes_per_1000_views": 12.1,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
    "channel": "ProBoiz 95",
-   "views": 5361422,
-   "views_per_hour": 46211,
+   "views": 5401546,
+   "views_per_hour": 45997,
    "likes_per_1000_views": 11.7,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 5418946,
-   "views_per_hour": 18979,
+   "views": 5444747,
+   "views_per_hour": 18976,
    "likes_per_1000_views": 5.2,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 7266094,
-   "views_per_hour": 15812,
+   "views": 7284138,
+   "views_per_hour": 15803,
    "likes_per_1000_views": 2.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 2950148,
-   "views_per_hour": 15014,
-   "likes_per_1000_views": 6.7,
+   "views": 2966750,
+   "views_per_hour": 14991,
+   "likes_per_1000_views": 6.6,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 5955323,
-   "views_per_hour": 13865,
+   "views": 5983993,
+   "views_per_hour": 13886,
    "likes_per_1000_views": 3.7,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "KING Trailer Review | Yogi Bolta Hai",
    "channel": "YOGI BOLTA HAI",
-   "views": 1847438,
-   "views_per_hour": 12829,
+   "views": 1849560,
+   "views_per_hour": 12719,
    "likes_per_1000_views": 20.9,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "King Shahrukh Khan Trailer REVIEW | Deeksha Sharma",
    "channel": "Filmi Indian",
-   "views": 1780829,
-   "views_per_hour": 12496,
+   "views": 1784098,
+   "views_per_hour": 12396,
    "likes_per_1000_views": 14.1,
    "comments_per_1000_views": 3.4
   },
   {
    "title": "যে গান শুনে কেঁদেছে হাজারো মানুষ 😭| নিজের চিন্তা নিজে কর Ver 2 |  Joynal Zain",
    "channel": "Joynal Zain",
-   "views": 5458050,
-   "views_per_hour": 11227,
+   "views": 5462079,
+   "views_per_hour": 11202,
    "likes_per_1000_views": 2.2,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "KING Trailer • Reaction",
    "channel": "thePJ",
-   "views": 1624560,
-   "views_per_hour": 11143,
+   "views": 1625703,
+   "views_per_hour": 11044,
    "likes_per_1000_views": 27.7,
    "comments_per_1000_views": 2.6
   },
   {
    "title": "ছোট্ট শেরু স্কুলে গিয়ে এসব কী কাণ্ড শুরু করল! 😱😂 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 315725,
-   "views_per_hour": 10668,
-   "likes_per_1000_views": 3.5,
+   "views": 340940,
+   "views_per_hour": 10995,
+   "likes_per_1000_views": 3.4,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Sheru Bhai কে মেরে দিলো কালো সেরু! তারপর যা ঘটলো.. | Indian Theft Auto Simulator Gameplay",
    "channel": "Pro Bangla Gamer",
-   "views": 2449491,
-   "views_per_hour": 9366,
+   "views": 2461397,
+   "views_per_hour": 9361,
    "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে এমন কান্ড ঘটালো 😂 জ্যাক তো অবাক! Indian Theft auto simulator gameplay",
    "channel": "BG Real Gamer ",
-   "views": 1069864,
-   "views_per_hour": 8702,
-   "likes_per_1000_views": 3.7,
+   "views": 1089828,
+   "views_per_hour": 8764,
+   "likes_per_1000_views": 3.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Aisi Deewangi",
    "channel": "Dibya Subba - Topic",
-   "views": 4516442,
-   "views_per_hour": 8571,
+   "views": 4524835,
+   "views_per_hour": 8564,
    "likes_per_1000_views": 1.9,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Choti Choti Raatein",
    "channel": "Hr Vaibhaw - Topic",
-   "views": 3866305,
-   "views_per_hour": 8498,
+   "views": 3875139,
+   "views_per_hour": 8491,
    "likes_per_1000_views": 1.6,
    "comments_per_1000_views": 0.0
   }
  ],
  "candidates": [
   {
-   "trend": "মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune",
-   "topic": "Master's graduate earning 7 lakh BDT monthly by learning skills from YouTube",
-   "angle": "সবাই যখন ডিগ্রি শেষ করে চাকরির পেছনে ছুটছে, তখন এই তরুণ ইউটিউব দেখে এমন এক কাজ শিখলেন যে মাস গেলেই পকেটে আসছে ৭ লাখ টাকা! জানুন তাঁর এই তাক লাগানো সাফল্যের পেছনের গল্প।",
-   "query": "ইউটিউব আয় মাস্টার্স পাস",
-   "kind": "achievement",
-   "best_format": "short",
-   "score": 95,
-   "audience": "Bangladeshi youth, job seekers, and aspiring freelancers",
-   "why": "Incredible inspiring success story that resonates deeply with unemployed or ambitious youth in Bangladesh.",
-   "risk": "low",
-   "creator": true,
-   "from_trends": true
-  },
-  {
-   "trend": "দুই বছর পর দেশে কনটেন্ট ক্রিয়েটর ‘আতিক ভাই’, ফেরার সময় বললেন ‘দেশ ছাড়ার সিদ্ধান্ত ভালো ছিল’ - Bangla Tribune",
-   "topic": "Content creator 'Atik Bhai' returns to Bangladesh after two years abroad",
-   "angle": "দুই বছর পর দেশে ফিরলেন জনপ্রিয় কনটেন্ট ক্রিয়েটর ‘আতিক ভাই’। বিমানবন্দর থেকেই দিলেন এক চমকপ্রদ মন্তব্য—'দেশ ছাড়ার সিদ্ধান্ত ভালো ছিল'! কেন এমনটা বললেন তিনি?",
-   "query": "আতিক ভাই কনটেন্ট ক্রিয়েটর",
-   "kind": "achievement",
+   "trend": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
+   "topic": "Ranbir Kapoor vs Vicky Kaushal acting showdown in Bhansali's upcoming epic",
+   "angle": "Sanju সিনেমার পর আবারও মুখোমুখি রণবীর কাপুর ও ভিকি কৌশল: কার অভিনয় কাকে ছাড়িয়ে যাবে? সঞ্জয় লীলা বানসালির ট্রায়াঙ্গেল ড্রামায় আসল বাজি কে জিতবেন—দর্শকদের মতামত জানতে চাওয়া বিতর্ক।",
    "best_format": "short",
    "score": 88,
-   "audience": "Fans of Bangladeshi content creators and social media followers",
-   "why": "High curiosity and engagement around a well-known creator returning to the country.",
-   "risk": "low",
-   "creator": true,
-   "from_trends": true
-  },
-  {
-   "trend": "টিকটকে প্রেম, বিয়ের আশায় চীন থেকে মানিকগঞ্জে এসে থানায় যুবক - The Daily Ittefaq",
-   "topic": "Chinese youth travels to Manikganj for love and marriage found via TikTok",
-   "angle": "টিকটকের প্রেমে পড়ে একেবারে চীন থেকে সোজা মানিকগঞ্জে হাজির এক যুবক! কিন্তু শেষমেশ তাকে কেন থানায় যেতে হলো? জানুন এই অদ্ভুত টিকটক প্রেমের গল্প।",
-   "query": "চীন থেকে মানিকগঞ্জ টিকটক প্রেম",
-   "kind": "controversy",
-   "best_format": "short",
-   "score": 85,
-   "audience": "General youth audience interested in viral social media romance stories",
-   "why": "Extremely quirky and widely reported social media cross-border incident that will drive high comments and shares.",
-   "risk": "medium",
-   "creator": true,
-   "from_trends": true
-  },
-  {
-   "trend": "বর্ষসেরা স্মার্টফোন নির্বাচন নিয়ে বিতর্ক সৃষ্টি করেছেন জনপ্রিয় প্রযুক্তি ইউটিউবার। - Vietnam.vn",
-   "topic": "Popular tech YouTuber sparks controversy over 'Smartphone of the Year' selection",
-   "angle": "বর্ষসেরা স্মার্টফোন কোনটা হবে? এই নিয়ে এক জনপ্রিয় প্রযুক্তি ইউটিউবারের একটি নির্বাচন ঘিরেই নেটদুনিয়ায় শুরু হয়েছে তুমুল বিতর্ক। ভক্তদের দাবি, সেরা ফোন বাদ পড়েছে তালিকা থেকে!",
-   "query": "প্রযুক্তি ইউটিউবার বর্ষসেরা স্মার্টফোন বিতর্ক",
-   "kind": "controversy",
-   "best_format": "short",
-   "score": 80,
-   "audience": "Tech enthusiasts, gadget lovers, and YouTube consumer tech followers",
-   "why": "Tech debates always drive passionate comment sections and high engagement among gadget fans.",
+   "audience": "Bollywood cinema lovers, pop-culture followers and youth in BD (~5M+ potential viewers)",
+   "signals": "YouTube trending #3 with over 129M views and nearly 500k views per hour.",
+   "why": "Bollywood debates generate strong comment sections and high audience retention without touching sensitive political topics.",
    "risk": "high",
-   "creator": true,
    "from_trends": true,
    "skipped": "political"
+  },
+  {
+   "trend": "d3 t20 trophy",
+   "topic": "Bangladesh domestic cricket revival with star-studded D3 T20 Trophy",
+   "angle": "মেহেদী হাসান মিরাজসহ জাতীয় দলের তারকাদের নিয়ে শুরু হতে যাওয়া D3 T20 ট্রফির রোমাঞ্চকর ফরম্যাট এবং বিপিএলের আগে ক্রিকেটারদের ফর্ম যাচাইয়ের রহস্য।",
+   "best_format": "short",
+   "score": 97,
+   "audience": "Bangladeshi cricket enthusiasts and domestic league followers (~3M+ audience)",
+   "signals": "Google Trends breakout search in BD with related queries for fixtures and squad lists.",
+   "why": "Bangladesh-linked cricket content is our proven top performer for subscriber growth and high engagement.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "neel nanda google",
+   "topic": "DeepMind researcher resigns warning of runaway Artificial Intelligence",
+   "angle": "গুগল ডিপমাইন্ডের এআই বিজ্ঞানী নীল নন্দা কেন হঠাৎ চাকরি ছাড়লেন? কৃত্রিম বুদ্ধিমত্তা মানুষের নিয়ন্ত্রণের বাইরে চলে যাওয়ার পেছনের আসল বৈজ্ঞানিক আশঙ্কা।",
+   "best_format": "short",
+   "score": 79,
+   "audience": "Tech enthusiasts, students, and science curiosity seekers in BD (~1.5M+ viewers)",
+   "signals": "Google Trends spike in Bangladesh regarding Neel Nanda's resignation from DeepMind.",
+   "why": "Tech explainers with an existential or mystery hook create exceptional curiosity and average view duration.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "সোনালী ব্যাংক",
+   "topic": "Digital banking server security and cyber attack mitigation protocols",
+   "angle": "ব্যাংকিং সার্ভার হঠাৎ অফলাইনে গেলে গ্রাহকদের টাকা ও ডিপিএস কি আসলেই সুরক্ষিত থাকে? সাইবার হুমকি মোকাবেলায় ব্যাংকগুলোর স্বয়ংক্রিয় 'কিল-সুইচ' কীভাবে কাজ করে।",
+   "best_format": "short",
+   "score": 74,
+   "audience": "General public, digital wallet and online banking users across Bangladesh (~4M+ audience)",
+   "signals": "Google Trends #2 in Bangladesh with 2,000+ searches and YouTube search queries on cyber security.",
+   "why": "Addresses real everyday banking curiosity and tech security while completely avoiding partisan political comments.",
+   "risk": "high",
+   "from_trends": true,
+   "skipped": "political"
+  },
+  {
+   "trend": "15",
+   "topic": "Best budget smartphone features in 2026 under 15,000 BDT",
+   "angle": "২০২৬ সালে ১৫ হাজার টাকার বাজেটে ফোন কেনার আগে কোন ৩টি ফিচার বাধ্যতামূলকভাবে চেক করবেন? বাজেট ফোন মার্কেটের গোপন হার্ডওয়্যার কাটছাঁটের সত্য।",
+   "best_format": "short",
+   "score": 71,
+   "audience": "Budget tech shoppers, young consumers, and gadget enthusiasts (~2M+ audience)",
+   "signals": "High YouTube search suggestions for '15 হাজার টাকার মধ্যে ভালো মোবাইল 2026' and Google Trends.",
+   "why": "Bangladeshi youth constantly search for practical smartphone purchasing advice under strict budget limits.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "mitchell swepson",
+   "topic": "The endangered art of specialist leg-spin bowling in Test cricket",
+   "angle": "শেন ওয়ার্ন ও স্টুয়ার্ট ম্যাকগিলের ১৯ বছর পর অস্ট্রেলিয়ায় বিশেষজ্ঞ লেগ-স্পিনারের টেস্ট ফেরা: আধুনিক ক্রিকেটে কেন লেগ স্পিনাররা ধীরে ধীরে হারিয়ে যাচ্ছে?",
+   "best_format": "short",
+   "score": 77,
+   "audience": "Hardcore cricket analytics and bowling technique enthusiasts (~1M+ audience)",
+   "signals": "Google Trends rising sports query in BD following Australian Test call-up news.",
+   "why": "Niche cricket history and bowling oddities cater well to purist sports audiences on Facebook and YouTube.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "নতুন EVO Gun একদম ফ্রিতে?! 😱🔥 | Free Fire",
+   "topic": "In-game reward mechanics and algorithmic probability of Free Fire Evo Guns",
+   "angle": "ফ্রি ফায়ারের ইভো গান স্কিন কি আসলেই কোনো খরচ ছাড়া পাওয়া সম্ভব? গেম ইভেন্টের অ্যালগরিদম ও ড্রপ-রেটের ভেতরের বাস্তব সত্য।",
+   "best_format": "short",
+   "score": 26,
+   "audience": "Mobile gamers, school/college students in Bangladesh (~3M+ audience)",
+   "signals": "YouTube trending #6 in BD with 1.4M views and 70k views per hour.",
+   "why": "Massive youth search interest in Bangladesh, providing an honest consumer-awareness explainer for gamers.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13",
+   "topic": "Vehicle physics and real-world hypercar inspirations in GTA 6",
+   "angle": "জিটিএ সিক্সের ভার্চুয়াল গাড়িগুলো বাস্তব সুপারকারের চেয়ে কতটা নিখুঁত? গেমিং ফিজিক্স ও রিয়েল লাইফ মেকানিক্সের অবাক করা তুলনা।",
+   "best_format": "short",
+   "score": 24,
+   "audience": "Gaming fans, car enthusiasts, and open-world gaming lovers (~1.5M+ viewers)",
+   "signals": "YouTube trending #5 with over 7.8M views and high engagement per view.",
+   "why": "GTA 6 car mechanics trivia bridges gaming hype and automobile engineering facts seamlessly.",
+   "risk": "low",
+   "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Chinese youth travels to Manikganj for love and marriage found via TikTok"
+ "chosen": "Bangladesh domestic cricket revival with star-studded D3 T20 Trophy"
 }

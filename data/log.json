@@ -1,295 +1,5 @@
 [
  {
-  "t": "2026-12-20T08:05:27+00:00",
-  "run": "50599673141",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-20T08:05:27+00:00",
-  "run": "50599673141",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "glenn phillips (1,000+)",
-    "don pettit (1,000+)",
-    "hobart hurricanes vs perth scorchers (500+)",
-    "বিনোদন (500+)",
-    "পাকিস্তান (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T08:05:27+00:00",
-  "run": "50599673141",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (1,005,511/h)",
-    "$100 Every Second You Survive 6 Stars (695,885/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (539,144/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (266,381/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (193,563/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T08:05:27+00:00",
-  "run": "50599673141",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বাংলা ভাষা (1,291)",
-    "রবীন্দ্রনাথ ঠাকুর (963)",
-    "কাজী নজরুল ইসলাম (881)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (841)",
-    "পরীমনি (652)"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T08:05:27+00:00",
-  "run": "50599673141",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "glenn phillips": 10,
-    "don pettit": 10,
-    "hobart hurricanes vs perth scorchers": 10,
-    "বিনোদন": 10,
-    "পাকিস্তান": 10,
-    "nathan smith": 10,
-    "ট্রাভিস হেড": 4,
-    "আয়কর": 10,
-    "passport": 10,
-    "জো রুট": 10
-   }
-  }
- },
- {
-  "t": "2026-12-20T08:06:00+00:00",
-  "run": "50599673141",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7405 tokens in, 1607 out"
- },
- {
-  "t": "2026-12-20T08:06:00+00:00",
-  "run": "50599673141",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"NASA Astronaut Captures Bangladesh's Rivers from Space\" (score 92, trend: don pettit)"
- },
- {
-  "t": "2026-12-20T08:06:01+00:00",
-  "run": "50599673141",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "NASA Astronaut Don Pettit Shares Space Station View of Moonlit Rivers in Bangladesh - 재경일보",
-    "NASA Astronaut Don Pettit shares stunning space photo of moonlight turning Bangladesh's rivers silver... - Moneycontrol.com",
-    "NASA astronaut captures moonlit rivers near Rangpur from space - New Age BD",
-    "NASA astronaut shares space photo of ‘moonlight reflecting off the rivers of Bangladesh’ | Trending - Hindustan Times",
-    "Nasa astronaut captures Bangladesh's rivers shimmering like silver from space - The Business Standard"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T08:06:01+00:00",
-  "run": "50599673141",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"NASA Astronaut Captures Bangladesh's Rivers from Space\" for a short video (score 92)",
-  "detail": {
-   "why": "Combines national pride with breathtaking visual curiosity, fitting our channel's highest-performing oddity format.",
-   "audience": "Bangladeshi mass audience, nature lovers, space & science enthusiasts (~5M+ reachable)"
-  }
- },
- {
-  "t": "2026-12-20T08:06:01+00:00",
-  "run": "50599673141",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- NASA Astronaut Don Pettit Shares Space Station View of Moonlit Rivers in Bangladesh - 재경일보 (재경일보, Sun, 20 Dec 2026)\n- NASA Astronaut Don Pettit shares stunning space photo of moonlight turning Bangladesh's rivers silver... - Moneycontrol.com (Moneycontrol.com, Sat, 19 Dec 2026)\n- NASA astronaut captures moonlit rivers near Rangpur from space - New Age BD (New Age BD, Sat, 19 Dec 2026)\n- NASA astronaut shares space photo of ‘moonlight reflecting off the rivers of Bangladesh’ | Trending - Hindustan Times (Hindustan Times, Sat, 19 Dec 2026)\n- Nasa astronaut captures Bangladesh's rivers shimmering like silver from space - The Business Standard (The Business Standard, Sat, 19 Dec 2026)\n- Nasa astronaut captures rive"
-  }
- },
- {
-  "t": "2026-12-20T08:06:01+00:00",
-  "run": "50599673141",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "don pettit",
-    "don pettit photography",
-    "don pettit astronaut",
-    "don pettit angry birds",
-    "don pettit song",
-    "don pettit nasa interview",
-    "don pettit nasa",
-    "ডন এ",
-    "pace tv",
-    "de paul"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T08:06:50+00:00",
-  "run": "50599673141",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4939 tokens in, 1325 out"
- },
- {
-  "t": "2026-12-20T08:06:50+00:00",
-  "run": "50599673141",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Don Pettit দেখলেন মহাকাশে রূপালী বাংলাদেশ! 🌊"
-  }
- },
- {
-  "t": "2026-12-20T08:07:41+00:00",
-  "run": "50599673141",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-20T08:07:43+00:00",
-  "run": "50599673141",
-  "step": "footage",
-  "level": "info",
-  "msg": "Found 6 free-licensed clips of Don Pettit on Wikimedia Commons"
- },
- {
-  "t": "2026-12-20T08:07:51+00:00",
-  "run": "50599673141",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-20T08:07:52+00:00",
-  "run": "50599673141",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-20T08:08:35+00:00",
-  "run": "50599673141",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5014 tokens in, 210 out"
- },
- {
-  "t": "2026-12-20T08:08:35+00:00",
-  "run": "50599673141",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 321,
-    "Wikimedia Commons": 17
-   },
-   "approved": {
-    "0": [
-     "pb204738",
-     "pb135988",
-     "pb732",
-     "pb232050"
-    ],
-    "1": [
-     "wc184053501",
-     "wc187632612",
-     "wc187716508",
-     "pb219056"
-    ],
-    "2": [
-     "pb85763",
-     "pb110513",
-     "pb173201",
-     "pb174979"
-    ],
-    "3": [
-     "pb147996",
-     "pb6435",
-     "pb175794",
-     "pb153956"
-    ],
-    "4": [
-     "pb83628",
-     "pb145367",
-     "pb189455",
-     "pb216981"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-20T08:08:40+00:00",
-  "run": "50599673141",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-20T08:08:40+00:00",
-  "run": "50599673141",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-20T08:09:04+00:00",
-  "run": "50599673141",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (41s so far, 1 video clips, 4 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-20T08:09:16+00:00",
-  "run": "50599673141",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 40.9s"
- },
- {
-  "t": "2026-12-20T08:09:16+00:00",
-  "run": "50599673141",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 41 seconds, 8.9 MB"
- },
- {
-  "t": "2026-12-20T08:09:20+00:00",
-  "run": "50599673141",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-20T08:30:00+00:00"
- },
- {
   "t": "2026-12-20T08:09:20+00:00",
   "run": "50599673141",
   "step": "end",
@@ -7935,6 +7645,272 @@
  {
   "t": "2026-12-21T10:13:59+00:00",
   "run": "50777797525",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T10:25:23+00:00",
+  "run": "50779440942",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T10:25:23+00:00",
+  "run": "50779440942",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T10:25:23+00:00",
+  "run": "50779440942",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-21T10:25:24+00:00",
+  "run": "50779440942",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "বৈঠক (5,000+)",
+    "সোনালী ব্যাংক (2,000+)",
+    "স্বাস্থ্য (200+)",
+    "15 (200+)",
+    "neel nanda google (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-21T10:25:24+00:00",
+  "run": "50779440942",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (872,177/h)",
+    "$100 Every Second You Survive 6 Stars (628,873/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (486,454/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (193,087/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (163,929/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-21T10:25:24+00:00",
+  "run": "50779440942",
+  "step": "trends",
+  "level": "warn",
+  "msg": "Wikipedia most-read unavailable: 'items'"
+ },
+ {
+  "t": "2026-12-21T10:25:25+00:00",
+  "run": "50779440942",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "বৈঠক": 10,
+    "সোনালী ব্যাংক": 10,
+    "স্বাস্থ্য": 10,
+    "15": 10,
+    "neel nanda google": 4,
+    "নেতা": 10,
+    "d3 t20 trophy": 6,
+    "mitchell swepson": 4,
+    "দৈনিক কালের কণ্ঠ": 7,
+    "women u19 asia cup": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-21T10:25:53+00:00",
+  "run": "50779440942",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7100 tokens in, 1579 out"
+ },
+ {
+  "t": "2026-12-21T10:25:53+00:00",
+  "run": "50779440942",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Bangladesh domestic cricket revival with star-studded D3 T20 Trophy\" (score 97, trend: d3 t20 trophy)"
+ },
+ {
+  "t": "2026-12-21T10:25:53+00:00",
+  "run": "50779440942",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 12 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "D3 Trophy 2026-27: Full Revised Fixtures and Match Timings - BDCricTime",
+    "BCB revises D3 Trophy T20 schedule - Daily Observer",
+    "Miraz seeks batting freedom in D3 trophy - Bangladesh Sangbad Sangstha (BSS)",
+    "D3 Trophy T20 opener shifted from Barishal to Dhaka - The Bangladesh Today",
+    "Fortune announce squad for D3 T20 Trophy - BDCricTime"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-21T10:25:53+00:00",
+  "run": "50779440942",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Bangladesh domestic cricket revival with star-studded D3 T20 Trophy\" for a short video (score 97)",
+  "detail": {
+   "why": "Bangladesh-linked cricket content is our proven top performer for subscriber growth and high engagement.",
+   "audience": "Bangladeshi cricket enthusiasts and domestic league followers (~3M+ audience)"
+  }
+ },
+ {
+  "t": "2026-12-21T10:25:53+00:00",
+  "run": "50779440942",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- D3 Trophy 2026-27: Full Revised Fixtures and Match Timings - BDCricTime (BDCricTime, Sun, 20 Dec 2026)\n- BCB revises D3 Trophy T20 schedule - Daily Observer (Daily Observer, Sun, 20 Dec 2026)\n- Miraz seeks batting freedom in D3 trophy - Bangladesh Sangbad Sangstha (BSS) (Bangladesh Sangbad Sangstha (BSS), Sun, 20 Dec 2026)\n- D3 Trophy T20 opener shifted from Barishal to Dhaka - The Bangladesh Today (The Bangladesh Today, Sun, 20 Dec 2026)\n- Fortune announce squad for D3 T20 Trophy - BDCricTime (BDCricTime, Sun, 20 Dec 2026)\n- D3T20T Points Table 2026: Live Team Rankings, Standings & Updates for D3 T20 Trophy 2026 - CricTracker (CricTracker, Sun, 20 Dec 2026)\n- Miraz backs out-of-form Litton to regain touch in D"
+  }
+ },
+ {
+  "t": "2026-12-21T10:25:54+00:00",
+  "run": "50779440942",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "d3 trophy t20 2026",
+    "d3 trophy t20",
+    "t20 blast",
+    "t20 high score",
+    "t20 cricket champions 3d",
+    "t20 world cup",
+    "bangladesh domestic cricket live",
+    "bangladesh dhaka premier league cricket"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-21T10:27:01+00:00",
+  "run": "50779440942",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4454 tokens in, 1602 out"
+ },
+ {
+  "t": "2026-12-21T10:27:01+00:00",
+  "run": "50779440942",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "D3 Trophy T20 2026: মিরাজ-লিটনের নতুন রূপ? 🔥"
+  }
+ },
+ {
+  "t": "2026-12-21T10:27:22+00:00",
+  "run": "50779440942",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-21T10:27:24+00:00",
+  "run": "50779440942",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-21T10:29:49+00:00",
+  "run": "50779440942",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 5592 tokens in, 131 out"
+ },
+ {
+  "t": "2026-12-21T10:29:49+00:00",
+  "run": "50779440942",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 379
+   },
+   "approved": {
+    "0": [
+     "pb189845",
+     "pb110945"
+    ],
+    "1": [
+     "pb110945",
+     "pb189845"
+    ],
+    "2": [
+     "pb189845"
+    ],
+    "4": [
+     "pb189845"
+    ],
+    "5": [
+     "pb189845",
+     "pb110945"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-21T10:30:40+00:00",
+  "run": "50779440942",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (32s so far, 2 video clips, 3 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-21T10:31:04+00:00",
+  "run": "50779440942",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (39s so far, 2 video clips, 4 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-21T10:31:15+00:00",
+  "run": "50779440942",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 39.4s"
+ },
+ {
+  "t": "2026-12-21T10:31:15+00:00",
+  "run": "50779440942",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 39 seconds, 9.4 MB"
+ },
+ {
+  "t": "2026-12-21T10:31:18+00:00",
+  "run": "50779440942",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-21T11:30:00+00:00"
+ },
+ {
+  "t": "2026-12-21T10:31:18+00:00",
+  "run": "50779440942",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
