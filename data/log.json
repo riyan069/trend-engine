@@ -1,101 +1,5 @@
 [
  {
-  "t": "2026-12-20T13:22:28+00:00",
-  "run": "50630588536",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-20T13:22:29+00:00",
-  "run": "50630588536",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "rayo vs málaga (1,000+)",
-    "nottm forest vs everton (200+)",
-    "sunderland vs palace (200+)",
-    "feyenoord vs twente (200+)",
-    "mahiya mahi (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T13:22:29+00:00",
-  "run": "50630588536",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (984,453/h)",
-    "$100 Every Second You Survive 6 Stars (724,017/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (527,674/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (248,044/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (208,287/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T13:22:29+00:00",
-  "run": "50630588536",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বাংলা ভাষা (1,291)",
-    "রবীন্দ্রনাথ ঠাকুর (963)",
-    "কাজী নজরুল ইসলাম (881)",
-    "বাংলাদেশের স্বাধীনতা যুদ্ধ (841)",
-    "পরীমনি (652)"
-   ]
-  }
- },
- {
-  "t": "2026-12-20T13:22:30+00:00",
-  "run": "50630588536",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "rayo vs málaga": 0,
-    "nottm forest vs everton": 2,
-    "sunderland vs palace": 3,
-    "feyenoord vs twente": 5,
-    "mahiya mahi": 10,
-    "anna archive books": 3,
-    "mateo pellegrino": 10,
-    "charlton vs arsenal": 4,
-    "aberdeen vs celtic": 10,
-    "marco jansen": 10
-   }
-  }
- },
- {
-  "t": "2026-12-20T13:22:33+00:00",
-  "run": "50630588536",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Creator slot: 27 recent headlines about Bangladeshi creators",
-  "detail": {
-   "headlines": [
-    "এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post",
-    "ফের সস্ত্রীক বাংলাদেশ সফরে আসছেন দাউদ কিম - The Daily Campus",
-    "ইউটিউবে বেশি দেখা শীর্ষ ১০ মুক্তিযুদ্ধের সিনেমা - প্রথম আলো",
-    "ঈদে সস্ত্রীক বাংলাদেশে আসছেন দাউদ কিম - Jugantor",
-    "মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune",
-    "বাংলাদেশ-ভারত ম্যাচসহ টিভিতে আজকের খেলা - CZN24"
-   ]
-  }
- },
- {
   "t": "2026-12-20T13:22:35+00:00",
   "run": "50630588536",
   "step": "creators",
@@ -7903,6 +7807,48 @@
  {
   "t": "2026-12-21T15:29:40+00:00",
   "run": "50834237151",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-21T15:38:29+00:00",
+  "run": "50836130623",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-21T15:38:29+00:00",
+  "run": "50836130623",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-21T15:38:30+00:00",
+  "run": "50836130623",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 9 recent videos: 2,432 views in total"
+ },
+ {
+  "t": "2026-12-21T15:38:31+00:00",
+  "run": "50836130623",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-21T15:38:31+00:00",
+  "run": "50836130623",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-21T15:38:31+00:00",
+  "run": "50836130623",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
