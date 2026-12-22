@@ -1,72 +1,5 @@
 [
  {
-  "t": "2026-12-21T10:27:24+00:00",
-  "run": "50779440942",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-21T10:29:49+00:00",
-  "run": "50779440942",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5592 tokens in, 131 out"
- },
- {
-  "t": "2026-12-21T10:29:49+00:00",
-  "run": "50779440942",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 379
-   },
-   "approved": {
-    "0": [
-     "pb189845",
-     "pb110945"
-    ],
-    "1": [
-     "pb110945",
-     "pb189845"
-    ],
-    "2": [
-     "pb189845"
-    ],
-    "4": [
-     "pb189845"
-    ],
-    "5": [
-     "pb189845",
-     "pb110945"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-21T10:30:40+00:00",
-  "run": "50779440942",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (32s so far, 2 video clips, 3 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-21T10:31:04+00:00",
-  "run": "50779440942",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (39s so far, 2 video clips, 4 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-21T10:31:15+00:00",
-  "run": "50779440942",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 39.4s"
- },
- {
   "t": "2026-12-21T10:31:15+00:00",
   "run": "50779440942",
   "step": "render",
@@ -7827,6 +7760,48 @@
  {
   "t": "2026-12-22T12:21:34+00:00",
   "run": "51050638474",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T12:30:53+00:00",
+  "run": "51057731189",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T12:30:53+00:00",
+  "run": "51057731189",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T12:30:54+00:00",
+  "run": "51057731189",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 22 recent videos: 6,037 views in total"
+ },
+ {
+  "t": "2026-12-22T12:30:55+00:00",
+  "run": "51057731189",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-22T12:30:55+00:00",
+  "run": "51057731189",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-22T12:30:55+00:00",
+  "run": "51057731189",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
