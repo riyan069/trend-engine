@@ -1,46 +1,5 @@
 [
  {
-  "t": "2026-12-21T09:03:45+00:00",
-  "run": "50764426969",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2026-12-21T09:03:45+00:00",
-  "run": "50764426969",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune\", trying the next idea"
- },
- {
-  "t": "2026-12-21T09:03:45+00:00",
-  "run": "50764426969",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Content creator 'Atik Bhai' returns to Bangladesh after two years abroad\" (score 88, trend: দুই বছর পর দেশে কনটেন্ট ক্রিয়েটর ‘আতিক ভাই’, ফেরার সময় বললেন ‘দেশ ছাড়ার সিদ্ধান্ত ভালো ছিল’ - Bangla Tribune)"
- },
- {
-  "t": "2026-12-21T09:03:46+00:00",
-  "run": "50764426969",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2026-12-21T09:03:46+00:00",
-  "run": "50764426969",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"দুই বছর পর দেশে কনটেন্ট ক্রিয়েটর ‘আতিক ভাই’, ফেরার সময় বললেন ‘দেশ ছাড়ার সিদ্ধান্ত ভালো ছিল’ - Bangla Tribune\", trying the next idea"
- },
- {
   "t": "2026-12-21T09:03:46+00:00",
   "run": "50764426969",
   "step": "analyse",
@@ -7872,6 +7831,41 @@
  {
   "t": "2026-12-22T10:42:31+00:00",
   "run": "51036827900",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T10:51:20+00:00",
+  "run": "51038565676",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T10:51:20+00:00",
+  "run": "51038565676",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T10:51:21+00:00",
+  "run": "51038565676",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 140 views in total"
+ },
+ {
+  "t": "2026-12-22T10:51:21+00:00",
+  "run": "51038565676",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-22T10:51:21+00:00",
+  "run": "51038565676",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
