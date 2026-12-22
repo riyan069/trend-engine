@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-21T09:02:38+00:00",
-  "run": "50764426969",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-21T09:03:00+00:00",
-  "run": "50764426969",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-21T09:03:42+00:00",
-  "run": "50764426969",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-21T09:03:45+00:00",
-  "run": "50764426969",
-  "step": "creators",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 2860 tokens in, 824 out"
- },
- {
-  "t": "2026-12-21T09:03:45+00:00",
-  "run": "50764426969",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Master's graduate earning 7 lakh BDT monthly by learning skills from YouTube\" (score 95, trend: মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune)"
- },
- {
   "t": "2026-12-21T09:03:45+00:00",
   "run": "50764426969",
   "step": "research",
@@ -7872,6 +7837,41 @@
  {
   "t": "2026-12-22T10:33:35+00:00",
   "run": "51033445950",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T10:42:30+00:00",
+  "run": "51036827900",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T10:42:30+00:00",
+  "run": "51036827900",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T10:42:31+00:00",
+  "run": "51036827900",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 206 views in total"
+ },
+ {
+  "t": "2026-12-22T10:42:31+00:00",
+  "run": "51036827900",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-22T10:42:31+00:00",
+  "run": "51036827900",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
