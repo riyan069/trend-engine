@@ -1,57 +1,5 @@
 [
  {
-  "t": "2026-12-21T08:06:14+00:00",
-  "run": "50756558106",
-  "step": "learn",
-  "level": "info",
-  "msg": "Studied 75 viral videos: Viral videos in Bangladesh right now are dominated by high-energy movie trailers, shocking animal and human trivia, and relatable daily comedy shorts featuring strong curiosity and emotional triggers.",
-  "detail": {
-   "gap": "আমাদের ভিডিওগুলোতে শক্তিশালী প্ররোচনামূলক হুক এবং ইমোশনাল বা কনট্রাস্টেড থিম কম থাকার কারণে দর্শক ধরে রাখার হার কম হচ্ছে, যা ভাইরাল ভিডিওগুলোতে নিখুঁতভাবে করা হয়।"
-  }
- },
- {
-  "t": "2026-12-21T08:06:14+00:00",
-  "run": "50756558106",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-21T08:06:14+00:00",
-  "run": "50756558106",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "melbourne stars vs brisbane heat match scorecard (500+)",
-    "melbourne stars vs brisbane heat (500+)",
-    "বাংলাদেশী টাকা (500+)",
-    "13 (200+)",
-    "ক্লাস (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T08:06:14+00:00",
-  "run": "50756558106",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (884,329/h)",
-    "$100 Every Second You Survive 6 Stars (648,861/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (490,676/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (198,215/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (166,644/h)"
-   ]
-  }
- },
- {
   "t": "2026-12-21T08:06:15+00:00",
   "run": "50756558106",
   "step": "trends",
@@ -7897,6 +7845,34 @@
  {
   "t": "2026-12-22T09:40:45+00:00",
   "run": "51024536623",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T09:49:36+00:00",
+  "run": "51026392739",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T09:49:36+00:00",
+  "run": "51026392739",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T09:49:36+00:00",
+  "run": "51026392739",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-22T09:49:36+00:00",
+  "run": "51026392739",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
