@@ -122,8 +122,8 @@
    "cf_images": 3
   },
   "2026-12-22": {
-   "runs": 102,
-   "minutes": 25.12,
+   "runs": 103,
+   "minutes": 25.14,
    "yt_units": 1964,
    "gemini_calls": 31,
    "gemini_in": 38425,
@@ -142,8 +142,8 @@
   "gemini_out": 534057,
   "tts_chars": 61735,
   "pixabay_calls": 808,
-  "runs": 1036,
-  "minutes": 725.66,
+  "runs": 1037,
+  "minutes": 725.68,
   "yt_units": 98513,
   "gemini_tts_calls": 81,
   "cf_images": 171,
