@@ -1,229 +1,5 @@
 [
  {
-  "t": "2026-12-21T04:30:52+00:00",
-  "run": "50728471261",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T04:30:52+00:00",
-  "run": "50728471261",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T04:30:52+00:00",
-  "run": "50728471261",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 309 views in total"
- },
- {
-  "t": "2026-12-21T04:30:52+00:00",
-  "run": "50728471261",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T04:30:52+00:00",
-  "run": "50728471261",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T04:39:44+00:00",
-  "run": "50729576338",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T04:39:44+00:00",
-  "run": "50729576338",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T04:39:45+00:00",
-  "run": "50729576338",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 5 views in total"
- },
- {
-  "t": "2026-12-21T04:39:45+00:00",
-  "run": "50729576338",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T04:39:45+00:00",
-  "run": "50729576338",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T04:48:31+00:00",
-  "run": "50730590674",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T04:48:31+00:00",
-  "run": "50730590674",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T04:48:31+00:00",
-  "run": "50730590674",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T04:48:31+00:00",
-  "run": "50730590674",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T04:57:19+00:00",
-  "run": "50731577794",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T04:57:19+00:00",
-  "run": "50731577794",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T04:57:20+00:00",
-  "run": "50731577794",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 255 views in total"
- },
- {
-  "t": "2026-12-21T04:57:20+00:00",
-  "run": "50731577794",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T04:57:20+00:00",
-  "run": "50731577794",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T05:06:08+00:00",
-  "run": "50732590572",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T05:06:08+00:00",
-  "run": "50732590572",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T05:06:09+00:00",
-  "run": "50732590572",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 15 recent videos: 4,452 views in total"
- },
- {
-  "t": "2026-12-21T05:06:10+00:00",
-  "run": "50732590572",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-21T05:06:10+00:00",
-  "run": "50732590572",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T05:06:10+00:00",
-  "run": "50732590572",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T05:14:58+00:00",
-  "run": "50733670063",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T05:14:58+00:00",
-  "run": "50733670063",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T05:14:58+00:00",
-  "run": "50733670063",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T05:14:58+00:00",
-  "run": "50733670063",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T05:23:44+00:00",
-  "run": "50734805322",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T05:23:44+00:00",
-  "run": "50734805322",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T05:23:45+00:00",
-  "run": "50734805322",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
   "t": "2026-12-21T05:23:45+00:00",
   "run": "50734805322",
   "step": "end",
@@ -7685,6 +7461,339 @@
  {
   "t": "2026-12-22T07:56:50+00:00",
   "run": "51004922636",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T08:05:45+00:00",
+  "run": "51006633674",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T08:05:45+00:00",
+  "run": "51006633674",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T08:05:46+00:00",
+  "run": "51006633674",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 5 recent videos: 2,221 views in total"
+ },
+ {
+  "t": "2026-12-22T08:06:42+00:00",
+  "run": "51006633674",
+  "step": "playbook",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 8965 tokens in, 1148 out"
+ },
+ {
+  "t": "2026-12-22T08:06:42+00:00",
+  "run": "51006633674",
+  "step": "learn",
+  "level": "info",
+  "msg": "Studied 75 viral videos: Right now, viral content in the region is dominated by high-stakes curiosity challenges, extreme visual comparisons, and dramatic moral or relatable everyday scenarios. These videos trigger intense in",
+  "detail": {
+   "gap": "আমাদের ভিডিওগুলো শুধুই সাধারণ খবরের আপডেট দেয়, যেখানে ভাইরাল ভিডিওগুলো দর্শকদের মনে তীব্র কৌতূহল, ভয় বা চরম আবেগের ধাক্কা দিয়ে শুরুতেই স্ক্রল থামিয়ে দেয়।"
+  }
+ },
+ {
+  "t": "2026-12-22T08:06:42+00:00",
+  "run": "51006633674",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-22T08:06:43+00:00",
+  "run": "51006633674",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "শেখ হাসিনা (5,000+)",
+    "অমিত শাহ (1,000+)",
+    "সহকারী (500+)",
+    "ভারত (200+)",
+    "d3 trophy (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T08:06:43+00:00",
+  "run": "51006633674",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (775,240/h)",
+    "$100 Every Second You Survive 6 Stars (498,914/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (450,263/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (156,331/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (130,214/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T08:06:43+00:00",
+  "run": "51006633674",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "মাহিয়া মাহি (641)",
+    "পরীমনি (609)",
+    "বাংলা ভাষা (503)",
+    "বাংলাদেশ (495)",
+    "পায়ুসঙ্গম (417)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T08:06:44+00:00",
+  "run": "51006633674",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "শেখ হাসিনা": 10,
+    "অমিত শাহ": 10,
+    "সহকারী": 10,
+    "ভারত": 10,
+    "d3 trophy": 10,
+    "claude opus 5.6": 10,
+    "argentina": 10,
+    "thailand vs philippines": 10,
+    "d3": 10,
+    "cuet": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-22T08:06:46+00:00",
+  "run": "51006633674",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T08:08:08+00:00",
+  "run": "51006633674",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7584 tokens in, 1578 out"
+ },
+ {
+  "t": "2026-12-22T08:08:08+00:00",
+  "run": "51006633674",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Surprising facts about Argentina beyond football\" (score 91, trend: argentina)"
+ },
+ {
+  "t": "2026-12-22T08:08:09+00:00",
+  "run": "51006633674",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Argentina draws on Chinese currency swap - LatinFinance",
+    "Messi: I'll miss being part of Argentina team but made right decision - ESPN",
+    "Brazil (RIVAL) v Argentina (TROOPER) Odds - FanDuel Sportsbook",
+    "Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina - Billboard",
+    "China in Talks to Help $20 Billion Financing for Argentina LNG - Bloomberg.com"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T08:08:09+00:00",
+  "run": "51006633674",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Surprising facts about Argentina beyond football\" for a short video (score 91)",
+  "detail": {
+   "why": "Connecting Bangladeshis' deep passion for Argentina with unexpected oddities creates high scroll-stopping potential.",
+   "audience": "Football-loving Bangladeshi fans and general curiosity seekers (approx 4M+)"
+  }
+ },
+ {
+  "t": "2026-12-22T08:08:09+00:00",
+  "run": "51006633674",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Argentina draws on Chinese currency swap - LatinFinance (LatinFinance, Tue, 22 Dec 2026)\n- Messi: I'll miss being part of Argentina team but made right decision - ESPN (ESPN, Mon, 21 Dec 2026)\n- Brazil (RIVAL) v Argentina (TROOPER) Odds - FanDuel Sportsbook (FanDuel Sportsbook, Tue, 22 Dec 2026)\n- Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina - Billboard (Billboard, Mon, 21 Dec 2026)\n- China in Talks to Help $20 Billion Financing for Argentina LNG - Bloomberg.com (Bloomberg.com, Mon, 21 Dec 2026)\n- Russia Recruited Homeless Men in Argentina for Its Army, Prosecutors Say: Five Charged - Stop Russian Recruiters (Stop Russian Recruiters, Tue, 22 Dec 2026)\n- Homeless youths lured to fig"
+  }
+ },
+ {
+  "t": "2026-12-22T08:08:09+00:00",
+  "run": "51006633674",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "argentina",
+    "argentina khela",
+    "argentina gaan",
+    "argentina vs egypt",
+    "argentina song",
+    "argentina vs algeria",
+    "argentina vs austria",
+    "argentina vs spain",
+    "argentina brazil khela",
+    "argentina vs england",
+    "argentina manager name",
+    "argentina golden generation",
+    "football culture in argentina"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T08:08:11+00:00",
+  "run": "51006633674",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T08:08:35+00:00",
+  "run": "51006633674",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T08:09:16+00:00",
+  "run": "51006633674",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T08:09:23+00:00",
+  "run": "51006633674",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4798 tokens in, 1258 out"
+ },
+ {
+  "t": "2026-12-22T08:09:23+00:00",
+  "run": "51006633674",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Argentina নিয়ে ৩টি অজানা তথ্য যা শুনলে চমকে যাবেন! 😱"
+  }
+ },
+ {
+  "t": "2026-12-22T08:10:12+00:00",
+  "run": "51006633674",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-22T08:10:17+00:00",
+  "run": "51006633674",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-22T08:10:21+00:00",
+  "run": "51006633674",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T08:12:26+00:00",
+  "run": "51006633674",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4732 tokens in, 125 out"
+ },
+ {
+  "t": "2026-12-22T08:12:26+00:00",
+  "run": "51006633674",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 3 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 248,
+    "Wikimedia Commons": 9
+   },
+   "approved": {
+    "1": [
+     "pb376",
+     "pb204362",
+     "pb385077",
+     "pb70463"
+    ],
+    "2": [
+     "pb39888",
+     "pb140587",
+     "pb122233",
+     "pb846"
+    ],
+    "3": [
+     "pb81955",
+     "pb82471",
+     "pb6425",
+     "pb82431"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-22T08:13:26+00:00",
+  "run": "51006633674",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (57s so far, 3 video clips, 0 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-22T08:13:47+00:00",
+  "run": "51006633674",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 56.9s"
+ },
+ {
+  "t": "2026-12-22T08:13:48+00:00",
+  "run": "51006633674",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 57 seconds, 10.4 MB"
+ },
+ {
+  "t": "2026-12-22T08:13:52+00:00",
+  "run": "51006633674",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-22T08:30:00+00:00"
+ },
+ {
+  "t": "2026-12-22T08:13:52+00:00",
+  "run": "51006633674",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
