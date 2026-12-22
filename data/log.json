@@ -1,46 +1,5 @@
 [
  {
-  "t": "2026-12-21T14:58:45+00:00",
-  "run": "50827674312",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7118 tokens in, 1449 out"
- },
- {
-  "t": "2026-12-21T14:58:45+00:00",
-  "run": "50827674312",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Al-Hilal's dominant Saudi Pro League run and star player form\" (score 80, trend: al-riyadh vs al-hilal)"
- },
- {
-  "t": "2026-12-21T14:58:46+00:00",
-  "run": "50827674312",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 14 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Al-Riyadh vs. Al-Hilal - Live Score - December 21, 2026 - FOX Sports",
-    "Al Hilal vs Al-Riyadh SC Box Score - December 21, 2026 - The Athletic - The New York Times",
-    "Al Riyadh vs Al Hilal kicks off at 5:45pm, with a three-point lead on offer - https://houseofsaud.com/",
-    "WATCH HERE! Al Riyadh vs Al Hilal Saudi Pro League: Live stream, team news, kickoff time - Goal.com",
-    "Preview: Al Riyadh vs Al-Hilal - prediction, team news, lineups - Sports Mole"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T14:58:46+00:00",
-  "run": "50827674312",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Al-Hilal's dominant Saudi Pro League run and star player form\" for a short video (score 80)",
-  "detail": {
-   "why": "Football club dominance stories perform consistently well as short-form content for sports-loving viewers in Bangladesh.",
-   "audience": "Football fans and European/Middle Eastern league followers in Bangladesh (~2 million viewers)"
-  }
- },
- {
   "t": "2026-12-21T14:58:46+00:00",
   "run": "50827674312",
   "step": "research",
@@ -7832,6 +7791,34 @@
  {
   "t": "2026-12-22T17:00:34+00:00",
   "run": "51116802904",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T17:09:22+00:00",
+  "run": "51118827883",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T17:09:22+00:00",
+  "run": "51118827883",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T17:09:22+00:00",
+  "run": "51118827883",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-22T17:09:22+00:00",
+  "run": "51118827883",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
