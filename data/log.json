@@ -1,294 +1,5 @@
 [
  {
-  "t": "2026-12-21T13:22:55+00:00",
-  "run": "50809628162",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "bangladeshi content creators list",
-    "bangladesh won saff championship"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T13:22:58+00:00",
-  "run": "50809628162",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-21T13:23:18+00:00",
-  "run": "50809628162",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-21T13:25:16+00:00",
-  "run": "50809628162",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 3984 tokens in, 1314 out"
- },
- {
-  "t": "2026-12-21T13:25:16+00:00",
-  "run": "50809628162",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "AI Grandmaster জিতলেন বাংলাদেশি সামিন ইয়াসার! 🤯"
-  }
- },
- {
-  "t": "2026-12-21T13:25:36+00:00",
-  "run": "50809628162",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-21T13:25:41+00:00",
-  "run": "50809628162",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-21T13:25:43+00:00",
-  "run": "50809628162",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-21T13:26:03+00:00",
-  "run": "50809628162",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-21T13:26:43+00:00",
-  "run": "50809628162",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-21T13:26:44+00:00",
-  "run": "50809628162",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4517 tokens in, 162 out"
- },
- {
-  "t": "2026-12-21T13:26:44+00:00",
-  "run": "50809628162",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 331,
-    "Wikimedia Commons": 1
-   },
-   "approved": {
-    "0": [
-     "pb203951",
-     "pb362590",
-     "pb100365",
-     "pb264535"
-    ],
-    "1": [
-     "pb27920",
-     "pb83152",
-     "pb348042",
-     "pb27706"
-    ],
-    "2": [
-     "pb105437",
-     "pb168502",
-     "pb207436",
-     "pb161885"
-    ],
-    "3": [
-     "pb309169",
-     "pb122356"
-    ],
-    "4": [
-     "pb189046",
-     "pb5403",
-     "pb54739"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-21T13:27:09+00:00",
-  "run": "50809628162",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (32s so far, 5 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-21T13:27:20+00:00",
-  "run": "50809628162",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 31.8s"
- },
- {
-  "t": "2026-12-21T13:27:21+00:00",
-  "run": "50809628162",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 32 seconds, 13.4 MB"
- },
- {
-  "t": "2026-12-21T13:27:25+00:00",
-  "run": "50809628162",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-21T14:30:00+00:00"
- },
- {
-  "t": "2026-12-21T13:27:25+00:00",
-  "run": "50809628162",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T13:36:14+00:00",
-  "run": "50812535152",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T13:36:14+00:00",
-  "run": "50812535152",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T13:36:15+00:00",
-  "run": "50812535152",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-21T13:36:15+00:00",
-  "run": "50812535152",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
- },
- {
-  "t": "2026-12-21T13:36:15+00:00",
-  "run": "50812535152",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T13:45:05+00:00",
-  "run": "50814093629",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T13:45:05+00:00",
-  "run": "50814093629",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T13:45:05+00:00",
-  "run": "50814093629",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 2,007 views in total"
- },
- {
-  "t": "2026-12-21T13:45:05+00:00",
-  "run": "50814093629",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
- },
- {
-  "t": "2026-12-21T13:45:05+00:00",
-  "run": "50814093629",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T13:54:15+00:00",
-  "run": "50815673461",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T13:54:15+00:00",
-  "run": "50815673461",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T13:54:15+00:00",
-  "run": "50815673461",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 5 views in total"
- },
- {
-  "t": "2026-12-21T13:54:15+00:00",
-  "run": "50815673461",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
- },
- {
-  "t": "2026-12-21T13:54:15+00:00",
-  "run": "50815673461",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T14:03:05+00:00",
-  "run": "50817347862",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T14:03:05+00:00",
-  "run": "50817347862",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T14:03:05+00:00",
-  "run": "50817347862",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
- },
- {
   "t": "2026-12-21T14:03:05+00:00",
   "run": "50817347862",
   "step": "end",
@@ -7801,6 +7512,361 @@
  {
   "t": "2026-12-22T15:05:46+00:00",
   "run": "51087568441",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T15:14:33+00:00",
+  "run": "51092680038",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T15:14:33+00:00",
+  "run": "51092680038",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T15:14:33+00:00",
+  "run": "51092680038",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-22T15:14:34+00:00",
+  "run": "51092680038",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "sri lanka vs india (50,000+)",
+    "সরকার (1,000+)",
+    "dasun shanaka (200+)",
+    "lauren boebert (200+)",
+    "যুবলীগ (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T15:14:34+00:00",
+  "run": "51092680038",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (746,815/h)",
+    "$100 Every Second You Survive 6 Stars (462,046/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (439,527/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (146,975/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (124,435/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T15:14:34+00:00",
+  "run": "51092680038",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "মাহিয়া মাহি (641)",
+    "পরীমনি (609)",
+    "বাংলা ভাষা (503)",
+    "বাংলাদেশ (495)",
+    "পায়ুসঙ্গম (417)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T15:14:34+00:00",
+  "run": "51092680038",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "sri lanka vs india": 10,
+    "সরকার": 10,
+    "dasun shanaka": 10,
+    "lauren boebert": 10,
+    "যুবলীগ": 10,
+    "actor raja bherwani": 2,
+    "catherine pollard": 3,
+    "arshdeep singh": 10,
+    "shivam dube": 10,
+    "oppo a7 ultra": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-22T15:14:34+00:00",
+  "run": "51092680038",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T15:14:55+00:00",
+  "run": "51092680038",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T15:15:35+00:00",
+  "run": "51092680038",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T15:15:35+00:00",
+  "run": "51092680038",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T15:16:00+00:00",
+  "run": "51092680038",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7638 tokens in, 1514 out"
+ },
+ {
+  "t": "2026-12-22T15:16:00+00:00",
+  "run": "51092680038",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"India vs Sri Lanka T20 series tactical showdown\" (score 85, trend: sri lanka vs india)"
+ },
+ {
+  "t": "2026-12-22T15:16:01+00:00",
+  "run": "51092680038",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "India vs Sri Lanka 1st T20 Live: Starting XI, Predictions, & Where to Watch - Heavy.com",
+    "December 24, 2026: India vs Sri Lanka Cricket Prediction Market - Robinhood",
+    "India vs Sri Lanka Live Telecast, 1st T20I Live Streaming: When And Where To Watch IND vs SL - NDTV Sports",
+    "India vs Sri Lanka 1st T20I Live Cricket Streaming: Where to Watch IND vs SL Today Match Live Telecast & Stream? - The Indian Express",
+    "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming - Al Jazeera"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T15:16:01+00:00",
+  "run": "51092680038",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"India vs Sri Lanka T20 series tactical showdown\" for a short video (score 85)",
+  "detail": {
+   "why": "Cricket matches between major subcontinental teams always guarantee high search volume and passionate viewership in Bangladesh.",
+   "audience": "Cricket-loving youth in Bangladesh, estimated audience of 150,000+"
+  }
+ },
+ {
+  "t": "2026-12-22T15:16:01+00:00",
+  "run": "51092680038",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- India vs Sri Lanka 1st T20 Live: Starting XI, Predictions, & Where to Watch - Heavy.com (Heavy.com, Tue, 22 Dec 2026)\n- December 24, 2026: India vs Sri Lanka Cricket Prediction Market - Robinhood (Robinhood, Tue, 22 Dec 2026)\n- India vs Sri Lanka Live Telecast, 1st T20I Live Streaming: When And Where To Watch IND vs SL - NDTV Sports (NDTV Sports, Tue, 22 Dec 2026)\n- India vs Sri Lanka 1st T20I Live Cricket Streaming: Where to Watch IND vs SL Today Match Live Telecast & Stream? - The Indian Express (The Indian Express, Tue, 22 Dec 2026)\n- India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming - Al Jazeera (Al Jazeera, Mon, 21 Dec 2026)\n- India vs Sri Lanka Free Live Telecast, 1st T20I Live S"
+  }
+ },
+ {
+  "t": "2026-12-22T15:16:01+00:00",
+  "run": "51092680038",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "sri lanka vs india",
+    "sri lanka vs india live",
+    "sri lanka vs india t20 highlights",
+    "sri lanka vs india test highlights",
+    "sri lanka vs india test match highlights",
+    "sri lanka vs india football match",
+    "sri lanka vs india test match live",
+    "sri lanka vs india test match 2026",
+    "sri lanka vs india test",
+    "sri lanka vs india test match",
+    "india vs sri lanka t20 series 2023",
+    "ind vs sri lanka t20 highlights asia cup"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T15:16:01+00:00",
+  "run": "51092680038",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T15:16:21+00:00",
+  "run": "51092680038",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T15:17:02+00:00",
+  "run": "51092680038",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T15:17:04+00:00",
+  "run": "51092680038",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T15:17:33+00:00",
+  "run": "51092680038",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 5074 tokens in, 1251 out"
+ },
+ {
+  "t": "2026-12-22T15:17:33+00:00",
+  "run": "51092680038",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Sri Lanka vs India টি-টোয়েন্টি পাওয়ারপ্লে রহস্য 😱"
+  }
+ },
+ {
+  "t": "2026-12-22T15:18:08+00:00",
+  "run": "51092680038",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-22T15:18:13+00:00",
+  "run": "51092680038",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-22T15:18:14+00:00",
+  "run": "51092680038",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T15:19:27+00:00",
+  "run": "51092680038",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T15:20:07+00:00",
+  "run": "51092680038",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T15:20:08+00:00",
+  "run": "51092680038",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4675 tokens in, 131 out"
+ },
+ {
+  "t": "2026-12-22T15:20:08+00:00",
+  "run": "51092680038",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 278,
+    "Wikimedia Commons": 12
+   },
+   "approved": {
+    "0": [
+     "pb189845",
+     "pb110945"
+    ],
+    "1": [
+     "pb189845",
+     "pb110945",
+     "pb202749"
+    ],
+    "2": [
+     "pb189845",
+     "pb110945"
+    ],
+    "3": [
+     "pb189845",
+     "pb158633",
+     "pb19600"
+    ],
+    "4": [
+     "pb189845",
+     "pb110945",
+     "pb201013"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-22T15:20:42+00:00",
+  "run": "51092680038",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (27s so far, 4 video clips, 0 real photos, 1 AI pictures)"
+ },
+ {
+  "t": "2026-12-22T15:20:52+00:00",
+  "run": "51092680038",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 27.1s"
+ },
+ {
+  "t": "2026-12-22T15:20:53+00:00",
+  "run": "51092680038",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 27 seconds, 6.8 MB"
+ },
+ {
+  "t": "2026-12-22T15:20:57+00:00",
+  "run": "51092680038",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-22T16:00:00+00:00"
+ },
+ {
+  "t": "2026-12-22T15:20:57+00:00",
+  "run": "51092680038",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
