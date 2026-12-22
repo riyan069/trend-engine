@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-21T08:16:32+00:00",
-  "run": "50756558106",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini took too long (ReadTimeout), trying again"
- },
- {
-  "t": "2026-12-21T08:17:19+00:00",
-  "run": "50756558106",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-21T08:17:22+00:00",
-  "run": "50756558106",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4753 tokens in, 1110 out"
- },
- {
-  "t": "2026-12-21T08:17:22+00:00",
-  "run": "50756558106",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Melbourne Stars vs Brisbane Heat ম্যাচে বড় ধাক্কা কার?"
-  }
- },
- {
   "t": "2026-12-21T08:18:12+00:00",
   "run": "50756558106",
   "step": "voice",
@@ -7826,6 +7795,34 @@
  {
   "t": "2026-12-22T10:07:34+00:00",
   "run": "51029851493",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T10:16:26+00:00",
+  "run": "51031680499",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T10:16:26+00:00",
+  "run": "51031680499",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T10:16:27+00:00",
+  "run": "51031680499",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-22T10:16:27+00:00",
+  "run": "51031680499",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
