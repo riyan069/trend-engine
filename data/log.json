@@ -1,407 +1,5 @@
 [
  {
-  "t": "2026-12-21T11:25:45+00:00",
-  "run": "50790099509",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T11:25:45+00:00",
-  "run": "50790099509",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T11:25:46+00:00",
-  "run": "50790099509",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-21T11:25:46+00:00",
-  "run": "50790099509",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-21T11:25:46+00:00",
-  "run": "50790099509",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T11:34:57+00:00",
-  "run": "50791556922",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T11:34:57+00:00",
-  "run": "50791556922",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T11:35:03+00:00",
-  "run": "50791556922",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/_5YQuWBOBlQ (public)"
- },
- {
-  "t": "2026-12-21T11:35:07+00:00",
-  "run": "50791556922",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'sports'"
- },
- {
-  "t": "2026-12-21T11:35:07+00:00",
-  "run": "50791556922",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-21T11:35:08+00:00",
-  "run": "50791556922",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 16 recent videos: 4,460 views in total"
- },
- {
-  "t": "2026-12-21T11:35:08+00:00",
-  "run": "50791556922",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-21T11:35:08+00:00",
-  "run": "50791556922",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T11:44:20+00:00",
-  "run": "50793091879",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T11:44:20+00:00",
-  "run": "50793091879",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T11:44:20+00:00",
-  "run": "50793091879",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 1,111 views in total"
- },
- {
-  "t": "2026-12-21T11:44:20+00:00",
-  "run": "50793091879",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-21T11:44:20+00:00",
-  "run": "50793091879",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T11:53:11+00:00",
-  "run": "50794592774",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T11:53:11+00:00",
-  "run": "50794592774",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T11:53:11+00:00",
-  "run": "50794592774",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-21T11:53:11+00:00",
-  "run": "50794592774",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "শাহজাহান চৌধুরী (500+)",
-    "তামান্না ভাটিয়া (500+)",
-    "pakistan women's national cricket team vs west indies women (500+)",
-    "স্বাস্থ্য (500+)",
-    "দৈনিক কালের কণ্ঠ (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T11:53:11+00:00",
-  "run": "50794592774",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (864,716/h)",
-    "$100 Every Second You Survive 6 Stars (617,355/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (483,830/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (190,070/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (162,526/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T11:53:12+00:00",
-  "run": "50794592774",
-  "step": "trends",
-  "level": "warn",
-  "msg": "Wikipedia most-read unavailable: 'items'"
- },
- {
-  "t": "2026-12-21T11:53:12+00:00",
-  "run": "50794592774",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "শাহজাহান চৌধুরী": 10,
-    "তামান্না ভাটিয়া": 10,
-    "pakistan women's national cricket team vs west indies women": 4,
-    "স্বাস্থ্য": 10,
-    "দৈনিক কালের কণ্ঠ": 7,
-    "টেলিযোগাযোগ": 6,
-    "dainik shiksha": 10,
-    "দৈনিক কালবেলা": 4,
-    "polly weitzman": 2,
-    "16": 10
-   }
-  }
- },
- {
-  "t": "2026-12-21T11:53:16+00:00",
-  "run": "50794592774",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-21T11:54:59+00:00",
-  "run": "50794592774",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 6895 tokens in, 1426 out"
- },
- {
-  "t": "2026-12-21T11:54:59+00:00",
-  "run": "50794592774",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"First electric train launch in Bangladesh\" (score 88, trend: দৈনিক কালবেলা)"
- },
- {
-  "t": "2026-12-21T11:54:59+00:00",
-  "run": "50794592774",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "দুর্নীতির সংবাদ প্রকাশ করায় সাংবাদিককে পেটালেন ছাত্রদল নেতা - কালবেলা",
-    "ঢাকাসহ তিন জেলায় চলবে দেশের প্রথম বৈদ্যুতিক ট্রেন - কালবেলা",
-    "যোগ্য দরিদ্র পরিবারের ৫৩ শতাংশই পাচ্ছে না সামাজিক সুরক্ষার সুবিধা - কালবেলা",
-    "সাংবাদিককে হুমকি দেওয়া সেই সার্ভেয়ার জাহাঙ্গীর ঢাকায় গ্রেপ্তার - কালবেলা",
-    "গ্রাহক পর্যায়ে গ্যাসের চাপ নিয়ে দুঃসংবাদ দিল পেট্রোবাংলা - কালবেলা"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T11:54:59+00:00",
-  "run": "50794592774",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"First electric train launch in Bangladesh\" for a short video (score 88)",
-  "detail": {
-   "why": "Explaining a historic infrastructural milestone taps directly into patriotic curiosity and shares easily on Facebook.",
-   "audience": "Bangladeshi youth and commuters interested in domestic mega-projects and tech upgrades"
-  }
- },
- {
-  "t": "2026-12-21T11:54:59+00:00",
-  "run": "50794592774",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- দুর্নীতির সংবাদ প্রকাশ করায় সাংবাদিককে পেটালেন ছাত্রদল নেতা - কালবেলা (কালবেলা, Mon, 21 Dec 2026)\n- ঢাকাসহ তিন জেলায় চলবে দেশের প্রথম বৈদ্যুতিক ট্রেন - কালবেলা (কালবেলা, Mon, 21 Dec 2026)\n- যোগ্য দরিদ্র পরিবারের ৫৩ শতাংশই পাচ্ছে না সামাজিক সুরক্ষার সুবিধা - কালবেলা (কালবেলা, Mon, 21 Dec 2026)\n- সাংবাদিককে হুমকি দেওয়া সেই সার্ভেয়ার জাহাঙ্গীর ঢাকায় গ্রেপ্তার - কালবেলা (কালবেলা, Mon, 21 Dec 2026)\n- গ্রাহক পর্যায়ে গ্যাসের চাপ নিয়ে দুঃসংবাদ দিল পেট্রোবাংলা - কালবেলা (কালবেলা, Mon, 21 Dec 2026)\n- প্রাথমিক বিদ্যালয়ের ২০২৭ সালের নতুন ক্লাস রুটিন প্রকাশ - কালবেলা (কালবেলা, Mon, 21 Dec 2026)\n- মরক্কোর তরুণ প্রতিভাকে দলে টানার লড়াই থেকে সরে দাঁড়াল বার্সেলোনা - কালবেলা (কালবেলা, Mon, 21 Dec 2026)\n- অনলাইন জুয়ার "
-  }
- },
- {
-  "t": "2026-12-21T11:54:59+00:00",
-  "run": "50794592774",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "দৈনিক কালবেলা",
-    "দৈনিক কালবেলা পত্রিকা",
-    "কালবেলা",
-    "কালবেলা সংবাদ",
-    "first electric train in india",
-    "electric train in bangladesh",
-    "electric train india"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T11:56:13+00:00",
-  "run": "50794592774",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4262 tokens in, 1422 out"
- },
- {
-  "t": "2026-12-21T11:56:13+00:00",
-  "run": "50794592774",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "Electric Train in Bangladesh: ডিজেলের দিন কি শেষ? 🚆"
-  }
- },
- {
-  "t": "2026-12-21T11:56:31+00:00",
-  "run": "50794592774",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-21T11:56:33+00:00",
-  "run": "50794592774",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-21T11:56:35+00:00",
-  "run": "50794592774",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-21T11:56:56+00:00",
-  "run": "50794592774",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-21T11:58:32+00:00",
-  "run": "50794592774",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5409 tokens in, 295 out"
- },
- {
-  "t": "2026-12-21T11:58:32+00:00",
-  "run": "50794592774",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 400
-   },
-   "approved": {
-    "0": [
-     "pb170712",
-     "pb218494",
-     "pb127494",
-     "pb268537"
-    ],
-    "1": [
-     "pb145613",
-     "pb2213",
-     "pb3178",
-     "pb31777"
-    ],
-    "2": [
-     "pb2213",
-     "pb170712",
-     "pb170476",
-     "pb29462"
-    ],
-    "3": [
-     "pb170712",
-     "pb170717",
-     "pb170484",
-     "pb120479"
-    ],
-    "4": [
-     "pb9005",
-     "pb14037",
-     "pb110997",
-     "pb252866"
-    ],
-    "5": [
-     "pb268537",
-     "pb127494",
-     "pb9831",
-     "pb36662"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-21T11:58:58+00:00",
-  "run": "50794592774",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (29s so far, 5 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-21T11:59:10+00:00",
-  "run": "50794592774",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (36s so far, 6 video clips, 0 real photos, 0 AI pictures)"
- },
- {
   "t": "2026-12-21T11:59:26+00:00",
   "run": "50794592774",
   "step": "render",
@@ -7814,6 +7412,417 @@
  {
   "t": "2026-12-22T13:15:32+00:00",
   "run": "51066754825",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T13:24:30+00:00",
+  "run": "51068576381",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T13:24:30+00:00",
+  "run": "51068576381",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T13:24:30+00:00",
+  "run": "51068576381",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-22T13:24:31+00:00",
+  "run": "51068576381",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "sri lanka vs india (20,000+)",
+    "india vs south africa (20,000+)",
+    "বাংলাদেশ কর্মচারী কল্যাণ বোর্ড (1,000+)",
+    "smriti mandhana (500+)",
+    "আয়কর (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T13:24:31+00:00",
+  "run": "51068576381",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (753,998/h)",
+    "$100 Every Second You Survive 6 Stars (471,163/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (442,243/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (149,267/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (126,235/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T13:24:31+00:00",
+  "run": "51068576381",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "মাহিয়া মাহি (641)",
+    "পরীমনি (609)",
+    "বাংলা ভাষা (503)",
+    "বাংলাদেশ (495)",
+    "পায়ুসঙ্গম (417)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T13:24:32+00:00",
+  "run": "51068576381",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "sri lanka vs india": 10,
+    "india vs south africa": 10,
+    "বাংলাদেশ কর্মচারী কল্যাণ বোর্ড": 10,
+    "smriti mandhana": 10,
+    "আয়কর": 10,
+    "melbourne renegades vs sydney sixers": 10,
+    "ফ্লাইট": 10,
+    "weather forecast": 10,
+    "catherine pollard": 3,
+    "mers virus china": 1
+   }
+  }
+ },
+ {
+  "t": "2026-12-22T13:24:36+00:00",
+  "run": "51068576381",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 27 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post",
+    "আমিরাতে সাড়ে ৮ লাখ টাকার লটারি জিতলেন প্রবাসী বাংলাদেশি - dbcnews.tv",
+    "ঈদে সস্ত্রীক বাংলাদেশে আসছেন দাউদ কিম - Jugantor",
+    "ইউটিউব ঘেঁটে বিশ্বের অন্যতম বিরল হাঙরের সন্ধান - bd-pratidin.com",
+    "টিভিতে আজকের খেলা - Dhaka Mail",
+    "বাংলাদেশে বিনিয়োগে আগ্রহী গুগল: তথ্য-প্রযুক্তিমন্ত্রী - Ajkalerkhobor"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T13:24:37+00:00",
+  "run": "51068576381",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:24:57+00:00",
+  "run": "51068576381",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:25:43+00:00",
+  "run": "51068576381",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:25:44+00:00",
+  "run": "51068576381",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 2777 tokens in, 218 out"
+ },
+ {
+  "t": "2026-12-22T13:25:44+00:00",
+  "run": "51068576381",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Creator slot failed ('list' object has no attribute 'get'), using normal trends"
+ },
+ {
+  "t": "2026-12-22T13:25:44+00:00",
+  "run": "51068576381",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:26:04+00:00",
+  "run": "51068576381",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:26:45+00:00",
+  "run": "51068576381",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:26:46+00:00",
+  "run": "51068576381",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:27:14+00:00",
+  "run": "51068576381",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7663 tokens in, 1466 out"
+ },
+ {
+  "t": "2026-12-22T13:27:14+00:00",
+  "run": "51068576381",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Smriti Mandhana claiming the top spot in ICC ODI rankings and her phenomenal batting consistency\" (score 100, trend: smriti mandhana)"
+ },
+ {
+  "t": "2026-12-22T13:27:14+00:00",
+  "run": "51068576381",
+  "step": "research",
+  "level": "warn",
+  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
+ },
+ {
+  "t": "2026-12-22T13:27:15+00:00",
+  "run": "51068576381",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "বিশ্বের এক নম্বর ব্যাটার হয়ে ইতিহাসের পাতায় স্মৃতি মান্ধানা, গর্বিত ভারত! - India Hood Bangla",
+    "প্রোটিয়াদের বিরুদ্ধে তৃতীয় ওডিআইয়ের দিনে শীর্ষে ফিরলেন মন্ধনা - ETV Bharat",
+    "লরা উলভার্টকে পিছনে ফেলে ICC র‍্যাঙ্কিংয়ে শীর্ষ স্থানে স্মৃতি মান্ধানা - Ei Muhurte",
+    "আইসিসি র‍্যাঙ্কিংয়ে ফের একনম্বরে স্মৃতি মান্ধানা, বড় লাফ হরমনপ্রীতের - Aajkaal",
+    "আইসিসি মহিলাদের একদিনের ব্যাটিং র্যাঙ্কিংয়ে পুনরায় ১ নম্বর স্থান দখল করেছেন স্মৃতি মান্ধানা - हिन्दुस्थान समाचार"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T13:27:15+00:00",
+  "run": "51068576381",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Smriti Mandhana claiming the top spot in ICC ODI rankings and her phenomenal batting consistency\" for a short video (score 100)",
+  "detail": {
+   "why": "It spotlights an elite cricket star's ranking milestone using verifiable stats with high search intent.",
+   "audience": "Cricket fans in Bangladesh, numbering in the millions, who closely follow international women's and star cricket achievements"
+  }
+ },
+ {
+  "t": "2026-12-22T13:27:15+00:00",
+  "run": "51068576381",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- বিশ্বের এক নম্বর ব্যাটার হয়ে ইতিহাসের পাতায় স্মৃতি মান্ধানা, গর্বিত ভারত! - India Hood Bangla (India Hood Bangla, Tue, 22 Dec 2026)\n- প্রোটিয়াদের বিরুদ্ধে তৃতীয় ওডিআইয়ের দিনে শীর্ষে ফিরলেন মন্ধনা - ETV Bharat (ETV Bharat, Tue, 22 Dec 2026)\n- লরা উলভার্টকে পিছনে ফেলে ICC র‍্যাঙ্কিংয়ে শীর্ষ স্থানে স্মৃতি মান্ধানা - Ei Muhurte (Ei Muhurte, Tue, 22 Dec 2026)\n- আইসিসি র‍্যাঙ্কিংয়ে ফের একনম্বরে স্মৃতি মান্ধানা, বড় লাফ হরমনপ্রীতের - Aajkaal (Aajkaal, Tue, 22 Dec 2026)\n- আইসিসি মহিলাদের একদিনের ব্যাটিং র্যাঙ্কিংয়ে পুনরায় ১ নম্বর স্থান দখল করেছেন স্মৃতি মান্ধানা - हिन्दुस्थान समाचार (हिन्दुस्थान समाचार, Tue, 22 Dec 2026)\n- সবুজ মাঠের নীল জার্সিদের দাপট, সেঞ্চুরির প্রতিযোগিতা ভারতীয় দলে - BiswaBangla Sangbad (Bis"
+  }
+ },
+ {
+  "t": "2026-12-22T13:27:15+00:00",
+  "run": "51068576381",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "smriti mandhana",
+    "smriti mandhana wedding",
+    "smriti mandhana batting",
+    "smriti mandhana interview",
+    "smriti mandhana hot",
+    "smriti mandhana and hardik pandya",
+    "smriti mandhana arijit singh",
+    "smriti mandhana palash muchhal",
+    "smriti mandhana boyfriend",
+    "smriti mandhana husband"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T13:27:15+00:00",
+  "run": "51068576381",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:27:35+00:00",
+  "run": "51068576381",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:28:20+00:00",
+  "run": "51068576381",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:28:22+00:00",
+  "run": "51068576381",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:28:46+00:00",
+  "run": "51068576381",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4502 tokens in, 1207 out"
+ },
+ {
+  "t": "2026-12-22T13:28:46+00:00",
+  "run": "51068576381",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Smriti Mandhana কি এবার বিশ্বের সেরা ওপেনার? 😱"
+  }
+ },
+ {
+  "t": "2026-12-22T13:29:20+00:00",
+  "run": "51068576381",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-22T13:29:28+00:00",
+  "run": "51068576381",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-22T13:29:30+00:00",
+  "run": "51068576381",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:29:50+00:00",
+  "run": "51068576381",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:30:30+00:00",
+  "run": "51068576381",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T13:30:33+00:00",
+  "run": "51068576381",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4754 tokens in, 128 out"
+ },
+ {
+  "t": "2026-12-22T13:30:33+00:00",
+  "run": "51068576381",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 360
+   },
+   "approved": {
+    "0": [
+     "pb189845",
+     "pb110945",
+     "pb39549"
+    ],
+    "1": [
+     "pb189845",
+     "pb110945"
+    ],
+    "2": [
+     "pb189845",
+     "pb110945"
+    ],
+    "3": [
+     "pb189845",
+     "pb110945",
+     "pb52177"
+    ],
+    "4": [
+     "pb189845",
+     "pb110945",
+     "pb3149"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-22T13:30:59+00:00",
+  "run": "51068576381",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (24s so far, 4 video clips, 1 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-22T13:31:08+00:00",
+  "run": "51068576381",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 24.5s"
+ },
+ {
+  "t": "2026-12-22T13:31:09+00:00",
+  "run": "51068576381",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 24 seconds, 7.9 MB"
+ },
+ {
+  "t": "2026-12-22T13:31:12+00:00",
+  "run": "51068576381",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-22T14:30:00+00:00"
+ },
+ {
+  "t": "2026-12-22T13:31:12+00:00",
+  "run": "51068576381",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
