@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-21T05:41:46+00:00",
-  "run": "50737111432",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T05:41:46+00:00",
-  "run": "50737111432",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T05:41:46+00:00",
-  "run": "50737111432",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T05:41:46+00:00",
-  "run": "50737111432",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T05:50:37+00:00",
-  "run": "50738208491",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T05:50:37+00:00",
-  "run": "50738208491",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T05:50:38+00:00",
-  "run": "50738208491",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T05:50:38+00:00",
-  "run": "50738208491",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-21T05:59:47+00:00",
   "run": "50739286933",
   "step": "start",
@@ -7794,6 +7738,62 @@
  {
   "t": "2026-12-22T08:22:46+00:00",
   "run": "51009706889",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T08:31:37+00:00",
+  "run": "51011360266",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T08:31:37+00:00",
+  "run": "51011360266",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T08:31:42+00:00",
+  "run": "51011360266",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/8klLr0HJQtM (public)"
+ },
+ {
+  "t": "2026-12-22T08:31:45+00:00",
+  "run": "51011360266",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'news'"
+ },
+ {
+  "t": "2026-12-22T08:31:46+00:00",
+  "run": "51011360266",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-22T08:31:46+00:00",
+  "run": "51011360266",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 255 views in total"
+ },
+ {
+  "t": "2026-12-22T08:31:46+00:00",
+  "run": "51011360266",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
+ },
+ {
+  "t": "2026-12-22T08:31:46+00:00",
+  "run": "51011360266",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
