@@ -1,33 +1,5 @@
 [
  {
-  "t": "2026-12-21T10:31:15+00:00",
-  "run": "50779440942",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 39 seconds, 9.4 MB"
- },
- {
-  "t": "2026-12-21T10:31:18+00:00",
-  "run": "50779440942",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-21T11:30:00+00:00"
- },
- {
-  "t": "2026-12-21T10:31:18+00:00",
-  "run": "50779440942",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T10:40:43+00:00",
-  "run": "50782351816",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-21T10:40:43+00:00",
   "run": "50782351816",
   "step": "setup",
@@ -7802,6 +7774,34 @@
  {
   "t": "2026-12-22T12:30:55+00:00",
   "run": "51057731189",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T12:39:48+00:00",
+  "run": "51059600011",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T12:39:48+00:00",
+  "run": "51059600011",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T12:39:48+00:00",
+  "run": "51059600011",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-22T12:39:48+00:00",
+  "run": "51059600011",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
