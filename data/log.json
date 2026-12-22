@@ -1,372 +1,5 @@
 [
  {
-  "t": "2026-12-21T09:29:08+00:00",
-  "run": "50770145332",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-21T09:29:08+00:00",
-  "run": "50770145332",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T09:37:55+00:00",
-  "run": "50771704993",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T09:37:55+00:00",
-  "run": "50771704993",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T09:37:55+00:00",
-  "run": "50771704993",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-21T09:37:55+00:00",
-  "run": "50771704993",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T09:46:46+00:00",
-  "run": "50773202684",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T09:46:46+00:00",
-  "run": "50773202684",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T09:46:46+00:00",
-  "run": "50773202684",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-21T09:46:46+00:00",
-  "run": "50773202684",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T09:55:39+00:00",
-  "run": "50774721755",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T09:55:39+00:00",
-  "run": "50774721755",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T09:55:40+00:00",
-  "run": "50774721755",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-21T09:55:40+00:00",
-  "run": "50774721755",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T10:04:28+00:00",
-  "run": "50776235991",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T10:04:28+00:00",
-  "run": "50776235991",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T10:04:31+00:00",
-  "run": "50776235991",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/0fC6wZy_ELU (public)"
- },
- {
-  "t": "2026-12-21T10:04:35+00:00",
-  "run": "50776235991",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'news'"
- },
- {
-  "t": "2026-12-21T10:04:36+00:00",
-  "run": "50776235991",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-21T10:04:36+00:00",
-  "run": "50776235991",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2026-12-21T10:04:36+00:00",
-  "run": "50776235991",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-21T10:04:36+00:00",
-  "run": "50776235991",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T10:13:59+00:00",
-  "run": "50777797525",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T10:13:59+00:00",
-  "run": "50777797525",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T10:13:59+00:00",
-  "run": "50777797525",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 12 recent videos: 4,049 views in total"
- },
- {
-  "t": "2026-12-21T10:13:59+00:00",
-  "run": "50777797525",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-21T10:13:59+00:00",
-  "run": "50777797525",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T10:25:23+00:00",
-  "run": "50779440942",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T10:25:23+00:00",
-  "run": "50779440942",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T10:25:23+00:00",
-  "run": "50779440942",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-21T10:25:24+00:00",
-  "run": "50779440942",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "বৈঠক (5,000+)",
-    "সোনালী ব্যাংক (2,000+)",
-    "স্বাস্থ্য (200+)",
-    "15 (200+)",
-    "neel nanda google (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T10:25:24+00:00",
-  "run": "50779440942",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (872,177/h)",
-    "$100 Every Second You Survive 6 Stars (628,873/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (486,454/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (193,087/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (163,929/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T10:25:24+00:00",
-  "run": "50779440942",
-  "step": "trends",
-  "level": "warn",
-  "msg": "Wikipedia most-read unavailable: 'items'"
- },
- {
-  "t": "2026-12-21T10:25:25+00:00",
-  "run": "50779440942",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "বৈঠক": 10,
-    "সোনালী ব্যাংক": 10,
-    "স্বাস্থ্য": 10,
-    "15": 10,
-    "neel nanda google": 4,
-    "নেতা": 10,
-    "d3 t20 trophy": 6,
-    "mitchell swepson": 4,
-    "দৈনিক কালের কণ্ঠ": 7,
-    "women u19 asia cup": 10
-   }
-  }
- },
- {
-  "t": "2026-12-21T10:25:53+00:00",
-  "run": "50779440942",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7100 tokens in, 1579 out"
- },
- {
-  "t": "2026-12-21T10:25:53+00:00",
-  "run": "50779440942",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Bangladesh domestic cricket revival with star-studded D3 T20 Trophy\" (score 97, trend: d3 t20 trophy)"
- },
- {
-  "t": "2026-12-21T10:25:53+00:00",
-  "run": "50779440942",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 12 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "D3 Trophy 2026-27: Full Revised Fixtures and Match Timings - BDCricTime",
-    "BCB revises D3 Trophy T20 schedule - Daily Observer",
-    "Miraz seeks batting freedom in D3 trophy - Bangladesh Sangbad Sangstha (BSS)",
-    "D3 Trophy T20 opener shifted from Barishal to Dhaka - The Bangladesh Today",
-    "Fortune announce squad for D3 T20 Trophy - BDCricTime"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T10:25:53+00:00",
-  "run": "50779440942",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Bangladesh domestic cricket revival with star-studded D3 T20 Trophy\" for a short video (score 97)",
-  "detail": {
-   "why": "Bangladesh-linked cricket content is our proven top performer for subscriber growth and high engagement.",
-   "audience": "Bangladeshi cricket enthusiasts and domestic league followers (~3M+ audience)"
-  }
- },
- {
-  "t": "2026-12-21T10:25:53+00:00",
-  "run": "50779440942",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- D3 Trophy 2026-27: Full Revised Fixtures and Match Timings - BDCricTime (BDCricTime, Sun, 20 Dec 2026)\n- BCB revises D3 Trophy T20 schedule - Daily Observer (Daily Observer, Sun, 20 Dec 2026)\n- Miraz seeks batting freedom in D3 trophy - Bangladesh Sangbad Sangstha (BSS) (Bangladesh Sangbad Sangstha (BSS), Sun, 20 Dec 2026)\n- D3 Trophy T20 opener shifted from Barishal to Dhaka - The Bangladesh Today (The Bangladesh Today, Sun, 20 Dec 2026)\n- Fortune announce squad for D3 T20 Trophy - BDCricTime (BDCricTime, Sun, 20 Dec 2026)\n- D3T20T Points Table 2026: Live Team Rankings, Standings & Updates for D3 T20 Trophy 2026 - CricTracker (CricTracker, Sun, 20 Dec 2026)\n- Miraz backs out-of-form Litton to regain touch in D"
-  }
- },
- {
-  "t": "2026-12-21T10:25:54+00:00",
-  "run": "50779440942",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "d3 trophy t20 2026",
-    "d3 trophy t20",
-    "t20 blast",
-    "t20 high score",
-    "t20 cricket champions 3d",
-    "t20 world cup",
-    "bangladesh domestic cricket live",
-    "bangladesh dhaka premier league cricket"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T10:27:01+00:00",
-  "run": "50779440942",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4454 tokens in, 1602 out"
- },
- {
-  "t": "2026-12-21T10:27:01+00:00",
-  "run": "50779440942",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "D3 Trophy T20 2026: মিরাজ-লিটনের নতুন রূপ? 🔥"
-  }
- },
- {
-  "t": "2026-12-21T10:27:22+00:00",
-  "run": "50779440942",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
   "t": "2026-12-21T10:27:24+00:00",
   "run": "50779440942",
   "step": "footage",
@@ -7798,6 +7431,402 @@
  {
   "t": "2026-12-22T11:45:05+00:00",
   "run": "51048975912",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T11:53:52+00:00",
+  "run": "51050638474",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T11:53:52+00:00",
+  "run": "51050638474",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T11:53:52+00:00",
+  "run": "51050638474",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-22T11:53:53+00:00",
+  "run": "51050638474",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "neel nanda ai (5,000+)",
+    "india women's national cricket team vs south africa women's national cricket team match scorecard (2,000+)",
+    "জান্নাতুল সুমাইয়া হিমি (1,000+)",
+    "sheikh hasina (500+)",
+    "youtube. com (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T11:53:53+00:00",
+  "run": "51050638474",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (759,881/h)",
+    "$100 Every Second You Survive 6 Stars (478,539/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (444,500/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (151,193/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (127,371/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T11:53:53+00:00",
+  "run": "51050638474",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "মাহিয়া মাহি (641)",
+    "পরীমনি (609)",
+    "বাংলা ভাষা (503)",
+    "বাংলাদেশ (495)",
+    "পায়ুসঙ্গম (417)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T11:53:54+00:00",
+  "run": "51050638474",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "neel nanda ai": 4,
+    "india women's national cricket team vs south africa women's national cricket team match scorecard": 4,
+    "জান্নাতুল সুমাইয়া হিমি": 10,
+    "sheikh hasina": 10,
+    "youtube. com": 10,
+    "দৈনিক কালবেলা": 4,
+    "আয়কর": 10,
+    "আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল": 10,
+    "অভিষেক শর্মা": 10,
+    "border guard bangladesh": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-22T11:59:54+00:00",
+  "run": "51050638474",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-22T12:00:04+00:00",
+  "run": "51050638474",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:06:44+00:00",
+  "run": "51050638474",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-22T12:07:04+00:00",
+  "run": "51050638474",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7654 tokens in, 1301 out"
+ },
+ {
+  "t": "2026-12-22T12:07:04+00:00",
+  "run": "51050638474",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Sayali Satghare's match-winning spell and India women's team dominance in Cape Town\" (score 86, trend: india women's national cricket team vs south africa women's national cricket team match scorecard)"
+ },
+ {
+  "t": "2026-12-22T12:07:04+00:00",
+  "run": "51050638474",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 8 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "england women - Cricbuzz",
+    "India Women tour of South Africa 2026 Points Table - Cricbuzz",
+    "Netherlands Women Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+    "United Arab Emirates Women Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+    "Pakistan Women Cricket Team matches, scorecards, news and statistics - Cricbuzz"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T12:07:04+00:00",
+  "run": "51050638474",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Sayali Satghare's match-winning spell and India women's team dominance in Cape Town\" for a short video (score 86)",
+  "detail": {
+   "why": "Cricket performance breakdowns perform consistently well among sports enthusiasts.",
+   "audience": "Cricket lovers across Bangladesh who follow international bilateral series"
+  }
+ },
+ {
+  "t": "2026-12-22T12:07:04+00:00",
+  "run": "51050638474",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- england women - Cricbuzz (Cricbuzz, Sun, 20 Dec 2026): england women &nbsp;&nbsp; Cricbuzz\n- India Women tour of South Africa 2026 Points Table - Cricbuzz (Cricbuzz, Sat, 19 Dec 2026)\n- Netherlands Women Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Tue, 22 Dec 2026)\n- United Arab Emirates Women Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Tue, 22 Dec 2026)\n- Pakistan Women Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Tue, 22 Dec 2026)\n- England Women won by 89 runs, পূর্ণাঙ্গ স্কোরকার্ড, ধারাভাষ্য, , ICC Women's World Cup - বিডিক্রিকটাইম (বিডিক্রিকটাইম, Sat, 19 Dec 2026)\n- New South Wales Breakers Women won by 6 wickets"
+  }
+ },
+ {
+  "t": "2026-12-22T12:07:04+00:00",
+  "run": "51050638474",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "india women's national cricket team vs south africa women's national cricket team match scorecard",
+    "sa w vs ind w",
+    "ind vs aus final women's t20 world cup 2020",
+    "first women cricket match"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T12:07:05+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:07:25+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:08:05+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:08:05+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:08:25+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:09:06+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:09:06+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:09:26+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:10:06+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:10:06+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
+ },
+ {
+  "t": "2026-12-22T12:11:36+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:11:56+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:12:36+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:12:46+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4350 tokens in, 1298 out"
+ },
+ {
+  "t": "2026-12-22T12:12:46+00:00",
+  "run": "51050638474",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Ind vs Aus Final Women's T20 World Cup 2020 এবং সায়ালি সাতঘাড়ে কে? 😱"
+  }
+ },
+ {
+  "t": "2026-12-22T12:13:03+00:00",
+  "run": "51050638474",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-22T12:13:05+00:00",
+  "run": "51050638474",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-22T12:19:06+00:00",
+  "run": "51050638474",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-22T12:19:54+00:00",
+  "run": "51050638474",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:20:34+00:00",
+  "run": "51050638474",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T12:20:42+00:00",
+  "run": "51050638474",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4753 tokens in, 78 out"
+ },
+ {
+  "t": "2026-12-22T12:20:42+00:00",
+  "run": "51050638474",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 257
+   },
+   "approved": {
+    "0": [
+     "pb189845",
+     "pb110945"
+    ],
+    "1": [
+     "pb189845"
+    ],
+    "2": [
+     "pb189845"
+    ],
+    "3": [
+     "pb189845"
+    ],
+    "4": [
+     "pb189845",
+     "pb110945"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-22T12:21:20+00:00",
+  "run": "51050638474",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (28s so far, 1 video clips, 0 real photos, 4 AI pictures)"
+ },
+ {
+  "t": "2026-12-22T12:21:31+00:00",
+  "run": "51050638474",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 28.3s"
+ },
+ {
+  "t": "2026-12-22T12:21:32+00:00",
+  "run": "51050638474",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 28 seconds, 5.7 MB"
+ },
+ {
+  "t": "2026-12-22T12:21:34+00:00",
+  "run": "51050638474",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-22T13:00:00+00:00"
+ },
+ {
+  "t": "2026-12-22T12:21:34+00:00",
+  "run": "51050638474",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
