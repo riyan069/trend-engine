@@ -1,360 +1,5 @@
 [
  {
-  "t": "2026-12-21T06:17:18+00:00",
-  "run": "50741604551",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T06:17:18+00:00",
-  "run": "50741604551",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T06:17:19+00:00",
-  "run": "50741604551",
-  "step": "learn",
-  "level": "info",
-  "msg": "YouTube Analytics: 34 videos, 11190 views, 24 subscribers gained since 2026-12-13",
-  "detail": {
-   "traffic": {
-    "Shorts feed": 10365,
-    "channel page": 320,
-    "YouTube search": 252,
-    "subscribers": 158,
-    "suggested videos": 51,
-    "other YouTube pages": 31,
-    "links outside YouTube": 4,
-    "direct or unknown": 0
-   }
-  }
- },
- {
-  "t": "2026-12-21T06:17:19+00:00",
-  "run": "50741604551",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T06:17:19+00:00",
-  "run": "50741604551",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T06:26:15+00:00",
-  "run": "50742788474",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T06:26:15+00:00",
-  "run": "50742788474",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T06:26:15+00:00",
-  "run": "50742788474",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 9 recent videos: 2,396 views in total"
- },
- {
-  "t": "2026-12-21T06:26:15+00:00",
-  "run": "50742788474",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T06:26:16+00:00",
-  "run": "50742788474",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T06:35:32+00:00",
-  "run": "50744008434",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T06:35:32+00:00",
-  "run": "50744008434",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T06:35:33+00:00",
-  "run": "50744008434",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T06:35:33+00:00",
-  "run": "50744008434",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T06:44:45+00:00",
-  "run": "50745261089",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T06:44:45+00:00",
-  "run": "50745261089",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T06:44:45+00:00",
-  "run": "50745261089",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T06:44:45+00:00",
-  "run": "50745261089",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T06:53:31+00:00",
-  "run": "50746525694",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T06:53:31+00:00",
-  "run": "50746525694",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T06:53:31+00:00",
-  "run": "50746525694",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T06:53:31+00:00",
-  "run": "50746525694",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T07:02:22+00:00",
-  "run": "50747727106",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T07:02:22+00:00",
-  "run": "50747727106",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T07:02:22+00:00",
-  "run": "50747727106",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T07:02:22+00:00",
-  "run": "50747727106",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T07:11:20+00:00",
-  "run": "50748959844",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T07:11:20+00:00",
-  "run": "50748959844",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T07:11:20+00:00",
-  "run": "50748959844",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 12 recent videos: 4,029 views in total"
- },
- {
-  "t": "2026-12-21T07:11:21+00:00",
-  "run": "50748959844",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-21T07:11:21+00:00",
-  "run": "50748959844",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T07:11:21+00:00",
-  "run": "50748959844",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T07:20:35+00:00",
-  "run": "50750229267",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T07:20:35+00:00",
-  "run": "50750229267",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T07:20:36+00:00",
-  "run": "50750229267",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T07:20:36+00:00",
-  "run": "50750229267",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T07:29:26+00:00",
-  "run": "50751555040",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T07:29:26+00:00",
-  "run": "50751555040",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T07:29:26+00:00",
-  "run": "50751555040",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 3 recent videos: 1,588 views in total"
- },
- {
-  "t": "2026-12-21T07:29:26+00:00",
-  "run": "50751555040",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T07:29:26+00:00",
-  "run": "50751555040",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T07:38:06+00:00",
-  "run": "50752832364",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T07:38:06+00:00",
-  "run": "50752832364",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T07:38:06+00:00",
-  "run": "50752832364",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 329 views in total"
- },
- {
-  "t": "2026-12-21T07:38:06+00:00",
-  "run": "50752832364",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-21T07:38:06+00:00",
-  "run": "50752832364",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-21T07:47:02+00:00",
-  "run": "50754053598",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-21T07:47:02+00:00",
-  "run": "50754053598",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-21T07:47:02+00:00",
-  "run": "50754053598",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 5 views in total"
- },
- {
   "t": "2026-12-21T07:47:02+00:00",
   "run": "50754053598",
   "step": "plan",
@@ -7794,6 +7439,464 @@
  {
   "t": "2026-12-22T08:49:27+00:00",
   "run": "51014696130",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T08:58:11+00:00",
+  "run": "51016335776",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T08:58:11+00:00",
+  "run": "51016335776",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T08:58:11+00:00",
+  "run": "51016335776",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 17 recent videos: 4,874 views in total"
+ },
+ {
+  "t": "2026-12-22T08:58:11+00:00",
+  "run": "51016335776",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-22T08:58:12+00:00",
+  "run": "51016335776",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "jake fraser-mcgurk (500+)",
+    "সংবাদ (500+)",
+    "ভারত (200+)",
+    "d3 tournament (200+)",
+    "claude opus 5.6 (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T08:58:12+00:00",
+  "run": "51016335776",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (771,641/h)",
+    "$100 Every Second You Survive 6 Stars (493,870/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (448,942/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (155,101/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (129,310/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T08:58:12+00:00",
+  "run": "51016335776",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "মাহিয়া মাহি (641)",
+    "পরীমনি (609)",
+    "বাংলা ভাষা (503)",
+    "বাংলাদেশ (495)",
+    "পায়ুসঙ্গম (417)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T08:58:12+00:00",
+  "run": "51016335776",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "jake fraser-mcgurk": 10,
+    "সংবাদ": 10,
+    "ভারত": 10,
+    "d3 tournament": 10,
+    "claude opus 5.6": 10,
+    "josh brown": 10,
+    "big bash": 10,
+    "thailand vs philippines": 10,
+    "cuet": 10,
+    "raja bherwani": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-22T08:58:16+00:00",
+  "run": "51016335776",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 31 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post",
+    "ফের সস্ত্রীক বাংলাদেশ সফরে আসছেন দাউদ কিম - The Daily Campus",
+    "ঈদে সস্ত্রীক বাংলাদেশে আসছেন দাউদ কিম - Jugantor",
+    "ইউটিউব ঘেঁটে বিশ্বের অন্যতম বিরল হাঙরের সন্ধান - bd-pratidin.com",
+    "মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune",
+    "টিভিতে আজকের খেলা - Dhaka Mail"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T08:58:17+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T08:58:38+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T08:59:18+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T08:59:23+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T08:59:48+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:00:29+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:00:30+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:00:50+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:01:30+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:01:30+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
+ },
+ {
+  "t": "2026-12-22T09:03:01+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:03:23+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:04:04+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:04:06+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:04:28+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:05:14+00:00",
+  "run": "51016335776",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 2978 tokens in, 635 out"
+ },
+ {
+  "t": "2026-12-22T09:05:14+00:00",
+  "run": "51016335776",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Master's graduate earning 7 lakh BDT monthly by learning skills from YouTube\" (score 95, trend: মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune)"
+ },
+ {
+  "t": "2026-12-22T09:05:15+00:00",
+  "run": "51016335776",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 0 recent news articles about the topic",
+  "detail": {
+   "headlines": []
+  }
+ },
+ {
+  "t": "2026-12-22T09:05:15+00:00",
+  "run": "51016335776",
+  "step": "research",
+  "level": "warn",
+  "msg": "No recent news found for \"মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune\", trying the next idea"
+ },
+ {
+  "t": "2026-12-22T09:05:15+00:00",
+  "run": "51016335776",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Discovering one of the world's rarest sharks through YouTube research\" (score 85, trend: ইউটিউব ঘেঁটে বিশ্বের অন্যতম বিরল হাঙরের সন্ধান - bd-pratidin.com)"
+ },
+ {
+  "t": "2026-12-22T09:05:15+00:00",
+  "run": "51016335776",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 1 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "ইউটিউব ঘেঁটে বিশ্বের অন্যতম বিরল হাঙরের সন্ধান - bd-pratidin.com"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T09:05:15+00:00",
+  "run": "51016335776",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Discovering one of the world's rarest sharks through YouTube research\" for a short video (score 85)",
+  "detail": {
+   "why": "Fascinating discovery story that hooks viewers with an unusual blend of digital platforms and marine biology.",
+   "audience": "Curious minds, science lovers, and general YouTube viewers"
+  }
+ },
+ {
+  "t": "2026-12-22T09:05:15+00:00",
+  "run": "51016335776",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ইউটিউব ঘেঁটে বিশ্বের অন্যতম বিরল হাঙরের সন্ধান - bd-pratidin.com (bd-pratidin.com, Sun, 20 Dec 2026)"
+  }
+ },
+ {
+  "t": "2026-12-22T09:05:15+00:00",
+  "run": "51016335776",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "world rare things",
+    "the scariest planet ever discovered"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-22T09:05:30+00:00",
+  "run": "51016335776",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:09:56+00:00",
+  "run": "51016335776",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4089 tokens in, 1258 out"
+ },
+ {
+  "t": "2026-12-22T09:09:56+00:00",
+  "run": "51016335776",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "World Rare Things: ইউটিউবে বিরল হাঙর আবিষ্কার! 🦈"
+  }
+ },
+ {
+  "t": "2026-12-22T09:10:44+00:00",
+  "run": "51016335776",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-22T09:10:46+00:00",
+  "run": "51016335776",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-22T09:10:50+00:00",
+  "run": "51016335776",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:11:14+00:00",
+  "run": "51016335776",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:11:55+00:00",
+  "run": "51016335776",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:11:55+00:00",
+  "run": "51016335776",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-22T09:12:17+00:00",
+  "run": "51016335776",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4825 tokens in, 206 out"
+ },
+ {
+  "t": "2026-12-22T09:12:17+00:00",
+  "run": "51016335776",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 329
+   },
+   "approved": {
+    "0": [
+     "pb360198",
+     "pb246390",
+     "pb130236",
+     "pb318381"
+    ],
+    "1": [
+     "pb202987",
+     "pb38084",
+     "pb134872",
+     "pb131161"
+    ],
+    "2": [
+     "pb182082",
+     "pb302098",
+     "pb182083",
+     "pb225996"
+    ],
+    "3": [
+     "pb265140",
+     "pb207042",
+     "pb259359",
+     "pb216282"
+    ],
+    "4": [
+     "pb283533",
+     "pb304019",
+     "pb45704",
+     "pb224807"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-22T09:13:08+00:00",
+  "run": "51016335776",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (44s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-22T09:13:27+00:00",
+  "run": "51016335776",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 44.4s"
+ },
+ {
+  "t": "2026-12-22T09:13:28+00:00",
+  "run": "51016335776",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 44 seconds, 13.8 MB"
+ },
+ {
+  "t": "2026-12-22T09:13:31+00:00",
+  "run": "51016335776",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-22T10:00:00+00:00"
+ },
+ {
+  "t": "2026-12-22T09:13:31+00:00",
+  "run": "51016335776",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
