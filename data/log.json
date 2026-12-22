@@ -1,72 +1,5 @@
 [
  {
-  "t": "2026-12-21T14:56:25+00:00",
-  "run": "50827674312",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "al-riyadh vs al-hilal (2,000+)",
-    "bangladesh banking cyberattacks (1,000+)",
-    "এম. এ. মান্নান (500+)",
-    "কুকি চিন ন্যাশনাল ফ্রন্ট (200+)",
-    "iphone 18e (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T14:56:26+00:00",
-  "run": "50827674312",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (853,111/h)",
-    "$100 Every Second You Survive 6 Stars (596,123/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (478,442/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (184,068/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (158,365/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T14:56:26+00:00",
-  "run": "50827674312",
-  "step": "trends",
-  "level": "warn",
-  "msg": "Wikipedia most-read unavailable: 'items'"
- },
- {
-  "t": "2026-12-21T14:56:27+00:00",
-  "run": "50827674312",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "al-riyadh vs al-hilal": 10,
-    "bangladesh banking cyberattacks": 4,
-    "এম. এ. মান্নান": 10,
-    "কুকি চিন ন্যাশনাল ফ্রন্ট": 8,
-    "iphone 18e": 10,
-    "coloros 17 oneplus oppo schedule": 4,
-    "নিবন্ধন": 10,
-    "সরকারি ছুটির তালিকা ২০২৭": 4,
-    "আবদুল হান্নান মাসউদ": 8,
-    "e": 10
-   }
-  }
- },
- {
-  "t": "2026-12-21T14:56:27+00:00",
-  "run": "50827674312",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-21T14:56:48+00:00",
   "run": "50827674312",
   "step": "analyse",
@@ -7864,6 +7797,41 @@
  {
   "t": "2026-12-22T16:42:56+00:00",
   "run": "51111233675",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T16:51:44+00:00",
+  "run": "51114874504",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T16:51:44+00:00",
+  "run": "51114874504",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T16:51:44+00:00",
+  "run": "51114874504",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 224 views in total"
+ },
+ {
+  "t": "2026-12-22T16:51:44+00:00",
+  "run": "51114874504",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-22T16:51:44+00:00",
+  "run": "51114874504",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
