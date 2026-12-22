@@ -1,94 +1,5 @@
 [
  {
-  "t": "2026-12-21T08:10:00+00:00",
-  "run": "50756558106",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-21T08:10:07+00:00",
-  "run": "50756558106",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7277 tokens in, 1335 out"
- },
- {
-  "t": "2026-12-21T08:10:07+00:00",
-  "run": "50756558106",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Big Bash League tactical showdown and power-hitting analysis\" (score 82, trend: melbourne stars vs brisbane heat)"
- },
- {
-  "t": "2026-12-21T08:10:08+00:00",
-  "run": "50756558106",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 17 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "BBL Squad: Stars bringing the Heat to Junction - Melbourne Stars",
-    "Big Bash League 2026-27 Match Predictions: Melbourne Stars vs Brisbane Heat – 21st December - Cricket World",
-    "Kuhneman ruled out of Stars Clash - Brisbane Heat",
-    "Melbourne Stars v Brisbane Heat: match preview - cricket.com.au",
-    "Melbourne Stars vs Brisbane Heat Big Bash Predictions - Maxwell more runs, but Heat hold value in $10 SGM - Bets.com.au"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T08:10:08+00:00",
-  "run": "50756558106",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Big Bash League tactical showdown and power-hitting analysis\" for a short video (score 82)",
-  "detail": {
-   "why": "Cricket content performs exceptionally well when focused on fast-paced T20 match dynamics.",
-   "audience": "Cricket-obsessed Bangladeshi youth who actively follow international T20 leagues."
-  }
- },
- {
-  "t": "2026-12-21T08:10:08+00:00",
-  "run": "50756558106",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- BBL Squad: Stars bringing the Heat to Junction - Melbourne Stars (Melbourne Stars, Sun, 20 Dec 2026)\n- Big Bash League 2026-27 Match Predictions: Melbourne Stars vs Brisbane Heat – 21st December - Cricket World (Cricket World, Sun, 20 Dec 2026)\n- Kuhneman ruled out of Stars Clash - Brisbane Heat (Brisbane Heat, Mon, 21 Dec 2026)\n- Melbourne Stars v Brisbane Heat: match preview - cricket.com.au (cricket.com.au, Sun, 20 Dec 2026)\n- Melbourne Stars vs Brisbane Heat Big Bash Predictions - Maxwell more runs, but Heat hold value in $10 SGM - Bets.com.au (Bets.com.au, Mon, 21 Dec 2026)\n- Stars vs Heat: Brisbane dealt late blow ahead of BBL showdown - Fox Sports (Fox Sports, Mon, 21 Dec 2026)\n- Cricket betting tips: Bi"
-  }
- },
- {
-  "t": "2026-12-21T08:10:08+00:00",
-  "run": "50756558106",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "melbourne stars vs brisbane heat",
-    "melbourne stars vs brisbane heat live",
-    "melbourne stars vs brisbane heat live match",
-    "melbourne stars vs brisbane heat highlights",
-    "melbourne stars vs brisbane heat prediction",
-    "melbourne stars vs brisbane heat women",
-    "melbourne stars vs brisbane heat match prediction",
-    "melbourne stars w vs brisbane heat w",
-    "melbourne stars srl vs brisbane heat srl live",
-    "brisbane heat vs melbourne stars 2026",
-    "big bash league biggest sixes",
-    "big bash league toss",
-    "big bash league 2014"
-   ]
-  }
- },
- {
-  "t": "2026-12-21T08:10:12+00:00",
-  "run": "50756558106",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-21T08:16:32+00:00",
   "run": "50756558106",
   "step": "script",
@@ -7859,6 +7770,62 @@
  {
   "t": "2026-12-22T09:58:24+00:00",
   "run": "51028087780",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-22T10:07:24+00:00",
+  "run": "51029851493",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-22T10:07:24+00:00",
+  "run": "51029851493",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-22T10:07:30+00:00",
+  "run": "51029851493",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/06PgwomnCKY (public)"
+ },
+ {
+  "t": "2026-12-22T10:07:34+00:00",
+  "run": "51029851493",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'tech'"
+ },
+ {
+  "t": "2026-12-22T10:07:34+00:00",
+  "run": "51029851493",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-22T10:07:34+00:00",
+  "run": "51029851493",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 10 recent videos: 2,512 views in total"
+ },
+ {
+  "t": "2026-12-22T10:07:34+00:00",
+  "run": "51029851493",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-22T10:07:34+00:00",
+  "run": "51029851493",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
