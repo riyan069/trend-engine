@@ -1,306 +1,360 @@
 {
- "time": "2026-12-22T09:05:14+00:00",
- "run": "51016335776",
- "summary": "Selected viral content ideas based on recent creator trends in Bangladesh, focusing on achievements and public industry debates suitable for YouTube Shorts.",
+ "time": "2026-12-22T10:29:35+00:00",
+ "run": "51033445950",
+ "summary": "Cricket fans in Bangladesh are actively searching for Jake Fraser-McGurk's jaw-dropping 32-ball Big Bash century, while local showbiz drama surrounds Khairul Basar's viral wedding photoshoot mystery. Meanwhile, Bhansali's star-studded 'Love & War' trailer and airport infrastructural curiosity drive massive search engagement across YouTube and Google Trends.",
  "google_trends": [
   {
    "title": "jake fraser-mcgurk",
-   "searches": 500,
+   "searches": 2000,
    "news": [
-    "Bodyguards and burner phones: European defense firms step up security over Russia threat",
-    "Will Russia attack Europe? Spy agencies on what could happen next"
+    "BBL LIVE: 'Like Stick Cricket' - Sixers 'fightback' on after JFM OBLITERATES record",
+    "PSL Star Jake Fraser-McGurk, Who Pulled Out Of IPL Auction, Slams Fastest Big Bash League Century In 32 Balls"
    ],
    "started": "2026-12-22T08:30:00+00:00"
   },
   {
-   "title": "সংবাদ",
+   "title": "খায়রুল বাসার",
    "searches": 500,
    "news": [
-    "ডিএনসিসির ২৫০০ পরিচ্ছন্নকর্মীকে শীতবস্ত্র দিলেন প্রশাসক",
-    "ডিএনসিসির আড়াই হাজার পরিচ্ছন্নতাকর্মী পেলেন শীতবস্ত্র | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস)"
+    "‘সুখবর জানাতে দেরি হওয়ায় দুঃখিত’, বরের সাজে খায়রুল বাসার!",
+    "বিয়ের মঞ্চে খায়রুল বাসার, নেটদুনিয়ায় কৌতূহল"
    ],
-   "started": "2026-12-22T08:10:00+00:00"
+   "started": "2026-12-22T09:10:00+00:00"
   },
   {
-   "title": "ভারত",
-   "searches": 200,
-   "news": [
-    "পাঞ্জাব সীমান্তে বিএসএফের গুলিতে মৃত্যুকে ঘিরে ভারত-পাকিস্তান বিরোধ",
-    "সীমান্তে গুলির ঘটনায় পাল্টাপাল্টি কূটনীতিক তলব ভারত–পাকিস্তানের"
-   ],
-   "started": "2026-12-22T08:00:00+00:00"
-  },
-  {
-   "title": "d3 tournament",
-   "searches": 200,
-   "news": [
-    "D3 Trophy aims to reshape domestic cricket landscape",
-    "Students to get free entry to D3 Trophy opening match, concert"
-   ],
-   "started": "2026-12-22T06:50:00+00:00"
-  },
-  {
-   "title": "claude opus 5.6",
-   "searches": 200,
-   "news": [
-    "Expanding our safeguards on AI research",
-    "Anthropic revises Claude rules to strengthen AI agent oversight"
-   ],
-   "started": "2026-12-22T06:30:00+00:00"
-  },
-  {
-   "title": "josh brown",
-   "searches": 100,
-   "news": [
-    "Josh Brown Says Insurers Are a Place to Hide When Tech Gets Shaky. Here's What MetLife and W.R. Berkley Pay Retirees",
-    "Josh Brown Says Insurers Are a Place to Hide When Tech Gets Shaky. Here’s What MetLife and W.R. Berkley Pay Retirees"
-   ],
-   "started": "2026-12-22T08:50:00+00:00"
-  },
-  {
-   "title": "big bash",
-   "searches": 100,
+   "title": "ren vs six",
+   "searches": 500,
    "news": [
     "Match Predictions: Big Bash League 2026-27 - 9th Match - Sydney Sixers vs Melbourne Renegades - December 22nd",
     "SQUAD: Melbourne Renegades name squad for clash against Sydney Sixers"
    ],
-   "started": "2026-12-22T08:40:00+00:00"
+   "started": "2026-12-22T09:10:00+00:00"
   },
   {
-   "title": "thailand vs philippines",
-   "searches": 100,
+   "title": "পরীক্ষা",
+   "searches": 200,
    "news": [
-    "THAI vs PHI, Only T20I, Philippines tour of Thailand, 2026 - Commentary",
-    "PHI 132/8 (20) vs THAI 152/7 (Christopher Stamp 1(3) Hernie Ma Isorena 0(0)) | Thailand vs Philippines, Final, Thailand T20I Tri-Series, 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada"
+    "এক্সপার্টের বিদেশযাত্রায় ইবিতে তড়িঘড়ি করে নিয়োগ বোর্ড, বিপাকে প্রার্থীরা",
+    "দুই দশক পরও আধুনিক হয়নি নজরুল বিশ্ববিদ্যালয়ের কেন্দ্রীয় গ্রন্থাগার"
    ],
-   "started": "2026-12-22T07:00:00+00:00"
+   "started": "2026-12-22T10:10:00+00:00"
   },
   {
-   "title": "cuet",
-   "searches": 100,
+   "title": "josh brown",
+   "searches": 200,
    "news": [
-    "CUET PG 2027 Registration Soon: NTA advises candidates to update aadhaar details at Digilocker | Competitive Exams",
-    "CUET PG 2027 Application Form: Check list of documents, photo specifications and details required for registration"
+    "Josh Brown Says Insurers Are a Place to Hide When Tech Gets Shaky. Here's What MetLife and W.R. Berkley Pay Retirees",
+    "Josh Brown named MetLife and W.R. Berkley favor..."
    ],
-   "started": "2026-12-22T06:50:00+00:00"
+   "started": "2026-12-22T08:50:00+00:00"
   },
   {
-   "title": "raja bherwani",
+   "title": "মালদ্বীপ",
+   "searches": 200,
+   "news": [
+    "মালদ্বীপে লাইসেন্সবিহীন ড্রাইভিংয়ে বহিষ্কারের ঝুঁকি, দূতাবাসের সতর্কবার্তা",
+    "বাংলাদেশি লাইসেন্সে মালদ্বীপে গাড়ি চালানো যাবে না"
+   ],
+   "started": "2026-12-22T08:10:00+00:00"
+  },
+  {
+   "title": "sam elliott",
    "searches": 100,
    "news": [
-    "Who was Raja Bherwani? Naagin actor and friend of Salman and Sohail Khan passes away",
-    "‘Tujhe Meri Kasam’ actor Raja Bherwani dies at 55, Riteish Deshmukh pays tribute"
+    "Sam Elliott Played A Free Spirited Hippie On A Popular Workplace Sitcom",
+    "Sam Elliott Played A Free Spirited Hippie On A Popular Workplace Sitcom"
    ],
-   "started": "2026-12-22T06:40:00+00:00"
+   "started": "2026-12-22T09:40:00+00:00"
+  },
+  {
+   "title": "jonny bairstow",
+   "searches": 100,
+   "news": [
+    "Chapman stays with United; Turner retained as Sultans captain",
+    "Yorkshire losing captain Bairstow to Pakistan for four games"
+   ],
+   "started": "2026-12-22T09:20:00+00:00"
+  },
+  {
+   "title": "eetha",
+   "searches": 100,
+   "news": [
+    "Eetha Box Office Collections: Shraddha Kapoor starrer holds well on 3rd Monday, collects Rs 120 crore in 18 days",
+    "'Eetha' box office collections day 17 vs 'Gunmaaster G9' day 23: Shraddha Kapoor starrer crosses Rs. 160."
+   ],
+   "started": "2026-12-22T08:50:00+00:00"
+  },
+  {
+   "title": "hazrat shahjalal international airport",
+   "searches": 100,
+   "news": [
+    "Aviation minister urges Japanese consortium to expedite full operation of Dhaka airport's third terminal",
+    "'I feel like I'm at Kuala Lumpur airport': Passengers laud Dhaka airport's new terminal"
+   ],
+   "started": "2026-12-22T08:50:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 131345643,
-   "views_per_hour": 771641,
+   "views": 131454453,
+   "views_per_hour": 765704,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 31592441,
-   "views_per_hour": 493870,
+   "views": 31787773,
+   "views_per_hour": 485822,
    "likes_per_1000_views": 9.3,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 129954889,
-   "views_per_hour": 448942,
+   "views": 129961880,
+   "views_per_hour": 446710,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 15151459,
-   "views_per_hour": 155101,
+   "views": 15181028,
+   "views_per_hour": 153112,
    "likes_per_1000_views": 15.7,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13",
    "channel": "Techno Gamerz",
-   "views": 9123232,
-   "views_per_hour": 129310,
-   "likes_per_1000_views": 25.5,
+   "views": 9236943,
+   "views_per_hour": 128264,
+   "likes_per_1000_views": 25.3,
    "comments_per_1000_views": 1.5
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 2088251,
-   "views_per_hour": 51041,
-   "likes_per_1000_views": 16.4,
+   "views": 2163629,
+   "views_per_hour": 51059,
+   "likes_per_1000_views": 16.2,
    "comments_per_1000_views": 1.8
   },
   {
    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
    "channel": "ProBoiz 95",
-   "views": 5716848,
-   "views_per_hour": 40840,
+   "views": 5748581,
+   "views_per_hour": 40643,
    "likes_per_1000_views": 11.4,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "নতুন EVO Gun একদম ফ্রিতে?! 😱🔥 | Free Fire",
    "channel": "Garena Free Fire Bangladesh",
-   "views": 1410936,
-   "views_per_hour": 33331,
+   "views": 1411432,
+   "views_per_hour": 32230,
    "likes_per_1000_views": 12.0,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "Triple R Asian League Watch Party With FACECAM | 7M Edition I Garena Free Fire",
    "channel": "Triple R Esports ",
-   "views": 349167,
-   "views_per_hour": 25550,
-   "likes_per_1000_views": 62.1,
+   "views": 353626,
+   "views_per_hour": 23376,
+   "likes_per_1000_views": 61.7,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 5725316,
-   "views_per_hour": 18500,
+   "views": 5751244,
+   "views_per_hour": 18496,
    "likes_per_1000_views": 5.1,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 7454530,
-   "views_per_hour": 15418,
+   "views": 7468488,
+   "views_per_hour": 15401,
    "likes_per_1000_views": 2.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 421125,
-   "views_per_hour": 15057,
-   "likes_per_1000_views": 8.1,
+   "views": 452679,
+   "views_per_hour": 15381,
+   "likes_per_1000_views": 7.9,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 3084390,
-   "views_per_hour": 13991,
+   "views": 3099972,
+   "views_per_hour": 13969,
    "likes_per_1000_views": 6.5,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 6260911,
-   "views_per_hour": 13806,
+   "views": 6285459,
+   "views_per_hour": 13816,
    "likes_per_1000_views": 3.7,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "KING Trailer Review | Yogi Bolta Hai",
    "channel": "YOGI BOLTA HAI",
-   "views": 1876264,
-   "views_per_hour": 11170,
+   "views": 1878260,
+   "views_per_hour": 11086,
    "likes_per_1000_views": 20.6,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "King Shahrukh Khan Trailer REVIEW | Deeksha Sharma",
    "channel": "Filmi Indian",
-   "views": 1831278,
-   "views_per_hour": 11000,
+   "views": 1834172,
+   "views_per_hour": 10922,
    "likes_per_1000_views": 13.8,
    "comments_per_1000_views": 3.3
   },
   {
    "title": "KING Trailer • Reaction",
    "channel": "thePJ",
-   "views": 1639210,
-   "views_per_hour": 9656,
+   "views": 1640069,
+   "views_per_hour": 9579,
    "likes_per_1000_views": 27.6,
    "comments_per_1000_views": 2.5
   },
   {
    "title": "Sheru Bhai কে মেরে দিলো কালো সেরু! তারপর যা ঘটলো.. | Indian Theft Auto Simulator Gameplay",
    "channel": "Pro Bangla Gamer",
-   "views": 2575507,
-   "views_per_hour": 9022,
+   "views": 2587973,
+   "views_per_hour": 9019,
    "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 2719416,
-   "views_per_hour": 8873,
+   "views": 2767873,
+   "views_per_hour": 8988,
    "likes_per_1000_views": 4.2,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "ছোট্ট শেরু স্কুলে গিয়ে এসব কী কাণ্ড শুরু করল! 😱😂 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 474728,
-   "views_per_hour": 8864,
+   "views": 488160,
+   "views_per_hour": 8873,
    "likes_per_1000_views": 3.2,
    "comments_per_1000_views": 0.1
   }
  ],
  "candidates": [
   {
-   "trend": "মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune",
-   "topic": "Master's graduate earning 7 lakh BDT monthly by learning skills from YouTube",
-   "angle": "মাঝেমধ্যে ডিগ্রি কি আসলেই বেকার? এই যুবকের গল্প শুনলে চোখ কপালে উঠবে! মাস্টার্স শেষ করে ইউটিউব ঘেঁটে আজ প্রতি মাসে ৭ লাখ টাকা আয় করছেন তিনি। আপনি কোন স্কিলটা শিখছেন?",
-   "query": "ইউটিউব দেখে আয় মাস্টার্স পাস Bangla Tribune",
-   "kind": "achievement",
+   "trend": "খায়রুল বাসার",
+   "topic": "বিয়ের সাজে খায়রুল বাসার: ভাইরাল ছবিটির পেছনের আসল সত্যি কী?",
+   "angle": "নাটকের শুটিং নাকি সত্যিই বিয়ে? খায়রুল বাসারের বরের সাজ ও 'সুখবর জানাতে দেরি হলো' ক্যাপশন ঘিরে ভক্তদের তীব্র কৌতূহল ও বিভ্রান্তির সত্য উন্মোচন।",
    "best_format": "short",
-   "score": 95,
-   "audience": "Bangladeshi students, young job seekers, and aspiring online entrepreneurs",
-   "why": "Massively relatable and inspiring success story for young people looking for alternative career paths in Bangladesh.",
+   "score": 93,
+   "audience": "Bangladeshi drama fans, youth and social media entertainment followers (huge demographic)",
+   "signals": "Google Trends Bangladesh (500 searches) with trending news articles and extensive YouTube autocomplete queries for his new natok and co-stars",
+   "why": "Local celebrity wedding mysteries trigger immediate emotional curiosity and rapid shareability among Bangladeshi viewers.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "বর্ষসেরা স্মার্টফোন নির্বাচন নিয়ে বিতর্ক সৃষ্টি করেছেন জনপ্রিয় প্রযুক্তি ইউটিউবার। - Vietnam.vn",
-   "topic": "Popular tech YouTuber sparks massive debate over smartphone of the year selection",
-   "angle": "সেরা ফোন কোনটা—আইফোন নাকি অ্যান্ড্রয়েড? জনপ্রিয় এক টেক ইউটিউবার বর্ষসেরা স্মার্টফোন বেছে নেওয়ার পর থেকেই সোশ্যাল মিডিয়ায় চলছে তুমুল বিতর্ক! আপনার মতে এই বছরের সেরা ফোন কোনটা?",
-   "query": "বর্ষসেরা স্মার্টফোন প্রযুক্তি ইউটিউবার বিতর্ক",
-   "kind": "controversy",
+   "trend": "jake fraser-mcgurk",
+   "topic": "৩২ বলে সেঞ্চুরি! জ্যাক ফ্রেজার-ম্যাকগার্কের অবিশ্বাস্য তাণ্ডব",
+   "angle": "বিগ ব্যাশে মাত্র ৩২ বলে সেঞ্চুরি হাঁকিয়ে রেকর্ড ওলটপালট: কেন আইপিএল নিলাম থেকে সরে দাঁড়িয়েও বিশ্বজুড়ে ঝড় তুললেন এই অস্ট্রেলিয়ান সেনসেশন?",
+   "best_format": "short",
+   "score": 90,
+   "audience": "Cricket enthusiasts, T20 league followers, sports action lovers in Bangladesh",
+   "signals": "Top breakout topic on Google Trends BD (2,000+ searches) with specific YouTube search queries on his batting speed and fastest century",
+   "why": "Our channel's sports oddity and explosive cricket shorts consistently gain the highest views and watch-time completion.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
+   "topic": "রণবীর কাপুর বনাম ভিকি কৌশল: বনশালির পর্দায় কে বেশি এগিয়ে?",
+   "angle": "সঞ্জয় লীলা বনশালির 'লাভ অ্যান্ড ওয়ার'-এ রণবীর কাপুর ও ভিকি কৌশলের হাই-ভোল্টেজ অনস্ক্রিন টক্কর: অভিনয়ের তীব্রতায় কে বাজিমাত করবেন?",
    "best_format": "short",
    "score": 88,
-   "audience": "Tech enthusiasts, gadget lovers, and smartphone users in Bangladesh",
-   "why": "Tech debates always drive high engagement and comment section wars among youth.",
+   "audience": "Bollywood movie fans, youth and cinema buffs across Bangladesh and South Asia",
+   "signals": "YouTube Trending #3 with nearly 130 million views and 446K views per hour since upload",
+   "why": "Debate-style celebrity comparisons create polarization in the comments section, significantly boosting algorithmic reach.",
    "risk": "high",
-   "creator": true,
    "from_trends": true,
    "skipped": "political"
   },
   {
-   "trend": "ইউটিউব ঘেঁটে বিশ্বের অন্যতম বিরল হাঙরের সন্ধান - bd-pratidin.com",
-   "topic": "Discovering one of the world's rarest sharks through YouTube research",
-   "angle": "ইউটিউব স্ক্রোল করতে করতেই সন্ধান মিলল পৃথিবীর অন্যতম বিরল এক হাঙরের! কীভাবে শুধু ইন্টারনেট ঘেঁটে গবেষকরা এই অসাধ্য সাধন করলেন? জানলে অবাক হবেন!",
-   "query": "ইউটিউব বিরল হাঙর সন্ধান bd-pratidin",
-   "kind": "achievement",
+   "trend": "hazrat shahjalal international airport",
+   "topic": "কুয়ালালামপুর নাকি ঢাকা? শাহজালাল আন্তর্জাতিক বিমানবন্দরের ৩য় টার্মিনালের বিস্ময়",
+   "angle": "যাত্রীদের প্রশংসা ও আধুনিক সুযোগ-সুবিধা: আন্তর্জাতিক মানের সুযোগ-সুবিধা ও স্বয়ংক্রিয় ব্যবস্থায় কতটা বদলে যাচ্ছে ঢাকার হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর?",
    "best_format": "short",
-   "score": 85,
-   "audience": "Curious minds, science lovers, and general YouTube viewers",
-   "why": "Fascinating discovery story that hooks viewers with an unusual blend of digital platforms and marine biology.",
+   "score": 84,
+   "audience": "General Bangladeshi audience, travelers, aviation enthusiasts and overseas workers",
+   "signals": "Google Trends BD rising queries and specific YouTube searches regarding Terminal 3 operations and passenger reviews",
+   "why": "Bangladeshi viewers have immense patriotic pride and curiosity around visual infrastructural upgrades at the central airport.",
    "risk": "low",
-   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "মালদ্বীপ",
+   "topic": "মালদ্বীপে লাইসেন্স ছাড়া গাড়ি চালালেই বহিষ্কার! প্রবাসীদের জন্য জরুরি সতর্কতা",
+   "angle": "বাংলাদেশি ড্রাইভিং লাইসেন্স দিয়ে কেন মালদ্বীপে ড্রাইভ করা নিষিদ্ধ এবং কঠোর আইন লঙ্ঘনে কী কী আইনি বিপদে পড়ছেন প্রবাসীরা?",
+   "best_format": "short",
+   "score": 82,
+   "audience": "Bangladeshi expatriates, families of migrant workers, and travel aspirers",
+   "signals": "Google Trends Bangladesh with direct embassy alerts and high YouTube searches for 'মালদ্বীপের খবর' and 'মালদ্বীপের ভিসা'",
+   "why": "Crucial overseas survival alerts and legal oddities strongly resonate with Bangladeshi households dependent on foreign employment.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "eetha",
+   "topic": "বক্স অফিসে শ্রদ্ধা কাপুরের একক ম্যাজিক: পুরুষ সুপারস্টারদের চেয়েও বেশি সফল?",
+   "angle": "কোনো পুরুষ মেগাস্টার ছাড়াই 'ইথা' সিনেমার ১২০ কোটি ক্লাবে প্রবেশ: শ্রদ্ধা কাপুর কি বর্তমান বলিউডের সবচেয়ে নির্ভরযোগ্য বক্স অফিস কুইন?",
+   "best_format": "short",
+   "score": 91,
+   "audience": "Bollywood box office analysts, pop-culture followers, movie lovers",
+   "signals": "Google Trends BD (100 searches) and box office collection updates",
+   "why": "Debate-driven box office breakdowns trigger active debates between fan bases on star power vs script value.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "পরীমনি",
+   "topic": "সব বিতর্ক ছাপিয়ে পরীমনির নতুন অধ্যায়: পর্দায় ফেরার লড়াই",
+   "angle": "টানা ব্যক্তিজীবনের ঝড় ও স্ক্যান্ডাল পেরিয়ে কীভাবে পর্দায় নিজের রাজত্ব টিকিয়ে রাখছেন পরীমনি? দর্শকের কাছে তিনি কি এখনো সেরা বিনোদন আইকন?",
+   "best_format": "short",
+   "score": 76,
+   "audience": "Bangladeshi pop culture followers and social media users",
+   "signals": "Ranked #2 on yesterday's Bangla Wikipedia trending pages (609 views)",
+   "why": "Pori Moni generates constant organic public curiosity in Bangladesh whenever there is new activity in her career.",
+   "risk": "medium",
+   "from_trends": true
+  },
+  {
+   "trend": "আইশা খান (অভিনেত্রী)",
+   "topic": "নাট্যাঙ্গনের নতুন ক্রাশ আইশা খান: সাফল্যের নেপথ্যে কী?",
+   "angle": "সোশ্যাল মিডিয়া থেকে ওটিটি ও ছোট পর্দার মূল চরিত্র: কীভাবে খুব অল্প সময়ে নজর কাড়লেন তরুণ অভিনেত্রী আইশা খান?",
+   "best_format": "short",
+   "score": 72,
+   "audience": "Bangladeshi OTT and YouTube natok viewers, Gen-Z entertainment audience",
+   "signals": "Bangla Wikipedia breakout trend with 368 unique views yesterday",
+   "why": "Rising showbiz profiles answer organic biographical curiosity before mainstream media floods the space.",
+   "risk": "low",
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Discovering one of the world's rarest sharks through YouTube research"
+ "chosen": "বিয়ের সাজে খায়রুল বাসার: ভাইরাল ছবিটির পেছনের আসল সত্যি কী?"
 }
