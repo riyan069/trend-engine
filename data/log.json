@@ -2,50 +2,6 @@
  {
   "t": "2026-12-22T12:07:04+00:00",
   "run": "51050638474",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Sayali Satghare's match-winning spell and India women's team dominance in Cape Town\" (score 86, trend: india women's national cricket team vs south africa women's national cricket team match scorecard)"
- },
- {
-  "t": "2026-12-22T12:07:04+00:00",
-  "run": "51050638474",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 8 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "england women - Cricbuzz",
-    "India Women tour of South Africa 2026 Points Table - Cricbuzz",
-    "Netherlands Women Cricket Team matches, scorecards, news and statistics - Cricbuzz",
-    "United Arab Emirates Women Cricket Team matches, scorecards, news and statistics - Cricbuzz",
-    "Pakistan Women Cricket Team matches, scorecards, news and statistics - Cricbuzz"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T12:07:04+00:00",
-  "run": "51050638474",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Sayali Satghare's match-winning spell and India women's team dominance in Cape Town\" for a short video (score 86)",
-  "detail": {
-   "why": "Cricket performance breakdowns perform consistently well among sports enthusiasts.",
-   "audience": "Cricket lovers across Bangladesh who follow international bilateral series"
-  }
- },
- {
-  "t": "2026-12-22T12:07:04+00:00",
-  "run": "51050638474",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- england women - Cricbuzz (Cricbuzz, Sun, 20 Dec 2026): england women &nbsp;&nbsp; Cricbuzz\n- India Women tour of South Africa 2026 Points Table - Cricbuzz (Cricbuzz, Sat, 19 Dec 2026)\n- Netherlands Women Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Tue, 22 Dec 2026)\n- United Arab Emirates Women Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Tue, 22 Dec 2026)\n- Pakistan Women Cricket Team matches, scorecards, news and statistics - Cricbuzz (Cricbuzz, Tue, 22 Dec 2026)\n- England Women won by 89 runs, পূর্ণাঙ্গ স্কোরকার্ড, ধারাভাষ্য, , ICC Women's World Cup - বিডিক্রিকটাইম (বিডিক্রিকটাইম, Sat, 19 Dec 2026)\n- New South Wales Breakers Women won by 6 wickets"
-  }
- },
- {
-  "t": "2026-12-22T12:07:04+00:00",
-  "run": "51050638474",
   "step": "research",
   "level": "info",
   "msg": "What people search on YouTube about it",
@@ -7950,6 +7906,34 @@
  {
   "t": "2026-12-23T14:19:53+00:00",
   "run": "51354241759",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T14:28:43+00:00",
+  "run": "51356105092",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T14:28:43+00:00",
+  "run": "51356105092",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T14:28:44+00:00",
+  "run": "51356105092",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-23T14:28:44+00:00",
+  "run": "51356105092",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
