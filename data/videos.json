@@ -14769,5 +14769,63 @@
     ]
    ]
   }
+ },
+ "20261223-1513-e298": {
+  "id": "20261223-1513-e298",
+  "type": "short",
+  "created": "2026-12-23T15:17:16+00:00",
+  "topic": "Winter temperature variation and health facts",
+  "trend": "শীত",
+  "angle": "পঞ্চগড়ের কনকনে ঠান্ডা বনাম ঢাকার হালকা শীত: কেন দেশের বিভিন্ন অঞ্চলে এত তাপমাত্রার তারতম্য ঘটে এবং শরীরের যত্ন নেওয়ার বৈজ্ঞানিক উপায় কী?",
+  "score": 92,
+  "creator": false,
+  "why": "High seasonal search volume with immediate local relevance and practical appeal.",
+  "audience": "General Bangladeshi audience seeking seasonal updates and lifestyle tips (Est. 50K-100K views)",
+  "title_youtube": "Winter Temperature তারতম্যের আসল কারণ কী? 😱",
+  "title_facebook": "Winter Temperature তারতম্যের আসল কারণ ও স্বাস্থ্যের যত্ন!",
+  "description": "জানুন winter temperature পরিবর্তনের কারণ। আবহাওয়ার এই পরিবর্তনে কীভাবে রাখবেন নিজের শরীরের যত্ন?\n\n🔔 প্রতিদিনের ট্রেন্ড আপডেট পেতে সাবস্ক্রাইব করুন: https://www.youtube.com/@trendbanglabd?sub_confirmation=1\n\n▶️ আরও দেখুন:\nFree Fire Bangladesh Super League নিয়ে এই সত্যিটা জানলে চমকে যাবেন! 😱: https://youtu.be/ZvlUCb61vgc\nছুটির তালিকা ২০২৭ সংশোধন এবং নতুন হিসাব: https://youtu.be/EzQKoOhuVAM",
+  "facebook_caption": "দেশের বিভিন্ন অঞ্চলে winter temperature কেন এত আলাদা হয় জানেন কি? কমেন্টে জানান আপনার এলাকার আবহাওয়া কেমন!",
+  "title_options": [
+   "Winter Temperature তারতম্যের আসল কারণ কী? 😱",
+   "Winter Temperature পরিবর্তনে চমকে যাবেন! 🔥",
+   "Winter Temperature নিয়ে এই সত্যিটা জানেন কি? 🤯"
+  ],
+  "hook_text": "শীতে তাপমাত্রার এমন তারতম্য কেন?",
+  "title_english": "winter temperature variation reasons and health tips",
+  "description_english": "winter temperature variation between regions and essential health tips explained simply.",
+  "comment": "আপনার এলাকায় এখন কি শীত বেশি না কম? কমেন্টে জানান!",
+  "playlist": "news",
+  "tags": [
+   "winter temperature",
+   "শীতের তাপমাত্রা",
+   "weather update bangladesh",
+   "panchagarh winter",
+   "dhaka winter",
+   "health tips in winter",
+   "শীতের স্বাস্থ্য সুরক্ষা",
+   "আবহাওয়ার খবর",
+   "weather and climate",
+   "winter weather",
+   "শীতকাল",
+   "bangla shorts"
+  ],
+  "hashtags": [
+   "#wintertemperature",
+   "#weatherupdate",
+   "#shorts"
+  ],
+  "thumbnail_text": "শীতের এই তারতম্য কেন?",
+  "category_id": "25",
+  "narration": "পঞ্চগড়ের কনকনে ঠান্ডা আর ঢাকার হালকা শীত, কেন এমন তারতম্য? আবহাওয়া অফিসের বার্তা অনুযায়ী দেশের বিভিন্ন অঞ্চলে কুয়াশা বাড়লেও তাপমাত্রায় ভিন্নতা দেখা যাচ্ছে। হঠাৎ এই আবহাওয়া পরিবর্তনে ফরিদপুরসহ বিভিন্ন হাসপাতালে বাড়ছে ঠাণ্ডাজনিত রোগীর চাপ। শীতের আমেজে গরম কাপড়ের বাজারেও উপচে পড়া ভিড় লক্ষ্য করা যাচ্ছে। তাই এই সময়ে সুস্থ থাকতে গরম কাপড় পরা এবং কুসুম গরম পানি পান করা জরুরি। আপনার এলাকায় এখন কেমন শীত পড়ছে? কমেন্টে আমাদের জানান।",
+  "seconds": 37.1,
+  "credits": [],
+  "ai_images": 0,
+  "real_photos": 0,
+  "video_clips": 6,
+  "asset": "20261223-1513-e298.mp4",
+  "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261223-1513-e298.mp4",
+  "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261223-1513-e298_thumb.jpg",
+  "status": "ready",
+  "post_at": "2026-12-23T16:00:00+00:00"
  }
 }

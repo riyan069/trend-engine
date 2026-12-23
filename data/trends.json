@@ -1,8 +1,26 @@
 {
- "time": "2026-12-23T13:25:02+00:00",
- "run": "51342911183",
- "summary": "Selected fresh, non-political news stories focusing on content creators and gaming in Bangladesh, tailored for viral YouTube Shorts angles.",
+ "time": "2026-12-23T15:07:31+00:00",
+ "run": "51361745169",
+ "summary": "Current trends in Bangladesh are dominated by winter season curiosity, cinematic excitement, and digital lifestyle updates. Focusing on engaging debate angles and local curiosity will capture high audience interest.",
  "google_trends": [
+  {
+   "title": "দুর্নীতি দমন কমিশন",
+   "searches": 1000,
+   "news": [
+    "দুর্নীতি দমন কমিশনে চাকরির সুযোগ",
+    "দুর্নীতি দমন কমিশনে ১৫৯ পদে নিয়োগ, আবেদন অনলাইনে"
+   ],
+   "started": "2026-12-23T13:10:00+00:00"
+  },
+  {
+   "title": "শীত",
+   "searches": 1000,
+   "news": [
+    "কুয়াশা বাড়লেও শীত বাড়বে, নাকি কমবে?",
+    "কনকনে ঠান্ডায় কাঁপছে পঞ্চগড়, দুর্ভোগে সাধারণ মানুষ"
+   ],
+   "started": "2026-12-23T13:10:00+00:00"
+  },
   {
    "title": "sydney thunder vs adelaide strikers standings",
    "searches": 1000,
@@ -13,22 +31,22 @@
    "started": "2026-12-23T11:50:00+00:00"
   },
   {
-   "title": "d3 trophy t20",
-   "searches": 1000,
-   "news": [
-    "D3 Trophy aims to reshape domestic cricket landscape",
-    "Aminul: Barishal to host D3 Trophy semifinal or final"
-   ],
-   "started": "2026-12-23T11:20:00+00:00"
-  },
-  {
-   "title": "শীত",
+   "title": "দ্য ডেইলি ক্যাম্পাস",
    "searches": 500,
    "news": [
-    "কুয়াশা বাড়লেও শীত বাড়বে, নাকি কমবে?",
-    "কনকনে ঠান্ডায় কাঁপছে পঞ্চগড়, দুর্ভোগে সাধারণ মানুষ"
+    "বাদ গেলেন শীর্ষে থাকা প্রার্থী ও পিএইচডিধারী, স্নাতকে ২২তম হওয়া ছাত্রদল নেতাকে সুপারিশ",
+    "শিক্ষক নিয়োগে রাজনৈতিক পরিচয় ও পক্ষপাতিত্বের অভিযোগ, ঢাবিতে শিক্ষার্থীদের অবস্থান"
    ],
-   "started": "2026-12-23T13:10:00+00:00"
+   "started": "2026-12-23T13:40:00+00:00"
+  },
+  {
+   "title": "দোকানপাট",
+   "searches": 500,
+   "news": [
+    "প্রতিদিন রাত ১০টা পর্যন্ত দোকানপাট খোলা থাকবে",
+    "শপিংমল-দোকানপাট খোলা রাখার সময় বাড়ল"
+   ],
+   "started": "2026-12-23T12:40:00+00:00"
   },
   {
    "title": "নাহিদ রানা",
@@ -40,264 +58,302 @@
    "started": "2026-12-23T12:20:00+00:00"
   },
   {
-   "title": "শবনম বুবলি",
-   "searches": 500,
-   "news": [],
-   "started": "2026-12-23T11:30:00+00:00"
-  },
-  {
-   "title": "অনন্ত জলিল",
-   "searches": 500,
-   "news": [
-    "অনন্তর দুর্দিনে পাশে দাঁড়িয়ে যা বললেন কাজী মারুফ",
-    "নিলামে উঠছে অনন্ত-বর্ষার সম্পত্তি!"
-   ],
-   "started": "2026-12-23T11:20:00+00:00"
-  },
-  {
-   "title": "দুর্নীতি দমন কমিশন",
+   "title": "শিক্ষা মন্ত্রণালয়",
    "searches": 200,
    "news": [
-    "‘১৭৩৫ কোটি টাকা আত্মসাৎ’: নাবিল গ্রুপের এমডিসহ ৩০ জনের বিরুদ্ধে মামলার সিদ্ধান্ত দুদকের",
-    "নাবিল গ্রুপের এমডির বিরুদ্ধে ১,৭৩৫ কোটি টাকা আত্মসাতের অভিযোগে দুদকের দুই মামলা"
+    "এমপিও শিক্ষকদের নতুন পে-স্কেলে বেতন জানুয়ারি থেকে, যা আছে চিঠিতে",
+    "এমপিওভুক্ত শিক্ষকদের নবম পে-স্কেলের বেতন অনুমোদন"
    ],
-   "started": "2026-12-23T13:10:00+00:00"
+   "started": "2026-12-23T13:40:00+00:00"
   },
   {
-   "title": "দোকানপাট",
+   "title": "australia",
    "searches": 200,
    "news": [
-    "রোজার ঈদ সামনে রেখে দোকানপাট খোলা রাখার সময় বাড়ল",
-    "শপিংমল-দোকানপাট খোলা রাখার সময় বাড়ল"
+    "Australia's Test ambitions in tatters after year of batting malfunctions",
+    "Knives out as Australia stumble to the brink of crisis"
    ],
-   "started": "2026-12-23T12:40:00+00:00"
+   "started": "2026-12-23T13:20:00+00:00"
   },
   {
-   "title": "gta 6",
+   "title": "প্রাথমিক বিদ্যালয়",
    "searches": 200,
    "news": [
-    "Travis Scott teases GTA 6 music video with Lucia actress",
-    "GTA 6: Travis Scott poses as Jason in music video, gets mocked by fans"
+    "সব প্রাথমিক স্কুলে জরুরি নির্দেশনা অধিদপ্তরের",
+    "প্রাথমিক বিদ্যালয়ের ২০২৭ খ্রিষ্টাব্দের ক্লাস রুটিন দেখুন"
    ],
-   "started": "2026-12-23T11:40:00+00:00"
+   "started": "2026-12-23T12:20:00+00:00"
   },
   {
-   "title": "জিম্বাবুয়ে জাতীয় ক্রিকেট দল",
-   "searches": 200,
+   "title": "rickshaw",
+   "searches": 100,
    "news": [
-    "ঈশানের বদলে ছাঁটাই হওয়া শ্রেয়সকেই কেন আবার অধিনায়ক করা হল, নেপথ্যে বোর্ডের একজনের মস্তিষ্ক",
-    "Rohit Sharma: ফের ভারতের ওডিআই দলের অধিনায়ক হচ্ছেন রোহিত শর্মা? কী প্ল্যান নির্বাচকদের? বড় আপডেট"
+    "Govt sets Tk 20 as minimum fare for e-rickshaw in Dhaka",
+    "E-rickshaw fares fixed for eight Dhaka zones"
    ],
-   "started": "2026-12-23T11:30:00+00:00"
+   "started": "2026-12-23T14:10:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 133223677,
-   "views_per_hour": 670664,
+   "views": 133344378,
+   "views_per_hour": 666150,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 130070327,
-   "views_per_hour": 409158,
+   "views": 130076251,
+   "views_per_hour": 407220,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 35583541,
-   "views_per_hour": 385113,
+   "views": 35790269,
+   "views_per_hour": 381053,
    "likes_per_1000_views": 9.0,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 15665293,
-   "views_per_hour": 124213,
+   "views": 15689606,
+   "views_per_hour": 122917,
    "likes_per_1000_views": 15.3,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13",
    "channel": "Techno Gamerz",
-   "views": 10498693,
-   "views_per_hour": 106067,
-   "likes_per_1000_views": 23.4,
+   "views": 10576686,
+   "views_per_hour": 105231,
+   "likes_per_1000_views": 23.3,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 2945155,
-   "views_per_hour": 42473,
-   "likes_per_1000_views": 14.3,
+   "views": 3001084,
+   "views_per_hour": 42347,
+   "likes_per_1000_views": 14.2,
    "comments_per_1000_views": 1.5
   },
   {
    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
    "channel": "ProBoiz 95",
-   "views": 6118586,
-   "views_per_hour": 36332,
+   "views": 6147905,
+   "views_per_hour": 36178,
    "likes_per_1000_views": 11.0,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Triple R Asian League Watch Party With FACECAM | 7M Edition DAY 3",
    "channel": "Triple R Esports ",
-   "views": 486299,
-   "views_per_hour": 26719,
-   "likes_per_1000_views": 51.8,
+   "views": 487651,
+   "views_per_hour": 24719,
+   "likes_per_1000_views": 51.7,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "নতুন EVO Gun একদম ফ্রিতে?! 😱🔥 | Free Fire",
    "channel": "Garena Free Fire Bangladesh",
-   "views": 1414743,
-   "views_per_hour": 19994,
+   "views": 1415043,
+   "views_per_hour": 19575,
    "likes_per_1000_views": 12.0,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 6110847,
-   "views_per_hour": 18084,
+   "views": 6137242,
+   "views_per_hour": 18081,
    "likes_per_1000_views": 5.0,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 7674877,
-   "views_per_hour": 14993,
+   "views": 7691241,
+   "views_per_hour": 14980,
    "likes_per_1000_views": 2.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 6702741,
-   "views_per_hour": 13909,
+   "views": 6731484,
+   "views_per_hour": 13924,
    "likes_per_1000_views": 3.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 3252436,
-   "views_per_hour": 13068,
+   "views": 3264572,
+   "views_per_hour": 13037,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 718051,
-   "views_per_hour": 12732,
+   "views": 732542,
+   "views_per_hour": 12646,
    "likes_per_1000_views": 7.3,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 3501901,
-   "views_per_hour": 10456,
+   "views": 3560026,
+   "views_per_hour": 10582,
    "likes_per_1000_views": 4.1,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 2944902,
-   "views_per_hour": 10355,
-   "likes_per_1000_views": 1.4,
+   "views": 3006131,
+   "views_per_hour": 10513,
+   "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "KING Trailer Review | Yogi Bolta Hai",
    "channel": "YOGI BOLTA HAI",
-   "views": 1903196,
-   "views_per_hour": 9690,
+   "views": 1904955,
+   "views_per_hour": 9625,
    "likes_per_1000_views": 20.4,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Cafe Firaaq | Trailer Releasing | Yumna Zaidi & Ahad Raza Mir | HUM TV",
    "channel": "HUM TV",
-   "views": 220113,
-   "views_per_hour": 9243,
-   "likes_per_1000_views": 13.0,
+   "views": 239909,
+   "views_per_hour": 9467,
+   "likes_per_1000_views": 12.4,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "Sheru Bhai কে মেরে দিলো কালো সেরু! তারপর যা ঘটলো.. | Indian Theft Auto Simulator Gameplay",
    "channel": "Pro Bangla Gamer",
-   "views": 2747823,
-   "views_per_hour": 8753,
+   "views": 2761487,
+   "views_per_hour": 8754,
    "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "KING Trailer • Reaction",
    "channel": "thePJ",
-   "views": 1652251,
-   "views_per_hour": 8337,
+   "views": 1652882,
+   "views_per_hour": 8276,
    "likes_per_1000_views": 27.5,
    "comments_per_1000_views": 2.5
   }
  ],
  "candidates": [
   {
-   "trend": "Six Teams Set to Battle for Supremacy in Free Fire Bangladesh Super League - The Daily Inqilab",
-   "topic": "Free Fire Bangladesh Super League",
-   "angle": "Opening hook: 'Free Fire ফ্যানরা প্রস্তুত তো? শুরু হচ্ছে বাংলাদেশের সবচেয়ে বড় সুপার লিগ!' Dive into the hype of the six elite teams battling for supremacy.",
-   "query": "Free Fire Bangladesh Super League",
-   "kind": "achievement",
+   "trend": "শীত",
+   "topic": "Winter temperature variation and health facts",
+   "angle": "পঞ্চগড়ের কনকনে ঠান্ডা বনাম ঢাকার হালকা শীত: কেন দেশের বিভিন্ন অঞ্চলে এত তাপমাত্রার তারতম্য ঘটে এবং শরীরের যত্ন নেওয়ার বৈজ্ঞানিক উপায় কী?",
    "best_format": "short",
-   "score": 37,
-   "audience": "Free Fire gamers and eSports enthusiasts in Bangladesh",
-   "why": "Massive youth engagement around mobile gaming tournaments in Bangladesh.",
+   "score": 92,
+   "audience": "General Bangladeshi audience seeking seasonal updates and lifestyle tips (Est. 50K-100K views)",
+   "signals": "Google Trends searches (1,000+ searches, news on Panchagarh cold and fog updates)",
+   "why": "High seasonal search volume with immediate local relevance and practical appeal.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা",
-   "topic": "Mahfil short film on YouTube",
-   "angle": "Opening hook: 'আন্তর্জাতিক পুরস্কার জেতা সেই আলোচিত সিনেমাটি এবার ইউটিউবে বিনামূল্যে!' Explore how indie local cinema is finding global audiences digitally.",
-   "query": "মাহফিল চলচ্চিত্র ইউটিউব কালবেলা",
-   "kind": "achievement",
+   "trend": "নাহিদ రানা",
+   "topic": "Fast bowling fitness and comeback prospects",
+   "angle": "ফিটনেস টেস্টে পাস করার পর নাহিদ রানার সামনে আন্তর্জাতিক ক্রিকেটে ফেরার আসল চ্যালেঞ্জগুলো কী কী?",
    "best_format": "short",
    "score": 88,
-   "audience": "Movie buffs, indie film lovers, and digital content consumers",
-   "why": "Celebrates international recognition of a local production shifting to open digital platforms.",
+   "audience": "Bangladeshi cricket fans passionate about fast bowling and national team updates (Est. 40K-80K views)",
+   "signals": "Google Trends searches, previous high-performing short video on Nahid Rana's mechanics",
+   "why": "Leverages our past success with local fast bowler topics and strong viewer interest in cricket.",
    "risk": "low",
-   "creator": true,
+   "from_trends": false
+  },
+  {
+   "trend": "দোকানপাট",
+   "topic": "Extended shopping mall and retail timings",
+   "angle": "রাত ১০টা পর্যন্ত দোকানপাট খোলা রাখার নতুন নিয়ম কীভাবে সাধারণ ক্রেতা ও ব্যবসায়ীদের জীবনযাত্রায় প্রভাব ফেলছে?",
+   "best_format": "short",
+   "score": 82,
+   "audience": "Urban consumers and working professionals in Bangladesh (Est. 30K-60K views)",
+   "signals": "Google Trends searches (500+ searches, news on extended shopping hours)",
+   "why": "Directly impacts daily urban lifestyle, driving high search curiosity and engagement.",
+   "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "বর্ষসেরা স্মার্টফোন নির্বাচন নিয়ে বিতর্ক সৃষ্টি করেছেন জনপ্রিয় প্রযুক্তি ইউটিউবার। - Vietnam.vn",
-   "topic": "Tech YouTuber smartphone of the year controversy",
-   "angle": "Opening hook: 'বর্ষসেরা ফোন কোনটা? জনপ্রিয় টেকি ইউটিউবারের লিস্ট দেখে নেটদুনিয়ায় তুমুল বিতর্ক!' Discussing the subjective nature of tech reviews and community reactions.",
-   "query": "Tech YouTuber smartphone of the year controversy",
-   "kind": "controversy",
+   "trend": "পরিীমনি",
+   "topic": "Celebrity public engagement and Wikipedia popularity",
+   "angle": "পরীমনির বর্তমান কাজের আপডেট বনাম সোশ্যাল মিডিয়া পপ কালচারে তার অবস্থান: তিনি কি আজও ঢালিউডের সবচেয়ে আলোচিত তারকা?",
    "best_format": "short",
-   "score": 85,
-   "audience": "Tech enthusiasts, gadget lovers, and smartphone users",
-   "why": "Tech debates always drive massive comment section engagement among youth.",
-   "risk": "high",
-   "creator": true,
-   "from_trends": true,
-   "skipped": "political"
+   "score": 79,
+   "audience": "Bollywood and regional cinema fans, pop culture enthusiasts (Est. 30K-50K views)",
+   "signals": "Bangla Wikipedia trends (634 views, high continuous curiosity)",
+   "why": "Taps into strong celebrity curiosity using a debate-style framing.",
+   "risk": "low",
+   "from_trends": false
+  },
+  {
+   "trend": "sydney thunder vs adelaide strikers standings",
+   "topic": "Big Bash League match standings and team performance",
+   "angle": "বিগ ব্যাশ লিগে পয়েন্ট টেবিলের লড়াই: অ্যাডিলেড স্ট্রাইকার্সের দুর্দান্ত কমব্যাক কি প্লে অফের সমীকরণ পুরোপুরি পাল্টে দিল?",
+   "best_format": "short",
+   "score": 75,
+   "audience": "Cricket enthusiasts following international T20 leagues (Est. 25K-45K views)",
+   "signals": "Google Trends searches (1,000+ searches, BBL match results)",
+   "why": "Meets international cricket league interest with concise standings breakdown.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "প্রাথমিক বিদ্যালয়",
+   "topic": "Primary school academic routines and guidelines",
+   "angle": "নতুন শিক্ষাবর্ষের ক্লাস রুটিন ও প্রাথমিক বিদ্যালয়ের জরুরি নির্দেশনা: বদলে যাওয়া পড়াশোনার নিয়মগুলোতে কী রয়েছে?",
+   "best_format": "short",
+   "score": 70,
+   "audience": "Parents, teachers, and students across Bangladesh (Est. 20K-40K views)",
+   "signals": "Google Trends searches (200+ searches, news on new class routines and directives)",
+   "why": "High relevance for families and educational communities looking for quick updates.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "শিক্ষা মন্ত্রণালয়",
+   "topic": "Teacher pay-scale and administrative updates",
+   "angle": "এমপিওভুক্ত শিক্ষকদের নতুন পে-স্কেলের বেতন জানুয়ারি থেকে কার্যকর: এই পরিবর্তনের ফলে শিক্ষকদের আয়ের সমীকরণ কেমন দাঁড়াচ্ছে?",
+   "best_format": "short",
+   "score": 65,
+   "audience": "Educators, teachers, and job seekers in Bangladesh (Est. 15K-30K views)",
+   "signals": "Google Trends searches (200+ searches, news on new pay-scales for MPO teachers)",
+   "why": "Appeals to a specific professional demographic interested in administrative financial updates.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "দুর্নীতি দমন কমিশন",
+   "topic": "Anti-Corruption Commission job recruitment opportunities",
+   "angle": "দুদকে ১৫৯ পদে নতুন নিয়োগ বিজ্ঞপ্তি: আবেদন করার প্রক্রিয়া, শিক্ষাগত যোগ্যতা এবং প্রস্তুতির সহজ টিপস।",
+   "best_format": "short",
+   "score": 60,
+   "audience": "Job seekers and career aspirants in Bangladesh (Est. 15K-25K views)",
+   "signals": "Google Trends searches (1,000+ searches, news on job vacancies and online applications)",
+   "why": "High search volume driven by career seekers looking for clear, concise application guides.",
+   "risk": "low",
+   "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Free Fire Bangladesh Super League"
+ "chosen": "Winter temperature variation and health facts"
 }
