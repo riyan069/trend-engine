@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-22T03:24:33+00:00",
-  "run": "50962671821",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T03:24:33+00:00",
-  "run": "50962671821",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-22T03:24:33+00:00",
-  "run": "50962671821",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T03:33:20+00:00",
-  "run": "50964020666",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T03:33:20+00:00",
-  "run": "50964020666",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2026-12-22T03:33:20+00:00",
   "run": "50964020666",
   "step": "plan",
@@ -7757,6 +7722,54 @@
  {
   "t": "2026-12-23T06:56:36+00:00",
   "run": "51270707962",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T07:05:22+00:00",
+  "run": "51272180066",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T07:05:22+00:00",
+  "run": "51272180066",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T07:05:23+00:00",
+  "run": "51272180066",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 47 videos, 14253 views, 26 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 13155,
+    "YouTube search": 378,
+    "channel page": 361,
+    "subscribers": 223,
+    "suggested videos": 98,
+    "other YouTube pages": 34,
+    "links outside YouTube": 4,
+    "notifications": 1,
+    "direct or unknown": 0
+   }
+  }
+ },
+ {
+  "t": "2026-12-23T07:05:23+00:00",
+  "run": "51272180066",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-23T07:05:23+00:00",
+  "run": "51272180066",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
