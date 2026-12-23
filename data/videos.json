@@ -9694,7 +9694,7 @@
    "yt_likes": 9,
    "yt_comments": 0,
    "total_views": 255,
-   "checked": "2026-12-23T06:03:11+00:00",
+   "checked": "2026-12-23T09:09:20+00:00",
    "history": [
     [
      "2026-12-18T14:54:18+00:00",
@@ -9842,6 +9842,10 @@
     ],
     [
      "2026-12-23T06:03:11+00:00",
+     255
+    ],
+    [
+     "2026-12-23T09:09:20+00:00",
      255
     ]
    ],
@@ -13436,7 +13440,7 @@
    "yt_likes": 1,
    "yt_comments": 1,
    "total_views": 13,
-   "checked": "2026-12-23T06:03:11+00:00",
+   "checked": "2026-12-23T09:09:20+00:00",
    "history": [
     [
      "2026-12-22T08:31:46+00:00",
@@ -13468,6 +13472,10 @@
     ],
     [
      "2026-12-23T06:03:11+00:00",
+     13
+    ],
+    [
+     "2026-12-23T09:09:20+00:00",
      13
     ]
    ]
@@ -13649,11 +13657,11 @@
   },
   "posted": "2026-12-22T11:36:18+00:00",
   "stats": {
-   "yt_views": 90,
+   "yt_views": 94,
    "yt_likes": 2,
    "yt_comments": 1,
-   "total_views": 90,
-   "checked": "2026-12-23T06:03:11+00:00",
+   "total_views": 94,
+   "checked": "2026-12-23T09:09:20+00:00",
    "history": [
     [
      "2026-12-22T11:36:18+00:00",
@@ -13682,6 +13690,10 @@
     [
      "2026-12-23T06:03:11+00:00",
      90
+    ],
+    [
+     "2026-12-23T09:09:20+00:00",
+     94
     ]
    ]
   }
@@ -14063,5 +14075,65 @@
     ]
    ]
   }
+ },
+ "20261223-0918-d4fa": {
+  "id": "20261223-0918-d4fa",
+  "type": "short",
+  "created": "2026-12-23T09:28:04+00:00",
+  "topic": "Critically acclaimed film 'Mahfil' releasing on YouTube after international film festival recognition",
+  "trend": "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা",
+  "angle": "Hook viewers by revealing how an internationally recognized film festival winner is now breaking barriers by streaming directly on YouTube. | SAFETY: a Bangladeshi creator story (achievement). Use only facts in the fact sheet; neutral and fair tone, no accusations, no private life, no insults; for a controversy give both sides' public statements; end with a question to viewers.",
+  "score": 85,
+  "creator": true,
+  "why": "Brings prestige cinema directly to a digital short-form audience interested in Bangladeshi arts.",
+  "audience": "Movie buffs, independent film fans, digital content consumers",
+  "title_youtube": "Critically Acclaimed Movies দিয়ে ইতিহাস গড়ল 'Mahfil' সিনেমা! 😱",
+  "title_facebook": "আন্তর্জাতিক পুরস্কার জয়ী 'Mahfil' সিনেমা এখন ইউটিউবে! 😱",
+  "description": "critically acclaimed movies তালিকায় থাকা 'Mahfil' সিনেমাটি এবার ইউটিউবে স্ট্রিম হচ্ছে। গ্রামের সাধারণ জমায়েত কীভাবে সমাজ ও রাজনীতির আয়না হয়ে ওঠে, তা এই ছবিতে ফুটে উঠেছে আন্তর্জাতিক স্বীকৃতির পর।\n\n🔔 প্রতিদিনের ট্রেন্ড আপডেট পেতে সাবস্ক্রাইব করুন: https://www.youtube.com/@trendbanglabd?sub_confirmation=1\n\n▶️ আরও দেখুন:\nBangladesh Police Horse কেন ভারত থেকে আনা হলো?: https://youtu.be/Nd-kRcbQSMY\nSri Lanka vs India টি-টোয়েন্টি পাওয়ারপ্লে রহস্য 😱: https://youtu.be/GynihP0-qZo",
+  "facebook_caption": "আন্তর্জাতিক চলচ্চিত্র উৎসবে প্রশংসিত হওয়ার পর এবার ইউটিউবে মুক্তি পেল ‘Mahfil’ সিনেমাটি। গ্রামের সমাজ ও রাজনীতির গল্প এবার সবার ঘরে ঘরে। আপনার কি আন্তর্জাতিকভাবে প্রশংসিত ছবি দেখতে ভালো লাগে?",
+  "title_options": [
+   "Critically Acclaimed Movies দিয়ে ইতিহাস গড়ল 'Mahfil' সিনেমা! 😱",
+   "Critically Acclaimed Movies এর নতুন চমক 'Mahfil' ইউটিউবে! 🔥",
+   "Critically Acclaimed Movies তালিকায় থাকা 'Mahfil' ইউটিউবে রিলিজ! 🤯"
+  ],
+  "hook_text": "উৎসব জয়ী সিনেমা ইউটিউবে!",
+  "title_english": "critically acclaimed movies history made by Mahfil film on YouTube!",
+  "description_english": "Critically acclaimed film Mahfil streams on YouTube after international film festival recognition, bringing village gatherings through a sociopolitical lens to global audiences.",
+  "comment": "আপনার কি আন্তর্জাতিকভাবে প্রশংসিত ছবি দেখতে ভালো লাগে?",
+  "playlist": "entertainment",
+  "tags": [
+   "critically acclaimed movies",
+   "critically acclaimed movies hindi",
+   "Mahfil movie",
+   "Mahfil film",
+   "Bangladeshi film",
+   "YouTube movie",
+   "film festival winner",
+   "New Age BD",
+   "cinema",
+   "entertainment",
+   "মাহিফিল সিনেমা",
+   "বাংলা সিনেমা",
+   "ইউটিউব মুভি",
+   "চলচ্চিত্র উৎসব"
+  ],
+  "hashtags": [
+   "#Mahfil",
+   "#Cinema",
+   "#shorts"
+  ],
+  "thumbnail_text": "উৎসব জয়ী ছবি ইউটিউবে!",
+  "category_id": "24",
+  "narration": "আন্তর্জাতিক স্বীকৃতি পাওয়া মহফিল সিনেমাটি এখন সরাসরি ইউটিউবে! আন্তর্জাতিক চলচ্চিত্র উৎসবে সুনাম কুড়ানোর পর বড় এই পরিবর্তন এল। নিউ এজ বিডি জানিয়েছে, ছবিটি গ্রামের সাধারণ জমায়েতকে এক গভীর সমাজরাজনৈতিক দৃষ্টিতে দেখে। সীমানা পেরিয়ে এবার ঘরে বসেই দর্শকরা দেখতে পাচ্ছেন এই প্রশংসিত কাজ। এমন আন্তর্জাতিক মানের ছবি ইউটিউবে দেখা নিয়ে আপনার মতামত কী কমেন্টে জানান।",
+  "seconds": 27.4,
+  "credits": [],
+  "ai_images": 0,
+  "real_photos": 0,
+  "video_clips": 5,
+  "asset": "20261223-0918-d4fa.mp4",
+  "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261223-0918-d4fa.mp4",
+  "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261223-0918-d4fa_thumb.jpg",
+  "status": "ready",
+  "post_at": "2026-12-23T10:00:00+00:00"
  }
 }

@@ -1,14 +1,14 @@
 {
- "time": "2026-12-23T08:20:17+00:00",
- "run": "51281523350",
- "summary": "Entertainment buzz in Bangladesh is currently exploding around epic Bollywood trailer launches like Sanjay Leela Bhansali's 'Love & War', alongside high interest in bizarre domestic news like the million-dollar horse imports for law enforcement and strict new US Green Card digital screening rules.",
+ "time": "2026-12-23T09:16:30+00:00",
+ "run": "51294156400",
+ "summary": "Selected top viral stories focusing on YouTube milestones, creator economy debates, and gaming achievements suitable for a faceless Bangla YouTube Shorts channel, avoiding any political or sensitive content.",
  "google_trends": [
   {
    "title": "আসাদুজ্জামান খাঁন কামাল",
-   "searches": 500,
+   "searches": 1000,
    "news": [
-    "পলাতক আ.লীগ নেতাদের টিকিট বুকিংয়ের বিষয়ে যা বলল ইন্ডিগো এয়ারলাইন্স",
-    "ঢাকার ফ্লাইটের টিকেট কেটেছেন কামাল, নানক, নাছিমসহ আওয়ামী লীগ নেতারা: ভারতীয় সংবাদমাধ্যম"
+    "ঢাকার ফ্লাইটের টিকেট কেটেছেন কামাল, নানক, নাছিমসহ আওয়ামী লীগ নেতারা: ভারতীয় সংবাদমাধ্যম",
+    "পলাতক আ.লীগ নেতাদের টিকিট বুকিংয়ের বিষয়ে যা বলল ইন্ডিগো এয়ারলাইন্স"
    ],
    "started": "2026-12-23T07:00:00+00:00"
   },
@@ -31,10 +31,28 @@
    "started": "2026-12-23T06:00:00+00:00"
   },
   {
+   "title": "অর্থনীতি",
+   "searches": 200,
+   "news": [
+    "মুক্ত বাণিজ্য চুক্তি প্রক্রিয়ায় গতি আনতে টাস্কফোর্স হচ্ছে",
+    "নতুন দায়িত্ব পেলেন স্বরাষ্ট্রমন্ত্রী"
+   ],
+   "started": "2026-12-23T08:20:00+00:00"
+  },
+  {
+   "title": "রশ্মিকা মন্দানা",
+   "searches": 200,
+   "news": [
+    "‘চোট এখন জীবনের অঙ্গ’, ছবির প্রচারে খোঁড়াতে দেখা গেল রশ্মিকাকে! ফের আহত অভিনেত্রী?",
+    "চোট যেন পিছুই ছাড়ছে না রাশমিকার"
+   ],
+   "started": "2026-12-23T07:50:00+00:00"
+  },
+  {
    "title": "ঘোড়া",
    "searches": 200,
    "news": [
-    "বাংলাদেশ পুলিশের জন্য ভারত থেকে এলো ১২ প্রশিক্ষিত ঘোড়া",
+    "পুলিশের জন্য ভারত থেকে এলো ১২ প্রশিক্ষিত ঘোড়া",
     "কোটি টাকা দামের ১২ ঘোড়া এলো ভারত থেকে"
    ],
    "started": "2026-12-23T06:10:00+00:00"
@@ -43,43 +61,28 @@
    "title": "শ্রমিক",
    "searches": 200,
    "news": [
-    "ওড়িশায় বিভীষিকা! জেনারেটরের বিষাক্ত ধোঁয়ায় ঘুমের মধ্যে দমবন্ধ হয়ে মৃত্যু ৯ পরিযায়ী শ্রমিকের",
-    "ঘরের ভেতরেই পড়ে ৯ শ্রমিকের নিথর দেহ! দরজা খুলতেই যা দেখল পুলিশ, শিউরে উঠবেন"
+    "শীত থেকে বাঁচতে ঘরে জেনারেটর চালিয়ে ঘুম, ধোঁয়ায় প্রাণ গেল ৯ শ্রমিকের",
+    "জেনারেটরের ধোঁয়ায় শ্বাসরুদ্ধ হয়ে ৯ শ্রমিকের মৃত্যু"
    ],
    "started": "2026-12-23T06:00:00+00:00"
   },
   {
-   "title": "ইসরাইল",
-   "searches": 200,
-   "news": [
-    "ক্ষমতা ছাড়ার আগে ইরানে হামলার নির্দেশ দিয়েছিলেন নেতানিয়াহু!",
-    "ইসরায়েলিরা ‘প্রতারিত’ হয়েছে: ট্রাম্প-আইজেনকট বৈঠকের আগে দাবি নেতানিয়াহুর"
-   ],
-   "started": "2026-12-23T04:30:00+00:00"
-  },
-  {
-   "title": "রশ্মিকা মন্দানা",
-   "searches": 100,
-   "news": [
-    "চোট যেন পিছুই ছাড়ছে না রাশমিকার",
-    "‘চোট এখন জীবনের অঙ্গ’, ছবির প্রচারে খোঁড়াতে দেখা গেল রশ্মিকাকে! ফের আহত অভিনেত্রী?"
-   ],
-   "started": "2026-12-23T07:50:00+00:00"
-  },
-  {
-   "title": "ভ্রমণ",
-   "searches": 100,
-   "news": [],
-   "started": "2026-12-23T07:50:00+00:00"
-  },
-  {
    "title": "প্রার্থী",
-   "searches": 100,
+   "searches": 200,
    "news": [
     "৭৭ ইউনিয়নে বিএনপির সমর্থন পেলেন যারা",
     "মনোনয়ন নিয়ে আর্থিক লেনদেনের অভিযোগ"
    ],
    "started": "2026-12-23T06:00:00+00:00"
+  },
+  {
+   "title": "andy burnham",
+   "searches": 100,
+   "news": [
+    "Baroness Alison Lowe backs Burnham's House of Lords plan",
+    "Andy Burnham rejects peerage list to ‘set an example’ to Starmer"
+   ],
+   "started": "2026-12-23T08:00:00+00:00"
   },
   {
    "title": "গ্রিন কার্ড",
@@ -95,263 +98,237 @@
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 132838310,
-   "views_per_hour": 686997,
+   "views": 132908923,
+   "views_per_hour": 683681,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 130051114,
-   "views_per_hour": 416012,
+   "views": 130055086,
+   "views_per_hour": 414644,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 34882666,
-   "views_per_hour": 400427,
+   "views": 35013978,
+   "views_per_hour": 397187,
    "likes_per_1000_views": 9.1,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 15584928,
-   "views_per_hour": 128979,
+   "views": 15599879,
+   "views_per_hour": 128000,
    "likes_per_1000_views": 15.3,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13",
    "channel": "Techno Gamerz",
-   "views": 10175821,
-   "views_per_hour": 108602,
-   "likes_per_1000_views": 23.9,
+   "views": 10233691,
+   "views_per_hour": 108020,
+   "likes_per_1000_views": 23.8,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 2762576,
-   "views_per_hour": 43126,
+   "views": 2796822,
+   "views_per_hour": 42962,
    "likes_per_1000_views": 14.6,
    "comments_per_1000_views": 1.6
   },
   {
-   "title": "Triple R Asian League Watch Party With FACECAM | 7M Edition DAY 3",
-   "channel": "Triple R Esports ",
-   "views": 476399,
-   "views_per_hour": 36884,
-   "likes_per_1000_views": 52.6,
-   "comments_per_1000_views": 0.1
-  },
-  {
    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
    "channel": "ProBoiz 95",
-   "views": 6009378,
-   "views_per_hour": 36839,
+   "views": 6027212,
+   "views_per_hour": 36714,
    "likes_per_1000_views": 11.1,
    "comments_per_1000_views": 1.3
   },
   {
+   "title": "Triple R Asian League Watch Party With FACECAM | 7M Edition DAY 3",
+   "channel": "Triple R Esports ",
+   "views": 479305,
+   "views_per_hour": 34340,
+   "likes_per_1000_views": 52.5,
+   "comments_per_1000_views": 0.1
+  },
+  {
    "title": "নতুন EVO Gun একদম ফ্রিতে?! 😱🔥 | Free Fire",
    "channel": "Garena Free Fire Bangladesh",
-   "views": 1413793,
-   "views_per_hour": 21593,
+   "views": 1413969,
+   "views_per_hour": 21257,
    "likes_per_1000_views": 12.0,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 6022548,
-   "views_per_hour": 18106,
+   "views": 6040351,
+   "views_per_hour": 18103,
    "likes_per_1000_views": 5.0,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 7622941,
-   "views_per_hour": 15046,
+   "views": 7635096,
+   "views_per_hour": 15039,
    "likes_per_1000_views": 2.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 6592647,
-   "views_per_hour": 13832,
+   "views": 6617080,
+   "views_per_hour": 13853,
    "likes_per_1000_views": 3.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 3207380,
-   "views_per_hour": 13167,
+   "views": 3217561,
+   "views_per_hour": 13152,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 653382,
-   "views_per_hour": 12783,
-   "likes_per_1000_views": 7.5,
-   "comments_per_1000_views": 0.3
+   "views": 669559,
+   "views_per_hour": 12838,
+   "likes_per_1000_views": 7.4,
+   "comments_per_1000_views": 0.2
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 3311297,
-   "views_per_hour": 10046,
-   "likes_per_1000_views": 4.2,
+   "views": 3351261,
+   "views_per_hour": 10135,
+   "likes_per_1000_views": 4.1,
+   "comments_per_1000_views": 0.0
+  },
+  {
+   "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
+   "channel": "Chillout Official ",
+   "views": 2773839,
+   "views_per_hour": 9901,
+   "likes_per_1000_views": 1.4,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "KING Trailer Review | Yogi Bolta Hai",
    "channel": "YOGI BOLTA HAI",
-   "views": 1896824,
-   "views_per_hour": 9925,
+   "views": 1898069,
+   "views_per_hour": 9878,
    "likes_per_1000_views": 20.5,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "King Shahrukh Khan Trailer REVIEW | Deeksha Sharma",
    "channel": "Filmi Indian",
-   "views": 1868374,
-   "views_per_hour": 9853,
+   "views": 1869883,
+   "views_per_hour": 9807,
    "likes_per_1000_views": 13.6,
    "comments_per_1000_views": 3.3
   },
   {
-   "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
-   "channel": "Chillout Official ",
-   "views": 2724868,
-   "views_per_hour": 9762,
-   "likes_per_1000_views": 1.5,
-   "comments_per_1000_views": 0.0
-  },
-  {
    "title": "Cafe Firaaq | Trailer Releasing | Yumna Zaidi & Ahad Raza Mir | HUM TV",
    "channel": "HUM TV",
-   "views": 164241,
-   "views_per_hour": 8864,
+   "views": 173928,
+   "views_per_hour": 8887,
    "likes_per_1000_views": 13.4,
-   "comments_per_1000_views": 1.1
+   "comments_per_1000_views": 1.0
   },
   {
    "title": "Sheru Bhai কে মেরে দিলো কালো সেরু! তারপর যা ঘটলো.. | Indian Theft Auto Simulator Gameplay",
    "channel": "Pro Bangla Gamer",
-   "views": 2702232,
-   "views_per_hour": 8756,
+   "views": 2711295,
+   "views_per_hour": 8755,
    "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.0
   }
  ],
  "candidates": [
   {
-   "trend": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
-   "topic": "Ranbir Kapoor and Vicky Kaushal's cinematic showdown in Bhansali's epic",
-   "angle": "Box office clash and acting supremacy debate: Can Ranbir-Alia-Vicky's intense emotional drama outshine SRK's pure high-octane action in 'KING'?",
+   "trend": "মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune",
+   "topic": "Master's graduate achieving massive monthly income through self-learning via YouTube",
+   "angle": "Open with a hook about a Master's degree holder who skipped traditional jobs to build a 7-lakh taka monthly income solely using YouTube tutorials.",
+   "query": "Bangla Tribune YouTube income success story",
+   "kind": "achievement",
    "best_format": "short",
    "score": 92,
-   "audience": "Bollywood movie fans and pop-culture enthusiasts across BD and South Asia (Millions)",
-   "signals": "YouTube trending #2 with 130M+ views, 416K views/hour",
-   "why": "Bollywood debates generate our highest audience comments and watch times when framed as an exciting clash of stars.",
+   "audience": "Job seekers, university students, aspiring creators in Bangladesh",
+   "why": "High relevance to Bangladeshi youth looking for alternative career paths and online income inspiration.",
+   "risk": "low",
+   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "Six Teams Set to Battle for Supremacy in Free Fire Bangladesh Super League - The Daily Inqilab",
+   "topic": "Free Fire Bangladesh Super League esports tournament kick-off",
+   "angle": "Start with intense esports music and a hook about the top 6 teams clashing for supremacy in the Free Fire Bangladesh Super League.",
+   "query": "Free Fire Bangladesh Super League teams",
+   "kind": "achievement",
+   "best_format": "short",
+   "score": 35,
+   "audience": "Mobile gamers, esports fans, teens in Bangladesh",
+   "why": "Free Fire has a massive youth player base in Bangladesh, ensuring high engagement.",
+   "risk": "low",
+   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা",
+   "topic": "Critically acclaimed film 'Mahfil' releasing on YouTube after international film festival recognition",
+   "angle": "Hook viewers by revealing how an internationally recognized film festival winner is now breaking barriers by streaming directly on YouTube.",
+   "query": "Mahfil movie YouTube release international film festival",
+   "kind": "achievement",
+   "best_format": "short",
+   "score": 85,
+   "audience": "Movie buffs, independent film fans, digital content consumers",
+   "why": "Brings prestige cinema directly to a digital short-form audience interested in Bangladeshi arts.",
+   "risk": "low",
+   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "Ghorer Bioscope 2026: ২২ ডিসেম্বর সেরা কনটেন্ট ক্রিয়েটরের ট্রফি উঠবে কার হাতে? রইল মনোনয়নের তালিকা - TV9 Bangla",
+   "topic": "Ghorer Bioscope 2026 content creator award nominations and anticipation",
+   "angle": "Build suspense around who will lift the prestigious 'Ghorer Bioscope 2026' best content creator trophy among the top nominees.",
+   "query": "Ghorer Bioscope 2026 content creator nominees",
+   "kind": "achievement",
+   "best_format": "short",
+   "score": 82,
+   "audience": "Creator community, social media enthusiasts, pop-culture followers",
+   "why": "Celebrates regional content creators and drives curiosity about who wins the top honor.",
+   "risk": "low",
+   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "বর্ষসেরা স্মার্টফোন নির্বাচন নিয়ে বিতর্ক সৃষ্টি করেছেন জনপ্রিয় প্রযুক্তি ইউটিউবার। - Vietnam.vn",
+   "topic": "Popular tech YouTuber sparks massive public debate over smartphone of the year selection",
+   "angle": "Hook the tech audience with the raging debate online after a prominent tech reviewer's controversial pick for smartphone of the year.",
+   "query": "tech YouTuber smartphone of the year controversy",
+   "kind": "controversy",
+   "best_format": "short",
+   "score": 79,
+   "audience": "Tech enthusiasts, smartphone gadget buyers, geek community",
+   "why": "Tech debates always drive intense comment sections and community arguments.",
    "risk": "high",
+   "creator": true,
    "from_trends": true,
    "skipped": "political"
-  },
-  {
-   "trend": "ঘোড়া",
-   "topic": "Bangladesh Police importing elite trained horses worth crores from India",
-   "angle": "Oddity explainer: Why Bangladesh spends crores of taka to import specially trained Indian horses in an era of drones and armored vehicles.",
-   "best_format": "short",
-   "score": 88,
-   "audience": "Curious general audience and youth interested in unique national oddities and security trivia (500K+)",
-   "signals": "Google Trends breakout (200+ searches), high YouTube search suggestions for horse clips",
-   "why": "Oddity stories with local novelty match our channel's 1000+ view baseline and trigger strong curiosity clicks.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "রশ্মিকা মন্দানা",
-   "topic": "Rashmika Mandanna performing dangerous stunts despite repeated injuries",
-   "angle": "Stardom vs Pain: Rashmika's recurring injuries while shooting big-budget action films, igniting the debate on whether actors push physical limits too far.",
-   "best_format": "short",
-   "score": 50,
-   "audience": "South Indian and Bollywood film lovers, youth following Indian pop culture (2M+)",
-   "signals": "Google Trends (100+ searches), widespread regional media coverage of her recent public appearance with a limp",
-   "why": "Rashmika has massive name recognition in Bangladesh and a debate on dedication vs health hooks viewers emotionally.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "গ্রিন কার্ড",
-   "topic": "New stringent digital tracking rules for US Green Card and citizenship applicants",
-   "angle": "Explainer: The United States now demands 5 years of social media history and 10 years of email records for citizenship—what does this mean for applicants?",
-   "best_format": "short",
-   "score": 81,
-   "audience": "Immigration seekers, students, and educated urban youth interested in US visa regulations (1M+)",
-   "signals": "Google Trends (100+ searches), active YouTube search volume on Green Card rules",
-   "why": "Practical explainers on US visa and green card policy shifts capture immediate organic search curiosity in Bangladesh.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "Dakatiya Bashi | Official Trailer | Chorki Original Series | Tasnia Farin | Partho Sheikh | I Rafat",
-   "topic": "Tasnia Farin's bold, gritty avatar in the crime thriller 'Dakatiya Bashi'",
-   "angle": "Can dark realistic thriller series permanently replace traditional TV romantic dramas for Bangladeshi OTT dominance?",
-   "best_format": "short",
-   "score": 78,
-   "audience": "Bangladeshi OTT consumers, drama enthusiasts, and Tasnia Farin followers (500K+)",
-   "signals": "YouTube BD trending with 126K views and rapid engagement in the thriller category",
-   "why": "Local Bangla entertainment content with an edgy debate format drives strong localized watch time.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "gpt 6.2 cyber",
-   "topic": "OpenAI's surprise release of GPT-6.2 Cyber model",
-   "angle": "Sci-Fi reality explainer: Can an autonomous AI system truly secure the entire world's internet infrastructure, or does it create uncontrollable digital power?",
-   "best_format": "short",
-   "score": 75,
-   "audience": "Tech enthusiasts, programmers, university students, and AI curiosity followers (300K+)",
-   "signals": "Google Trends (500+ searches), global tech headlines featuring Sam Altman",
-   "why": "High-interest global tech breakthroughs deliver strong novelty if explained concisely in simple Bangla within 30 seconds.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "শ্রীনিবাস রামানুজন",
-   "topic": "The unproven mathematical genius of Srinivasa Ramanujan",
-   "angle": "Mind-bending mystery: The legendary genius who claimed a Hindu goddess whispered complex formulas in his dreams that modern quantum physics is only solving now.",
-   "best_format": "short",
-   "score": 72,
-   "audience": "Science, history, and mystery enthusiasts, students (300K+)",
-   "signals": "Top 15 trending on Bangla Wikipedia with steady organic traffic around National Mathematics Day",
-   "why": "Fascinating historical genius facts perform consistently well as evergreen shorts with near-zero copyright risk.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "আইশা খান (অভিনেত্রী)",
-   "topic": "Aisha Khan's fast rise from TV commercials to leading web series star",
-   "angle": "New Generation Talent: How Aisha Khan became the most searched new-age actress across Bangladeshi social media.",
-   "best_format": "short",
-   "score": 70,
-   "audience": "Bangladeshi youth and followers of trending OTT actors and web content (200K+)",
-   "signals": "Top trending biography search on Bangla Wikipedia (482 views yesterday)",
-   "why": "Capitalizing on sudden personal spikes on Wikipedia before other creator channels realize the search interest.",
-   "risk": "low",
-   "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Bangladesh Police importing elite trained horses worth crores from India"
+ "chosen": "Critically acclaimed film 'Mahfil' releasing on YouTube after international film festival recognition"
 }
