@@ -1,75 +1,5 @@
 [
  {
-  "t": "2026-12-22T08:58:12+00:00",
-  "run": "51016335776",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (771,641/h)",
-    "$100 Every Second You Survive 6 Stars (493,870/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (448,942/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (155,101/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (129,310/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T08:58:12+00:00",
-  "run": "51016335776",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "মাহিয়া মাহি (641)",
-    "পরীমনি (609)",
-    "বাংলা ভাষা (503)",
-    "বাংলাদেশ (495)",
-    "পায়ুসঙ্গম (417)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T08:58:12+00:00",
-  "run": "51016335776",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "jake fraser-mcgurk": 10,
-    "সংবাদ": 10,
-    "ভারত": 10,
-    "d3 tournament": 10,
-    "claude opus 5.6": 10,
-    "josh brown": 10,
-    "big bash": 10,
-    "thailand vs philippines": 10,
-    "cuet": 10,
-    "raja bherwani": 10
-   }
-  }
- },
- {
-  "t": "2026-12-22T08:58:16+00:00",
-  "run": "51016335776",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Creator slot: 31 recent headlines about Bangladeshi creators",
-  "detail": {
-   "headlines": [
-    "এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post",
-    "ফের সস্ত্রীক বাংলাদেশ সফরে আসছেন দাউদ কিম - The Daily Campus",
-    "ঈদে সস্ত্রীক বাংলাদেশে আসছেন দাউদ কিম - Jugantor",
-    "ইউটিউব ঘেঁটে বিশ্বের অন্যতম বিরল হাঙরের সন্ধান - bd-pratidin.com",
-    "মাস্টার্স পাস করে ইউটিউব দেখে চমক দেখালেন: এখন আয় ৭ লাখ টাকা - Bangla Tribune",
-    "টিভিতে আজকের খেলা - Dhaka Mail"
-   ]
-  }
- },
- {
   "t": "2026-12-22T08:58:17+00:00",
   "run": "51016335776",
   "step": "creators",
@@ -7983,6 +7913,34 @@
  {
   "t": "2026-12-23T11:14:28+00:00",
   "run": "51318142441",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T11:23:16+00:00",
+  "run": "51319908385",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T11:23:16+00:00",
+  "run": "51319908385",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T11:23:17+00:00",
+  "run": "51319908385",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-23T11:23:17+00:00",
+  "run": "51319908385",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
