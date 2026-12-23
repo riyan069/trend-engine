@@ -1,84 +1,5 @@
 [
  {
-  "t": "2026-12-22T14:52:09+00:00",
-  "run": "51087568441",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-22T14:52:10+00:00",
-  "run": "51087568441",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "sri lanka vs india (50,000+)",
-    "সরকার (1,000+)",
-    "সন্তান (1,000+)",
-    "dasun shanaka (200+)",
-    "lauren boebert (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T14:52:10+00:00",
-  "run": "51087568441",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (748,289/h)",
-    "$100 Every Second You Survive 6 Stars (464,074/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (440,079/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (147,458/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (124,851/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T14:52:10+00:00",
-  "run": "51087568441",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "মাহিয়া মাহি (641)",
-    "পরীমনি (609)",
-    "বাংলা ভাষা (503)",
-    "বাংলাদেশ (495)",
-    "পায়ুসঙ্গম (417)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T14:52:10+00:00",
-  "run": "51087568441",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "sri lanka vs india": 10,
-    "সরকার": 10,
-    "সন্তান": 10,
-    "dasun shanaka": 10,
-    "lauren boebert": 10,
-    "যুবলীগ": 10,
-    "catherine pollard": 3,
-    "mers virus china": 1,
-    "shivam dube": 10,
-    "actor raja bherwani": 2
-   }
-  }
- },
- {
   "t": "2026-12-22T14:58:10+00:00",
   "run": "51087568441",
   "step": "analyse",
@@ -7894,6 +7815,41 @@
  {
   "t": "2026-12-23T17:33:33+00:00",
   "run": "51395529964",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T17:42:54+00:00",
+  "run": "51397350037",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T17:42:54+00:00",
+  "run": "51397350037",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T17:42:54+00:00",
+  "run": "51397350037",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 487 views in total"
+ },
+ {
+  "t": "2026-12-23T17:42:54+00:00",
+  "run": "51397350037",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-23T17:42:54+00:00",
+  "run": "51397350037",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
