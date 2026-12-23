@@ -1,56 +1,52 @@
 {
- "checked": "2026-12-22T08:05:46+00:00",
+ "checked": "2026-12-23T08:00:10+00:00",
  "playbook": {
-  "summary": "Right now, viral content in the region is dominated by high-stakes curiosity challenges, extreme visual comparisons, and dramatic moral or relatable everyday scenarios. These videos trigger intense instant curiosity, fear of missing out, or protective empathy rather than relying solely on informational updates. They hook the audience in under two seconds through direct open-ended tension or immediate conflict before delivering a satisfying visual or narrative payoff.",
+  "summary": "Currently, viral content in Bangladesh is dominated by high-energy movie trailers, cinematic drama shorts, and rapid-fire curiosity hooks with emotional emojis. These successful videos rely heavily on strong visual storytelling, extreme expressions, and instant tension-building hooks within the first 3 seconds. Faceless channels can easily replicate these patterns by using high-contrast photo slideshows, compelling kinetic captions, and localized narrative curiosity.",
   "title_formulas": [
-   "[বিপজ্জনক/অস্বাভাবিক বস্তু] বনাম [চরম বাধা]: কে জিতবে? 😱",
-   "ভুল করেও [সাধারণ কাজ] করবেন না, নইলে...! 🚨",
-   "সবাই ভেবেছিল [দুর্বল ব্যক্তি/বিষয়], কিন্তু শেষে যা হলো... 🤯",
-   "কী হবে যদি [দুটি অসম্ভব বিষয়] মুখোমুখি ধাক্কা খায়? 💥",
-   "[অসম্ভব ঘটনা] ঘটলে কি আপনি বাঁচতে পারবেন? ⚠️",
-   "মাত্র [সংখ্যা] সেকেন্ডে [চরম ফলাফল]! বিশ্বাস হবে না 😳",
-   "[বিখ্যাত চরিত্র/প্রাণী] বনাম [অন্য চরিত্র]: কার শক্তি বেশি? 🔥"
+   "[বিষয় বা ব্যক্তি] নিয়ে এই সত্যিটা জানলে চমকে যাবেন! 😱",
+   "[ব্যক্তি/দল] এর কান্ডে সবাই অবাক! 🔥",
+   "[বিষয়] এর আসল রহস্য কী? 🤯",
+   "[তারকা/চরিত্র] এর এই রূপ আগে কেউ দেখেনি! 💔",
+   "কেন হঠাৎ ভাইরাল হলো [বিষয়]? 😭",
+   "জেনে নিন [বিষয়] সম্পর্কে ৩টি অজানা তথ্য! ⚡"
   ],
   "hook_patterns": [
-   "তীব্র দ্বিধা ও বিপদের প্রশ্ন দিয়ে শুরু: 'রাত দেড়টায় নির্জন রাস্তায় এই দৃশ্য দেখলে গাড়ি থামাবেন, নাকি পালাবেন?'",
-   "চরম হাইপোথিসিস বা বৈজ্ঞানিক কৌতূহল: 'কী হবে যদি চলমান ট্রেনের গতিতে দুটি বুলেট মুখোমুখি সংঘর্ষ ঘটায়?'",
-   "আন্ডারডগ বা প্রতিশোধের গল্প: 'সবাই ওকে দুর্বল ভেবে অপমান করেছিল, কিন্তু এক সেকেন্ডেই পুরো দৃশ্য বদলে গেল!'",
-   "তুলনামূলক চ্যালেঞ্জ: 'বিশ্বের সবচেয়ে শক্তিশালী কামড় কি এই পাথরের মতো খুলি গুঁড়িয়ে দিতে পারবে?'",
-   "সতর্কবার্তা বা নিষিদ্ধ ভুল: 'এই সাধারণ ভুলটি আপনিও প্রতিদিন করছেন, যার পরিণতি হতে পারে ভয়াবহ!'",
-   "কাউন্টডাউন বা সময়সীমার চাপ: 'প্রতি সেকেন্ডে বিপদ বাড়ছে, শেষ পর্যন্ত কে টিকে থাকবে?'"
+   "অবাক করার মতো প্রশ্ন দিয়ে শুরু: 'জানেন কি [বিষয়] আসলে কী লুকিয়ে রেখেছে?' - উদাহরণ: 'জানেন কি এই খেলোয়াড় কেন হঠাৎ মাঠ ছাড়লেন?'",
+   "বিস্ময়সূচক শব্দ বা ইমোজি দিয়ে সরাসরি টেনশন তৈরি: 'অবশ্যই শেষ পর্যন্ত দেখুন! 😱' - উদাহরণ: 'শেষ মুহূর্তের এই টুইস্ট কেউ আশা করেনি!'",
+   "তীব্র আবেগ বা কৌতূহল জাগানো বাক্য: 'সবাই ভেবেছিল শেষ, কিন্তু তারপর...' - উদাহরণ: 'সবাই ভেবেছিল ম্যাচ শেষ, ঠিক তখনই ঘটলো এক অদ্ভুত কান্ড!'",
+   "বিতর্ক বা গোপনীয়তার আভাস: 'গোপন এই তথ্যটি কেউ জানে না!' - উদাহরণ: 'এই তারকার গোপন অতীত যা কেউ কখনো দেখেনি!'",
+   "সরাসরি দর্শকের সাথে কথা বলা: 'আপনি কি কখনো লক্ষ্য করেছেন?' - উদাহরণ: 'আপনি কি জানেন এই অদ্ভুত ঘটনার আসল কারণ কী?'"
   ],
   "hot_topic_types": [
-   "চরম কামড় শক্তি বা প্রাণীদের ক্ষমতার বৈজ্ঞানিক তুলনা (Bite force / Animal comparisons)",
-   "হাইপোথিটিক্যাল সায়েন্স ও ৩ডি সিমুলেশন ('What If' scenarios with physics/bullets/explosions)",
-   "রোড সেফটি, ক্রাইম সচেতনতা ও নাটকীয় সারভাইভাল টিপস",
-   "দৈনন্দিন জীবনের মজার ভুল বা আকস্মিক চমক (Everyday relatable twists)",
-   "অবিশ্বাস্য আর্ট, ক্লে-মডেলিং বা সন্তোষজনক নির্মাণ রূপান্তর (Satisfying craft & transformations)",
-   "গেমিং ড্রামা ও টানটান উত্তেজনার সারভাইভাল চ্যালেঞ্জ (Roblox / Minecraft / GTA Style tests)",
-   "অত্যাশ্চর্য বিশ্বরেকর্ড বা বিরল ঐতিহাসিক তথ্য (Human limits / Rare historical facts)",
-   "পপ কালচার ও মেগা মুভি ট্রেইলারের গোপন ফ্রেম ও ডিটেইলস ব্রেকডাউন"
+   "বলিউড ও আঞ্চলিক সিনেমার এক্সক্লুসিভ ট্রেইলার ও আপডেট",
+   "স্কুল ও ক্লাসরুমের মজার প্র্যাঙ্ক এবং ইমোশনাল নাটক",
+   "ভাইরাল সেলিব্রেটি গসিপ ও পপ কালচার ট্রেন্ড",
+   "অদ্ভূত এবং বিরল ঘটনা বা অ্যানিমেশন স্টোরি",
+   "ক্রীড়া জগতের নাটকীয় মুহূর্ত ও রেকর্ড",
+   "মজার কমিক চরিত্র ও মিনি ভ্লগ স্টোরি",
+   "ঐতিহাসিক বা অদ্ভুত তথ্যভিত্তিক সংক্ষিপ্ত শর্টস"
   ],
-  "best_short_seconds": 23,
+  "best_short_seconds": 45,
   "comment_triggers": [
-   "ভিডিওর শেষে দর্শকদের কাছে সরাসরি রায় বা বাজি ধরা চাওয়া ('আপনি হলে কী করতেন? নিচে কমেন্ট করুন')",
-   "স্পষ্ট বিতর্ক বা অমীমাংসিত দ্বন্দ্ব তৈরি রাখা ('টি-রেক্স বনাম কুমির—আসল রাজা কে?')",
-   "ভিডিওতে একটি সামান্য কিন্তু স্পষ্ট ভুল বা অপ্রত্যাশিত দৃশ্য রাখা যা দর্শকরা শুধরে দিতে বাধ্য হয়",
-   "তীব্র আবেগ ও সমবেদনা উস্কে দেওয়া (অন্যায় আচরণ বা বুলিংয়ের বিরুদ্ধে দর্শকদের ক্ষোভ প্রকাশ)"
+   "ভিডিওর শেষে একটি অপ্রত্যাশিত টুইস্ট রেখে দর্শকের মতামত জানতে চাওয়া",
+   "পরিচিত নস্টালজিক বা আবেগী মুহূর্ত তৈরি করা যা দর্শকের ব্যক্তিগত স্মৃতি জাগিয়ে তোলে",
+   "বিতর্কিত বা অপ্রত্যাশিত দৃশ্য রেখে দর্শককে কমেন্টে নিজেদের অনুমান করতে বাধ্য করা"
   ],
   "do": [
-   "ভিডিওর প্রথম দেড় সেকেন্ডে কোনো ভূমিকা ছাড়া সরাসরি মূল সংঘাত বা কৌতূহলমূলক প্রশ্ন ছুড়ে দিন।",
-   "খবর শোনানোর ভঙ্গির বদলে ভিজ্যুয়াল হিস্ট্রি বা স্টোরিটেলিং ভয়েস-ওভার ব্যবহার করুন।",
-   "স্ক্রিনের প্রতি ২-৩ সেকেন্ডে দ্রুত প্যান, জুম এবং বোল্ড টেক্সট ট্রানজিশন রাখুন যাতে স্ক্রল থামে।",
-   "ভিডিওর দৈর্ঘ্য ২০ থেকে ৩০ সেকেন্ডের মধ্যে সীমাবদ্ধ রেখে ওয়াচ পার্সেন্টেজ ১০০% এর উপরে নেওয়ার চেষ্টা করুন।",
-   "শিরোনামে ক্লিকবেইট নয়, তীব্র কৌতূহল এবং ফলাফল দেখার তাগিদ তৈরি করুন।",
-   "অডিওতে ট্রেন্ডিং সাউন্ড এফেক্টস ও টেনশন-বিল্ডিং ব্যাকগ্রাউন্ড স্কোর ব্যবহার করুন।"
+   "টাইটেলে শক্তিশালী আবেগপ্রবণ শব্দ এবং ইমোজি ব্যবহার করুন",
+   "প্রথম ৩ সেকেন্ডের মধ্যে একটি জোরালো ভিজ্যুয়াল বা টেক্সট হুক রাখুন",
+   "ভিডিওর দৈর্ঘ্য ৩০ থেকে ৫০ সেকেন্ডের মধ্যে সীমিত রাখুন",
+   "বাংলাদেশের দর্শকদের পরিচিত এবং ট্রেন্ডিং বিষয়গুলো বেছে নিন",
+   "ক্লিয়ার এবং ডায়নামিক ফন্ট ব্যবহার করে ভিডিওতে আকর্ষক ক্যাপশন দিন",
+   "দর্শককে কমেন্ট করার জন্য একটি সহজ প্রশ্ন বা কৌতূহল দিয়ে ভিডিও শেষ করুন"
   ],
   "avoid": [
-   "সরাসরি গতানুগতিক ক্রিকেট বা স্পোর্টস নিউজ বুলেটিন তৈরি করা যা দর্শকরা যেকোনো সাধারণ নিউজ সাইটেই পেয়ে যায়।",
-   "স্ক্রিনে শুধু স্থির ছবি ও ফ্ল্যাট নিউজকাস্টার স্টাইলের বোরিং ভয়েস-ওভার দেওয়া।",
-   "ভিডিওর শুরুতে হাইপ বা হুক ছাড়া ধীরে ধীরে পটভূমি ব্যাখ্যা করা।",
-   "সাধারণ সাধারণ তথ্যের শিরোনাম যেখানে কোনো আবেগ, সংঘাত বা প্রশ্ন নেই।"
+   "রাজনৈতিক বা সংবেদনশীল বিষয়বস্তু নিয়ে আলোচনা করা",
+   "ধীরগতির এবং অতিরিক্ত লম্বা ইন্ট্রো দেওয়া যা দর্শকদের বোর করে",
+   "জটিল বা অচেনা আন্তর্জাতিক বিষয় নিয়ে ভিডিও তৈরি করা যা স্থানীয় দর্শকরা বোঝে না",
+   "ফ্যাকাশে বা কম কনট্রাস্টের থাম্বনেল ও ভিজ্যুয়াল ব্যবহার করা"
   ],
-  "our_gap": "আমাদের ভিডিওগুলো শুধুই সাধারণ খবরের আপডেট দেয়, যেখানে ভাইরাল ভিডিওগুলো দর্শকদের মনে তীব্র কৌতূহল, ভয় বা চরম আবেগের ধাক্কা দিয়ে শুরুতেই স্ক্রল থামিয়ে দেয়।"
+  "our_gap": "আমাদের ভিডিওগুলো সাধারণত অনেক বেশি ইনফরমেশন-হেভি এবং কম আবেগী ও স্টোরি-ড্রাইভেন, যেখানে ভাইরাল ভিডিওগুলোতে শক্তিশালী হুক, দ্রুতগতির ভিজ্যুয়াল এডিটিং এবং তাৎক্ষণিক ইমোশনাল ট্রিগার ব্যবহার করা হয়।"
  },
  "top": [
   {
@@ -58,120 +54,120 @@
    "channel": "Red Chillies Entertainment",
    "format": "long",
    "seconds": 225,
-   "views": 131288386,
-   "views_per_hour": 775284
-  },
-  {
-   "title": "Baby's Reaction When Grandma Walks In 😍 SO Precious!  #cutebaby  #shorts",
-   "channel": "Our Everyday",
-   "format": "short",
-   "seconds": 16,
-   "views": 36919830,
-   "views_per_hour": 520317
-  },
-  {
-   "title": "$100 Every Second You Survive 6 Stars",
-   "channel": "MrBeast Gaming",
-   "format": "long",
-   "seconds": 900,
-   "views": 31486981,
-   "views_per_hour": 499039
+   "views": 132832162,
+   "views_per_hour": 687362
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
    "format": "long",
    "seconds": 213,
-   "views": 129950681,
-   "views_per_hour": 450287
+   "views": 130050771,
+   "views_per_hour": 416160
+  },
+  {
+   "title": "$100 Every Second You Survive 6 Stars",
+   "channel": "MrBeast Gaming",
+   "format": "long",
+   "seconds": 900,
+   "views": 34877369,
+   "views_per_hour": 400880
+  },
+  {
+   "title": "Fashion से कोई compromise नहीं 😜🤪 Comedy Shorts #comedy #funny #viral #trending #shorts",
+   "channel": "Keshav Shashi Vlogs",
+   "format": "short",
+   "seconds": 71,
+   "views": 33442881,
+   "views_per_hour": 366144
+  },
+  {
+   "title": "Simran visits Mam’s Home🏡|Simranshorts| #shorts #school #school #schoollife #comedy #funny #sad",
+   "channel": " Simran shorts",
+   "format": "short",
+   "seconds": 81,
+   "views": 25089458,
+   "views_per_hour": 342551
+  },
+  {
+   "title": "Simran set a trap💔(Part-2)|SimranMakhija| #shorts #school #schoollife #comedy #funny #sad #viral",
+   "channel": "Simran Makhija",
+   "format": "short",
+   "seconds": 76,
+   "views": 18968563,
+   "views_per_hour": 337243
   },
   {
    "title": "They mocked the new girl at the dojo... big mistake #shorts #karate #karma",
    "channel": "Karma Class",
    "format": "short",
    "seconds": 42,
-   "views": 26028726,
-   "views_per_hour": 387953
+   "views": 30129592,
+   "views_per_hour": 331097
+  },
+  {
+   "title": "पैसा Double 😂 Part 4 #anandraja #comedy #funny #shorts",
+   "channel": "Anand raja official",
+   "format": "short",
+   "seconds": 179,
+   "views": 21304307,
+   "views_per_hour": 280383
   },
   {
    "title": "Which Beast Can Crush a Rhino Skull?! #shorts",
    "channel": "OOWZA",
    "format": "short",
    "seconds": 26,
-   "views": 16834805,
-   "views_per_hour": 289779
+   "views": 17366472,
+   "views_per_hour": 211781
   },
   {
-   "title": "FAIL!🤣😭 - Jasmin and James #blooper #funny #couple #shorts",
-   "channel": "Jasmin and James",
+   "title": "WARPED WALL compilation 🤯 #shorts",
+   "channel": "Green Twins",
    "format": "short",
-   "seconds": 23,
-   "views": 19246512,
-   "views_per_hour": 284771
+   "seconds": 16,
+   "views": 18478495,
+   "views_per_hour": 210364
+  },
+  {
+   "title": "Everyone rushing onstage vs Dani still serving 😭 #katseye #daniela #shorts",
+   "channel": "Unfiltered Idols",
+   "format": "short",
+   "seconds": 20,
+   "views": 14106727,
+   "views_per_hour": 205996
+  },
+  {
+   "title": "THAT WANNABE COOL GUY #shorts #school #comedy #funny #fun #explore #relatable #schoollife #aura",
+   "channel": "Baccha Mat Bolna",
+   "format": "short",
+   "seconds": 110,
+   "views": 13280829,
+   "views_per_hour": 193674
   },
   {
    "title": "Cow Ruined Her Cooking! #shorts #MiniatureClay #StopMotion #claymation",
    "channel": "Mini Mitti Ghar",
    "format": "short",
    "seconds": 20,
-   "views": 14363965,
-   "views_per_hour": 264507
+   "views": 14731927,
+   "views_per_hour": 188360
   },
   {
-   "title": "Raat 1:30, Sunsaan Sadak: Gaadi Rokoge Ya 112 Karoge? #shorts",
-   "channel": "Kaagaz Lab",
+   "title": "This was Gnarly! 😩 #katseye #funny #shorts",
+   "channel": "Double Trouble Squad",
    "format": "short",
-   "seconds": 85,
-   "views": 14299487,
-   "views_per_hour": 189176
+   "seconds": 19,
+   "views": 12482360,
+   "views_per_hour": 182687
   },
   {
-   "title": "When Mama’s kids come home! 😂❤|| Gulshan Kalra #shorts #funny #viral",
-   "channel": "Gulshan Kalra",
+   "title": "😱Wait for the Look🤌🏻❤️#haircut #haircolor #shorts #trending  #hairstyle #hair #viral #reels #yt",
+   "channel": "Abhishek Harswal ",
    "format": "short",
-   "seconds": 60,
-   "views": 8695145,
-   "views_per_hour": 175331
-  },
-  {
-   "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
-   "channel": "PVR",
-   "format": "long",
-   "seconds": 199,
-   "views": 15137557,
-   "views_per_hour": 156357
-  },
-  {
-   "title": "Cave World...⛰️ #shorts #roblox #viral",
-   "channel": "Noobified",
-   "format": "short",
-   "seconds": 163,
-   "views": 4422670,
-   "views_per_hour": 149487
-  },
-  {
-   "title": "SNARE Just Ended COBRA 😳 #Shorts #battlebots #robotcombat #robotfight",
-   "channel": "Steel Clash Arena",
-   "format": "short",
-   "seconds": 16,
-   "views": 9839198,
-   "views_per_hour": 147687
-  },
-  {
-   "title": "Milo Roblox Stories LIVE 🔴 New Story Every Few Minutes! #shorts #shortslive #roblox",
-   "channel": "Parallel Labs",
-   "format": "short",
-   "seconds": 0,
-   "views": 1394444,
-   "views_per_hour": 146190
-  },
-  {
-   "title": "Which Bird can Squash a Melon?! 🍇 #shorts",
-   "channel": "Extinct League",
-   "format": "short",
-   "seconds": 26,
-   "views": 11440661,
-   "views_per_hour": 139366
+   "seconds": 47,
+   "views": 4784492,
+   "views_per_hour": 176471
   }
  ]
 }

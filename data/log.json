@@ -1,278 +1,5 @@
 [
  {
-  "t": "2026-12-22T04:26:44+00:00",
-  "run": "50971914988",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T04:26:44+00:00",
-  "run": "50971914988",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T04:26:44+00:00",
-  "run": "50971914988",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 187 views in total"
- },
- {
-  "t": "2026-12-22T04:26:44+00:00",
-  "run": "50971914988",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-22T04:26:44+00:00",
-  "run": "50971914988",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T04:35:57+00:00",
-  "run": "50973257735",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T04:35:57+00:00",
-  "run": "50973257735",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T04:35:57+00:00",
-  "run": "50973257735",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 139 views in total"
- },
- {
-  "t": "2026-12-22T04:35:57+00:00",
-  "run": "50973257735",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-22T04:35:57+00:00",
-  "run": "50973257735",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T04:45:08+00:00",
-  "run": "50974608169",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T04:45:08+00:00",
-  "run": "50974608169",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T04:45:08+00:00",
-  "run": "50974608169",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 12 recent videos: 4,202 views in total"
- },
- {
-  "t": "2026-12-22T04:45:08+00:00",
-  "run": "50974608169",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-22T04:45:08+00:00",
-  "run": "50974608169",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T04:54:00+00:00",
-  "run": "50975961161",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T04:54:00+00:00",
-  "run": "50975961161",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T04:54:00+00:00",
-  "run": "50975961161",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-22T04:54:00+00:00",
-  "run": "50975961161",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T05:02:39+00:00",
-  "run": "50977251424",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T05:02:39+00:00",
-  "run": "50977251424",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T05:02:40+00:00",
-  "run": "50977251424",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 2,206 views in total"
- },
- {
-  "t": "2026-12-22T05:02:40+00:00",
-  "run": "50977251424",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-22T05:02:40+00:00",
-  "run": "50977251424",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T05:11:37+00:00",
-  "run": "50978558196",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T05:11:37+00:00",
-  "run": "50978558196",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T05:11:38+00:00",
-  "run": "50978558196",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 9 views in total"
- },
- {
-  "t": "2026-12-22T05:11:38+00:00",
-  "run": "50978558196",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-22T05:11:38+00:00",
-  "run": "50978558196",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T05:20:56+00:00",
-  "run": "50979943893",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T05:20:56+00:00",
-  "run": "50979943893",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T05:20:57+00:00",
-  "run": "50979943893",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-22T05:20:57+00:00",
-  "run": "50979943893",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T05:29:52+00:00",
-  "run": "50981354011",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T05:29:52+00:00",
-  "run": "50981354011",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T05:29:52+00:00",
-  "run": "50981354011",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 255 views in total"
- },
- {
-  "t": "2026-12-22T05:29:52+00:00",
-  "run": "50981354011",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-22T05:29:53+00:00",
-  "run": "50981354011",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T05:38:43+00:00",
-  "run": "50982727627",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-22T05:38:43+00:00",
   "run": "50982727627",
   "step": "setup",
@@ -7770,6 +7497,394 @@
  {
   "t": "2026-12-23T07:51:23+00:00",
   "run": "51280003718",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T08:00:10+00:00",
+  "run": "51281523350",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T08:00:10+00:00",
+  "run": "51281523350",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T08:00:24+00:00",
+  "run": "51281523350",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T08:05:42+00:00",
+  "run": "51281523350",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T08:06:43+00:00",
+  "run": "51281523350",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T08:06:52+00:00",
+  "run": "51281523350",
+  "step": "playbook",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 8746 tokens in, 911 out"
+ },
+ {
+  "t": "2026-12-23T08:06:52+00:00",
+  "run": "51281523350",
+  "step": "learn",
+  "level": "info",
+  "msg": "Studied 75 viral videos: Currently, viral content in Bangladesh is dominated by high-energy movie trailers, cinematic drama shorts, and rapid-fire curiosity hooks with emotional emojis. These successful videos rely heavily on",
+  "detail": {
+   "gap": "আমাদের ভিডিওগুলো সাধারণত অনেক বেশি ইনফরমেশন-হেভি এবং কম আবেগী ও স্টোরি-ড্রাইভেন, যেখানে ভাইরাল ভিডিওগুলোতে শক্তিশালী হুক, দ্রুতগতির ভিজ্যুয়াল এডিটিং এবং তাৎক্ষণিক ইমোশনাল ট্রিগার ব্যবহার করা হয়।"
+  }
+ },
+ {
+  "t": "2026-12-23T08:06:52+00:00",
+  "run": "51281523350",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-23T08:06:52+00:00",
+  "run": "51281523350",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "আসাদুজ্জামান খাঁন কামাল (500+)",
+    "gpt 6.2 cyber (500+)",
+    "স্বাধীনতার ঘোষণা (500+)",
+    "ঘোড়া (200+)",
+    "শ্রমিক (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T08:06:53+00:00",
+  "run": "51281523350",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (686,997/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (416,012/h)",
+    "$100 Every Second You Survive 6 Stars (400,427/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (128,979/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (108,602/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T08:06:53+00:00",
+  "run": "51281523350",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বুলু ফিল্ম (832)",
+    "পরীমনি (634)",
+    "বাংলা ভাষা (597)",
+    "বাংলাদেশ (595)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (563)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T08:06:53+00:00",
+  "run": "51281523350",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "আসাদুজ্জামান খাঁন কামাল": 3,
+    "gpt 6.2 cyber": 4,
+    "স্বাধীনতার ঘোষণা": 10,
+    "ঘোড়া": 10,
+    "শ্রমিক": 10,
+    "ইসরাইল": 10,
+    "রশ্মিকা মন্দানা": 10,
+    "ভ্রমণ": 10,
+    "প্রার্থী": 10,
+    "গ্রিন কার্ড": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-23T08:12:54+00:00",
+  "run": "51281523350",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-23T08:19:04+00:00",
+  "run": "51281523350",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-23T08:20:17+00:00",
+  "run": "51281523350",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7450 tokens in, 1506 out"
+ },
+ {
+  "t": "2026-12-23T08:20:17+00:00",
+  "run": "51281523350",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Bangladesh Police importing elite trained horses worth crores from India\" (score 88, trend: ঘোড়া)"
+ },
+ {
+  "t": "2026-12-23T08:20:18+00:00",
+  "run": "51281523350",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "পুলিশের জন্য ভারত থেকে আনা হলো কোটি টাকার ১২ প্রশিক্ষিত ঘোড়া - প্রথম আলো",
+    "পুলিশের জন্য ভারত থেকে ১২টি প্রশিক্ষিত ঘোড়া আমদানি - SAMAKAL",
+    "বাংলাদেশ পুলিশের জন্য ভারত থেকে আনা হলো ১২টি প্রশিক্ষিত ঘোড়া - The Business Standard",
+    "কোটি টাকা দামের ১২ ঘোড়া এলো ভারত থেকে - The Daily Ittefaq",
+    "বেনাপোলে রাতে ভারত থেকে এলো ১২ ঘোড়া - Jugantor"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T08:20:18+00:00",
+  "run": "51281523350",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Bangladesh Police importing elite trained horses worth crores from India\" for a short video (score 88)",
+  "detail": {
+   "why": "Oddity stories with local novelty match our channel's 1000+ view baseline and trigger strong curiosity clicks.",
+   "audience": "Curious general audience and youth interested in unique national oddities and security trivia (500K+)"
+  }
+ },
+ {
+  "t": "2026-12-23T08:20:18+00:00",
+  "run": "51281523350",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- পুলিশের জন্য ভারত থেকে আনা হলো কোটি টাকার ১২ প্রশিক্ষিত ঘোড়া - প্রথম আলো (প্রথম আলো, Wed, 23 Dec 2026)\n- পুলিশের জন্য ভারত থেকে ১২টি প্রশিক্ষিত ঘোড়া আমদানি - SAMAKAL (SAMAKAL, Wed, 23 Dec 2026)\n- বাংলাদেশ পুলিশের জন্য ভারত থেকে আনা হলো ১২টি প্রশিক্ষিত ঘোড়া - The Business Standard (The Business Standard, Wed, 23 Dec 2026)\n- কোটি টাকা দামের ১২ ঘোড়া এলো ভারত থেকে - The Daily Ittefaq (The Daily Ittefaq, Wed, 23 Dec 2026)\n- বেনাপোলে রাতে ভারত থেকে এলো ১২ ঘোড়া - Jugantor (Jugantor, Wed, 23 Dec 2026)\n- ভারত থেকে বেনাপোল দিয়ে এলো কোটি টাকা দামের ১২টি প্রশিক্ষণপ্রাপ্ত ঘোড়া - Dhakatimes24 (Dhakatimes24, Wed, 23 Dec 2026)\n- ভারত থেকে এলো পুলিশের জন্য প্রশিক্ষিত ১২টি ঘোড়া - Ekushey TV (Ekushey TV, Wed, 23 Dec 2026)\n-"
+  }
+ },
+ {
+  "t": "2026-12-23T08:20:18+00:00",
+  "run": "51281523350",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "ঘোড়া",
+    "ঘোড়ার নাচ",
+    "ঘোড়ার ভিডিও",
+    "ঘোড়া ঘোড়া",
+    "ঘোড়ার গাড়ি",
+    "ঘোড়ার ডিম",
+    "ঘোড়া কাটুন",
+    "ঘোড়া খেলা",
+    "ঘোড়ার",
+    "ঘোড়া দৌড়",
+    "bangladesh police horse",
+    "armed police battalion bangladesh",
+    "additional dig of bangladesh police"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T08:20:29+00:00",
+  "run": "51281523350",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T08:20:56+00:00",
+  "run": "51281523350",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T08:21:37+00:00",
+  "run": "51281523350",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T08:21:41+00:00",
+  "run": "51281523350",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T08:22:02+00:00",
+  "run": "51281523350",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T08:22:49+00:00",
+  "run": "51281523350",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4247 tokens in, 936 out"
+ },
+ {
+  "t": "2026-12-23T08:22:49+00:00",
+  "run": "51281523350",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Bangladesh Police Horse কেন ভারত থেকে আনা হলো?"
+  }
+ },
+ {
+  "t": "2026-12-23T08:24:41+00:00",
+  "run": "51281523350",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-23T08:24:43+00:00",
+  "run": "51281523350",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-23T08:25:27+00:00",
+  "run": "51281523350",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T08:26:04+00:00",
+  "run": "51281523350",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T08:26:47+00:00",
+  "run": "51281523350",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T08:26:49+00:00",
+  "run": "51281523350",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4732 tokens in, 140 out"
+ },
+ {
+  "t": "2026-12-23T08:26:49+00:00",
+  "run": "51281523350",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 267
+   },
+   "approved": {
+    "0": [
+     "pb206140",
+     "pb386858",
+     "pb172756"
+    ],
+    "1": [
+     "pb93008",
+     "pb132069"
+    ],
+    "2": [
+     "pb19627",
+     "pb2165",
+     "pb3134"
+    ],
+    "3": [
+     "pb36510",
+     "pb387491",
+     "pb21782",
+     "pb6387"
+    ],
+    "4": [
+     "pb386858",
+     "pb273289",
+     "pb132996"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-23T08:27:16+00:00",
+  "run": "51281523350",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (29s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-23T08:27:31+00:00",
+  "run": "51281523350",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 28.5s"
+ },
+ {
+  "t": "2026-12-23T08:27:31+00:00",
+  "run": "51281523350",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 29 seconds, 14.4 MB"
+ },
+ {
+  "t": "2026-12-23T08:27:34+00:00",
+  "run": "51281523350",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-23T08:30:00+00:00"
+ },
+ {
+  "t": "2026-12-23T08:27:34+00:00",
+  "run": "51281523350",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
