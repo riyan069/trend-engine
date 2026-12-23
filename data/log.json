@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-22T15:14:34+00:00",
-  "run": "51092680038",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "sri lanka vs india": 10,
-    "সরকার": 10,
-    "dasun shanaka": 10,
-    "lauren boebert": 10,
-    "যুবলীগ": 10,
-    "actor raja bherwani": 2,
-    "catherine pollard": 3,
-    "arshdeep singh": 10,
-    "shivam dube": 10,
-    "oppo a7 ultra": 10
-   }
-  }
- },
- {
-  "t": "2026-12-22T15:14:34+00:00",
-  "run": "51092680038",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-22T15:14:55+00:00",
-  "run": "51092680038",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-22T15:15:35+00:00",
-  "run": "51092680038",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-22T15:15:35+00:00",
   "run": "51092680038",
   "step": "analyse",
@@ -7817,6 +7775,34 @@
  {
   "t": "2026-12-23T18:36:50+00:00",
   "run": "51408535971",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T18:45:54+00:00",
+  "run": "51410295859",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T18:45:54+00:00",
+  "run": "51410295859",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T18:45:54+00:00",
+  "run": "51410295859",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-23T18:45:54+00:00",
+  "run": "51410295859",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
