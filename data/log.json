@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-22T15:16:01+00:00",
-  "run": "51092680038",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"India vs Sri Lanka T20 series tactical showdown\" for a short video (score 85)",
-  "detail": {
-   "why": "Cricket matches between major subcontinental teams always guarantee high search volume and passionate viewership in Bangladesh.",
-   "audience": "Cricket-loving youth in Bangladesh, estimated audience of 150,000+"
-  }
- },
- {
-  "t": "2026-12-22T15:16:01+00:00",
-  "run": "51092680038",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- India vs Sri Lanka 1st T20 Live: Starting XI, Predictions, & Where to Watch - Heavy.com (Heavy.com, Tue, 22 Dec 2026)\n- December 24, 2026: India vs Sri Lanka Cricket Prediction Market - Robinhood (Robinhood, Tue, 22 Dec 2026)\n- India vs Sri Lanka Live Telecast, 1st T20I Live Streaming: When And Where To Watch IND vs SL - NDTV Sports (NDTV Sports, Tue, 22 Dec 2026)\n- India vs Sri Lanka 1st T20I Live Cricket Streaming: Where to Watch IND vs SL Today Match Live Telecast & Stream? - The Indian Express (The Indian Express, Tue, 22 Dec 2026)\n- India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming - Al Jazeera (Al Jazeera, Mon, 21 Dec 2026)\n- India vs Sri Lanka Free Live Telecast, 1st T20I Live S"
-  }
- },
- {
-  "t": "2026-12-22T15:16:01+00:00",
-  "run": "51092680038",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "sri lanka vs india",
-    "sri lanka vs india live",
-    "sri lanka vs india t20 highlights",
-    "sri lanka vs india test highlights",
-    "sri lanka vs india test match highlights",
-    "sri lanka vs india football match",
-    "sri lanka vs india test match live",
-    "sri lanka vs india test match 2026",
-    "sri lanka vs india test",
-    "sri lanka vs india test match",
-    "india vs sri lanka t20 series 2023",
-    "ind vs sri lanka t20 highlights asia cup"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T15:16:01+00:00",
-  "run": "51092680038",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-22T15:16:21+00:00",
-  "run": "51092680038",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-22T15:17:02+00:00",
   "run": "51092680038",
   "step": "script",
@@ -7794,6 +7736,41 @@
  {
   "t": "2026-12-23T18:54:46+00:00",
   "run": "51412112780",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T19:03:33+00:00",
+  "run": "51413886366",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T19:03:33+00:00",
+  "run": "51413886366",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T19:03:33+00:00",
+  "run": "51413886366",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 43 views in total"
+ },
+ {
+  "t": "2026-12-23T19:03:33+00:00",
+  "run": "51413886366",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-23T19:03:33+00:00",
+  "run": "51413886366",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
