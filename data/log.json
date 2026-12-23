@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-22T15:17:02+00:00",
-  "run": "51092680038",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-22T15:17:04+00:00",
-  "run": "51092680038",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T15:17:33+00:00",
-  "run": "51092680038",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 5074 tokens in, 1251 out"
- },
- {
-  "t": "2026-12-22T15:17:33+00:00",
-  "run": "51092680038",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Sri Lanka vs India টি-টোয়েন্টি পাওয়ারপ্লে রহস্য 😱"
-  }
- },
- {
-  "t": "2026-12-22T15:18:08+00:00",
-  "run": "51092680038",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
   "t": "2026-12-22T15:18:13+00:00",
   "run": "51092680038",
   "step": "footage",
@@ -7771,6 +7733,54 @@
  {
   "t": "2026-12-23T19:03:33+00:00",
   "run": "51413886366",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T19:12:22+00:00",
+  "run": "51415681602",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T19:12:22+00:00",
+  "run": "51415681602",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T19:12:23+00:00",
+  "run": "51415681602",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 47 videos, 14254 views, 26 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 13155,
+    "YouTube search": 378,
+    "channel page": 361,
+    "subscribers": 223,
+    "suggested videos": 98,
+    "other YouTube pages": 34,
+    "links outside YouTube": 4,
+    "notifications": 1,
+    "direct or unknown": 0
+   }
+  }
+ },
+ {
+  "t": "2026-12-23T19:12:23+00:00",
+  "run": "51415681602",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-23T19:12:23+00:00",
+  "run": "51415681602",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
