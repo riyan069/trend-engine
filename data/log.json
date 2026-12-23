@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-22T13:28:20+00:00",
-  "run": "51068576381",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T13:28:22+00:00",
-  "run": "51068576381",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T13:28:46+00:00",
-  "run": "51068576381",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4502 tokens in, 1207 out"
- },
- {
-  "t": "2026-12-22T13:28:46+00:00",
-  "run": "51068576381",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Smriti Mandhana কি এবার বিশ্বের সেরা ওপেনার? 😱"
-  }
- },
- {
-  "t": "2026-12-22T13:29:20+00:00",
-  "run": "51068576381",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
   "t": "2026-12-22T13:29:28+00:00",
   "run": "51068576381",
   "step": "footage",
@@ -7927,6 +7889,41 @@
  {
   "t": "2026-12-23T15:43:37+00:00",
   "run": "51372176348",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T15:52:53+00:00",
+  "run": "51374037235",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T15:52:53+00:00",
+  "run": "51374037235",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T15:52:54+00:00",
+  "run": "51374037235",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-23T15:52:54+00:00",
+  "run": "51374037235",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-23T15:52:54+00:00",
+  "run": "51374037235",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
