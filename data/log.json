@@ -1,42 +1,5 @@
 [
  {
-  "t": "2026-12-22T15:15:35+00:00",
-  "run": "51092680038",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T15:16:00+00:00",
-  "run": "51092680038",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7638 tokens in, 1514 out"
- },
- {
-  "t": "2026-12-22T15:16:00+00:00",
-  "run": "51092680038",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"India vs Sri Lanka T20 series tactical showdown\" (score 85, trend: sri lanka vs india)"
- },
- {
-  "t": "2026-12-22T15:16:01+00:00",
-  "run": "51092680038",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "India vs Sri Lanka 1st T20 Live: Starting XI, Predictions, & Where to Watch - Heavy.com",
-    "December 24, 2026: India vs Sri Lanka Cricket Prediction Market - Robinhood",
-    "India vs Sri Lanka Live Telecast, 1st T20I Live Streaming: When And Where To Watch IND vs SL - NDTV Sports",
-    "India vs Sri Lanka 1st T20I Live Cricket Streaming: Where to Watch IND vs SL Today Match Live Telecast & Stream? - The Indian Express",
-    "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming - Al Jazeera"
-   ]
-  }
- },
- {
   "t": "2026-12-22T15:16:01+00:00",
   "run": "51092680038",
   "step": "analyse",
@@ -7803,6 +7766,34 @@
  {
   "t": "2026-12-23T18:45:54+00:00",
   "run": "51410295859",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T18:54:46+00:00",
+  "run": "51412112780",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T18:54:46+00:00",
+  "run": "51412112780",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T18:54:46+00:00",
+  "run": "51412112780",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-23T18:54:46+00:00",
+  "run": "51412112780",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
