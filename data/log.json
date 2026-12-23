@@ -1,74 +1,5 @@
 [
  {
-  "t": "2026-12-22T11:53:53+00:00",
-  "run": "51050638474",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "neel nanda ai (5,000+)",
-    "india women's national cricket team vs south africa women's national cricket team match scorecard (2,000+)",
-    "জান্নাতুল সুমাইয়া হিমি (1,000+)",
-    "sheikh hasina (500+)",
-    "youtube. com (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T11:53:53+00:00",
-  "run": "51050638474",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (759,881/h)",
-    "$100 Every Second You Survive 6 Stars (478,539/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (444,500/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (151,193/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (127,371/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T11:53:53+00:00",
-  "run": "51050638474",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "মাহিয়া মাহি (641)",
-    "পরীমনি (609)",
-    "বাংলা ভাষা (503)",
-    "বাংলাদেশ (495)",
-    "পায়ুসঙ্গম (417)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T11:53:54+00:00",
-  "run": "51050638474",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "neel nanda ai": 4,
-    "india women's national cricket team vs south africa women's national cricket team match scorecard": 4,
-    "জান্নাতুল সুমাইয়া হিমি": 10,
-    "sheikh hasina": 10,
-    "youtube. com": 10,
-    "দৈনিক কালবেলা": 4,
-    "আয়কর": 10,
-    "আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল": 10,
-    "অভিষেক শর্মা": 10,
-    "border guard bangladesh": 10
-   }
-  }
- },
- {
   "t": "2026-12-22T11:59:54+00:00",
   "run": "51050638474",
   "step": "analyse",
@@ -7991,6 +7922,34 @@
  {
   "t": "2026-12-23T14:02:01+00:00",
   "run": "51350534674",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T14:11:01+00:00",
+  "run": "51352356845",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T14:11:01+00:00",
+  "run": "51352356845",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T14:11:01+00:00",
+  "run": "51352356845",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-23T14:11:01+00:00",
+  "run": "51352356845",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
