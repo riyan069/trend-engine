@@ -1,116 +1,5 @@
 [
  {
-  "t": "2026-12-22T10:25:55+00:00",
-  "run": "51033445950",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (765,704/h)",
-    "$100 Every Second You Survive 6 Stars (485,822/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (446,710/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (153,112/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (128,264/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T10:25:55+00:00",
-  "run": "51033445950",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "মাহিয়া মাহি (641)",
-    "পরীমনি (609)",
-    "বাংলা ভাষা (503)",
-    "বাংলাদেশ (495)",
-    "পায়ুসঙ্গম (417)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T10:25:56+00:00",
-  "run": "51033445950",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "jake fraser-mcgurk": 10,
-    "খায়রুল বাসার": 10,
-    "ren vs six": 4,
-    "পরীক্ষা": 10,
-    "josh brown": 10,
-    "মালদ্বীপ": 10,
-    "sam elliott": 10,
-    "jonny bairstow": 10,
-    "eetha": 10,
-    "hazrat shahjalal international airport": 10
-   }
-  }
- },
- {
-  "t": "2026-12-22T10:25:56+00:00",
-  "run": "51033445950",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T10:29:35+00:00",
-  "run": "51033445950",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7737 tokens in, 1600 out"
- },
- {
-  "t": "2026-12-22T10:29:35+00:00",
-  "run": "51033445950",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"বিয়ের সাজে খায়রুল বাসার: ভাইরাল ছবিটির পেছনের আসল সত্যি কী?\" (score 93, trend: খায়রুল বাসার)"
- },
- {
-  "t": "2026-12-22T10:29:35+00:00",
-  "run": "51033445950",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "কমলাপুর কাস্টমসে ২০০ কোটি টাকার শুল্ক ফাঁকির অভিযোগ, নেপথ্যে খায়রুল বাসার - দৈনিক বাংলাদেশ সমাচার",
-    "সুখবর জানাতে লেইট করে ফেলায় দুঃখিত: খায়রুল বাসার - Risingbd.com",
-    "‘সুখবর জানাতে দেরি করায় দুঃখিত’, বরের সাজে ছবি দিয়ে খায়রুল বাসার - Jagonews24",
-    "সুখবর জানাতে দেরি হওয়ায় দুঃখিত, বললেন খায়রুল বাসার - Janobani",
-    "বিয়ের মঞ্চে খায়রুল বাসার, নেটদুনিয়ায় কৌতূহল - Bdtoday"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T10:29:35+00:00",
-  "run": "51033445950",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"বিয়ের সাজে খায়রুল বাসার: ভাইরাল ছবিটির পেছনের আসল সত্যি কী?\" for a short video (score 93)",
-  "detail": {
-   "why": "Local celebrity wedding mysteries trigger immediate emotional curiosity and rapid shareability among Bangladeshi viewers.",
-   "audience": "Bangladeshi drama fans, youth and social media entertainment followers (huge demographic)"
-  }
- },
- {
-  "t": "2026-12-22T10:29:35+00:00",
-  "run": "51033445950",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- কমলাপুর কাস্টমসে ২০০ কোটি টাকার শুল্ক ফাঁকির অভিযোগ, নেপথ্যে খায়রুল বাসার - দৈনিক বাংলাদেশ সমাচার (দৈনিক বাংলাদেশ সমাচার, Tue, 22 Dec 2026)\n- সুখবর জানাতে লেইট করে ফেলায় দুঃখিত: খায়রুল বাসার - Risingbd.com (Risingbd.com, Tue, 22 Dec 2026)\n- ‘সুখবর জানাতে দেরি করায় দুঃখিত’, বরের সাজে ছবি দিয়ে খায়রুল বাসার - Jagonews24 (Jagonews24, Mon, 21 Dec 2026)\n- সুখবর জানাতে দেরি হওয়ায় দুঃখিত, বললেন খায়রুল বাসার - Janobani (Janobani, Tue, 22 Dec 2026)\n- বিয়ের মঞ্চে খায়রুল বাসার, নেটদুনিয়ায় কৌতূহল - Bdtoday (Bdtoday, Tue, 22 Dec 2026)\n- ‘সুখবর জানাতে দেরি হওয়ায় দুঃখিত’ - dhakapost.com (dhakapost.com, Tue, 22 Dec 2026)\n- খায়রুল বাসারের রহস্যময় পোস্ট, সত্যিই কী বিয়ে করেছেন অভিনেতা? - Khaborer Kagoj-খবরের কাগজ ("
-  }
- },
- {
   "t": "2026-12-22T10:29:35+00:00",
   "run": "51033445950",
   "step": "research",
@@ -7972,6 +7861,82 @@
  {
   "t": "2026-12-23T12:56:49+00:00",
   "run": "51337535684",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T13:06:04+00:00",
+  "run": "51339293071",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T13:06:04+00:00",
+  "run": "51339293071",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T13:06:09+00:00",
+  "run": "51339293071",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/EzQKoOhuVAM (public)"
+ },
+ {
+  "t": "2026-12-23T13:06:12+00:00",
+  "run": "51339293071",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'news'"
+ },
+ {
+  "t": "2026-12-23T13:06:12+00:00",
+  "run": "51339293071",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-23T13:06:12+00:00",
+  "run": "51339293071",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-23T13:06:13+00:00",
+  "run": "51339293071",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 47 videos, 14253 views, 26 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 13155,
+    "YouTube search": 378,
+    "channel page": 361,
+    "subscribers": 223,
+    "suggested videos": 98,
+    "other YouTube pages": 34,
+    "links outside YouTube": 4,
+    "notifications": 1,
+    "direct or unknown": 0
+   }
+  }
+ },
+ {
+  "t": "2026-12-23T13:06:13+00:00",
+  "run": "51339293071",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-23T13:06:13+00:00",
+  "run": "51339293071",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
