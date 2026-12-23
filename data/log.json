@@ -1,46 +1,5 @@
 [
  {
-  "t": "2026-12-22T13:27:14+00:00",
-  "run": "51068576381",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Smriti Mandhana claiming the top spot in ICC ODI rankings and her phenomenal batting consistency\" (score 100, trend: smriti mandhana)"
- },
- {
-  "t": "2026-12-22T13:27:14+00:00",
-  "run": "51068576381",
-  "step": "research",
-  "level": "warn",
-  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
- },
- {
-  "t": "2026-12-22T13:27:15+00:00",
-  "run": "51068576381",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "বিশ্বের এক নম্বর ব্যাটার হয়ে ইতিহাসের পাতায় স্মৃতি মান্ধানা, গর্বিত ভারত! - India Hood Bangla",
-    "প্রোটিয়াদের বিরুদ্ধে তৃতীয় ওডিআইয়ের দিনে শীর্ষে ফিরলেন মন্ধনা - ETV Bharat",
-    "লরা উলভার্টকে পিছনে ফেলে ICC র‍্যাঙ্কিংয়ে শীর্ষ স্থানে স্মৃতি মান্ধানা - Ei Muhurte",
-    "আইসিসি র‍্যাঙ্কিংয়ে ফের একনম্বরে স্মৃতি মান্ধানা, বড় লাফ হরমনপ্রীতের - Aajkaal",
-    "আইসিসি মহিলাদের একদিনের ব্যাটিং র্যাঙ্কিংয়ে পুনরায় ১ নম্বর স্থান দখল করেছেন স্মৃতি মান্ধানা - हिन्दुस्थान समाचार"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T13:27:15+00:00",
-  "run": "51068576381",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Smriti Mandhana claiming the top spot in ICC ODI rankings and her phenomenal batting consistency\" for a short video (score 100)",
-  "detail": {
-   "why": "It spotlights an elite cricket star's ranking milestone using verifiable stats with high search intent.",
-   "audience": "Cricket fans in Bangladesh, numbering in the millions, who closely follow international women's and star cricket achievements"
-  }
- },
- {
   "t": "2026-12-22T13:27:15+00:00",
   "run": "51068576381",
   "step": "research",
@@ -7957,6 +7916,34 @@
  {
   "t": "2026-12-23T15:26:09+00:00",
   "run": "51368375369",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T15:34:54+00:00",
+  "run": "51370301169",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T15:34:54+00:00",
+  "run": "51370301169",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T15:34:54+00:00",
+  "run": "51370301169",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-23T15:34:54+00:00",
+  "run": "51370301169",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
