@@ -1,84 +1,5 @@
 [
  {
-  "t": "2026-12-22T13:29:28+00:00",
-  "run": "51068576381",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-22T13:29:30+00:00",
-  "run": "51068576381",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-22T13:29:50+00:00",
-  "run": "51068576381",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-22T13:30:30+00:00",
-  "run": "51068576381",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-22T13:30:33+00:00",
-  "run": "51068576381",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4754 tokens in, 128 out"
- },
- {
-  "t": "2026-12-22T13:30:33+00:00",
-  "run": "51068576381",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 360
-   },
-   "approved": {
-    "0": [
-     "pb189845",
-     "pb110945",
-     "pb39549"
-    ],
-    "1": [
-     "pb189845",
-     "pb110945"
-    ],
-    "2": [
-     "pb189845",
-     "pb110945"
-    ],
-    "3": [
-     "pb189845",
-     "pb110945",
-     "pb52177"
-    ],
-    "4": [
-     "pb189845",
-     "pb110945",
-     "pb3149"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-22T13:30:59+00:00",
-  "run": "51068576381",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (24s so far, 4 video clips, 1 real photos, 0 AI pictures)"
- },
- {
   "t": "2026-12-22T13:31:08+00:00",
   "run": "51068576381",
   "step": "render",
@@ -7924,6 +7845,55 @@
  {
   "t": "2026-12-23T15:52:54+00:00",
   "run": "51374037235",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T16:02:13+00:00",
+  "run": "51376011543",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T16:02:13+00:00",
+  "run": "51376011543",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T16:02:17+00:00",
+  "run": "51376011543",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/P-8VAXt1sBQ (public)"
+ },
+ {
+  "t": "2026-12-23T16:02:21+00:00",
+  "run": "51376011543",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-23T16:02:21+00:00",
+  "run": "51376011543",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-23T16:02:21+00:00",
+  "run": "51376011543",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-23T16:02:21+00:00",
+  "run": "51376011543",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
