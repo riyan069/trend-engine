@@ -1,50 +1,5 @@
 [
  {
-  "t": "2026-12-22T13:27:15+00:00",
-  "run": "51068576381",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- বিশ্বের এক নম্বর ব্যাটার হয়ে ইতিহাসের পাতায় স্মৃতি মান্ধানা, গর্বিত ভারত! - India Hood Bangla (India Hood Bangla, Tue, 22 Dec 2026)\n- প্রোটিয়াদের বিরুদ্ধে তৃতীয় ওডিআইয়ের দিনে শীর্ষে ফিরলেন মন্ধনা - ETV Bharat (ETV Bharat, Tue, 22 Dec 2026)\n- লরা উলভার্টকে পিছনে ফেলে ICC র‍্যাঙ্কিংয়ে শীর্ষ স্থানে স্মৃতি মান্ধানা - Ei Muhurte (Ei Muhurte, Tue, 22 Dec 2026)\n- আইসিসি র‍্যাঙ্কিংয়ে ফের একনম্বরে স্মৃতি মান্ধানা, বড় লাফ হরমনপ্রীতের - Aajkaal (Aajkaal, Tue, 22 Dec 2026)\n- আইসিসি মহিলাদের একদিনের ব্যাটিং র্যাঙ্কিংয়ে পুনরায় ১ নম্বর স্থান দখল করেছেন স্মৃতি মান্ধানা - हिन्दुस्थान समाचार (हिन्दुस्थान समाचार, Tue, 22 Dec 2026)\n- সবুজ মাঠের নীল জার্সিদের দাপট, সেঞ্চুরির প্রতিযোগিতা ভারতীয় দলে - BiswaBangla Sangbad (Bis"
-  }
- },
- {
-  "t": "2026-12-22T13:27:15+00:00",
-  "run": "51068576381",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "smriti mandhana",
-    "smriti mandhana wedding",
-    "smriti mandhana batting",
-    "smriti mandhana interview",
-    "smriti mandhana hot",
-    "smriti mandhana and hardik pandya",
-    "smriti mandhana arijit singh",
-    "smriti mandhana palash muchhal",
-    "smriti mandhana boyfriend",
-    "smriti mandhana husband"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T13:27:15+00:00",
-  "run": "51068576381",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-22T13:27:35+00:00",
-  "run": "51068576381",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-22T13:28:20+00:00",
   "run": "51068576381",
   "step": "script",
@@ -7944,6 +7899,34 @@
  {
   "t": "2026-12-23T15:34:54+00:00",
   "run": "51370301169",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T15:43:37+00:00",
+  "run": "51372176348",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T15:43:37+00:00",
+  "run": "51372176348",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T15:43:37+00:00",
+  "run": "51372176348",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-23T15:43:37+00:00",
+  "run": "51372176348",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
