@@ -1,366 +1,5 @@
 [
  {
-  "t": "2026-12-22T10:31:11+00:00",
-  "run": "51033445950",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4526 tokens in, 1394 out"
- },
- {
-  "t": "2026-12-22T10:31:11+00:00",
-  "run": "51033445950",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "খায়রুল বাসার কি সত্যি বিয়ে করেছেন? 😱"
-  }
- },
- {
-  "t": "2026-12-22T10:31:41+00:00",
-  "run": "51033445950",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-22T10:31:43+00:00",
-  "run": "51033445950",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-22T10:31:48+00:00",
-  "run": "51033445950",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T10:32:11+00:00",
-  "run": "51033445950",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T10:32:53+00:00",
-  "run": "51033445950",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T10:32:54+00:00",
-  "run": "51033445950",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 5463 tokens in, 225 out"
- },
- {
-  "t": "2026-12-22T10:32:54+00:00",
-  "run": "51033445950",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 341
-   },
-   "approved": {
-    "0": [
-     "pb77929",
-     "pb13245",
-     "pb421",
-     "pb136134"
-    ],
-    "1": [
-     "pb202987",
-     "pb38084",
-     "pb148493",
-     "pb9490"
-    ],
-    "2": [
-     "pb992",
-     "pb184146",
-     "pb136726",
-     "pb649"
-    ],
-    "3": [
-     "pb649",
-     "pb119289",
-     "pb7375",
-     "pb203251"
-    ],
-    "4": [
-     "pb173874",
-     "pb148473",
-     "pb1360",
-     "pb124358"
-    ],
-    "5": [
-     "pb41486",
-     "pb154833",
-     "pb95606",
-     "pb73714"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-22T10:33:17+00:00",
-  "run": "51033445950",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (29s so far, 2 video clips, 3 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-22T10:33:22+00:00",
-  "run": "51033445950",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (35s so far, 3 video clips, 3 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-22T10:33:31+00:00",
-  "run": "51033445950",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 34.8s"
- },
- {
-  "t": "2026-12-22T10:33:31+00:00",
-  "run": "51033445950",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 35 seconds, 5.0 MB"
- },
- {
-  "t": "2026-12-22T10:33:35+00:00",
-  "run": "51033445950",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-22T11:30:00+00:00"
- },
- {
-  "t": "2026-12-22T10:33:35+00:00",
-  "run": "51033445950",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T10:42:30+00:00",
-  "run": "51036827900",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T10:42:30+00:00",
-  "run": "51036827900",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T10:42:31+00:00",
-  "run": "51036827900",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 206 views in total"
- },
- {
-  "t": "2026-12-22T10:42:31+00:00",
-  "run": "51036827900",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-22T10:42:31+00:00",
-  "run": "51036827900",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T10:51:20+00:00",
-  "run": "51038565676",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T10:51:20+00:00",
-  "run": "51038565676",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T10:51:21+00:00",
-  "run": "51038565676",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 140 views in total"
- },
- {
-  "t": "2026-12-22T10:51:21+00:00",
-  "run": "51038565676",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-22T10:51:21+00:00",
-  "run": "51038565676",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T11:00:16+00:00",
-  "run": "51040235590",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T11:00:16+00:00",
-  "run": "51040235590",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T11:00:17+00:00",
-  "run": "51040235590",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 12 recent videos: 4,249 views in total"
- },
- {
-  "t": "2026-12-22T11:00:17+00:00",
-  "run": "51040235590",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-22T11:00:17+00:00",
-  "run": "51040235590",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T11:09:01+00:00",
-  "run": "51042016362",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T11:09:01+00:00",
-  "run": "51042016362",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T11:09:01+00:00",
-  "run": "51042016362",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 2,240 views in total"
- },
- {
-  "t": "2026-12-22T11:09:01+00:00",
-  "run": "51042016362",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-22T11:09:01+00:00",
-  "run": "51042016362",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T11:17:52+00:00",
-  "run": "51043733379",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T11:17:52+00:00",
-  "run": "51043733379",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T11:17:52+00:00",
-  "run": "51043733379",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-22T11:17:52+00:00",
-  "run": "51043733379",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T11:26:56+00:00",
-  "run": "51045466903",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T11:26:56+00:00",
-  "run": "51045466903",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T11:26:57+00:00",
-  "run": "51045466903",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 10 views in total"
- },
- {
-  "t": "2026-12-22T11:26:57+00:00",
-  "run": "51045466903",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-22T11:26:57+00:00",
-  "run": "51045466903",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T11:36:10+00:00",
-  "run": "51047210555",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-22T11:36:10+00:00",
   "run": "51047210555",
   "step": "setup",
@@ -7923,6 +7562,438 @@
  {
   "t": "2026-12-23T13:15:06+00:00",
   "run": "51341153061",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T13:23:54+00:00",
+  "run": "51342911183",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T13:23:54+00:00",
+  "run": "51342911183",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T13:23:54+00:00",
+  "run": "51342911183",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-23T13:23:54+00:00",
+  "run": "51342911183",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "sydney thunder vs adelaide strikers standings (1,000+)",
+    "d3 trophy t20 (1,000+)",
+    "শীত (500+)",
+    "নাহিদ রানা (500+)",
+    "শবনম বুবলি (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T13:23:54+00:00",
+  "run": "51342911183",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (670,664/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (409,158/h)",
+    "$100 Every Second You Survive 6 Stars (385,113/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (124,213/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (106,067/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T13:23:55+00:00",
+  "run": "51342911183",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বুলু ফিল্ম (832)",
+    "পরীমনি (634)",
+    "বাংলা ভাষা (597)",
+    "বাংলাদেশ (595)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (563)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T13:23:55+00:00",
+  "run": "51342911183",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "sydney thunder vs adelaide strikers standings": 1,
+    "d3 trophy t20": 5,
+    "শীত": 10,
+    "নাহিদ রানা": 10,
+    "শবনম বুবলি": 10,
+    "অনন্ত জলিল": 10,
+    "দুর্নীতি দমন কমিশন": 10,
+    "দোকানপাট": 9,
+    "gta 6": 10,
+    "জিম্বাবুয়ে জাতীয় ক্রিকেট দল": 2
+   }
+  }
+ },
+ {
+  "t": "2026-12-23T13:23:59+00:00",
+  "run": "51342911183",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 29 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post",
+    "ঈদে সস্ত্রীক বাংলাদেশে আসছেন দাউদ কিম - Jugantor",
+    "আমিরাতে সাড়ে ৮ লাখ টাকার লটারি জিতলেন প্রবাসী বাংলাদেশি - dbcnews.tv",
+    "আমিরাতে বিগ টিকিট লটারি জিতে স্বপ্নপূরণের পথে বাংলাদেশি গাড়িচালক - bdnews24.com",
+    "আরব আমিরাতে লটারি জিতলেন বাংলাদেশি - প্রথম আলো",
+    "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T13:23:59+00:00",
+  "run": "51342911183",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:24:19+00:00",
+  "run": "51342911183",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:24:59+00:00",
+  "run": "51342911183",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:25:02+00:00",
+  "run": "51342911183",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 2938 tokens in, 542 out"
+ },
+ {
+  "t": "2026-12-23T13:25:02+00:00",
+  "run": "51342911183",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Free Fire Bangladesh Super League\" (score 37, trend: Six Teams Set to Battle for Supremacy in Free Fire Bangladesh Super League - The Daily Inqilab)"
+ },
+ {
+  "t": "2026-12-23T13:25:02+00:00",
+  "run": "51342911183",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "শুরু হচ্ছে ফ্রি ফায়ার বাংলাদেশ সুপার লিগ, প্রাইজমানি ১০ লাখসহ থাকছে যেসব চমক - এখন টিভি",
+    "ছয় দল নিয়ে শুরু হচ্ছে ফ্রি ফায়ার বাংলাদেশ সুপার লিগ - Dhaka Mail",
+    "ফ্রি ফায়ার বাংলাদেশ সুপার লিগ, পুরস্কার ১০ লাখ টাকা - Eimattro",
+    "২৪ ও ২৫ ডিসেম্বর হবে ফ্রি ফায়ার গেমের বাংলাদেশ সুপার লিগ, ১০ লাখ টাকার পুরস্কার - প্রথম আলো",
+    "প্রথমবারের মতো ফ্রি ফায়ার বাংলাদেশ সুপার লিগ, পুরস্কার ১০ লাখ টাকা - Jugantor"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T13:25:02+00:00",
+  "run": "51342911183",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Free Fire Bangladesh Super League\" for a short video (score 37)",
+  "detail": {
+   "why": "Massive youth engagement around mobile gaming tournaments in Bangladesh.",
+   "audience": "Free Fire gamers and eSports enthusiasts in Bangladesh"
+  }
+ },
+ {
+  "t": "2026-12-23T13:25:02+00:00",
+  "run": "51342911183",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- শুরু হচ্ছে ফ্রি ফায়ার বাংলাদেশ সুপার লিগ, প্রাইজমানি ১০ লাখসহ থাকছে যেসব চমক - এখন টিভি (এখন টিভি, Wed, 23 Dec 2026)\n- ছয় দল নিয়ে শুরু হচ্ছে ফ্রি ফায়ার বাংলাদেশ সুপার লিগ - Dhaka Mail (Dhaka Mail, Wed, 23 Dec 2026)\n- ফ্রি ফায়ার বাংলাদেশ সুপার লিগ, পুরস্কার ১০ লাখ টাকা - Eimattro (Eimattro, Wed, 23 Dec 2026)\n- ২৪ ও ২৫ ডিসেম্বর হবে ফ্রি ফায়ার গেমের বাংলাদেশ সুপার লিগ, ১০ লাখ টাকার পুরস্কার - প্রথম আলো (প্রথম আলো, Wed, 23 Dec 2026)\n- প্রথমবারের মতো ফ্রি ফায়ার বাংলাদেশ সুপার লিগ, পুরস্কার ১০ লাখ টাকা - Jugantor (Jugantor, Wed, 23 Dec 2026)\n- গেমারদের নিয়ে প্রথমবার ক্রিকেট টুর্নামেন্ট আয়োজন করছে গ্যারেনা - muktokontho.org (muktokontho.org, Wed, 23 Dec 2026)\n- ফ্রি ফায়ার বাংলাদেশ সুপার লিগে মুখোমুখি হবে ছয় "
+  }
+ },
+ {
+  "t": "2026-12-23T13:25:02+00:00",
+  "run": "51342911183",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "free fire bangladesh super league",
+    "free fire bangladesh super league auction",
+    "free fire bangladesh super league season 1",
+    "free fire bangladesh premier league",
+    "free fire bangladesh best player",
+    "free fire bangladesh versus",
+    "bangladesh free fire esports",
+    "free fire bangladesh player",
+    "free fire bangladesh cricket"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T13:25:02+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:25:23+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:26:03+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:26:03+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:26:24+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:27:05+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:27:05+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:27:25+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:28:05+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:28:05+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
+ },
+ {
+  "t": "2026-12-23T13:29:35+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:32:15+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:33:00+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:33:06+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4336 tokens in, 901 out"
+ },
+ {
+  "t": "2026-12-23T13:33:06+00:00",
+  "run": "51342911183",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 4 scenes",
+  "detail": {
+   "title": "Free Fire Bangladesh Super League নিয়ে এই সত্যিটা জানলে চমকে যাবেন! 😱"
+  }
+ },
+ {
+  "t": "2026-12-23T13:33:38+00:00",
+  "run": "51342911183",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-23T13:33:40+00:00",
+  "run": "51342911183",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-23T13:33:41+00:00",
+  "run": "51342911183",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:34:01+00:00",
+  "run": "51342911183",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:34:41+00:00",
+  "run": "51342911183",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:34:42+00:00",
+  "run": "51342911183",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T13:35:03+00:00",
+  "run": "51342911183",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 3681 tokens in, 201 out"
+ },
+ {
+  "t": "2026-12-23T13:35:03+00:00",
+  "run": "51342911183",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 4 of 4 scenes have clips that really fit (64 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 199
+   },
+   "approved": {
+    "0": [
+     "pb26619",
+     "pb202987",
+     "pb38084",
+     "pb1360"
+    ],
+    "1": [
+     "pb10783",
+     "pb158633",
+     "pb10827",
+     "pb52177"
+    ],
+    "2": [
+     "pb172892",
+     "pb174007",
+     "pb50622",
+     "pb172894"
+    ],
+    "3": [
+     "pb1630",
+     "pb1275",
+     "pb34411",
+     "pb11832"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-23T13:35:21+00:00",
+  "run": "51342911183",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 4/4 ready (19s so far, 4 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-23T13:35:31+00:00",
+  "run": "51342911183",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 19.1s"
+ },
+ {
+  "t": "2026-12-23T13:35:32+00:00",
+  "run": "51342911183",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 19 seconds, 5.6 MB"
+ },
+ {
+  "t": "2026-12-23T13:35:34+00:00",
+  "run": "51342911183",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-23T14:30:00+00:00"
+ },
+ {
+  "t": "2026-12-23T13:35:34+00:00",
+  "run": "51342911183",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
