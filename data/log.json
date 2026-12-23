@@ -1,69 +1,5 @@
 [
  {
-  "t": "2026-12-22T12:07:04+00:00",
-  "run": "51050638474",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "india women's national cricket team vs south africa women's national cricket team match scorecard",
-    "sa w vs ind w",
-    "ind vs aus final women's t20 world cup 2020",
-    "first women cricket match"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T12:07:05+00:00",
-  "run": "51050638474",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-22T12:07:25+00:00",
-  "run": "51050638474",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-22T12:08:05+00:00",
-  "run": "51050638474",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-22T12:08:05+00:00",
-  "run": "51050638474",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T12:08:25+00:00",
-  "run": "51050638474",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T12:09:06+00:00",
-  "run": "51050638474",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T12:09:06+00:00",
-  "run": "51050638474",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-22T12:09:26+00:00",
   "run": "51050638474",
   "step": "script",
@@ -7934,6 +7870,62 @@
  {
   "t": "2026-12-23T14:28:44+00:00",
   "run": "51356105092",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T14:37:47+00:00",
+  "run": "51357981951",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T14:37:47+00:00",
+  "run": "51357981951",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T14:37:52+00:00",
+  "run": "51357981951",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/ZvlUCb61vgc (public)"
+ },
+ {
+  "t": "2026-12-23T14:37:56+00:00",
+  "run": "51357981951",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-23T14:37:57+00:00",
+  "run": "51357981951",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-23T14:37:57+00:00",
+  "run": "51357981951",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 273 views in total"
+ },
+ {
+  "t": "2026-12-23T14:37:57+00:00",
+  "run": "51357981951",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-23T14:37:57+00:00",
+  "run": "51357981951",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
