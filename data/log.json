@@ -1,370 +1,5 @@
 [
  {
-  "t": "2026-12-22T08:06:42+00:00",
-  "run": "51006633674",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-22T08:06:43+00:00",
-  "run": "51006633674",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "শেখ হাসিনা (5,000+)",
-    "অমিত শাহ (1,000+)",
-    "সহকারী (500+)",
-    "ভারত (200+)",
-    "d3 trophy (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T08:06:43+00:00",
-  "run": "51006633674",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (775,240/h)",
-    "$100 Every Second You Survive 6 Stars (498,914/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (450,263/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (156,331/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (130,214/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T08:06:43+00:00",
-  "run": "51006633674",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "মাহিয়া মাহি (641)",
-    "পরীমনি (609)",
-    "বাংলা ভাষা (503)",
-    "বাংলাদেশ (495)",
-    "পায়ুসঙ্গম (417)"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T08:06:44+00:00",
-  "run": "51006633674",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "শেখ হাসিনা": 10,
-    "অমিত শাহ": 10,
-    "সহকারী": 10,
-    "ভারত": 10,
-    "d3 trophy": 10,
-    "claude opus 5.6": 10,
-    "argentina": 10,
-    "thailand vs philippines": 10,
-    "d3": 10,
-    "cuet": 10
-   }
-  }
- },
- {
-  "t": "2026-12-22T08:06:46+00:00",
-  "run": "51006633674",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T08:08:08+00:00",
-  "run": "51006633674",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7584 tokens in, 1578 out"
- },
- {
-  "t": "2026-12-22T08:08:08+00:00",
-  "run": "51006633674",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Surprising facts about Argentina beyond football\" (score 91, trend: argentina)"
- },
- {
-  "t": "2026-12-22T08:08:09+00:00",
-  "run": "51006633674",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Argentina draws on Chinese currency swap - LatinFinance",
-    "Messi: I'll miss being part of Argentina team but made right decision - ESPN",
-    "Brazil (RIVAL) v Argentina (TROOPER) Odds - FanDuel Sportsbook",
-    "Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina - Billboard",
-    "China in Talks to Help $20 Billion Financing for Argentina LNG - Bloomberg.com"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T08:08:09+00:00",
-  "run": "51006633674",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Surprising facts about Argentina beyond football\" for a short video (score 91)",
-  "detail": {
-   "why": "Connecting Bangladeshis' deep passion for Argentina with unexpected oddities creates high scroll-stopping potential.",
-   "audience": "Football-loving Bangladeshi fans and general curiosity seekers (approx 4M+)"
-  }
- },
- {
-  "t": "2026-12-22T08:08:09+00:00",
-  "run": "51006633674",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Argentina draws on Chinese currency swap - LatinFinance (LatinFinance, Tue, 22 Dec 2026)\n- Messi: I'll miss being part of Argentina team but made right decision - ESPN (ESPN, Mon, 21 Dec 2026)\n- Brazil (RIVAL) v Argentina (TROOPER) Odds - FanDuel Sportsbook (FanDuel Sportsbook, Tue, 22 Dec 2026)\n- Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina - Billboard (Billboard, Mon, 21 Dec 2026)\n- China in Talks to Help $20 Billion Financing for Argentina LNG - Bloomberg.com (Bloomberg.com, Mon, 21 Dec 2026)\n- Russia Recruited Homeless Men in Argentina for Its Army, Prosecutors Say: Five Charged - Stop Russian Recruiters (Stop Russian Recruiters, Tue, 22 Dec 2026)\n- Homeless youths lured to fig"
-  }
- },
- {
-  "t": "2026-12-22T08:08:09+00:00",
-  "run": "51006633674",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "argentina",
-    "argentina khela",
-    "argentina gaan",
-    "argentina vs egypt",
-    "argentina song",
-    "argentina vs algeria",
-    "argentina vs austria",
-    "argentina vs spain",
-    "argentina brazil khela",
-    "argentina vs england",
-    "argentina manager name",
-    "argentina golden generation",
-    "football culture in argentina"
-   ]
-  }
- },
- {
-  "t": "2026-12-22T08:08:11+00:00",
-  "run": "51006633674",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T08:08:35+00:00",
-  "run": "51006633674",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T08:09:16+00:00",
-  "run": "51006633674",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T08:09:23+00:00",
-  "run": "51006633674",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4798 tokens in, 1258 out"
- },
- {
-  "t": "2026-12-22T08:09:23+00:00",
-  "run": "51006633674",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Argentina নিয়ে ৩টি অজানা তথ্য যা শুনলে চমকে যাবেন! 😱"
-  }
- },
- {
-  "t": "2026-12-22T08:10:12+00:00",
-  "run": "51006633674",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-22T08:10:17+00:00",
-  "run": "51006633674",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-22T08:10:21+00:00",
-  "run": "51006633674",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-22T08:12:26+00:00",
-  "run": "51006633674",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4732 tokens in, 125 out"
- },
- {
-  "t": "2026-12-22T08:12:26+00:00",
-  "run": "51006633674",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 3 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 248,
-    "Wikimedia Commons": 9
-   },
-   "approved": {
-    "1": [
-     "pb376",
-     "pb204362",
-     "pb385077",
-     "pb70463"
-    ],
-    "2": [
-     "pb39888",
-     "pb140587",
-     "pb122233",
-     "pb846"
-    ],
-    "3": [
-     "pb81955",
-     "pb82471",
-     "pb6425",
-     "pb82431"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-22T08:13:26+00:00",
-  "run": "51006633674",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (57s so far, 3 video clips, 0 real photos, 2 AI pictures)"
- },
- {
-  "t": "2026-12-22T08:13:47+00:00",
-  "run": "51006633674",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 56.9s"
- },
- {
-  "t": "2026-12-22T08:13:48+00:00",
-  "run": "51006633674",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 57 seconds, 10.4 MB"
- },
- {
-  "t": "2026-12-22T08:13:52+00:00",
-  "run": "51006633674",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-22T08:30:00+00:00"
- },
- {
-  "t": "2026-12-22T08:13:52+00:00",
-  "run": "51006633674",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T08:22:45+00:00",
-  "run": "51009706889",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T08:22:45+00:00",
-  "run": "51009706889",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T08:22:45+00:00",
-  "run": "51009706889",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 9 views in total"
- },
- {
-  "t": "2026-12-22T08:22:46+00:00",
-  "run": "51009706889",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-22T08:22:46+00:00",
-  "run": "51009706889",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-22T08:22:46+00:00",
-  "run": "51009706889",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T08:31:37+00:00",
-  "run": "51011360266",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T08:31:37+00:00",
-  "run": "51011360266",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T08:31:42+00:00",
-  "run": "51011360266",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/8klLr0HJQtM (public)"
- },
- {
-  "t": "2026-12-22T08:31:45+00:00",
-  "run": "51011360266",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'news'"
- },
- {
   "t": "2026-12-22T08:31:46+00:00",
   "run": "51011360266",
   "step": "upload",
@@ -7980,6 +7615,386 @@
  {
   "t": "2026-12-23T10:12:53+00:00",
   "run": "51304708104",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T10:21:48+00:00",
+  "run": "51308145486",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T10:21:48+00:00",
+  "run": "51308145486",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T10:21:48+00:00",
+  "run": "51308145486",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-23T10:21:49+00:00",
+  "run": "51308145486",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "আসাদুজ্জামান খাঁন কামাল (2,000+)",
+    "অর্থনীতি (500+)",
+    "ঘোড়া (500+)",
+    "gpt 6.2 cyber (500+)",
+    "স্বাধীনতার ঘোষণা (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T10:21:49+00:00",
+  "run": "51308145486",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (679,933/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (413,067/h)",
+    "$100 Every Second You Survive 6 Stars (393,517/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (126,909/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (107,575/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T10:21:49+00:00",
+  "run": "51308145486",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "বুলু ফিল্ম (832)",
+    "পরীমনি (634)",
+    "বাংলা ভাষা (597)",
+    "বাংলাদেশ (595)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (563)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T10:21:50+00:00",
+  "run": "51308145486",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "আসাদুজ্জামান খাঁন কামাল": 3,
+    "অর্থনীতি": 10,
+    "ঘোড়া": 10,
+    "gpt 6.2 cyber": 4,
+    "স্বাধীনতার ঘোষণা": 10,
+    "andy burnham": 10,
+    "রশ্মিকা মন্দানা": 10,
+    "শ্রমিক": 10,
+    "d3 trophy match": 5,
+    "cameron bancroft": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-23T10:21:50+00:00",
+  "run": "51308145486",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T10:22:16+00:00",
+  "run": "51308145486",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T10:22:56+00:00",
+  "run": "51308145486",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T10:22:59+00:00",
+  "run": "51308145486",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T10:23:22+00:00",
+  "run": "51308145486",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7398 tokens in, 762 out"
+ },
+ {
+  "t": "2026-12-23T10:23:22+00:00",
+  "run": "51308145486",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Rashmika Mandanna's continuous injury struggles and their impact on her upcoming blockbuster movie schedules\" (score 92, trend: রশ্মিকা মন্দানা)"
+ },
+ {
+  "t": "2026-12-23T10:23:23+00:00",
+  "run": "51308145486",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 6 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "‘জীবনের অঙ্গ হয়ে দাঁড়িয়েছে চোট...’, পারছেন না হাঁটতে, কী হয়েছে রশ্মিকার? - Ei Samay",
+    "‘চোট এখন জীবনের অঙ্গ’, ছবির প্রচারে খোঁড়াতে দেখা গেল রশ্মিকাকে! ফের আহত অভিনেত্রী? - Anandabazar Patrika",
+    "Rashmika Mandanna | চোট নিয়েই ছবির প্রচারে রশ্মিকা! বললেন ‘আঘাত পাওয়াই যেন জীবনের অঙ্গ হয়ে দাঁড়িয়েছে’ - Uttarbanga Sambad",
+    "'লজ্জা-শরম নেই আপনার?', 'কফি উইথ করণ'-এ মালাইকাকে হঠাৎ কেন এ কথা বললেন সময়? - Aajkaal",
+    "পাচারের ‘সেফ হাউস’ ডোমজুড়ে? পুলিশের হানায় মিলল ৮ কোটি টাকার লাল চন্দন কাঠ, ধৃত ৩ - Ei Samay"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T10:23:23+00:00",
+  "run": "51308145486",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Rashmika Mandanna's continuous injury struggles and their impact on her upcoming blockbuster movie schedules\" for a short video (score 92)",
+  "detail": {
+   "why": "It taps into massive fan devotion for South Indian and Bollywood stars in Bangladesh while framing a compelling debate on career pressures.",
+   "audience": "Bangladeshi youth, Bollywood movie fans, and celebrity gossip followers (Audience size: Very Large)"
+  }
+ },
+ {
+  "t": "2026-12-23T10:23:23+00:00",
+  "run": "51308145486",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ‘জীবনের অঙ্গ হয়ে দাঁড়িয়েছে চোট...’, পারছেন না হাঁটতে, কী হয়েছে রশ্মিকার? - Ei Samay (Ei Samay, Tue, 22 Dec 2026)\n- ‘চোট এখন জীবনের অঙ্গ’, ছবির প্রচারে খোঁড়াতে দেখা গেল রশ্মিকাকে! ফের আহত অভিনেত্রী? - Anandabazar Patrika (Anandabazar Patrika, Tue, 22 Dec 2026)\n- Rashmika Mandanna | চোট নিয়েই ছবির প্রচারে রশ্মিকা! বললেন ‘আঘাত পাওয়াই যেন জীবনের অঙ্গ হয়ে দাঁড়িয়েছে’ - Uttarbanga Sambad (Uttarbanga Sambad, Tue, 22 Dec 2026)\n- 'লজ্জা-শরম নেই আপনার?', 'কফি উইথ করণ'-এ মালাইকাকে হঠাৎ কেন এ কথা বললেন সময়? - Aajkaal (Aajkaal, Tue, 22 Dec 2026)\n- পাচারের ‘সেফ হাউস’ ডোমজুড়ে? পুলিশের হানায় মিলল ৮ কোটি টাকার লাল চন্দন কাঠ, ধৃত ৩ - Ei Samay (Ei Samay, Sun, 20 Dec 2026)\n- গেইটি গ্যালাক্সিতে ভোর ৫.৩০ টার শো পেল শাহরুখের ক"
+  }
+ },
+ {
+  "t": "2026-12-23T10:23:23+00:00",
+  "run": "51308145486",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "রশ্মিকা মন্দানা",
+    "রশ্মিকা মন্দানা গান",
+    "রশ্মিকা মন্দানা মুভি বাংলা ডাবিং",
+    "রশ্মিকা মন্দানা মুভি বাংলা",
+    "রশ্মিকা মন্দানা বিয়ে",
+    "রশ্মিকা মন্দানা মুভি",
+    "রশ্মিকা মন্দানা ডান্স",
+    "rashmika mandanna",
+    "rashmika mandanna movie",
+    "rashmika mandanna song",
+    "rashmika mandanna cry"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-23T10:23:23+00:00",
+  "run": "51308145486",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T10:23:51+00:00",
+  "run": "51308145486",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T10:25:16+00:00",
+  "run": "51308145486",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T10:25:17+00:00",
+  "run": "51308145486",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T10:25:39+00:00",
+  "run": "51308145486",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T10:26:23+00:00",
+  "run": "51308145486",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4227 tokens in, 1311 out"
+ },
+ {
+  "t": "2026-12-23T10:26:23+00:00",
+  "run": "51308145486",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "রশ্মিকা মন্দানা কি ক্যারিয়ার বাঁচাতে পারছেন না? 😱"
+  }
+ },
+ {
+  "t": "2026-12-23T10:26:49+00:00",
+  "run": "51308145486",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-23T10:27:00+00:00",
+  "run": "51308145486",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-23T10:27:01+00:00",
+  "run": "51308145486",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T10:27:21+00:00",
+  "run": "51308145486",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T10:30:36+00:00",
+  "run": "51308145486",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-23T10:30:39+00:00",
+  "run": "51308145486",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 5427 tokens in, 297 out"
+ },
+ {
+  "t": "2026-12-23T10:30:39+00:00",
+  "run": "51308145486",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 437
+   },
+   "approved": {
+    "0": [
+     "pb160975",
+     "pb109277",
+     "pb283000",
+     "pb258794"
+    ],
+    "1": [
+     "pb3627",
+     "pb36510",
+     "pb6387",
+     "pb21782"
+    ],
+    "2": [
+     "pb38084",
+     "pb202987",
+     "pb9490",
+     "pb44645"
+    ],
+    "3": [
+     "pb649",
+     "pb133175",
+     "pb5129",
+     "pb55248"
+    ],
+    "4": [
+     "pb144961",
+     "pb5174",
+     "pb10853",
+     "pb5129"
+    ],
+    "5": [
+     "pb272667",
+     "pb44645",
+     "pb35590",
+     "pb83870"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-23T10:31:14+00:00",
+  "run": "51308145486",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (24s so far, 1 video clips, 4 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-23T10:31:18+00:00",
+  "run": "51308145486",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (28s so far, 1 video clips, 5 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-23T10:31:29+00:00",
+  "run": "51308145486",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 28.3s"
+ },
+ {
+  "t": "2026-12-23T10:31:30+00:00",
+  "run": "51308145486",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 28 seconds, 4.7 MB"
+ },
+ {
+  "t": "2026-12-23T10:31:32+00:00",
+  "run": "51308145486",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-23T11:30:00+00:00"
+ },
+ {
+  "t": "2026-12-23T10:31:32+00:00",
+  "run": "51308145486",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
