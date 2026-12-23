@@ -1,64 +1,5 @@
 [
  {
-  "t": "2026-12-22T07:56:50+00:00",
-  "run": "51004922636",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T07:56:50+00:00",
-  "run": "51004922636",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-22T07:56:50+00:00",
-  "run": "51004922636",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-22T08:05:45+00:00",
-  "run": "51006633674",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-22T08:05:45+00:00",
-  "run": "51006633674",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T08:05:46+00:00",
-  "run": "51006633674",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 2,221 views in total"
- },
- {
-  "t": "2026-12-22T08:06:42+00:00",
-  "run": "51006633674",
-  "step": "playbook",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 8965 tokens in, 1148 out"
- },
- {
-  "t": "2026-12-22T08:06:42+00:00",
-  "run": "51006633674",
-  "step": "learn",
-  "level": "info",
-  "msg": "Studied 75 viral videos: Right now, viral content in the region is dominated by high-stakes curiosity challenges, extreme visual comparisons, and dramatic moral or relatable everyday scenarios. These videos trigger intense in",
-  "detail": {
-   "gap": "আমাদের ভিডিওগুলো শুধুই সাধারণ খবরের আপডেট দেয়, যেখানে ভাইরাল ভিডিওগুলো দর্শকদের মনে তীব্র কৌতূহল, ভয় বা চরম আবেগের ধাক্কা দিয়ে শুরুতেই স্ক্রল থামিয়ে দেয়।"
-  }
- },
- {
   "t": "2026-12-22T08:06:42+00:00",
   "run": "51006633674",
   "step": "analyse",
@@ -7983,6 +7924,62 @@
  {
   "t": "2026-12-23T09:55:13+00:00",
   "run": "51303009996",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T10:12:45+00:00",
+  "run": "51304708104",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T10:12:45+00:00",
+  "run": "51304708104",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T10:12:49+00:00",
+  "run": "51304708104",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/egUQnJSLqR8 (public)"
+ },
+ {
+  "t": "2026-12-23T10:12:52+00:00",
+  "run": "51304708104",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'entertainment'"
+ },
+ {
+  "t": "2026-12-23T10:12:53+00:00",
+  "run": "51304708104",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-23T10:12:53+00:00",
+  "run": "51304708104",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-23T10:12:53+00:00",
+  "run": "51304708104",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-23T10:12:53+00:00",
+  "run": "51304708104",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
