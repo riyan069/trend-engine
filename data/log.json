@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-22T10:25:53+00:00",
-  "run": "51033445950",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-22T10:25:54+00:00",
-  "run": "51033445950",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-22T10:25:54+00:00",
-  "run": "51033445950",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-22T10:25:54+00:00",
-  "run": "51033445950",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "jake fraser-mcgurk (2,000+)",
-    "খায়রুল বাসার (500+)",
-    "ren vs six (500+)",
-    "পরীক্ষা (200+)",
-    "josh brown (200+)"
-   ]
-  }
- },
- {
   "t": "2026-12-22T10:25:55+00:00",
   "run": "51033445950",
   "step": "trends",
@@ -7984,6 +7944,34 @@
  {
   "t": "2026-12-23T12:47:48+00:00",
   "run": "51335866915",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-23T12:56:48+00:00",
+  "run": "51337535684",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-23T12:56:48+00:00",
+  "run": "51337535684",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-23T12:56:49+00:00",
+  "run": "51337535684",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-23T12:56:49+00:00",
+  "run": "51337535684",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
