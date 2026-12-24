@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-23T15:03:41+00:00",
-  "run": "51361745169",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-23T15:03:41+00:00",
-  "run": "51361745169",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
- },
- {
-  "t": "2026-12-23T15:05:13+00:00",
-  "run": "51361745169",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-23T15:05:33+00:00",
-  "run": "51361745169",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-23T15:06:13+00:00",
-  "run": "51361745169",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-23T15:06:17+00:00",
   "run": "51361745169",
   "step": "analyse",
@@ -7771,6 +7736,54 @@
  {
   "t": "2026-12-24T19:21:36+00:00",
   "run": "51651861808",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-24T19:31:02+00:00",
+  "run": "51653132337",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-24T19:31:02+00:00",
+  "run": "51653132337",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-24T19:31:03+00:00",
+  "run": "51653132337",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 53 videos, 15610 views, 27 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 14237,
+    "YouTube search": 456,
+    "subscribers": 394,
+    "channel page": 366,
+    "suggested videos": 112,
+    "other YouTube pages": 36,
+    "links outside YouTube": 5,
+    "notifications": 3,
+    "direct or unknown": 1
+   }
+  }
+ },
+ {
+  "t": "2026-12-24T19:31:03+00:00",
+  "run": "51653132337",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-24T19:31:03+00:00",
+  "run": "51653132337",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
