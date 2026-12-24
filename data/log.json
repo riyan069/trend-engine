@@ -2,65 +2,6 @@
  {
   "t": "2026-12-23T10:23:23+00:00",
   "run": "51308145486",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 6 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "‘জীবনের অঙ্গ হয়ে দাঁড়িয়েছে চোট...’, পারছেন না হাঁটতে, কী হয়েছে রশ্মিকার? - Ei Samay",
-    "‘চোট এখন জীবনের অঙ্গ’, ছবির প্রচারে খোঁড়াতে দেখা গেল রশ্মিকাকে! ফের আহত অভিনেত্রী? - Anandabazar Patrika",
-    "Rashmika Mandanna | চোট নিয়েই ছবির প্রচারে রশ্মিকা! বললেন ‘আঘাত পাওয়াই যেন জীবনের অঙ্গ হয়ে দাঁড়িয়েছে’ - Uttarbanga Sambad",
-    "'লজ্জা-শরম নেই আপনার?', 'কফি উইথ করণ'-এ মালাইকাকে হঠাৎ কেন এ কথা বললেন সময়? - Aajkaal",
-    "পাচারের ‘সেফ হাউস’ ডোমজুড়ে? পুলিশের হানায় মিলল ৮ কোটি টাকার লাল চন্দন কাঠ, ধৃত ৩ - Ei Samay"
-   ]
-  }
- },
- {
-  "t": "2026-12-23T10:23:23+00:00",
-  "run": "51308145486",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Rashmika Mandanna's continuous injury struggles and their impact on her upcoming blockbuster movie schedules\" for a short video (score 92)",
-  "detail": {
-   "why": "It taps into massive fan devotion for South Indian and Bollywood stars in Bangladesh while framing a compelling debate on career pressures.",
-   "audience": "Bangladeshi youth, Bollywood movie fans, and celebrity gossip followers (Audience size: Very Large)"
-  }
- },
- {
-  "t": "2026-12-23T10:23:23+00:00",
-  "run": "51308145486",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ‘জীবনের অঙ্গ হয়ে দাঁড়িয়েছে চোট...’, পারছেন না হাঁটতে, কী হয়েছে রশ্মিকার? - Ei Samay (Ei Samay, Tue, 22 Dec 2026)\n- ‘চোট এখন জীবনের অঙ্গ’, ছবির প্রচারে খোঁড়াতে দেখা গেল রশ্মিকাকে! ফের আহত অভিনেত্রী? - Anandabazar Patrika (Anandabazar Patrika, Tue, 22 Dec 2026)\n- Rashmika Mandanna | চোট নিয়েই ছবির প্রচারে রশ্মিকা! বললেন ‘আঘাত পাওয়াই যেন জীবনের অঙ্গ হয়ে দাঁড়িয়েছে’ - Uttarbanga Sambad (Uttarbanga Sambad, Tue, 22 Dec 2026)\n- 'লজ্জা-শরম নেই আপনার?', 'কফি উইথ করণ'-এ মালাইকাকে হঠাৎ কেন এ কথা বললেন সময়? - Aajkaal (Aajkaal, Tue, 22 Dec 2026)\n- পাচারের ‘সেফ হাউস’ ডোমজুড়ে? পুলিশের হানায় মিলল ৮ কোটি টাকার লাল চন্দন কাঠ, ধৃত ৩ - Ei Samay (Ei Samay, Sun, 20 Dec 2026)\n- গেইটি গ্যালাক্সিতে ভোর ৫.৩০ টার শো পেল শাহরুখের ক"
-  }
- },
- {
-  "t": "2026-12-23T10:23:23+00:00",
-  "run": "51308145486",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "রশ্মিকা মন্দানা",
-    "রশ্মিকা মন্দানা গান",
-    "রশ্মিকা মন্দানা মুভি বাংলা ডাবিং",
-    "রশ্মিকা মন্দানা মুভি বাংলা",
-    "রশ্মিকা মন্দানা বিয়ে",
-    "রশ্মিকা মন্দানা মুভি",
-    "রশ্মিকা মন্দানা ডান্স",
-    "rashmika mandanna",
-    "rashmika mandanna movie",
-    "rashmika mandanna song",
-    "rashmika mandanna cry"
-   ]
-  }
- },
- {
-  "t": "2026-12-23T10:23:23+00:00",
-  "run": "51308145486",
   "step": "script",
   "level": "warn",
   "msg": "Gemini busy (429), waiting before retry"
@@ -7896,6 +7837,34 @@
  {
   "t": "2026-12-24T13:06:07+00:00",
   "run": "51591020710",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-24T13:15:04+00:00",
+  "run": "51592486413",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-24T13:15:04+00:00",
+  "run": "51592486413",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-24T13:15:04+00:00",
+  "run": "51592486413",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-24T13:15:04+00:00",
+  "run": "51592486413",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
