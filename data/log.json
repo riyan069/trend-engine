@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-23T13:33:00+00:00",
-  "run": "51342911183",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-23T13:33:06+00:00",
-  "run": "51342911183",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4336 tokens in, 901 out"
- },
- {
-  "t": "2026-12-23T13:33:06+00:00",
-  "run": "51342911183",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 4 scenes",
-  "detail": {
-   "title": "Free Fire Bangladesh Super League নিয়ে এই সত্যিটা জানলে চমকে যাবেন! 😱"
-  }
- },
- {
-  "t": "2026-12-23T13:33:38+00:00",
-  "run": "51342911183",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
   "t": "2026-12-23T13:33:40+00:00",
   "run": "51342911183",
   "step": "footage",
@@ -7849,6 +7818,34 @@
  {
   "t": "2026-12-24T16:59:48+00:00",
   "run": "51629830925",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-24T17:08:37+00:00",
+  "run": "51631269271",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-24T17:08:37+00:00",
+  "run": "51631269271",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-24T17:08:37+00:00",
+  "run": "51631269271",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-24T17:08:37+00:00",
+  "run": "51631269271",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
