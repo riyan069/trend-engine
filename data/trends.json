@@ -1,38 +1,11 @@
 {
- "time": "2026-12-24T10:25:00+00:00",
- "run": "51564544748",
- "summary": "Audiences in Bangladesh are heavily engaging with cricket milestones, especially Rishad Hossain's BBL journey and historic T20 records, alongside high-voltage Bollywood and domestic entertainment trailers. Faceless explainer content thrives when turning these search spikes into debate-driven breakdowns and surprising sports or science facts.",
+ "time": "2026-12-24T11:59:21+00:00",
+ "run": "51579912637",
+ "summary": "Entertainment and sports trends dominate current search interest in Bangladesh, offering high-engagement opportunities for debate-style content and athlete highlights. By focusing on public film box-office debates and popular cricketer matchups, we can capture high search intent from local youth.",
  "google_trends": [
   {
-   "title": "bbl",
-   "searches": 5000,
-   "news": [
-    "BBL 2026-27 Match 11 Predictions: Melbourne Renegades vs Hobart Hurricanes",
-    "Melbourne Renegades v Hobart Hurricanes: match preview"
-   ],
-   "started": "2026-12-24T08:20:00+00:00"
-  },
-  {
-   "title": "গোপালগঞ্জ জেলা",
-   "searches": 500,
-   "news": [
-    "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নাশকতা, ২০ কিলোমিটারে কমপক্ষে ১২৭টি গাছ কেটে লুট",
-    "টেকেরহাটে সংঘর্ষে গুলিবিদ্ধ কিশোর মারা গেছে"
-   ],
-   "started": "2026-12-24T07:00:00+00:00"
-  },
-  {
-   "title": "আজকের সোনার দাম",
-   "searches": 500,
-   "news": [
-    "চলতি সপ্তাহে দুই দফা কমার পর বাড়ল সোনার দাম, ভরি ২ লাখ ২ হাজার টাকা",
-    "চলতি সপ্তাহে দুই দফা কমার পর বাড়ল স্বর্ণের দাম"
-   ],
-   "started": "2026-12-24T07:00:00+00:00"
-  },
-  {
    "title": "josh brown",
-   "searches": 200,
+   "searches": 500,
    "news": [
     "Lightning Round: SoFi is trading like every other bank right now, says Jim Cramer",
     "Weekly Recap: IBM files mixed shelf registration and Josh Brown buys shares"
@@ -41,316 +14,337 @@
   },
   {
    "title": "ফজলুর রহমান",
-   "searches": 200,
+   "searches": 500,
    "news": [
-    "বড় দায়িত্ব পেলেন ফজলুর রহমান",
-    "মুক্তিযোদ্ধা সংসদের প্রশাসক মুক্তিযোদ্ধা নন, সংসদীয় কমিটিতে আপত্তি"
+    "মুক্তিযোদ্ধা সংসদের প্রশাসক মুক্তিযোদ্ধা নন, সংসদীয় কমিটিতে আপত্তি",
+    "মেট্রো রেলের পর আসছে মনোরেল, কতটা পার্থক্য দুই বাহনের মধ্যে"
    ],
    "started": "2026-12-24T09:10:00+00:00"
   },
   {
    "title": "রিশাদ হোসেন",
-   "searches": 200,
+   "searches": 500,
    "news": [
     "মোস্তাফিজের অভিষেক কি পণ্ড করতে পারবেন রিশাদ",
-    "নিজ দেশকে হারানোর ছক কষছেন জোনাথন ট্রট"
+    "রিশাদের হোবার্টকে ১৫৩ রানে আটকাল ফিজের মেলবোর্ন"
    ],
    "started": "2026-12-24T08:50:00+00:00"
   },
   {
-   "title": "bbl live",
+   "title": "সচিব",
    "searches": 200,
    "news": [
-    "Fraser-McGurk smashes 32-ball century, the fastest in BBL history",
-    "Fraser-McGurk’s record ton hands Renegades first win of the season"
+    "প্রশাসনে চার সচিবের বদলি ও পদায়ন",
+    "আইসিটি বিভাগসহ চার সচিবের দপ্তর বদল"
    ],
-   "started": "2026-12-24T08:20:00+00:00"
+   "started": "2026-12-24T11:50:00+00:00"
   },
   {
-   "title": "usgs",
+   "title": "dainikshiksha",
    "searches": 200,
    "news": [
-    "65 Earthquakes Rattle San Ramon Valley In Just 2 Days",
-    "Swarm of over 30 earthquakes rocks East Bay after magnitude 3.7 quake near San Ramon, California, USGS says"
+    "এমপিও শিক্ষকদের পে-স্কেল বাস্তবায়নে জিও জারি",
+    "এমপিওভুক্ত শিক্ষকদের নবম পে-স্কেলের বেতন অনুমোদন"
    ],
-   "started": "2026-12-24T06:10:00+00:00"
+   "started": "2026-12-24T11:50:00+00:00"
+  },
+  {
+   "title": "বাংলাদেশ জাতীয়তাবাদী যুবদল",
+   "searches": 200,
+   "news": [
+    "ভারত অভিমুখে বিএনপির মশাল মিছিল, সীমান্তে বিজিবির বাধা",
+    "নিষিদ্ধ আ.লীগের নেতাকর্মীদের মিছিলের দৃশ্য দাবিতে যুবদলের মিছিলের ভিডিও প্রচার"
+   ],
+   "started": "2026-12-24T11:20:00+00:00"
   },
   {
    "title": "bbl live score",
-   "searches": 100,
+   "searches": 200,
    "news": [
-    "SIX:203/8 (20.0) | Live Cricket Score | SIX vs REN | bbl 2026/27 | Cricket Scoreboard"
+    "SIX:203/8 (20.0) | Live Cricket Score | SIX vs REN | bbl 2026/27 | Cricket Scoreboard",
+    "Fraser-McGurk smashes 32-ball century, the fastest in BBL history"
    ],
    "started": "2026-12-24T10:00:00+00:00"
   },
   {
-   "title": "ajker news",
+   "title": "ভারত সরকার",
    "searches": 100,
    "news": [],
-   "started": "2026-12-24T06:20:00+00:00"
+   "started": "2026-12-24T11:40:00+00:00"
+  },
+  {
+   "title": "jonathan trott",
+   "searches": 100,
+   "news": [
+    "Why Jonathan Trott became Bangladesh’s head coach?",
+    "Trott ready to ditch England loyalty for Bangladesh"
+   ],
+   "started": "2026-12-24T11:20:00+00:00"
+  },
+  {
+   "title": "search",
+   "searches": 100,
+   "news": [
+    "Flock Safety Will Erase Pre-2025 Plate Camera Search Logs, Including Air Force Searches, Jan. 1, 2027",
+    "Flock plans to delete millions of license plate search records next week"
+   ],
+   "started": "2026-12-24T09:10:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 134692751,
-   "views_per_hour": 613321,
+   "views": 134844194,
+   "views_per_hour": 609610,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 130135503,
-   "views_per_hour": 384033,
+   "views": 130141122,
+   "views_per_hour": 382261,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 38247606,
-   "views_per_hour": 337384,
+   "views": 38421888,
+   "views_per_hour": 334247,
    "likes_per_1000_views": 8.8,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 15945780,
-   "views_per_hour": 108413,
+   "views": 15963087,
+   "views_per_hour": 107373,
    "likes_per_1000_views": 15.1,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13",
    "channel": "Techno Gamerz",
-   "views": 11208910,
-   "views_per_hour": 93447,
-   "likes_per_1000_views": 22.5,
+   "views": 11299408,
+   "views_per_hour": 92972,
+   "likes_per_1000_views": 22.4,
    "comments_per_1000_views": 1.3
-  },
-  {
-   "title": "Triple R Asian League GRAND FINAL Watch Party | 7M Edition",
-   "channel": "Triple R Esports ",
-   "views": 670157,
-   "views_per_hour": 48115,
-   "likes_per_1000_views": 46.0,
-   "comments_per_1000_views": 0.2
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 966171,
-   "views_per_hour": 45221,
-   "likes_per_1000_views": 10.8,
+   "views": 1013778,
+   "views_per_hour": 44171,
+   "likes_per_1000_views": 10.6,
    "comments_per_1000_views": 0.8
+  },
+  {
+   "title": "Triple R Asian League GRAND FINAL Watch Party | 7M Edition",
+   "channel": "Triple R Esports ",
+   "views": 673137,
+   "views_per_hour": 43389,
+   "likes_per_1000_views": 45.6,
+   "comments_per_1000_views": 0.2
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 3356547,
-   "views_per_hour": 37167,
-   "likes_per_1000_views": 13.5,
+   "views": 3405961,
+   "views_per_hour": 37063,
+   "likes_per_1000_views": 13.4,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
    "channel": "ProBoiz 95",
-   "views": 6351289,
-   "views_per_hour": 33538,
+   "views": 6385999,
+   "views_per_hour": 33441,
    "likes_per_1000_views": 10.8,
    "comments_per_1000_views": 1.2
   },
   {
+   "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
+   "channel": "SHUDU HASI FS ",
+   "views": 201537,
+   "views_per_hour": 24792,
+   "likes_per_1000_views": 3.7,
+   "comments_per_1000_views": 0.2
+  },
+  {
    "title": "[🔴BENGALI] Grand FInal - Champion Rush | Triple R Asian League I Garena Free Fire I Liquid Esports",
    "channel": "Liquid Productions",
-   "views": 284950,
-   "views_per_hour": 20777,
-   "likes_per_1000_views": 19.0,
+   "views": 287242,
+   "views_per_hour": 18774,
+   "likes_per_1000_views": 18.9,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 6359979,
-   "views_per_hour": 17722,
+   "views": 6386184,
+   "views_per_hour": 17717,
    "likes_per_1000_views": 4.9,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "নতুন EVO Gun একদম ফ্রিতে?! 😱🔥 | Free Fire",
    "channel": "Garena Free Fire Bangladesh",
-   "views": 1417719,
-   "views_per_hour": 15456,
+   "views": 1417996,
+   "views_per_hour": 15196,
    "likes_per_1000_views": 12.0,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 7826698,
-   "views_per_hour": 14687,
-   "likes_per_1000_views": 2.7,
+   "views": 7843062,
+   "views_per_hour": 14675,
+   "likes_per_1000_views": 2.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 7024528,
-   "views_per_hour": 13969,
+   "views": 7060518,
+   "views_per_hour": 13996,
    "likes_per_1000_views": 3.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 3350156,
-   "views_per_hour": 12415,
+   "views": 3363491,
+   "views_per_hour": 12391,
    "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 3580359,
-   "views_per_hour": 11725,
+   "views": 3649326,
+   "views_per_hour": 11889,
    "likes_per_1000_views": 1.4,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 4090176,
-   "views_per_hour": 11493,
-   "likes_per_1000_views": 4.1,
+   "views": 4144854,
+   "views_per_hour": 11595,
+   "likes_per_1000_views": 4.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 880998,
-   "views_per_hour": 11387,
-   "likes_per_1000_views": 7.2,
+   "views": 898249,
+   "views_per_hour": 11377,
+   "likes_per_1000_views": 7.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Dakatiya Bashi | Official Trailer | Chorki Original Series | Tasnia Farin | Partho Sheikh | I Rafat",
    "channel": "Chorki",
-   "views": 453506,
-   "views_per_hour": 10227,
-   "likes_per_1000_views": 6.4,
+   "views": 459061,
+   "views_per_hour": 9995,
+   "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.3
-  },
-  {
-   "title": "Sheru Bhai কে মেরে দিলো কালো সেরু! তারপর যা ঘটলো.. | Indian Theft Auto Simulator Gameplay",
-   "channel": "Pro Bangla Gamer",
-   "views": 2851170,
-   "views_per_hour": 8514,
-   "likes_per_1000_views": 0.0,
-   "comments_per_1000_views": 0.0
   }
  ],
  "candidates": [
   {
    "trend": "রিশাদ হোসেন",
-   "topic": "Rishad Hossain's breakthrough performances in Australia's Big Bash League",
-   "angle": "How Bangladesh's tall leg-spinner Rishad Hossain is using Aussie pitch bounce to outsmart franchise batters: an analysis of his sudden overseas stardom.",
+   "topic": "রিশাদ হোসেনের বিগ ব্যাশ লিগ পারফরম্যান্স এবং লেগ স্পিন বৈচিত্র্য",
+   "angle": "কীভাবে রিশাদ হোসেন আন্তর্জাতিক টি-টোয়েন্টি ও ফ্র্যাঞ্চাইজি লিগে নিজের লেগ স্পিন দিয়ে বিশ্বের সেরা ব্যাটারদের চমকে দিচ্ছেন, তার একটি ট্যাকটিক্যাল বিশ্লেষণ।",
    "best_format": "short",
    "score": 92,
-   "audience": "Bangladeshi cricket fans and sports followers, roughly 1M+ addressable audience",
-   "signals": "Google Trends (200 searches) with rising YouTube search suggestions like 'রিশাদ হোসেন বিগ ব্যাশ' and 'rishad hossain bbl'",
-   "why": "Content tracking Bangladeshi national cricketers excelling in overseas franchise leagues is our channel's proven high-engagement goldmine.",
+   "audience": "Bangladeshi cricket fans and sports youth aged 15-30, estimated audience size 1.2 million.",
+   "signals": "Google Trends searches show high interest (500 searches), YouTube search suggestions include 'রিশাদ হোসেন বিগ ব্যাশ' and 'রিশাদ হোসেন লেগ স্পিনার', and past cricket shorts performed well.",
+   "why": "Bangladeshi viewers actively search for local players succeeding abroad, and short-form cricket spotlights have proven high retention on our channel.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
-   "topic": "Ranbir Kapoor vs Vicky Kaushal screen battle in Bhansali's upcoming film",
-   "angle": "Ranbir Kapoor vs Vicky Kaushal in Sanjay Leela Bhansali's 'Love & War': based on past performances like Sanju, who will steal the spotlight this time? Audience verdict debate.",
+   "topic": "রনবীরের 'লাভ অ্যান্ড ওয়ার' বনাম গত হিট ছবি: কার বক্স অফিস রেকর্ড টিকবে?",
+   "angle": "সঞ্জয় লীলা ভন্সালীর নতুন মহাতারকা ছবির ট্রেলার নিয়ে দর্শকদের উন্মাদনা এবং রণবীর-আলিয়া-ভিকির ত্রিমুখী অভিনয় ক্ষমতার তুলনামূলক বিতর্ক।",
    "best_format": "short",
    "score": 88,
-   "audience": "Bollywood movie lovers and youth in Bangladesh, 2M+ potential audience",
-   "signals": "YouTube trending #2 with 130M+ views and over 380k views per hour",
-   "why": "A star-vs-star debate format sparks intense discussion in the comment section without touching any controversial gossip.",
+   "audience": "Bollywood movie fans and pop-culture enthusiasts in Bangladesh, estimated audience size 2.5 million.",
+   "signals": "Trending rapidly on YouTube with 130M+ views, high search volume for Bollywood blockbusters in the region.",
    "risk": "high",
    "from_trends": true,
    "skipped": "political"
   },
   {
-   "trend": "bbl live",
-   "topic": "Jake Fraser-McGurk's 32-ball record-breaking fastest century in BBL history",
-   "angle": "The physics behind the fastest century in BBL history: How 32 balls and pure bat speed dismantled Hobart Hurricanes to make world cricket history.",
+   "trend": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+   "topic": "শাহরুখ খানের নতুন অ্যাকশন অবতার 'কিং': পঠান-জাওয়ানের চেয়ে কতটা আলাদা?",
+   "angle": "শাহরুখ খানের গ্যাংস্টার ঘরানার অ্যাকশন মুভি 'কিং'-এর ট্রেলার বিশ্লেষণ এবং তার পূর্বের ব্লকবাস্টারগুলোর সাথে মারদাঙ্গা স্টাইলের তুলনা।",
+   "best_format": "short",
+   "score": 85,
+   "audience": "Shah Rukh Khan fans and action movie lovers, estimated audience size 3 million.",
+   "signals": "Massive YouTube trending views (134M+) and strong historical performance for SRK-related content.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
+   "topic": "গোলমাল ৫: কমেডি ফ্র্যাঞ্চাইজির এই প্রত্যাবর্তন কি আগের সব রেকর্ড ভাঙবে?",
+   "angle": "বলিউডের দীর্ঘতম রানিং কমেডি ফ্র্যাঞ্চাইজির নতুন সিক্যুয়েলটি কেন দর্শকদের মধ্যে নস্টালজিয়া তৈরি করছে এবং এর মজার উপাদানগুলোর চুলচেরা বিশ্লেষণ।",
    "best_format": "short",
    "score": 94,
-   "audience": "T20 cricket lovers and youth interested in unbelievable batting records",
-   "signals": "Google Trends spike ('bbl live', 200 searches) and top news coverage on Fraser-McGurk's 32-ball century",
-   "why": "Unbelievable sports oddities and record-shattering moments hold exceptionally high retention in short-form video.",
+   "audience": "Comedy movie fans and Bollywood enthusiasts, estimated audience size 1.8 million.",
+   "signals": "High YouTube velocity (15M+ views, 15.1 likes per 1000 views) showing passionate audience engagement.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "পরীমনি",
-   "topic": "Pori Moni's female-centric cinema comeback and box office track record",
-   "angle": "Superstar impact or hype: Can Pori Moni's new wave of female-led OTT and silver screen projects revitalize Dhallywood? An objective look at her career milestones.",
-   "best_format": "short",
-   "score": 79,
-   "audience": "Bangladeshi pop culture and entertainment enthusiasts",
-   "signals": "Top searched celebrity on Bangla Wikipedia yesterday (654 views)",
-   "why": "Dhallywood star debates consistently pull domestic views and fuel passionate audience participation in comments.",
-   "risk": "medium",
-   "from_trends": true
-  },
-  {
-   "trend": "Dakatiya Bashi | Official Trailer | Chorki Original Series | Tasnia Farin | Partho Sheikh | I Rafat",
-   "topic": "Tasnia Farin's gritty transformation in Chorki's crime thriller 'Dakatiya Bashi'",
-   "angle": "From romantic dramas to raw psychological crime: How Tasnia Farin's bold character transformation in 'Dakatiya Bashi' is elevating Bangladeshi web series.",
+   "topic": "পরীমনি অভিনীত আলোচিত চলচ্চিত্র ও অভিনয়ের বিবর্তন",
+   "angle": "ঢাকাই চলচ্চিত্রের জনপ্রিয় নায়িকা পরীমনির সেরা অভিনয় ও দর্শকপ্রিয় কাজগুলোর একটি সংক্ষিপ্ত পরিসংখ্যানভিত্তিক মূল্যায়ন।",
    "best_format": "short",
    "score": 75,
-   "audience": "Bangladeshi web series, drama, and thriller OTT consumers",
-   "signals": "YouTube trending video with 450k+ views and high engagement per view",
-   "why": "Spotlighting rising domestic talent in dark-themed thrillers taps into the rapid growth of Bangladeshi OTT fandom.",
+   "audience": "Bangladeshi film lovers and entertainment followers, estimated audience size 800 thousand.",
+   "signals": "Top search ranking on Bangla Wikipedia yesterday (654 views) indicating active curiosity.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "usgs",
-   "topic": "Earth science behind the swarm of 65+ earthquakes in 48 hours",
-   "angle": "Why did 65 earthquakes strike the same valley in just two days without a massive main shock? The rare geology of 'Earthquake Swarms' explained simply.",
+   "trend": "josh brown",
+   "topic": "জশ ব্রাউনের রেকর্ড গড়া ব্যাটিং ঝড় এবং টি-টোয়েন্টিতে তার প্রভাব",
+   "angle": "বিগ ব্যাশ লিগে জশ ব্রাউনের বিস্ফোরক ইনিংস এবং তার দ্রুত রান তোলার কৌশল কেন বোলারদের জন্য আতঙ্ক।",
    "best_format": "short",
-   "score": 71,
-   "audience": "Science, geography, and strange natural phenomenon enthusiasts",
-   "signals": "Google Trends (200 searches) with international headlines reporting East Bay earthquake swarm",
-   "why": "Strange nature facts answer a clear curiosity gap and operate safely outside tragedy or victim guidelines.",
+   "score": 68,
+   "audience": "Hardcore cricket and BBL followers, estimated audience size 400 thousand.",
+   "signals": "Google Trends (500 searches) and YouTube suggestions ('josh brown bbl', 'josh brown batting 238').",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "মাহিয়া মাহি",
-   "topic": "Mahiya Mahi's trailblazing career as Dhallywood's premier female action star",
-   "angle": "Revisiting the 'Agnee' era: Was Mahiya Mahi Dhallywood's only truly bankable female action lead, and why did the industry fail to produce another?",
+   "trend": "jonathan trott",
+   "topic": "জোনাথন ট্রটের কোচিং দর্শন এবং আন্তর্জাতিক ক্রিকেটে তার কৌশল",
+   "angle": "জোনাথন ট্রট কীভাবে একজন সফল কোচ হিসেবে নিজের অভিজ্ঞতা দিয়ে দলকে বদলে দিচ্ছেন, তার একটি সংক্ষিপ্ত বিশ্লেষণ।",
    "best_format": "short",
-   "score": 41,
-   "audience": "Bengali cinema fans and Dhallywood movie buffs",
-   "signals": "Bangla Wikipedia high readership (270 views yesterday)",
-   "why": "Nostalgic film retrospectives provide safe, verifiable storytelling that triggers strong viewer opinions.",
+   "score": 69,
+   "audience": "Cricket analysts and dedicated sports fans, estimated audience size 300 thousand.",
+   "signals": "Google Trends searches and YouTube suggestions ('jonathan trott coach').",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "রঞ্জিত মল্লিক",
-   "topic": "Ranjit Mallick's journey from Satyajit Ray's cinema to iconic Bengali commercial action",
-   "angle": "From Satyajit Ray's 'Interview' to legendary mass action hero: The incredible cinematic range of Ranjit Mallick that modern meme culture overlooks.",
+   "trend": "bbl live score",
+   "topic": "বিগ ব্যাশ লিগের চলতি মৌসুমের সবচেয়ে রোমাঞ্চকর রেকর্ডসমূহ",
+   "angle": "চলমান বিগ ব্যাশ লিগে দ্রুততম সেঞ্চুরি এবং পাওয়ারপ্লেতে সর্বোচ্চ রানের রোমাঞ্চকর পরিসংখ্যান।",
    "best_format": "short",
-   "score": 39,
-   "audience": "Bengali movie buffs and internet culture followers across West Bengal and Bangladesh",
-   "signals": "Bangla Wikipedia rising page views (245 views yesterday)",
-   "why": "Connecting beloved Bengali pop-culture nostalgia to prestigious cinematic history offers high emotional replay value.",
+   "score": 55,
+   "audience": "T20 cricket fans following franchise leagues, estimated audience size 500 thousand.",
+   "signals": "Google Trends search interest and YouTube trending BBL highlights.",
    "risk": "low",
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Jake Fraser-McGurk's 32-ball record-breaking fastest century in BBL history"
+ "chosen": "রিশাদ হোসেনের বিগ ব্যাশ লিগ পারফরম্যান্স এবং লেগ স্পিন বৈচিত্র্য"
 }
