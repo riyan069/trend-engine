@@ -1,93 +1,5 @@
 [
  {
-  "t": "2026-12-23T11:50:06+00:00",
-  "run": "51324919323",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (675,407/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (411,164/h)",
-    "$100 Every Second You Survive 6 Stars (389,365/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (125,599/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (106,950/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-23T11:50:06+00:00",
-  "run": "51324919323",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বুলু ফিল্ম (832)",
-    "পরীমনি (634)",
-    "বাংলা ভাষা (597)",
-    "বাংলাদেশ (595)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (563)"
-   ]
-  }
- },
- {
-  "t": "2026-12-23T11:50:06+00:00",
-  "run": "51324919323",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "ছুটির তালিকা": 10,
-    "দুর্নীতি": 10,
-    "শবনম বুবলি": 10,
-    "d3 trophy t20": 5,
-    "হুমায়ুন কবির": 10,
-    "জাতীয় বিশ্ববিদ্যালয়": 10,
-    "অনন্ত জলিল": 10,
-    "যুক্তরাষ্ট্র": 10,
-    "বাংলাদেশ টেলিভিশন": 10,
-    "ডিম": 10
-   }
-  }
- },
- {
-  "t": "2026-12-23T11:50:14+00:00",
-  "run": "51324919323",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-23T11:50:35+00:00",
-  "run": "51324919323",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-23T11:51:21+00:00",
-  "run": "51324919323",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-23T11:51:24+00:00",
-  "run": "51324919323",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-23T11:51:50+00:00",
-  "run": "51324919323",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7484 tokens in, 1507 out"
- },
- {
   "t": "2026-12-23T11:51:50+00:00",
   "run": "51324919323",
   "step": "analyse",
@@ -7928,6 +7840,62 @@
  {
   "t": "2026-12-24T14:23:32+00:00",
   "run": "51603834218",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-24T14:32:30+00:00",
+  "run": "51605321808",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-24T14:32:30+00:00",
+  "run": "51605321808",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-24T14:32:34+00:00",
+  "run": "51605321808",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/HYg3V4r9nq0 (public)"
+ },
+ {
+  "t": "2026-12-24T14:32:38+00:00",
+  "run": "51605321808",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'tech'"
+ },
+ {
+  "t": "2026-12-24T14:32:38+00:00",
+  "run": "51605321808",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-24T14:32:38+00:00",
+  "run": "51605321808",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 38 recent videos: 9,067 views in total"
+ },
+ {
+  "t": "2026-12-24T14:32:38+00:00",
+  "run": "51605321808",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-24T14:32:38+00:00",
+  "run": "51605321808",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
