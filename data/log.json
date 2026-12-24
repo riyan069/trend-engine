@@ -1,84 +1,5 @@
 [
  {
-  "t": "2026-12-23T13:23:54+00:00",
-  "run": "51342911183",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-23T13:23:54+00:00",
-  "run": "51342911183",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "sydney thunder vs adelaide strikers standings (1,000+)",
-    "d3 trophy t20 (1,000+)",
-    "শীত (500+)",
-    "নাহিদ রানা (500+)",
-    "শবনম বুবলি (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-23T13:23:54+00:00",
-  "run": "51342911183",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (670,664/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (409,158/h)",
-    "$100 Every Second You Survive 6 Stars (385,113/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (124,213/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (106,067/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-23T13:23:55+00:00",
-  "run": "51342911183",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বুলু ফিল্ম (832)",
-    "পরীমনি (634)",
-    "বাংলা ভাষা (597)",
-    "বাংলাদেশ (595)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (563)"
-   ]
-  }
- },
- {
-  "t": "2026-12-23T13:23:55+00:00",
-  "run": "51342911183",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "sydney thunder vs adelaide strikers standings": 1,
-    "d3 trophy t20": 5,
-    "শীত": 10,
-    "নাহিদ রানা": 10,
-    "শবনম বুবলি": 10,
-    "অনন্ত জলিল": 10,
-    "দুর্নীতি দমন কমিশন": 10,
-    "দোকানপাট": 9,
-    "gta 6": 10,
-    "জিম্বাবুয়ে জাতীয় ক্রিকেট দল": 2
-   }
-  }
- },
- {
   "t": "2026-12-23T13:23:59+00:00",
   "run": "51342911183",
   "step": "analyse",
@@ -7932,6 +7853,41 @@
  {
   "t": "2026-12-24T16:05:52+00:00",
   "run": "51618270911",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-24T16:14:46+00:00",
+  "run": "51622492339",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-24T16:14:46+00:00",
+  "run": "51622492339",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-24T16:14:46+00:00",
+  "run": "51622492339",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 29 views in total"
+ },
+ {
+  "t": "2026-12-24T16:14:46+00:00",
+  "run": "51622492339",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-24T16:14:47+00:00",
+  "run": "51622492339",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
