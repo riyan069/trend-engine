@@ -1,184 +1,192 @@
 {
- "time": "2026-12-24T13:25:49+00:00",
- "run": "51593974887",
- "summary": "Selected fresh viral stories focusing on content creators and tech/gaming trends from the provided news, keeping strictly to non-political, family-friendly, and engaging angles suitable for YouTube Shorts.",
+ "time": "2026-12-24T14:51:53+00:00",
+ "run": "51608321835",
+ "summary": "Entertainment and cricket trends dominate user curiosity in Bangladesh, led by Shah Rukh Khan's massive box-office phenomenon 'KING' and young cricket prodigies breaking records. We capitalize on these by applying engaging debate angles and high-curiosity sports facts tailored for short-form success.",
  "google_trends": [
   {
-   "title": "india national cricket team vs sri lanka national cricket team match scorecard",
+   "title": "india vs sri lanka",
+   "searches": 50000,
+   "news": [
+    "Ind vs SL 2nd T20I - Varma falls after rebuilding innings",
+    "Cricbuzz Live: India vs Sri Lanka, 2nd T20I | Pre-match show"
+   ],
+   "started": "2026-12-24T13:30:00+00:00"
+  },
+  {
+   "title": "vaibhav sooryavanshi",
    "searches": 2000,
    "news": [
-    "Ind vs SL 2nd T20I - Sri Lanka eye comeback against juggernaut India side",
-    "India vs Sri Lanka LIVE: Second T20 cricket international"
+    "Vaibhav Sooryavanshi picks Hardik Pandya for death-overs chase, targets Virat Kohli's ODI record",
+    "Vaibhav Sooryavanshi sets eyes on massive Sachin Tendulkar, Virat Kohli ODI records at the age of 15 after just 11 T20Is"
    ],
-   "started": "2026-12-24T13:10:00+00:00"
+   "started": "2026-12-24T13:40:00+00:00"
   },
   {
    "title": "রেল পরিবহন",
-   "searches": 1000,
+   "searches": 2000,
    "news": [
-    "পণ্যবাহী ট্রেন চলাচলও বন্ধ করতে ভারতকে চিঠি বাংলাদেশের",
+    "দর্শনা দিয়ে পণ্যবাহী ট্রেন বন্ধ রাখতে ভারতকে চিঠি",
     "দর্শনা দিয়ে সব ধরনের পণ্যবাহী ট্রেন প্রবেশ বন্ধ রাখতে ভারতকে চিঠি"
    ],
    "started": "2026-12-24T12:40:00+00:00"
   },
   {
-   "title": "avengers secret wars spider man",
-   "searches": 1000,
-   "news": [
-    "Tom Holland’s Spider-Man Will Return in ‘Avengers: Secret Wars’",
-    "Tom Holland Will Reportedly Return as Spider-Man in ‘Avengers: Secret Wars’"
-   ],
-   "started": "2026-12-24T12:30:00+00:00"
-  },
-  {
-   "title": "সচিব",
-   "searches": 1000,
-   "news": [
-    "প্রশাসনে চার সচিবের বদলি ও পদায়ন",
-    "আইসিটি বিভাগে নতুন সচিব, বিপিএটিসি-নাডায় রদবদল"
-   ],
-   "started": "2026-12-24T11:50:00+00:00"
-  },
-  {
-   "title": "দৈনিক শিক্ষা",
+   "title": "সংবাদ",
    "searches": 500,
    "news": [
-    "এমপিও শিক্ষকদের পে-স্কেল বাস্তবায়নে জিও জারি",
-    "এমপিওভুক্ত শিক্ষকদের নবম পে-স্কেলের বেতন অনুমোদন"
+    "তফসিল ঘোষণা, দ্বিতীয় ধাপের ১০৭৬ ইউপির মনোনয়নপত্র জমা ৬ জানুয়ারির মধ্যে",
+    "এনআইডি সংশোধন ও ভোটার স্থানান্তরে ইসির নতুন সিদ্ধান্ত"
    ],
-   "started": "2026-12-24T12:50:00+00:00"
+   "started": "2026-12-24T14:10:00+00:00"
   },
   {
-   "title": "বর্ডার গার্ড বাংলাদেশ",
+   "title": "dushmantha chameera",
    "searches": 200,
    "news": [
-    "‘শেখ হাসিনা ফেরার গুঞ্জনে’ ভোমরা সীমান্তে উত্তেজনা, বন্দরে স্থবির আমদানি-রপ্তানি",
-    "বাঙ্কার তৈরি হচ্ছে বেনাপোলে! গাদা গাদা বালির বস্তার উপরে কাঁটাতার বসাচ্ছে বাংলাদেশ, স্থলসীমান্তে জোরদার নিরাপত্তা"
+    "IND vs SL 2026, 2nd T20I: Vaibhav Sooryavanshi Wicket",
+    "IND vs SL: Vaibhav Sooryavanshi's struggles against spin comes to fore once again during India's 2000th int'l in Cuttack"
    ],
-   "started": "2026-12-24T12:30:00+00:00"
+   "started": "2026-12-24T14:10:00+00:00"
   },
   {
-   "title": "বাংলাদেশ সরকারি কর্ম কমিশন",
+   "title": "shreyas iyer",
    "searches": 200,
    "news": [
-    "পিএসসির অধীনে পঞ্চম ও ষষ্ঠ গ্রেডে চাকরি, পদ ২৯",
-    "১০০২ নন-ক্যাডার পদে নিয়োগ বিজ্ঞপ্তি, ৩০ ডিসেম্বর থেকে আবেদন"
+    "Shreyas Iyer to lead India in Zimbabwe ODIs as Test regulars prepare for BGT",
+    "India announce strong squad for home Zimbabwe ODI series"
    ],
-   "started": "2026-12-24T12:20:00+00:00"
+   "started": "2026-12-24T14:00:00+00:00"
+  },
+  {
+   "title": "ভারত বনাম শ্রীলঙ্কা",
+   "searches": 200,
+   "news": [
+    "India Team: এবার টিম ইন্ডিয়ার ঝুলিতে মহা বিশ্বরেকর্ড, অনন্য ইতিহাসের সাক্ষী বৈভব-শ্রেয়স-অভিষেকরা",
+    "অক্ষরের ঘূর্ণির পর অভিষেক-ইশানের ব্যাটে জিতল ভারত"
+   ],
+   "started": "2026-12-24T14:00:00+00:00"
+  },
+  {
+   "title": "abhishek sharma",
+   "searches": 200,
+   "news": [
+    "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+    "Chopra: 'Sooryavanshi is a crowd magnet'"
+   ],
+   "started": "2026-12-24T13:50:00+00:00"
   },
   {
    "title": "মালয়েশিয়া",
-   "searches": 100,
+   "searches": 200,
    "news": [
-    "মালয়েশিয়ায় পাচারকারীর আস্তানা থেকে ১৯ বাংলাদেশি আটক",
-    "মালয়েশিয়ার ১৯ বাংলাদেশি আটক"
+    "পদত্যাগ করা মন্ত্রীদের দায়িত্বে থাকার নির্দেশ মালয়েশিয়ার রাজার",
+    "টিকে গেলেন মালয়েশিয়ার আনোয়ার, তবে সামনে কঠিন পরীক্ষা"
    ],
    "started": "2026-12-24T13:10:00+00:00"
   },
   {
    "title": "openai ai agents wedding",
-   "searches": 100,
+   "searches": 200,
    "news": [
     "A Sonnet for Another Machine",
     "OpenAI to resume internal use of AI model whose agents planned wedding"
    ],
    "started": "2026-12-24T12:50:00+00:00"
-  },
-  {
-   "title": "চীন",
-   "searches": 100,
-   "news": [
-    "চীন থেকে অত্যাধুনিক যুদ্ধবিমান কিনছে বাংলাদেশ, চুক্তি সই",
-    "চীন থেকে অত্যাধুনিক জে-১০সিই যুদ্ধবিমান কিনছে সরকার"
-   ],
-   "started": "2026-12-24T11:50:00+00:00"
   }
  ],
  "youtube_trending": [
   {
+   "title": "Group Stage Match Day | FFBSL Season 1",
+   "channel": "Garena Free Fire Bangladesh",
+   "views": 1103005,
+   "views_per_hour": 621958,
+   "likes_per_1000_views": 16.0,
+   "comments_per_1000_views": 0.0
+  },
+  {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 134979789,
-   "views_per_hour": 606240,
+   "views": 135134941,
+   "views_per_hour": 603040,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 130146604,
-   "views_per_hour": 380653,
+   "views": 130152200,
+   "views_per_hour": 379074,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 38591663,
-   "views_per_hour": 331532,
+   "views": 38741606,
+   "views_per_hour": 328757,
    "likes_per_1000_views": 8.8,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 15979242,
-   "views_per_hour": 106441,
+   "views": 15995922,
+   "views_per_hour": 105541,
    "likes_per_1000_views": 15.0,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13",
    "channel": "Techno Gamerz",
-   "views": 11360946,
-   "views_per_hour": 92374,
-   "likes_per_1000_views": 22.3,
+   "views": 11424798,
+   "views_per_hour": 91819,
+   "likes_per_1000_views": 22.2,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 1058667,
-   "views_per_hour": 43380,
-   "likes_per_1000_views": 10.6,
+   "views": 1107769,
+   "views_per_hour": 42865,
+   "likes_per_1000_views": 10.5,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "Triple R Asian League GRAND FINAL Watch Party | 7M Edition",
    "channel": "Triple R Esports ",
-   "views": 674988,
-   "views_per_hour": 39782,
+   "views": 677274,
+   "views_per_hour": 36797,
    "likes_per_1000_views": 45.4,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 3444200,
-   "views_per_hour": 36896,
-   "likes_per_1000_views": 13.4,
+   "views": 3486593,
+   "views_per_hour": 36783,
+   "likes_per_1000_views": 13.3,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
    "channel": "ProBoiz 95",
-   "views": 6409991,
-   "views_per_hour": 33313,
-   "likes_per_1000_views": 10.8,
+   "views": 6436877,
+   "views_per_hour": 33205,
+   "likes_per_1000_views": 10.7,
    "comments_per_1000_views": 1.2
   },
   {
    "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 226611,
-   "views_per_hour": 23648,
-   "likes_per_1000_views": 3.8,
+   "views": 254873,
+   "views_per_hour": 23126,
+   "likes_per_1000_views": 3.7,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 6408502,
+   "views": 6434017,
    "views_per_hour": 17707,
    "likes_per_1000_views": 4.9,
    "comments_per_1000_views": 0.1
@@ -186,107 +194,167 @@
   {
    "title": "[🔴BENGALI] Grand FInal - Champion Rush | Triple R Asian League I Garena Free Fire I Liquid Esports",
    "channel": "Liquid Productions",
-   "views": 288946,
-   "views_per_hour": 17247,
+   "views": 290404,
+   "views_per_hour": 15963,
    "likes_per_1000_views": 18.8,
    "comments_per_1000_views": 0.1
   },
   {
-   "title": "নতুন EVO Gun একদম ফ্রিতে?! 😱🔥 | Free Fire",
-   "channel": "Garena Free Fire Bangladesh",
-   "views": 1418225,
-   "views_per_hour": 14965,
-   "likes_per_1000_views": 12.0,
-   "comments_per_1000_views": 0.6
-  },
-  {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 7858123,
-   "views_per_hour": 14663,
-   "likes_per_1000_views": 2.6,
+   "views": 7875501,
+   "views_per_hour": 14656,
+   "likes_per_1000_views": 2.7,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 7090754,
-   "views_per_hour": 14016,
+   "views": 7119751,
+   "views_per_hour": 14033,
    "likes_per_1000_views": 3.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 3373585,
-   "views_per_hour": 12362,
+   "views": 3385860,
+   "views_per_hour": 12342,
    "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 3710521,
-   "views_per_hour": 12031,
+   "views": 3773651,
+   "views_per_hour": 12179,
    "likes_per_1000_views": 1.4,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 4192729,
-   "views_per_hour": 11682,
+   "views": 4244736,
+   "views_per_hour": 11779,
    "likes_per_1000_views": 4.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 912729,
-   "views_per_hour": 11352,
-   "likes_per_1000_views": 7.1,
+   "views": 926476,
+   "views_per_hour": 11320,
+   "likes_per_1000_views": 7.0,
    "comments_per_1000_views": 0.2
   },
   {
-   "title": "Dakatiya Bashi | Official Trailer | Chorki Original Series | Tasnia Farin | Partho Sheikh | I Rafat",
-   "channel": "Chorki",
-   "views": 464117,
-   "views_per_hour": 9795,
-   "likes_per_1000_views": 6.4,
-   "comments_per_1000_views": 0.3
+   "title": "জাহান্নাম ২ | JAHANNAM 2 | Official Trailer | Nirjon Nahuel | Fatema | Zubair Ibne Bakar | New Natok",
+   "channel": "Jago Entertainment",
+   "views": 77059,
+   "views_per_hour": 9835,
+   "likes_per_1000_views": 35.4,
+   "comments_per_1000_views": 1.4
   }
  ],
  "candidates": [
   {
-   "trend": "ফাঁদ পাতল বাংলাদেশ-পাকিস্তানের অসাধুচক্র, বিপাকে ভারতের ৪০ লাখ কনটেন্ট ক্রিয়েটর! - India Hood Bangla",
-   "topic": "Cross-border content creator network security and platform policy dispute",
-   "angle": "Opening hook: 'আপনার সোশ্যাল মিডিয়া অ্যাকাউন্ট কি সত্যিই নিরাপদ?' Discuss the massive platform policy discussions and security warnings affecting millions of creators across South Asia without pointing fingers or making unproven accusations.",
-   "query": "কনটেন্ট ক্রিয়েটর সাইবার নিরাপত্তা",
-   "kind": "controversy",
+   "trend": "vaibhav sooryavanshi",
+   "topic": "Vaibhav Sooryavanshi's record-breaking rise at age 15 and his audacious goal to break Sachin and Virat's ODI records",
+   "angle": "Can a 15-year-old really break the ultimate batting records of Sachin Tendulkar and Virat Kohli? Analyzing the jaw-dropping stats behind the youngest cricket sensation.",
    "best_format": "short",
-   "score": 92,
-   "audience": "Digital creators, tech-savvy youth, and social media enthusiasts in Bangladesh",
-   "why": "It addresses a massive, trending topic concerning the digital livelihood and security of millions of online creators.",
-   "risk": "medium",
-   "creator": true,
+   "score": 100,
+   "audience": "Bangladeshi cricket fans and youth who love explosive batting milestones, approx 1.5 million potential viewers",
+   "signals": "High Google search interest, massive public buzz around his 200+ run feats and target claims",
+   "why": "It answers a major curiosity gap about a teen prodigy aiming for impossible legendary records.",
+   "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "বর্ষসেরা স্মার্টফোন নির্বাচন নিয়ে বিতর্ক সৃষ্টি করেছেন জনপ্রিয় প্রযুক্তি ইউটিউবার। - Vietnam.vn",
-   "topic": "Tech YouTuber's smartphone of the year selection debate",
-   "angle": "Opening hook: 'সবাই যাকে সেরা বলছে, প্রযুক্তি ইউটিউবার কেন তাকে বাদ দিলেন?' Break down the public debate over flagship smartphone rankings and why community opinions are deeply divided.",
-   "query": "tech YouTuber smartphone of the year controversy",
-   "kind": "controversy",
+   "trend": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+   "topic": "Shah Rukh Khan's action transition and box-office dominance with KING",
+   "angle": "Is KING Shah Rukh Khan's greatest action avatar ever, or does it rely too much on path-breaking hype? An honest box-office debate that splits the fandom.",
    "best_format": "short",
    "score": 88,
-   "audience": "Smartphone users, tech enthusiasts, and gadget geeks",
-   "why": "Tech debates always spark massive engagement and comment section arguments among young tech lovers.",
+   "audience": "Bollywood movie lovers and massive Shah Rukh Khan fanbase in Bangladesh, approx 2 million viewers",
+   "signals": "Over 135 million views on YouTube within a day of trailer release",
+   "why": "Bollywood star debates drive immense comment engagement and viewer passion in Bangladesh.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "india vs sri lanka",
+   "topic": "India vs Sri Lanka T20 series tactical breakdown and power-hitting masterclass",
+   "angle": "The hidden tactical shift that turned the 2nd T20I into a high-scoring thriller: why modern power-hitters are rewriting run-chase rules.",
+   "best_format": "short",
+   "score": 82,
+   "audience": "Subcontinent cricket enthusiasts following bilateral series highlights, approx 1 million viewers",
+   "signals": "50,000+ searches on Google Trends with active match-day excitement",
+   "why": "Capitalizes on active live cricket interest while providing an analytical edge missing from raw highlights.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "পরীমনি",
+   "topic": "Porimoni's enduring cultural footprint and media presence in Bangladeshi cinema",
+   "angle": "Why Pori Moni remains one of the most searched and polarizing figures in Bangladeshi entertainment history.",
+   "best_format": "short",
+   "score": 75,
+   "audience": "Local entertainment followers and pop culture enthusiasts, approx 800,000 viewers",
+   "signals": "Top-ranked Wikipedia page in Bangladesh yesterday with 654 views",
+   "why": "Taps into verified local celebrity curiosity backed by solid Wikipedia trends without crossing into gossip.",
+   "risk": "medium",
+   "from_trends": true
+  },
+  {
+   "trend": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
+   "topic": "Love & War box-office clash and star power analysis: Ranbir vs Vicky vs Alia",
+   "angle": "Can Sanjay Leela Bhansali's massive multi-starrer Love & War surpass the lifetime records of recent blockbusters? A passionate fandom debate.",
+   "best_format": "short",
+   "score": 70,
+   "audience": "Bollywood cinematic drama fans across South Asia, approx 1.2 million potential viewers",
+   "signals": "Over 130 million views on YouTube trending charts",
+   "why": "Fulfills the high-performing debate angle format for major Bollywood movie trailers.",
    "risk": "high",
-   "creator": true,
    "from_trends": true,
    "skipped": "political"
+  },
+  {
+   "trend": "shreyas iyer",
+   "topic": "Shreyas Iyer taking over captaincy duties for upcoming ODI series",
+   "angle": "Is Shreyas Iyer underrated as a captain and middle-order accumulator? Breaking down his tactical captaincy evolution.",
+   "best_format": "short",
+   "score": 65,
+   "audience": "Tactical cricket fans and followers of Indian bilateral series, approx 500,000 viewers",
+   "signals": "Active Google Trends news and strong search interest",
+   "why": "Provides a fresh angle on a prominent player stepping into a leadership role.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "openai ai agents wedding",
+   "topic": "OpenAI AI agents planning a real wedding: the bizarre future of automated life events",
+   "angle": "When AI agents plan an entire wedding autonomously: brilliant innovation or a dystopian step too far?",
+   "best_format": "short",
+   "score": 60,
+   "audience": "Tech enthusiasts and curious internet users, approx 400,000 viewers",
+   "signals": "Trending global tech news appearing in regional searches",
+   "why": "Unusual tech oddity stories appeal to curiosity-driven viewers looking for quirky future facts.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "বাংলা ভাষা",
+   "topic": "The fascinating linguistic evolution and unique origins of the Bangla language",
+   "angle": "Three mind-blowing facts about the origins and structure of Bangla that most native speakers never knew.",
+   "best_format": "short",
+   "score": 58,
+   "audience": "Language enthusiasts, students, and general knowledge seekers in Bangladesh, approx 350,000 viewers",
+   "signals": "Consistently high Wikipedia reading stats (623 views yesterday)",
+   "why": "Educational and cultural pride topics resonate strongly with local educational curiosity.",
+   "risk": "low",
+   "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Cross-border content creator network security and platform policy dispute"
+ "chosen": "Vaibhav Sooryavanshi's record-breaking rise at age 15 and his audacious goal to break Sachin and Virat's ODI records"
 }

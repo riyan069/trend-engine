@@ -1,280 +1,5 @@
 [
  {
-  "t": "2026-12-23T11:51:55+00:00",
-  "run": "51324919323",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-23T11:52:15+00:00",
-  "run": "51324919323",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-23T11:52:55+00:00",
-  "run": "51324919323",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-23T11:53:00+00:00",
-  "run": "51324919323",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4477 tokens in, 874 out"
- },
- {
-  "t": "2026-12-23T11:53:00+00:00",
-  "run": "51324919323",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "ছুটির তালিকা ২০২৭ সংশোধন এবং নতুন হিসাব"
-  }
- },
- {
-  "t": "2026-12-23T11:53:19+00:00",
-  "run": "51324919323",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-23T11:53:21+00:00",
-  "run": "51324919323",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-23T11:53:23+00:00",
-  "run": "51324919323",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-23T11:53:43+00:00",
-  "run": "51324919323",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-23T11:54:23+00:00",
-  "run": "51324919323",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-23T11:54:24+00:00",
-  "run": "51324919323",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 3744 tokens in, 124 out"
- },
- {
-  "t": "2026-12-23T11:54:24+00:00",
-  "run": "51324919323",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 4 of 4 scenes have clips that really fit (64 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 260
-   },
-   "approved": {
-    "0": [
-     "pb197973",
-     "pb197974",
-     "pb9085"
-    ],
-    "1": [
-     "pb64767",
-     "pb64759",
-     "pb111179"
-    ],
-    "2": [
-     "pb254597",
-     "pb158690",
-     "pb200421"
-    ],
-    "3": [
-     "pb46237",
-     "pb65402",
-     "pb12897"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-23T11:54:42+00:00",
-  "run": "51324919323",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 4/4 ready (22s so far, 4 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-23T11:54:48+00:00",
-  "run": "51324919323",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 21.7s"
- },
- {
-  "t": "2026-12-23T11:54:49+00:00",
-  "run": "51324919323",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 22 seconds, 2.6 MB"
- },
- {
-  "t": "2026-12-23T11:54:51+00:00",
-  "run": "51324919323",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-23T13:00:00+00:00"
- },
- {
-  "t": "2026-12-23T11:54:51+00:00",
-  "run": "51324919323",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-23T12:03:33+00:00",
-  "run": "51327416222",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-23T12:03:33+00:00",
-  "run": "51327416222",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-23T12:03:33+00:00",
-  "run": "51327416222",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 62 views in total"
- },
- {
-  "t": "2026-12-23T12:03:33+00:00",
-  "run": "51327416222",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-23T12:03:34+00:00",
-  "run": "51327416222",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-23T12:12:21+00:00",
-  "run": "51329063924",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-23T12:12:21+00:00",
-  "run": "51329063924",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-23T12:12:21+00:00",
-  "run": "51329063924",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 3 recent videos: 363 views in total"
- },
- {
-  "t": "2026-12-23T12:12:21+00:00",
-  "run": "51329063924",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-23T12:12:21+00:00",
-  "run": "51329063924",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-23T12:21:12+00:00",
-  "run": "51330765070",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-23T12:21:12+00:00",
-  "run": "51330765070",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-23T12:21:13+00:00",
-  "run": "51330765070",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-23T12:21:13+00:00",
-  "run": "51330765070",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-23T12:30:10+00:00",
-  "run": "51332449945",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-23T12:30:10+00:00",
-  "run": "51332449945",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-23T12:30:11+00:00",
-  "run": "51332449945",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-23T12:30:11+00:00",
-  "run": "51332449945",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-23T12:39:00+00:00",
   "run": "51334171024",
   "step": "start",
@@ -7866,6 +7591,360 @@
  {
   "t": "2026-12-24T14:41:26+00:00",
   "run": "51606844477",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-24T14:50:33+00:00",
+  "run": "51608321835",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-24T14:50:33+00:00",
+  "run": "51608321835",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-24T14:50:35+00:00",
+  "run": "51608321835",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-24T14:50:35+00:00",
+  "run": "51608321835",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-24T14:50:36+00:00",
+  "run": "51608321835",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "india vs sri lanka (50,000+)",
+    "vaibhav sooryavanshi (2,000+)",
+    "রেল পরিবহন (2,000+)",
+    "সংবাদ (500+)",
+    "dushmantha chameera (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-24T14:50:36+00:00",
+  "run": "51608321835",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Group Stage Match Day | FFBSL Season 1 (621,958/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (603,040/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (379,074/h)",
+    "$100 Every Second You Survive 6 Stars (328,757/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (105,541/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-24T14:50:36+00:00",
+  "run": "51608321835",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "পরীমনি (654)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (649)",
+    "ডমেস্টিক থ্রি (623)",
+    "বাংলা ভাষা (623)",
+    "বাংলাদেশ (599)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-24T14:50:37+00:00",
+  "run": "51608321835",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "india vs sri lanka": 10,
+    "vaibhav sooryavanshi": 10,
+    "রেল পরিবহন": 10,
+    "সংবাদ": 10,
+    "dushmantha chameera": 10,
+    "shreyas iyer": 10,
+    "ভারত বনাম শ্রীলঙ্কা": 10,
+    "abhishek sharma": 10,
+    "মালয়েশিয়া": 10,
+    "openai ai agents wedding": 1
+   }
+  }
+ },
+ {
+  "t": "2026-12-24T14:50:44+00:00",
+  "run": "51608321835",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-24T14:51:04+00:00",
+  "run": "51608321835",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-24T14:51:45+00:00",
+  "run": "51608321835",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-24T14:51:53+00:00",
+  "run": "51608321835",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7685 tokens in, 1451 out"
+ },
+ {
+  "t": "2026-12-24T14:51:53+00:00",
+  "run": "51608321835",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Vaibhav Sooryavanshi's record-breaking rise at age 15 and his audacious goal to break Sachin and Virat's ODI records\" (score 100, trend: vaibhav sooryavanshi)"
+ },
+ {
+  "t": "2026-12-24T14:51:54+00:00",
+  "run": "51608321835",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Vaibhav Sooryavanshi sets breaking Virat Kohli's century record as career target - Yahoo Sports",
+    "2026’s breakout stars: Vaibhav Sooryavanshi, Kimi Antonelli and the next generation - Firstpost",
+    "'Priceless', 'Too Big A Player': PSL Owner's Big Remark On Signing Vaibhav Sooryavanshi - NDTV Profit",
+    "Vaibhav Sooryavanshi’s breezy 26(11) - BCCI",
+    "Pakistan League Team Owner Asked How Much He Would Offer Vaibhav Sooryavanshi, Virat Kohli. He Says This - NDTV Sports"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-24T14:51:54+00:00",
+  "run": "51608321835",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Vaibhav Sooryavanshi's record-breaking rise at age 15 and his audacious goal to break Sachin and Virat's ODI records\" for a short video (score 100)",
+  "detail": {
+   "why": "It answers a major curiosity gap about a teen prodigy aiming for impossible legendary records.",
+   "audience": "Bangladeshi cricket fans and youth who love explosive batting milestones, approx 1.5 million potential viewers"
+  }
+ },
+ {
+  "t": "2026-12-24T14:51:54+00:00",
+  "run": "51608321835",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Vaibhav Sooryavanshi sets breaking Virat Kohli's century record as career target - Yahoo Sports (Yahoo Sports, Thu, 24 Dec 2026)\n- 2026’s breakout stars: Vaibhav Sooryavanshi, Kimi Antonelli and the next generation - Firstpost (Firstpost, Thu, 24 Dec 2026)\n- 'Priceless', 'Too Big A Player': PSL Owner's Big Remark On Signing Vaibhav Sooryavanshi - NDTV Profit (NDTV Profit, Thu, 24 Dec 2026)\n- Vaibhav Sooryavanshi’s breezy 26(11) - BCCI (BCCI, Thu, 24 Dec 2026)\n- Pakistan League Team Owner Asked How Much He Would Offer Vaibhav Sooryavanshi, Virat Kohli. He Says This - NDTV Sports (NDTV Sports, Thu, 24 Dec 2026)\n- Vaibhav Sooryavanshi picks Hardik Pandya for death-overs chase, targets Virat Kohli's ODI record - Th"
+  }
+ },
+ {
+  "t": "2026-12-24T14:51:54+00:00",
+  "run": "51608321835",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "vaibhav suryavanshi",
+    "vaibhav sooryavanshi batting",
+    "vaibhav suryavanshi ipl",
+    "vaibhav sooryavanshi double century",
+    "vaibhav sooryavanshi interview",
+    "vaibhav sooryavanshi highlights",
+    "vaibhav sooryavanshi 204 runs in 53 balls",
+    "vaibhav sooryavanshi 200",
+    "vaibhav sooryavanshi 204",
+    "vaibhav suryavanshi wedding",
+    "vaibhav biography",
+    "vaibhav kadnar",
+    "vaibhav jadhav",
+    "vaibhav motivation"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-24T14:51:54+00:00",
+  "run": "51608321835",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-24T14:52:14+00:00",
+  "run": "51608321835",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-24T14:52:54+00:00",
+  "run": "51608321835",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-24T14:52:58+00:00",
+  "run": "51608321835",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4896 tokens in, 1140 out"
+ },
+ {
+  "t": "2026-12-24T14:52:58+00:00",
+  "run": "51608321835",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Vaibhav Sooryavanshi কি সচিন-বিরাটের রেকর্ড ভাঙতে পারবে? 😱"
+  }
+ },
+ {
+  "t": "2026-12-24T14:53:23+00:00",
+  "run": "51608321835",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-24T14:53:24+00:00",
+  "run": "51608321835",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-24T14:53:28+00:00",
+  "run": "51608321835",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-24T14:53:48+00:00",
+  "run": "51608321835",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-24T14:54:28+00:00",
+  "run": "51608321835",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-24T14:54:29+00:00",
+  "run": "51608321835",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-24T14:54:50+00:00",
+  "run": "51608321835",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4791 tokens in, 162 out"
+ },
+ {
+  "t": "2026-12-24T14:54:50+00:00",
+  "run": "51608321835",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 284
+   },
+   "approved": {
+    "0": [
+     "pb189845"
+    ],
+    "1": [
+     "pb8437",
+     "pb65390",
+     "pb38388"
+    ],
+    "2": [
+     "pb10853",
+     "pb144961",
+     "pb170063"
+    ],
+    "3": [
+     "pb189845",
+     "pb110945",
+     "pb8140"
+    ],
+    "4": [
+     "pb189845"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-24T14:55:19+00:00",
+  "run": "51608321835",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (32s so far, 3 video clips, 1 real photos, 1 AI pictures)"
+ },
+ {
+  "t": "2026-12-24T14:55:31+00:00",
+  "run": "51608321835",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 32.3s"
+ },
+ {
+  "t": "2026-12-24T14:55:32+00:00",
+  "run": "51608321835",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 32 seconds, 7.0 MB"
+ },
+ {
+  "t": "2026-12-24T14:55:36+00:00",
+  "run": "51608321835",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-24T16:00:00+00:00"
+ },
+ {
+  "t": "2026-12-24T14:55:36+00:00",
+  "run": "51608321835",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
