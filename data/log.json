@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-23T13:23:59+00:00",
-  "run": "51342911183",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Creator slot: 29 recent headlines about Bangladeshi creators",
-  "detail": {
-   "headlines": [
-    "এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post",
-    "ঈদে সস্ত্রীক বাংলাদেশে আসছেন দাউদ কিম - Jugantor",
-    "আমিরাতে সাড়ে ৮ লাখ টাকার লটারি জিতলেন প্রবাসী বাংলাদেশি - dbcnews.tv",
-    "আমিরাতে বিগ টিকিট লটারি জিতে স্বপ্নপূরণের পথে বাংলাদেশি গাড়িচালক - bdnews24.com",
-    "আরব আমিরাতে লটারি জিতলেন বাংলাদেশি - প্রথম আলো",
-    "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা"
-   ]
-  }
- },
- {
-  "t": "2026-12-23T13:23:59+00:00",
-  "run": "51342911183",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-23T13:24:19+00:00",
-  "run": "51342911183",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-23T13:24:59+00:00",
-  "run": "51342911183",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-23T13:25:02+00:00",
   "run": "51342911183",
   "step": "creators",
@@ -7888,6 +7850,34 @@
  {
   "t": "2026-12-24T16:14:47+00:00",
   "run": "51622492339",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-24T16:23:55+00:00",
+  "run": "51623935794",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-24T16:23:55+00:00",
+  "run": "51623935794",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-24T16:23:55+00:00",
+  "run": "51623935794",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-24T16:23:55+00:00",
+  "run": "51623935794",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
