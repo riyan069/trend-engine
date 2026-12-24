@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-23T04:59:28+00:00",
-  "run": "51251811691",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-23T04:59:28+00:00",
-  "run": "51251811691",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-23T04:59:29+00:00",
-  "run": "51251811691",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-23T04:59:29+00:00",
-  "run": "51251811691",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-23T05:08:51+00:00",
-  "run": "51253206542",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-23T05:08:51+00:00",
-  "run": "51253206542",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2026-12-23T05:08:51+00:00",
   "run": "51253206542",
   "step": "learn",
@@ -7866,6 +7824,48 @@
  {
   "t": "2026-12-24T08:17:36+00:00",
   "run": "51541587625",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-24T08:26:32+00:00",
+  "run": "51545255869",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-24T08:26:32+00:00",
+  "run": "51545255869",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-24T08:26:33+00:00",
+  "run": "51545255869",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 36 recent videos: 9,021 views in total"
+ },
+ {
+  "t": "2026-12-24T08:26:34+00:00",
+  "run": "51545255869",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-24T08:26:34+00:00",
+  "run": "51545255869",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
+ },
+ {
+  "t": "2026-12-24T08:26:34+00:00",
+  "run": "51545255869",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
