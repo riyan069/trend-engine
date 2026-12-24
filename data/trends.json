@@ -1,34 +1,25 @@
 {
- "time": "2026-12-24T08:06:43+00:00",
- "run": "51541587625",
- "summary": "Current search trends in Bangladesh are dominated by regional earthquake events and the rising price of gold, while entertainment curiosities and celebrity searches remain strong on Wikipedia. We will capitalize on high-curiosity lifestyle and pop-culture topics while completely avoiding politics, tragedies, and restricted global events.",
+ "time": "2026-12-24T08:55:22+00:00",
+ "run": "51549722968",
+ "summary": "Selected high-engagement trends focusing on digital content creator industry updates, international recognitions, and major creator debates while strictly avoiding politics, personal lives, and avoided topics.",
  "google_trends": [
-  {
-   "title": "earthquake",
-   "searches": 20000,
-   "news": [
-    "Magnitude 5.1 earthquake jolts Dhaka, several other parts of Bangladesh",
-    "Quake damages two community clinics in Netrokona"
-   ],
-   "started": "2026-12-24T05:20:00+00:00"
-  },
   {
    "title": "earthquake today",
    "searches": 5000,
    "news": [
-    "Earthquake jolts Dhaka, some parts of Bangladesh",
-    "Two buses gutted in Sylhet bus terminal fire"
+    "Buse Fire At Kadamtali Bus Terminal Sylhet | Two buses catch fire in Sylhet",
+    "Three buses damaged in fire at Sylhet terminal, police probe cause"
    ],
    "started": "2026-12-24T05:30:00+00:00"
   },
   {
-   "title": "ভূমিকম্প",
-   "searches": 5000,
+   "title": "bbl",
+   "searches": 2000,
    "news": [
-    "লাইভ বাংলাদেশে মাঝারি মাত্রার ভূমিকম্প",
-    "নেত্রকোনায় ভূমিকম্পে ভবনে ফাটল, খসে পড়েছে টাইলস"
+    "BBL 2026-27 Match 11 Predictions: Melbourne Renegades vs Hobart Hurricanes",
+    "Melbourne Renegades v Hobart Hurricanes: match preview"
    ],
-   "started": "2026-12-24T05:20:00+00:00"
+   "started": "2026-12-24T08:20:00+00:00"
   },
   {
    "title": "earthquakes today",
@@ -40,13 +31,19 @@
    "started": "2026-12-24T05:30:00+00:00"
   },
   {
-   "title": "সম্মিলিত ইসলামী ব্যাংক",
-   "searches": 2000,
+   "title": "prothom alo",
+   "searches": 1000,
+   "news": [],
+   "started": "2026-12-24T05:40:00+00:00"
+  },
+  {
+   "title": "গোপালগঞ্জ জেলা",
+   "searches": 200,
    "news": [
-    "সম্মিলিত ইসলামী ব্যাংক বিক্রির চেষ্টা, আগ্রহী সৌদি আরব ও আইএফসি",
-    "সম্মিলিত ইসলামী ব্যাংক"
+    "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নাশকতা, ২০ কিলোমিটারে কমপক্ষে ১২৭টি গাছ কেটে লুট",
+    "টেকেরহাটে সংঘর্ষে গুলিবিদ্ধ কিশোর মারা গেছে"
    ],
-   "started": "2026-12-24T04:20:00+00:00"
+   "started": "2026-12-24T07:00:00+00:00"
   },
   {
    "title": "আজকের সোনার দাম",
@@ -58,22 +55,13 @@
    "started": "2026-12-24T07:00:00+00:00"
   },
   {
-   "title": "news",
+   "title": "usgs",
    "searches": 200,
    "news": [
-    "Iran war live: Saudi-led coalition says it downed Houthi missile, drones",
-    "Saudi-led coalition intercepts Houthi missile fired towards eastern Saudi Arabia"
+    "65 Earthquakes Rattle San Ramon Valley In Just 2 Days",
+    "Swarm of over 30 earthquakes rocks East Bay after magnitude 3.7 quake near San Ramon, California, USGS says"
    ],
-   "started": "2026-12-24T05:30:00+00:00"
-  },
-  {
-   "title": "গোপালগঞ্জ জেলা",
-   "searches": 100,
-   "news": [
-    "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নাশকতা, ২০ কিলোমিটারে কমপক্ষে ১২৭টি গাছ কেটে লুট",
-    "টেকেরহাটে সংঘর্ষে গুলিবিদ্ধ কিশোর মারা গেছে"
-   ],
-   "started": "2026-12-24T07:00:00+00:00"
+   "started": "2026-12-24T06:10:00+00:00"
   },
   {
    "title": "ajker news",
@@ -82,276 +70,232 @@
    "started": "2026-12-24T06:20:00+00:00"
   },
   {
-   "title": "fmc",
+   "title": "অভিনয়",
    "searches": 100,
    "news": [
-    "FMC Corp. stock underperforms Wednesday when compared to competitors",
-    "Jefferies maintains FMC at Hold, lowers price target to $4 from $6"
+    "বন্দুকের নল থেকে প্রেমের গল্প, ইস্টউডের অবিস্মরণীয় ১৫ সিনেমা",
+    "ক্লিন্ট ইস্টউড, লাইফগার্ডের চাকরি থেকে যেভাবে হলিউডের কিংবদন্তি"
    ],
-   "started": "2026-12-24T05:00:00+00:00"
+   "started": "2026-12-24T06:10:00+00:00"
+  },
+  {
+   "title": "বই বিতরণ উৎসব ২০২৭",
+   "searches": 100,
+   "news": [
+    "নতুন বইয়ের সঙ্গে শিশু শিক্ষার্থীদের চকলেট উপহার দিলেন প্রধানমন্ত্রী",
+    "পাঠ্যপুস্তক বিতরণ উৎসব-২০২৭-এর উদ্বোধন প্রধানমন্ত্রীর | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস)"
+   ],
+   "started": "2026-12-24T05:50:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 134487097,
-   "views_per_hour": 618798,
+   "views": 134555823,
+   "views_per_hour": 616833,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 130128306,
-   "views_per_hour": 386609,
+   "views": 130130623,
+   "views_per_hour": 385695,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 38004309,
-   "views_per_hour": 342107,
+   "views": 38090826,
+   "views_per_hour": 340423,
    "likes_per_1000_views": 8.8,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 15920202,
-   "views_per_hour": 109940,
+   "views": 15929194,
+   "views_per_hour": 109395,
    "likes_per_1000_views": 15.1,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13",
    "channel": "Techno Gamerz",
-   "views": 11084259,
-   "views_per_hour": 94195,
-   "likes_per_1000_views": 22.7,
+   "views": 11121271,
+   "views_per_hour": 93869,
+   "likes_per_1000_views": 22.6,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Triple R Asian League GRAND FINAL Watch Party | 7M Edition",
    "channel": "Triple R Esports ",
-   "views": 663222,
-   "views_per_hour": 56917,
-   "likes_per_1000_views": 46.3,
+   "views": 665957,
+   "views_per_hour": 53465,
+   "likes_per_1000_views": 46.2,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 896522,
-   "views_per_hour": 46964,
+   "views": 921170,
+   "views_per_hour": 46306,
    "likes_per_1000_views": 10.9,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 3288323,
-   "views_per_hour": 37353,
-   "likes_per_1000_views": 13.7,
+   "views": 3309687,
+   "views_per_hour": 37255,
+   "likes_per_1000_views": 13.6,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
    "channel": "ProBoiz 95",
-   "views": 6305442,
-   "views_per_hour": 33701,
+   "views": 6319846,
+   "views_per_hour": 33633,
    "likes_per_1000_views": 10.9,
    "comments_per_1000_views": 1.2
   },
   {
    "title": "[🔴BENGALI] Grand FInal - Champion Rush | Triple R Asian League I Garena Free Fire I Liquid Esports",
    "channel": "Liquid Productions",
-   "views": 280210,
-   "views_per_hour": 24497,
+   "views": 282028,
+   "views_per_hour": 23038,
    "likes_per_1000_views": 19.1,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 6322501,
-   "views_per_hour": 17730,
+   "views": 6335228,
+   "views_per_hour": 17726,
    "likes_per_1000_views": 4.9,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "নতুন EVO Gun একদম ফ্রিতে?! 😱🔥 | Free Fire",
    "channel": "Garena Free Fire Bangladesh",
-   "views": 1417291,
-   "views_per_hour": 15844,
+   "views": 1417421,
+   "views_per_hour": 15704,
    "likes_per_1000_views": 12.0,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
    "channel": "T-Series Bollywood Classics",
-   "views": 7802522,
-   "views_per_hour": 14705,
+   "views": 7811260,
+   "views_per_hour": 14699,
    "likes_per_1000_views": 2.7,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
    "channel": "Sony Music India",
-   "views": 6966837,
-   "views_per_hour": 13917,
+   "views": 6989643,
+   "views_per_hour": 13940,
    "likes_per_1000_views": 3.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 3328855,
-   "views_per_hour": 12441,
+   "views": 3336440,
+   "views_per_hour": 12432,
    "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 3467481,
-   "views_per_hour": 11440,
+   "views": 3510825,
+   "views_per_hour": 11553,
    "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 4008478,
-   "views_per_hour": 11336,
+   "views": 4038681,
+   "views_per_hour": 11396,
    "likes_per_1000_views": 4.1,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 847161,
-   "views_per_hour": 11282,
-   "likes_per_1000_views": 7.3,
+   "views": 860145,
+   "views_per_hour": 11333,
+   "likes_per_1000_views": 7.2,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Dakatiya Bashi | Official Trailer | Chorki Original Series | Tasnia Farin | Partho Sheikh | I Rafat",
    "channel": "Chorki",
-   "views": 444019,
-   "views_per_hour": 10555,
+   "views": 447207,
+   "views_per_hour": 10431,
    "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "Sheru Bhai কে মেরে দিলো কালো সেরু! তারপর যা ঘটলো.. | Indian Theft Auto Simulator Gameplay",
    "channel": "Pro Bangla Gamer",
-   "views": 2834020,
-   "views_per_hour": 8521,
+   "views": 2839342,
+   "views_per_hour": 8516,
    "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.0
   }
  ],
  "candidates": [
   {
-   "trend": "আজকের সোনার দাম",
-   "topic": "Gold Price Fluctuations in Bangladesh",
-   "angle": "চলতি সপ্তাহে সোনার দামে বড় ফারাক! সাধারণ ক্রেতাদের জন্য এই দাম কমা-বাড়ার আসল হিসাবটা কী?",
+   "trend": "Ghorer Bioscope 2026: ২২ ডিসেম্বর সেরা কনটেন্ট ক্রিয়েটরের ট্রফি উঠবে কার হাতে? রইল মনোনয়নের তালিকা - TV9 Bangla",
+   "topic": "Ghorer Bioscope Content Creator Awards 2026 Nominations",
+   "angle": "Opening hook: 'কার হাতে উঠছে জিওরের বায়োস্কোপ ২০২৬-এর সেরা ক্রিয়েটরের ট্রফি?' Showcase the top nominees and ask viewers to predict the winner in the comments.",
+   "query": "Ghorer Bioscope 2026 creator nominees",
+   "kind": "achievement",
    "best_format": "short",
    "score": 92,
-   "audience": "Bangladeshi consumers, household managers, and youth tracking market trends (approx. 50,000+ potential viewers)",
-   "signals": "High search volume for gold price updates and local market interest in Bangladesh.",
-   "why": "Financial curiosity items regarding gold prices directly impact everyday households and drive high viewer engagement.",
+   "audience": "Gen-Z Bangladeshi YouTube and social media viewers",
+   "why": "Major creator awards generate huge excitement and debate among young fans supporting their favorite influencers.",
    "risk": "low",
+   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "পরীমনি",
-   "topic": "Porimoni's Popularity and Media Presence",
-   "angle": "ঢাকাই সিনেমার আলোচিত নায়িকা পরীমনি কেন বারবার সার্চ ট্রেন্ডের শীর্ষে থাকেন? তার জনপ্রিয়তার রহস্য কী?",
+   "trend": "কনটেন্ট ক্রিয়েটরদের ন্যাশনালিজমের রাজনীতি - প্রথম আলো",
+   "topic": "The Growing Intersection of Content Creation and Nationalism",
+   "angle": "Opening hook: 'কনটেন্ট কি শুধু বিনোদন, নাকি এর পেছনে লুকিয়ে আছে অন্য কিছু?' Analyze the growing trend of nationalism in digital content creation objectively.",
+   "query": "কনটেন্ট ক্রিয়েটরদের ন্যাশনালিজমের রাজনীতি প্রথম আলো",
+   "kind": "controversy",
    "best_format": "short",
-   "score": 53,
-   "audience": "Bangladeshi cinema fans and pop-culture enthusiasts (approx. 45,000+ potential viewers)",
-   "signals": "Top Wikipedia search trends in Bangladesh yesterday showing sustained public curiosity.",
-   "why": "Celebrity curiosity topics consistently pull strong initial click-through rates from local audiences.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
-   "topic": "Shah Rukh Khan's KING Movie Release",
-   "angle": "শাহরুখ খানের নতুন সিনেমা 'কিং' কি বক্স অফিসে আগের সব রেকর্ড ভেঙে দিতে পারবে নাকি মিশ্র প্রতিক্রিয়ার মুখে পড়বে?",
-   "best_format": "short",
-   "score": 98,
-   "audience": "Bollywood movie fans across Bangladesh (approx. 70,000+ potential viewers)",
-   "signals": "Massive global and regional YouTube trending momentum with millions of views per hour.",
-   "why": "Leverages massive Bollywood star power currently dominating regional feeds with a debate-style audience engagement hook.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
-   "topic": "Love & War Movie Clash and Star Power",
-   "angle": "সঞ্জয় লীলা বনশালীর 'লাভ অ্যান্ড ওয়ার' ছবিতে রণবীর ও আলিয়ার জুটি কি বক্স অফিসে ইতিহাস গড়বে?",
-   "best_format": "short",
-   "score": 80,
-   "audience": "Bollywood film enthusiasts and star-cast followers (approx. 60,000+ potential viewers)",
-   "signals": "Extremely high view velocity on YouTube trending lists in the region.",
-   "why": "Bhansali's directorial scale combined with top-tier star casts guarantees high viewer retention on short-form content.",
+   "score": 85,
+   "audience": "Tech, media, and sociology-focused youth",
+   "why": "It touches upon a heavily discussed cultural shift in digital media that sparks intellectual curiosity and debate.",
    "risk": "high",
+   "creator": true,
    "from_trends": true,
    "skipped": "political"
   },
   {
-   "trend": "রবীন্দ্রনাথ ঠাকুর",
-   "topic": "Rabindranath Tagore's Literary Legacy",
-   "angle": "বিশ্বকবি রবীন্দ্রনাথ ঠাকুরের কোন সৃষ্টিগুলো আজও আধুনিক সাহিত্যে সবচেয়ে বেশি রহস্যময় ও পঠিত?",
+   "trend": "বর্ষসেরা স্মার্টফোন নির্বাচন নিয়ে বিতর্ক সৃষ্টি করেছেন জনপ্রিয় প্রযুক্তি ইউটিউবার। - Vietnam.vn",
+   "topic": "Tech Youtuber Sparks Debate Over Smartphone of the Year Selection",
+   "angle": "Opening hook: 'বর্ষসেরা ফোন কোনটা? এক ইউটিউবারের রিভিউ নিয়ে নেটদুনিয়ায় তুমুল বিতর্ক!' Break down the tech specs debate and ask users their pick.",
+   "query": "tech YouTuber smartphone of the year debate 2026",
+   "kind": "controversy",
    "best_format": "short",
-   "score": 45,
-   "audience": "Students, literature lovers, and culturally curious Bangladeshis (approx. 30,000+ potential viewers)",
-   "signals": "Consistent organic interest reflected in Wikipedia search rankings.",
-   "why": "Educational and cultural figures appeal to a broad, respectful demographic with steady evergreen search traffic.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "বাংলা ভাষা",
-   "topic": "Evolution and History of the Bengali Language",
-   "angle": "বাংলা ভাষার উৎপত্তি ও এর রূপ বদলের ইতিহাস সম্পর্কে কতটুকু জানেন? অবাক করা কিছু তথ্য!",
-   "best_format": "short",
-   "score": 72,
-   "audience": "Students and general knowledge seekers in Bangladesh (approx. 25,000+ potential viewers)",
-   "signals": "Strong educational curiosity metrics on Wikipedia.",
-   "why": "Language facts and linguistic curiosities generate good completion rates and shareable short-form value.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "বাংলাদেশ",
-   "topic": "Geographical and Cultural Wonders of Bangladesh",
-   "angle": "বাংলাদেশের মানচিত্র ও ভৌগোলিক গঠন সম্পর্কে এমন কিছু তথ্য যা অনেকেই জানেন না!",
-   "best_format": "short",
-   "score": 70,
-   "audience": "General patriotic and curious Bangladeshi viewers (approx. 35,000+ potential viewers)",
-   "signals": "High baseline traffic on Wikipedia for national topics.",
-   "why": "Local pride and fascinating geographical trivia naturally attract high click-through rates.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "মাহিয়া মাহি",
-   "topic": "Mahiya Mahi's Cinematic Journey",
-   "angle": "ঢাকাই চলচ্চিত্রের জনপ্রিয় মুখ মাহিয়া মাহির ক্যারিয়ারের টার্নিং পয়েন্টগুলো কোনগুলো ছিল?",
-   "best_format": "short",
-   "score": 68,
-   "audience": "Dhallywood film fans and celebrity gossip followers (approx. 20,000+ potential viewers)",
-   "signals": "Prominent ranking on Bangla Wikipedia search trends.",
-   "why": "Local celebrity retrospectives resonate well with domestic entertainment audiences.",
-   "risk": "low",
-   "from_trends": true
+   "score": 80,
+   "audience": "Gadget enthusiasts and smartphone geeks",
+   "why": "Tech community debates always drive massive comment engagement as fans defend their favorite brands.",
+   "risk": "high",
+   "creator": true,
+   "from_trends": true,
+   "skipped": "political"
   }
  ],
  "made": "short",
- "chosen": "Shah Rukh Khan's KING Movie Release"
+ "chosen": "Ghorer Bioscope Content Creator Awards 2026 Nominations"
 }
