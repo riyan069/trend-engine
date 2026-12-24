@@ -1,64 +1,5 @@
 [
  {
-  "t": "2026-12-23T13:34:42+00:00",
-  "run": "51342911183",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-23T13:35:03+00:00",
-  "run": "51342911183",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 3681 tokens in, 201 out"
- },
- {
-  "t": "2026-12-23T13:35:03+00:00",
-  "run": "51342911183",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 4 of 4 scenes have clips that really fit (64 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 199
-   },
-   "approved": {
-    "0": [
-     "pb26619",
-     "pb202987",
-     "pb38084",
-     "pb1360"
-    ],
-    "1": [
-     "pb10783",
-     "pb158633",
-     "pb10827",
-     "pb52177"
-    ],
-    "2": [
-     "pb172892",
-     "pb174007",
-     "pb50622",
-     "pb172894"
-    ],
-    "3": [
-     "pb1630",
-     "pb1275",
-     "pb34411",
-     "pb11832"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-23T13:35:21+00:00",
-  "run": "51342911183",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 4/4 ready (19s so far, 4 video clips, 0 real photos, 0 AI pictures)"
- },
- {
   "t": "2026-12-23T13:35:31+00:00",
   "run": "51342911183",
   "step": "render",
@@ -7846,6 +7787,34 @@
  {
   "t": "2026-12-24T17:17:25+00:00",
   "run": "51632703211",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-24T17:26:16+00:00",
+  "run": "51634123745",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-24T17:26:16+00:00",
+  "run": "51634123745",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-24T17:26:16+00:00",
+  "run": "51634123745",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-24T17:26:16+00:00",
+  "run": "51634123745",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
