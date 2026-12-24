@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-23T13:15:05+00:00",
-  "run": "51341153061",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-23T13:15:05+00:00",
-  "run": "51341153061",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-23T13:15:06+00:00",
-  "run": "51341153061",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2026-12-23T13:15:06+00:00",
-  "run": "51341153061",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-23T13:15:06+00:00",
-  "run": "51341153061",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-23T13:23:54+00:00",
-  "run": "51342911183",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-23T13:23:54+00:00",
-  "run": "51342911183",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2026-12-23T13:23:54+00:00",
   "run": "51342911183",
   "step": "analyse",
@@ -7932,6 +7883,55 @@
  {
   "t": "2026-12-24T15:40:25+00:00",
   "run": "51616782415",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-24T16:05:41+00:00",
+  "run": "51618270911",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-24T16:05:41+00:00",
+  "run": "51618270911",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-24T16:05:46+00:00",
+  "run": "51618270911",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/bY8YzNWyp10 (public)"
+ },
+ {
+  "t": "2026-12-24T16:05:52+00:00",
+  "run": "51618270911",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-24T16:05:52+00:00",
+  "run": "51618270911",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 6 recent videos: 509 views in total"
+ },
+ {
+  "t": "2026-12-24T16:05:52+00:00",
+  "run": "51618270911",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-24T16:05:52+00:00",
+  "run": "51618270911",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
