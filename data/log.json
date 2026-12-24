@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-23T14:55:32+00:00",
-  "run": "51361745169",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "বুলু ফিল্ম (832)",
-    "পরীমনি (634)",
-    "বাংলা ভাষা (597)",
-    "বাংলাদেশ (595)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (563)"
-   ]
-  }
- },
- {
-  "t": "2026-12-23T14:55:33+00:00",
-  "run": "51361745169",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "দুর্নীতি দমন কমিশন": 10,
-    "শীত": 10,
-    "sydney thunder vs adelaide strikers standings": 1,
-    "দ্য ডেইলি ক্যাম্পাস": 10,
-    "দোকানপাট": 9,
-    "নাহিদ রানা": 10,
-    "শিক্ষা মন্ত্রণালয়": 10,
-    "australia": 10,
-    "প্রাথমিক বিদ্যালয়": 10,
-    "rickshaw": 10
-   }
-  }
- },
- {
-  "t": "2026-12-23T15:00:36+00:00",
-  "run": "51361745169",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-23T15:00:58+00:00",
-  "run": "51361745169",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-23T15:01:38+00:00",
-  "run": "51361745169",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-23T15:01:39+00:00",
   "run": "51361745169",
   "step": "analyse",
@@ -7794,6 +7736,41 @@
  {
   "t": "2026-12-24T19:04:16+00:00",
   "run": "51649245515",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-24T19:12:56+00:00",
+  "run": "51650587999",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-24T19:12:56+00:00",
+  "run": "51650587999",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-24T19:12:56+00:00",
+  "run": "51650587999",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 6 recent videos: 561 views in total"
+ },
+ {
+  "t": "2026-12-24T19:12:56+00:00",
+  "run": "51650587999",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-24T19:12:56+00:00",
+  "run": "51650587999",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
