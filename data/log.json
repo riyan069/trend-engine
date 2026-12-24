@@ -1,39 +1,5 @@
 [
  {
-  "t": "2026-12-23T15:06:17+00:00",
-  "run": "51361745169",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-23T15:06:43+00:00",
-  "run": "51361745169",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-23T15:07:31+00:00",
-  "run": "51361745169",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7499 tokens in, 1360 out"
- },
- {
-  "t": "2026-12-23T15:07:31+00:00",
-  "run": "51361745169",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Dropped 2 ideas that were not in the trend data",
-  "detail": {
-   "ideas": [
-    "Fast bowling fitness and comeback prospects",
-    "Celebrity public engagement and Wikipedia popularity"
-   ]
-  }
- },
- {
   "t": "2026-12-23T15:07:31+00:00",
   "run": "51361745169",
   "step": "analyse",
@@ -7784,6 +7750,34 @@
  {
   "t": "2026-12-24T19:31:03+00:00",
   "run": "51653132337",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-24T19:39:52+00:00",
+  "run": "51654527672",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-24T19:39:52+00:00",
+  "run": "51654527672",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-24T19:39:52+00:00",
+  "run": "51654527672",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-24T19:39:53+00:00",
+  "run": "51654527672",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
