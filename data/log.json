@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-24T10:21:58+00:00",
-  "run": "51564544748",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "bbl": 10,
-    "গোপালগঞ্জ জেলা": 10,
-    "আজকের সোনার দাম": 10,
-    "josh brown": 10,
-    "ফজলুর রহমান": 10,
-    "রিশাদ হোসেন": 10,
-    "bbl live": 10,
-    "usgs": 10,
-    "bbl live score": 4,
-    "ajker news": 10
-   }
-  }
- },
- {
-  "t": "2026-12-24T10:22:07+00:00",
-  "run": "51564544748",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T10:25:00+00:00",
-  "run": "51564544748",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7492 tokens in, 1553 out"
- },
- {
-  "t": "2026-12-24T10:25:00+00:00",
-  "run": "51564544748",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Jake Fraser-McGurk's 32-ball record-breaking fastest century in BBL history\" (score 94, trend: bbl live)"
- },
- {
   "t": "2026-12-24T10:25:01+00:00",
   "run": "51564544748",
   "step": "research",
@@ -7913,6 +7871,34 @@
  {
   "t": "2026-12-25T12:25:39+00:00",
   "run": "51784692863",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T12:34:29+00:00",
+  "run": "51785771834",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T12:34:29+00:00",
+  "run": "51785771834",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T12:34:29+00:00",
+  "run": "51785771834",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-25T12:34:29+00:00",
+  "run": "51785771834",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
