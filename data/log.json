@@ -1,264 +1,5 @@
 [
  {
-  "t": "2026-12-24T05:51:25+00:00",
-  "run": "51521214579",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T05:51:25+00:00",
-  "run": "51521214579",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T05:51:25+00:00",
-  "run": "51521214579",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T05:51:25+00:00",
-  "run": "51521214579",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T06:00:06+00:00",
-  "run": "51522453486",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T06:00:06+00:00",
-  "run": "51522453486",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T06:00:06+00:00",
-  "run": "51522453486",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T06:00:06+00:00",
-  "run": "51522453486",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T06:08:53+00:00",
-  "run": "51523785175",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T06:08:53+00:00",
-  "run": "51523785175",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T06:08:54+00:00",
-  "run": "51523785175",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 729 views in total"
- },
- {
-  "t": "2026-12-24T06:08:54+00:00",
-  "run": "51523785175",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T06:08:54+00:00",
-  "run": "51523785175",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T06:17:44+00:00",
-  "run": "51525129911",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T06:17:44+00:00",
-  "run": "51525129911",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T06:17:44+00:00",
-  "run": "51525129911",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 21 recent videos: 7,400 views in total"
- },
- {
-  "t": "2026-12-24T06:17:44+00:00",
-  "run": "51525129911",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T06:17:44+00:00",
-  "run": "51525129911",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T06:26:29+00:00",
-  "run": "51526477731",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T06:26:29+00:00",
-  "run": "51526477731",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T06:26:30+00:00",
-  "run": "51526477731",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-24T06:26:30+00:00",
-  "run": "51526477731",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T06:26:30+00:00",
-  "run": "51526477731",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T06:35:13+00:00",
-  "run": "51527809755",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T06:35:13+00:00",
-  "run": "51527809755",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T06:35:13+00:00",
-  "run": "51527809755",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T06:35:13+00:00",
-  "run": "51527809755",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T06:43:57+00:00",
-  "run": "51529137815",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T06:43:57+00:00",
-  "run": "51529137815",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T06:43:57+00:00",
-  "run": "51529137815",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T06:43:57+00:00",
-  "run": "51529137815",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T06:52:44+00:00",
-  "run": "51530474623",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T06:52:44+00:00",
-  "run": "51530474623",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T06:52:45+00:00",
-  "run": "51530474623",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 499 views in total"
- },
- {
-  "t": "2026-12-24T06:52:45+00:00",
-  "run": "51530474623",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T06:52:45+00:00",
-  "run": "51530474623",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T07:01:32+00:00",
-  "run": "51531804865",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-24T07:01:32+00:00",
   "run": "51531804865",
   "step": "setup",
@@ -7819,6 +7560,382 @@
  {
   "t": "2026-12-25T08:47:43+00:00",
   "run": "51757739900",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T08:55:26+00:00",
+  "run": "51758593340",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T08:55:26+00:00",
+  "run": "51758593340",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T08:55:26+00:00",
+  "run": "51758593340",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-25T08:55:27+00:00",
+  "run": "51758593340",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "বাংলাদেশ রেলপথ (1,000+)",
+    "শাহরুখ খান (1,000+)",
+    "richarlison tottenham (200+)",
+    "০৫ (200+)",
+    "lottery sambad (100+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T08:55:27+00:00",
+  "run": "51758593340",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 49 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (564,366/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (360,262/h)",
+    "$100 Every Second You Survive 6 Stars (297,970/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (95,270/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (83,785/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T08:55:27+00:00",
+  "run": "51758593340",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (3,450)",
+    "অটল বিহারী বাজপেয়ী (848)",
+    "পরীমনি (701)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (676)",
+    "বুলু ফিল্ম (644)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T08:55:28+00:00",
+  "run": "51758593340",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "বাংলাদেশ রেলপথ": 4,
+    "শাহরুখ খান": 10,
+    "richarlison tottenham": 10,
+    "০৫": 10,
+    "lottery sambad": 10,
+    "ইরান": 10,
+    "elephant": 10,
+    "nasa rover challenge bangladesh team": 4,
+    "qazi touqeer": 10,
+    "thailand vs uzbekistan": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-25T08:55:33+00:00",
+  "run": "51758593340",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 30 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "আমিরাতে বিগ টিকিট লটারি জিতে স্বপ্নপূরণের পথে বাংলাদেশি গাড়িচালক - bdnews24.com",
+    "ইউটিউবার থেকে সফল উদ্যোক্তা! - bd-pratidin.com",
+    "এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post",
+    "ঈদে সস্ত্রীক বাংলাদেশে আসছেন দাউদ কিম - Jugantor",
+    "আমিরাতে সাড়ে ৮ লাখ টাকার লটারি জিতলেন প্রবাসী বাংলাদেশি - dbcnews.tv",
+    "আরব আমিরাতে লটারি জিতলেন বাংলাদেশি - প্রথম আলো"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T08:55:40+00:00",
+  "run": "51758593340",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T09:01:16+00:00",
+  "run": "51758593340",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 3042 tokens in, 987 out"
+ },
+ {
+  "t": "2026-12-25T09:01:16+00:00",
+  "run": "51758593340",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Karan Johar addresses CarryMinati roast video and past legal conflict\" (score 92, trend: ক্যারিমিনাটির বিরুদ্ধে মামলা কেন? ‘কফি উইথ করণ’-এ এত দিন পর বিস্ফোরক ব্যাখ্যা করণের! - Indian Express Bengali)"
+ },
+ {
+  "t": "2026-12-25T09:01:17+00:00",
+  "run": "51758593340",
+  "step": "research",
+  "level": "warn",
+  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
+ },
+ {
+  "t": "2026-12-25T09:01:17+00:00",
+  "run": "51758593340",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati - The Indian Express",
+    "CarryMinati sued by Karan Johar over ‘Coffee with Jalan’ video mocking filmmaker, Johar says he’ll ‘live i - The Economic Times",
+    "What Was The CarryMinati-Karan Johar Controversy About? Filmmaker Explains Why He Took Legal Action - News18",
+    "Karan Johar threatens fresh legal action if CarryMinati mocks his feminine side again - Telegraph India",
+    "Why did Karan Johar take CarryMinati to court? - Brut"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T09:01:17+00:00",
+  "run": "51758593340",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Karan Johar addresses CarryMinati roast video and past legal conflict\" for a short video (score 92)",
+  "detail": {
+   "why": "CarryMinati is immensely popular in the subcontinent, and legal drama between top YouTubers and Bollywood figures always drives massive engagement.",
+   "audience": "Roasting fans, Gen-Z YouTube followers, Bollywood pop-culture enthusiasts"
+  }
+ },
+ {
+  "t": "2026-12-25T09:01:17+00:00",
+  "run": "51758593340",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati - The Indian Express (The Indian Express, Wed, 23 Dec 2026)\n- CarryMinati sued by Karan Johar over ‘Coffee with Jalan’ video mocking filmmaker, Johar says he’ll ‘live i - The Economic Times (The Economic Times, Wed, 23 Dec 2026)\n- What Was The CarryMinati-Karan Johar Controversy About? Filmmaker Explains Why He Took Legal Action - News18 (News18, Thu, 24 Dec 2026)\n- Karan Johar threatens fresh legal action if CarryMinati mocks his feminine side again - Telegraph India (Telegraph India, Thu, 24 Dec 2026)\n- Why did Karan Johar take CarryMinati to court? - Brut (Brut, Wed, 23 Dec 2026)\n- Karan Johar and CarryMinati Face "
+  }
+ },
+ {
+  "t": "2026-12-25T09:01:17+00:00",
+  "run": "51758593340",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "carryminati roast karan johar",
+    "karan johar carryminati",
+    "karan johar got roasted"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T09:05:57+00:00",
+  "run": "51758593340",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4303 tokens in, 1397 out"
+ },
+ {
+  "t": "2026-12-25T09:05:57+00:00",
+  "run": "51758593340",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "CarryMinati Roast Karan Johar: আইনি হুঁশিয়ারির রহস্য কী? 😱"
+  }
+ },
+ {
+  "t": "2026-12-25T09:06:19+00:00",
+  "run": "51758593340",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-25T09:06:21+00:00",
+  "run": "51758593340",
+  "step": "footage",
+  "level": "info",
+  "msg": "Found 1 free-licensed clips of Karan Johar on Wikimedia Commons"
+ },
+ {
+  "t": "2026-12-25T09:06:23+00:00",
+  "run": "51758593340",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-25T09:06:33+00:00",
+  "run": "51758593340",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T09:06:53+00:00",
+  "run": "51758593340",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T09:07:35+00:00",
+  "run": "51758593340",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T09:07:36+00:00",
+  "run": "51758593340",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4673 tokens in, 179 out"
+ },
+ {
+  "t": "2026-12-25T09:07:36+00:00",
+  "run": "51758593340",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 250
+   },
+   "approved": {
+    "0": [
+     "pb1985",
+     "pb162047",
+     "pb254922",
+     "pb198901"
+    ],
+    "1": [
+     "wc59749427",
+     "pb649",
+     "pb5130",
+     "pb992"
+    ],
+    "2": [
+     "pb198901",
+     "pb198890",
+     "pb1985",
+     "pb162047"
+    ],
+    "3": [
+     "pb198890",
+     "pb198901",
+     "pb1985",
+     "pb103269"
+    ],
+    "4": [
+     "pb202987",
+     "pb38084",
+     "pb174003",
+     "pb736"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-25T09:08:07+00:00",
+  "run": "51758593340",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:CarryMinati promoting Playground.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-25T09:08:48+00:00",
+  "run": "51758593340",
+  "step": "images",
+  "level": "warn",
+  "msg": "Wikimedia is busy, skipped photo File:CarryMinati promoting Playground in 2024.jpg"
+ },
+ {
+  "t": "2026-12-25T09:08:50+00:00",
+  "run": "51758593340",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-25T09:09:21+00:00",
+  "run": "51758593340",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:Karan Johar filmfare.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-25T09:09:55+00:00",
+  "run": "51758593340",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:Karan Johar filmfare.jpg: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discus"
+ },
+ {
+  "t": "2026-12-25T09:10:35+00:00",
+  "run": "51758593340",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:Karan Johar filmfare.jpg: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discus"
+ },
+ {
+  "t": "2026-12-25T09:10:39+00:00",
+  "run": "51758593340",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (30s so far, 2 video clips, 3 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-25T09:10:49+00:00",
+  "run": "51758593340",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 30.1s"
+ },
+ {
+  "t": "2026-12-25T09:10:50+00:00",
+  "run": "51758593340",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 30 seconds, 5.4 MB"
+ },
+ {
+  "t": "2026-12-25T09:11:03+00:00",
+  "run": "51758593340",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-25T10:00:00+00:00"
+ },
+ {
+  "t": "2026-12-25T09:11:03+00:00",
+  "run": "51758593340",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
