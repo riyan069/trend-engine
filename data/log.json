@@ -1,94 +1,5 @@
 [
  {
-  "t": "2026-12-24T11:59:22+00:00",
-  "run": "51579912637",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2026-12-24T11:59:22+00:00",
-  "run": "51579912637",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.\", trying the next idea"
- },
- {
-  "t": "2026-12-24T11:59:22+00:00",
-  "run": "51579912637",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"রিশাদ হোসেনের বিগ ব্যাশ লিগ পারফরম্যান্স এবং লেগ স্পিন বৈচিত্র্য\" (score 92, trend: রিশাদ হোসেন)"
- },
- {
-  "t": "2026-12-24T11:59:22+00:00",
-  "run": "51579912637",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "মোস্তাফিজের অভিষেক কি পণ্ড করতে পারবেন রিশাদ - প্রথম আলো",
-    "বিগ ব্যাশ লিগ • রিশাদের মিতব্যয়ী বোলিং বিফলে, জিতলেন মোস্তাফিজরা - Jagonews24",
-    "বিদেশের মাটিতে মুখোমুখি লড়াইয়ে মুস্তাফিজের কাছে হারলেন রিশাদ - Channel 24",
-    "রিশাদের বিপক্ষে বিগ ব্যাশ অভিষেক মুস্তাফিজের - SAMAKAL",
-    "বিগ ব্যাশে আজ ‘বাংলাদেশ ডার্বি’, মুখোমুখি রিশাদ-মুস্তাফিজ - Jugantor"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T11:59:22+00:00",
-  "run": "51579912637",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"রিশাদ হোসেনের বিগ ব্যাশ লিগ পারফরম্যান্স এবং লেগ স্পিন বৈচিত্র্য\" for a short video (score 92)",
-  "detail": {
-   "why": "Bangladeshi viewers actively search for local players succeeding abroad, and short-form cricket spotlights have proven high retention on our channel.",
-   "audience": "Bangladeshi cricket fans and sports youth aged 15-30, estimated audience size 1.2 million."
-  }
- },
- {
-  "t": "2026-12-24T11:59:22+00:00",
-  "run": "51579912637",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- মোস্তাফিজের অভিষেক কি পণ্ড করতে পারবেন রিশাদ - প্রথম আলো (প্রথম আলো, Thu, 24 Dec 2026)\n- বিগ ব্যাশ লিগ • রিশাদের মিতব্যয়ী বোলিং বিফলে, জিতলেন মোস্তাফিজরা - Jagonews24 (Jagonews24, Thu, 24 Dec 2026)\n- বিদেশের মাটিতে মুখোমুখি লড়াইয়ে মুস্তাফিজের কাছে হারলেন রিশাদ - Channel 24 (Channel 24, Thu, 24 Dec 2026)\n- রিশাদের বিপক্ষে বিগ ব্যাশ অভিষেক মুস্তাফিজের - SAMAKAL (SAMAKAL, Thu, 24 Dec 2026)\n- বিগ ব্যাশে আজ ‘বাংলাদেশ ডার্বি’, মুখোমুখি রিশাদ-মুস্তাফিজ - Jugantor (Jugantor, Thu, 24 Dec 2026)\n- বিগ ব্যাশে আজ মুখোমুখি মোস্তাফিজ-রিশাদ - Daily Naya Diganta (Daily Naya Diganta, Thu, 24 Dec 2026)\n- একাদশে মুস্তাফিজ-রিশাদ, বিগ ব্যাশে বাংলাদেশি দ্বৈরথ - Ekattor Television (Ekattor Television, Thu, 24 Dec 2026)\n- বিগ ব্যাশে"
-  }
- },
- {
-  "t": "2026-12-24T11:59:22+00:00",
-  "run": "51579912637",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "রিশাদ হোসেন",
-    "রিশাদ হোসেন বিগ ব্যাশ",
-    "রিশাদ হোসেন ব্যাটিং",
-    "রিশাদ হোসেন আজকের ব্যাটিং",
-    "রিশাদ হোসেন লেগ স্পিনার",
-    "রিশাদ হোসেন বোলিং",
-    "rishad hossain bowling",
-    "rishad hossain batting",
-    "rishad hossain bbl",
-    "rishad hossain batting today"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T12:00:51+00:00",
-  "run": "51579912637",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4307 tokens in, 1579 out"
- },
- {
   "t": "2026-12-24T12:00:51+00:00",
   "run": "51579912637",
   "step": "script",
@@ -7925,6 +7836,62 @@
  {
   "t": "2026-12-25T14:29:12+00:00",
   "run": "51799748503",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T14:38:11+00:00",
+  "run": "51800850188",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T14:38:11+00:00",
+  "run": "51800850188",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T14:38:15+00:00",
+  "run": "51800850188",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/eIkasQ3V5tg (public)"
+ },
+ {
+  "t": "2026-12-25T14:38:18+00:00",
+  "run": "51800850188",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'entertainment'"
+ },
+ {
+  "t": "2026-12-25T14:38:18+00:00",
+  "run": "51800850188",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-25T14:38:19+00:00",
+  "run": "51800850188",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 168 views in total"
+ },
+ {
+  "t": "2026-12-25T14:38:19+00:00",
+  "run": "51800850188",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-25T14:38:19+00:00",
+  "run": "51800850188",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"

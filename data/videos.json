@@ -18597,15 +18597,19 @@
   },
   "posted": "2026-12-25T11:36:19+00:00",
   "stats": {
-   "yt_views": 0,
-   "yt_likes": 0,
-   "yt_comments": 0,
-   "total_views": 0,
-   "checked": "2026-12-25T11:36:19+00:00",
+   "yt_views": 168,
+   "yt_likes": 1,
+   "yt_comments": 1,
+   "total_views": 168,
+   "checked": "2026-12-25T14:38:19+00:00",
    "history": [
     [
      "2026-12-25T11:36:19+00:00",
      0
+    ],
+    [
+     "2026-12-25T14:38:19+00:00",
+     168
     ]
    ]
   }
@@ -18746,7 +18750,26 @@
   "asset": "20261225-1333-e079.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261225-1333-e079.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261225-1333-e079_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-25T14:30:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-25T14:30:00+00:00",
+  "yt_id": "eIkasQ3V5tg",
+  "related": {
+   "title": "tara sutaria controversy: জাহ্নবীকে তুলোধোনা করে কী বললেন? 😱",
+   "yt_id": "IV6_zNPO03k"
+  },
+  "posted": "2026-12-25T14:38:18+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-25T14:38:19+00:00",
+   "history": [
+    [
+     "2026-12-25T14:38:19+00:00",
+     0
+    ]
+   ]
+  }
  }
 }
