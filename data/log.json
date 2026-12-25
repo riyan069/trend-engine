@@ -2,68 +2,6 @@
  {
   "t": "2026-12-24T10:25:01+00:00",
   "run": "51564544748",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "MLR vs HBH, 11th Match, Big Bash League 2026-27 - Live Stream - Cricbuzz",
-    "Adelaide Strikers face Sydney Thunder in Match 10 of BBL16 - Cricket World",
-    "German Basketball Bundesliga (BBL) – Standings, Scores & Fixtures (26/27) - 懂球帝",
-    "SYT vs SYS, 6th Match, Big Bash League 2026-27 - Commentary - Cricbuzz",
-    "PRS vs HBH, 7th Match, Big Bash League 2026-27 - Commentary - Cricbuzz"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T10:25:01+00:00",
-  "run": "51564544748",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Jake Fraser-McGurk's 32-ball record-breaking fastest century in BBL history\" for a short video (score 94)",
-  "detail": {
-   "why": "Unbelievable sports oddities and record-shattering moments hold exceptionally high retention in short-form video.",
-   "audience": "T20 cricket lovers and youth interested in unbelievable batting records"
-  }
- },
- {
-  "t": "2026-12-24T10:25:01+00:00",
-  "run": "51564544748",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- MLR vs HBH, 11th Match, Big Bash League 2026-27 - Live Stream - Cricbuzz (Cricbuzz, Thu, 24 Dec 2026)\n- Adelaide Strikers face Sydney Thunder in Match 10 of BBL16 - Cricket World (Cricket World, Thu, 24 Dec 2026)\n- German Basketball Bundesliga (BBL) – Standings, Scores & Fixtures (26/27) - 懂球帝 (懂球帝, Wed, 23 Dec 2026)\n- SYT vs SYS, 6th Match, Big Bash League 2026-27 - Commentary - Cricbuzz (Cricbuzz, Thu, 24 Dec 2026)\n- PRS vs HBH, 7th Match, Big Bash League 2026-27 - Commentary - Cricbuzz (Cricbuzz, Thu, 24 Dec 2026)\n- ADS 135/6 (17.4) vs SYT 133/9 (Lachlan Bangs 4(2) Jason Sangha 6(4)) | Adelaide Strikers vs Sydney Thunder, 10th Match, Big Bash League 2026-27 Live Cricket Stream, live scores, ball-by-ball comm"
-  }
- },
- {
-  "t": "2026-12-24T10:25:01+00:00",
-  "run": "51564544748",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "bbl live",
-    "bbl live match",
-    "bbl live match today women",
-    "bbl live match today",
-    "bbl live women",
-    "bbl live streaming",
-    "bbl live match women",
-    "bbl live cricket",
-    "bbl live match today 2026",
-    "bbl live cricket match today",
-    "shaun tait ipl fastest ball",
-    "jake fraser mcgurk batting",
-    "shaun tait vs brendon mccullum",
-    "breaking cricket world records"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T10:25:01+00:00",
-  "run": "51564544748",
   "step": "script",
   "level": "warn",
   "msg": "Gemini busy (429), waiting before retry"
@@ -7899,6 +7837,34 @@
  {
   "t": "2026-12-25T12:34:29+00:00",
   "run": "51785771834",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T12:43:22+00:00",
+  "run": "51786847567",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T12:43:22+00:00",
+  "run": "51786847567",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T12:43:22+00:00",
+  "run": "51786847567",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-25T12:43:23+00:00",
+  "run": "51786847567",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
