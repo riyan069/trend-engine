@@ -1,278 +1,5 @@
 [
  {
-  "t": "2026-12-24T09:09:31+00:00",
-  "run": "51549722968",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4567 tokens in, 220 out"
- },
- {
-  "t": "2026-12-24T09:09:31+00:00",
-  "run": "51549722968",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 323
-   },
-   "approved": {
-    "0": [
-     "pb105437",
-     "pb105438",
-     "pb161887",
-     "pb161885"
-    ],
-    "1": [
-     "pb649",
-     "pb5130",
-     "pb992",
-     "pb5129"
-    ],
-    "2": [
-     "pb161887",
-     "pb161885",
-     "pb1630"
-    ],
-    "3": [
-     "pb29942",
-     "pb1823",
-     "pb25030"
-    ],
-    "4": [
-     "pb169446",
-     "pb387303",
-     "pb174003",
-     "pb154835"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-24T09:10:02+00:00",
-  "run": "51549722968",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (33s so far, 5 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-24T09:10:16+00:00",
-  "run": "51549722968",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 33.2s"
- },
- {
-  "t": "2026-12-24T09:10:17+00:00",
-  "run": "51549722968",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 33 seconds, 6.7 MB"
- },
- {
-  "t": "2026-12-24T09:10:19+00:00",
-  "run": "51549722968",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-24T10:00:00+00:00"
- },
- {
-  "t": "2026-12-24T09:10:19+00:00",
-  "run": "51549722968",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T09:19:05+00:00",
-  "run": "51554001278",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T09:19:05+00:00",
-  "run": "51554001278",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T09:19:05+00:00",
-  "run": "51554001278",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 23 recent videos: 8,149 views in total"
- },
- {
-  "t": "2026-12-24T09:19:05+00:00",
-  "run": "51554001278",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-24T09:19:05+00:00",
-  "run": "51554001278",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T09:28:20+00:00",
-  "run": "51555490039",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T09:28:20+00:00",
-  "run": "51555490039",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T09:28:20+00:00",
-  "run": "51555490039",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-24T09:28:20+00:00",
-  "run": "51555490039",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T09:37:08+00:00",
-  "run": "51557072580",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T09:37:08+00:00",
-  "run": "51557072580",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T09:37:08+00:00",
-  "run": "51557072580",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-24T09:37:08+00:00",
-  "run": "51557072580",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T09:46:18+00:00",
-  "run": "51558522441",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T09:46:18+00:00",
-  "run": "51558522441",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T09:46:18+00:00",
-  "run": "51558522441",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-24T09:46:18+00:00",
-  "run": "51558522441",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T09:55:05+00:00",
-  "run": "51560053006",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T09:55:05+00:00",
-  "run": "51560053006",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T09:55:05+00:00",
-  "run": "51560053006",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 503 views in total"
- },
- {
-  "t": "2026-12-24T09:55:05+00:00",
-  "run": "51560053006",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-24T09:55:05+00:00",
-  "run": "51560053006",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T10:04:10+00:00",
-  "run": "51561507327",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T10:04:10+00:00",
-  "run": "51561507327",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T10:04:15+00:00",
-  "run": "51561507327",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/BQvHt29SX9U (public)"
- },
- {
-  "t": "2026-12-24T10:04:19+00:00",
-  "run": "51561507327",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'entertainment'"
- },
- {
-  "t": "2026-12-24T10:04:20+00:00",
-  "run": "51561507327",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
   "t": "2026-12-24T10:04:20+00:00",
   "run": "51561507327",
   "step": "learn",
@@ -7860,6 +7587,362 @@
  {
   "t": "2026-12-25T11:45:12+00:00",
   "run": "51779820092",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T11:54:33+00:00",
+  "run": "51780864838",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T11:54:33+00:00",
+  "run": "51780864838",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T11:54:34+00:00",
+  "run": "51780864838",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-25T11:54:34+00:00",
+  "run": "51780864838",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "রাষ্ট্রপতি (1,000+)",
+    "এরশাদ উল্লাহ (500+)",
+    "কর্মচারী সুবিধা (200+)",
+    "harry potter series hbo (200+)",
+    "16 (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T11:54:34+00:00",
+  "run": "51780864838",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (558,999/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (357,342/h)",
+    "$100 Every Second You Survive 6 Stars (293,206/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (93,771/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (83,168/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T11:54:34+00:00",
+  "run": "51780864838",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (3,450)",
+    "অটল বিহারী বাজপেয়ী (848)",
+    "পরীমনি (701)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (676)",
+    "বুলু ফিল্ম (644)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T11:54:35+00:00",
+  "run": "51780864838",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "রাষ্ট্রপতি": 10,
+    "এরশাদ উল্লাহ": 10,
+    "কর্মচারী সুবিধা": 3,
+    "harry potter series hbo": 10,
+    "16": 10,
+    "ফুটবলার": 10,
+    "গ্রাহক": 9,
+    "supermoon": 10,
+    "catherine pollard": 3,
+    "weather forecast": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-25T11:54:43+00:00",
+  "run": "51780864838",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T11:55:05+00:00",
+  "run": "51780864838",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T11:55:49+00:00",
+  "run": "51780864838",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T11:55:53+00:00",
+  "run": "51780864838",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7490 tokens in, 833 out"
+ },
+ {
+  "t": "2026-12-25T11:55:53+00:00",
+  "run": "51780864838",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"The science and visual wonder behind the final and biggest supermoon of the year\" (score 85, trend: supermoon)"
+ },
+ {
+  "t": "2026-12-25T11:55:53+00:00",
+  "run": "51780864838",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "In Photos: 2026’s Biggest, Best And Final Supermoon — A 239-Year Event - Forbes",
+    "Cold Moon supermoon photos capture Houston night sky - Houston Chronicle",
+    "December supermoon is the closest full moon of 2026 - WRAL",
+    "Stunning supermoon lights up Christmas Eve sky - The Guardian",
+    "BRIGHTEST SUPERMOON OF 2026  🌕\n\nDecember’s full moon, considered the biggest and brightest supermoon of the year, appears through cloudy skies as seen from  Quezon City on Wednesday night, December 23, 2026.\n\nThe moon will reach perigee, or its closest point to Earth, at 4:31 PM on Thursday, December 24, 2026 at a distance of 359,444.751 kilometers. (Photos by Miguel de Guzman/The Philippine STAR) - Facebook"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T11:55:53+00:00",
+  "run": "51780864838",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"The science and visual wonder behind the final and biggest supermoon of the year\" for a short video (score 85)",
+  "detail": {
+   "why": "Universally appealing visual phenomenon with a clear, quick educational curiosity gap.",
+   "audience": "Science enthusiasts, students, and general viewers fascinated by celestial events"
+  }
+ },
+ {
+  "t": "2026-12-25T11:55:53+00:00",
+  "run": "51780864838",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- In Photos: 2026’s Biggest, Best And Final Supermoon — A 239-Year Event - Forbes (Forbes, Thu, 24 Dec 2026)\n- Cold Moon supermoon photos capture Houston night sky - Houston Chronicle (Houston Chronicle, Fri, 25 Dec 2026)\n- December supermoon is the closest full moon of 2026 - WRAL (WRAL, Thu, 24 Dec 2026)\n- Stunning supermoon lights up Christmas Eve sky - The Guardian (The Guardian, Thu, 24 Dec 2026)\n- BRIGHTEST SUPERMOON OF 2026  🌕\n\nDecember’s full moon, considered the biggest and brightest supermoon of the year, appears through cloudy skies as seen from  Quezon City on Wednesday night, December 23, 2026.\n\nThe moon will reach perigee, or its closest point to Earth, at 4:31 PM on Thursday, December 24, 2026 at a"
+  }
+ },
+ {
+  "t": "2026-12-25T11:55:54+00:00",
+  "run": "51780864838",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "supermoon",
+    "supermoon 2026",
+    "supermoon murtaza",
+    "supermoon live",
+    "superman movie",
+    "supermoon fan",
+    "supermoon today",
+    "supermoon rechargeable fan",
+    "supermoon portable mini fan",
+    "supermoon rechargeable fan repair",
+    "the making of scientist",
+    "the first scientist in the world",
+    "the making of scientist class 10",
+    "the great scientist in the world"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T11:55:54+00:00",
+  "run": "51780864838",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T11:56:19+00:00",
+  "run": "51780864838",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T11:56:59+00:00",
+  "run": "51780864838",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T11:57:02+00:00",
+  "run": "51780864838",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4804 tokens in, 1092 out"
+ },
+ {
+  "t": "2026-12-25T11:57:02+00:00",
+  "run": "51780864838",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "Supermoon দেখতে কেমন ছিল এই রাতে? 😱"
+  }
+ },
+ {
+  "t": "2026-12-25T11:57:20+00:00",
+  "run": "51780864838",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-25T11:57:22+00:00",
+  "run": "51780864838",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-25T11:57:26+00:00",
+  "run": "51780864838",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T11:57:46+00:00",
+  "run": "51780864838",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T11:58:27+00:00",
+  "run": "51780864838",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T11:58:27+00:00",
+  "run": "51780864838",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 5680 tokens in, 248 out"
+ },
+ {
+  "t": "2026-12-25T11:58:27+00:00",
+  "run": "51780864838",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 345
+   },
+   "approved": {
+    "0": [
+     "pb51659",
+     "pb209264",
+     "pb218016"
+    ],
+    "1": [
+     "pb120168",
+     "pb209264",
+     "pb71663"
+    ],
+    "2": [
+     "pb141447",
+     "pb37674",
+     "pb218824"
+    ],
+    "3": [
+     "pb219754",
+     "pb205427",
+     "pb6961"
+    ],
+    "4": [
+     "pb285663",
+     "pb31569",
+     "pb134308"
+    ],
+    "5": [
+     "pb12127",
+     "pb141162",
+     "pb209264"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-25T11:58:45+00:00",
+  "run": "51780864838",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (25s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-25T11:58:48+00:00",
+  "run": "51780864838",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (29s so far, 6 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-25T11:59:00+00:00",
+  "run": "51780864838",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 28.9s"
+ },
+ {
+  "t": "2026-12-25T11:59:00+00:00",
+  "run": "51780864838",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 29 seconds, 9.7 MB"
+ },
+ {
+  "t": "2026-12-25T11:59:17+00:00",
+  "run": "51780864838",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-25T13:00:00+00:00"
+ },
+ {
+  "t": "2026-12-25T11:59:17+00:00",
+  "run": "51780864838",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
