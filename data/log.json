@@ -1,64 +1,5 @@
 [
  {
-  "t": "2026-12-24T08:53:37+00:00",
-  "run": "51549722968",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "earthquake today": 10,
-    "bbl": 10,
-    "earthquakes today": 10,
-    "prothom alo": 10,
-    "গোপালগঞ্জ জেলা": 10,
-    "আজকের সোনার দাম": 10,
-    "usgs": 10,
-    "ajker news": 10,
-    "অভিনয়": 10,
-    "বই বিতরণ উৎসব ২০২৭": 2
-   }
-  }
- },
- {
-  "t": "2026-12-24T08:53:41+00:00",
-  "run": "51549722968",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Creator slot: 31 recent headlines about Bangladeshi creators",
-  "detail": {
-   "headlines": [
-    "আমিরাতে বিগ টিকিট লটারি জিতে স্বপ্নপূরণের পথে বাংলাদেশি গাড়িচালক - bdnews24.com",
-    "এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post",
-    "ঈদে সস্ত্রীক বাংলাদেশে আসছেন দাউদ কিম - Jugantor",
-    "আমিরাতে সাড়ে ৮ লাখ টাকার লটারি জিতলেন প্রবাসী বাংলাদেশি - dbcnews.tv",
-    "আরব আমিরাতে লটারি জিতলেন বাংলাদেশি - প্রথম আলো",
-    "‘মাহফিল’ এখন ইউটিউবে - The sangbad"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T08:53:50+00:00",
-  "run": "51549722968",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:54:12+00:00",
-  "run": "51549722968",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:54:54+00:00",
-  "run": "51549722968",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-24T08:54:55+00:00",
   "run": "51549722968",
   "step": "creators",
@@ -7902,6 +7843,41 @@
  {
   "t": "2026-12-25T11:18:26+00:00",
   "run": "51776612901",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T11:27:11+00:00",
+  "run": "51777690734",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T11:27:11+00:00",
+  "run": "51777690734",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T11:27:11+00:00",
+  "run": "51777690734",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 84 views in total"
+ },
+ {
+  "t": "2026-12-25T11:27:11+00:00",
+  "run": "51777690734",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-25T11:27:11+00:00",
+  "run": "51777690734",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
