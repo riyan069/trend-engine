@@ -1,271 +1,5 @@
 [
  {
-  "t": "2026-12-24T03:37:01+00:00",
-  "run": "51501828003",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T03:37:01+00:00",
-  "run": "51501828003",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T03:37:01+00:00",
-  "run": "51501828003",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T03:45:48+00:00",
-  "run": "51503100911",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T03:45:48+00:00",
-  "run": "51503100911",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T03:45:49+00:00",
-  "run": "51503100911",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 485 views in total"
- },
- {
-  "t": "2026-12-24T03:45:49+00:00",
-  "run": "51503100911",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T03:45:49+00:00",
-  "run": "51503100911",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T04:04:13+00:00",
-  "run": "51504348994",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T04:04:13+00:00",
-  "run": "51504348994",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T04:04:13+00:00",
-  "run": "51504348994",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T04:04:13+00:00",
-  "run": "51504348994",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T04:13:00+00:00",
-  "run": "51507009829",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T04:13:00+00:00",
-  "run": "51507009829",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T04:13:00+00:00",
-  "run": "51507009829",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T04:13:00+00:00",
-  "run": "51507009829",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T04:21:46+00:00",
-  "run": "51508282481",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T04:21:46+00:00",
-  "run": "51508282481",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T04:21:47+00:00",
-  "run": "51508282481",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 75 views in total"
- },
- {
-  "t": "2026-12-24T04:21:48+00:00",
-  "run": "51508282481",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-24T04:21:48+00:00",
-  "run": "51508282481",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T04:21:48+00:00",
-  "run": "51508282481",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T04:30:41+00:00",
-  "run": "51509534326",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T04:30:41+00:00",
-  "run": "51509534326",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T04:30:41+00:00",
-  "run": "51509534326",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T04:30:41+00:00",
-  "run": "51509534326",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T04:39:30+00:00",
-  "run": "51510829390",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T04:39:30+00:00",
-  "run": "51510829390",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T04:39:30+00:00",
-  "run": "51510829390",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T04:39:30+00:00",
-  "run": "51510829390",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T04:48:53+00:00",
-  "run": "51512068689",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T04:48:53+00:00",
-  "run": "51512068689",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T04:48:54+00:00",
-  "run": "51512068689",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T04:48:54+00:00",
-  "run": "51512068689",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T04:57:47+00:00",
-  "run": "51513383290",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T04:57:47+00:00",
-  "run": "51513383290",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T04:57:47+00:00",
-  "run": "51513383290",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-24T04:57:47+00:00",
-  "run": "51513383290",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-24T05:07:01+00:00",
   "run": "51514651033",
   "step": "start",
@@ -7706,6 +7440,385 @@
  {
   "t": "2026-12-25T07:55:55+00:00",
   "run": "51750965569",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T08:04:45+00:00",
+  "run": "51752152634",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T08:04:45+00:00",
+  "run": "51752152634",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T08:04:50+00:00",
+  "run": "51752152634",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T08:05:13+00:00",
+  "run": "51752152634",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T08:05:56+00:00",
+  "run": "51752152634",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T08:06:00+00:00",
+  "run": "51752152634",
+  "step": "playbook",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 9085 tokens in, 743 out"
+ },
+ {
+  "t": "2026-12-25T08:06:00+00:00",
+  "run": "51752152634",
+  "step": "learn",
+  "level": "info",
+  "msg": "Studied 75 viral videos: Viral content right now is dominated by fast-paced short-form videos featuring high-stakes curiosity gaps, relatable everyday comedy, and pop-culture or cinematic teasers. These videos succeed by trig",
+  "detail": {
+   "gap": "Our channel focuses on niche, informative sports and general trivia with dry titles, whereas viral videos rely on high-stakes emotional triggers, cinematic hype, and intense curiosity gaps."
+  }
+ },
+ {
+  "t": "2026-12-25T08:06:00+00:00",
+  "run": "51752152634",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-25T08:06:00+00:00",
+  "run": "51752152634",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "শাহরুখ খান (500+)",
+    "হাসপাতাল (500+)",
+    "শিক্ষা (500+)",
+    "০৫ (200+)",
+    "four banks nagad cyber breach (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T08:06:00+00:00",
+  "run": "51752152634",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (565,969/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (361,077/h)",
+    "$100 Every Second You Survive 6 Stars (299,318/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (95,687/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (83,991/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T08:06:01+00:00",
+  "run": "51752152634",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (3,450)",
+    "অটল বিহারী বাজপেয়ী (848)",
+    "পরীমনি (701)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (676)",
+    "বুলু ফিল্ম (644)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T08:06:02+00:00",
+  "run": "51752152634",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "শাহরুখ খান": 10,
+    "হাসপাতাল": 10,
+    "শিক্ষা": 10,
+    "০৫": 10,
+    "four banks nagad cyber breach": 3,
+    "স্বর্ণের দাম": 10,
+    "richarlison tottenham": 10,
+    "thailand vs uzbekistan": 10,
+    "11": 10,
+    "coloros": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-25T08:06:03+00:00",
+  "run": "51752152634",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T08:06:24+00:00",
+  "run": "51752152634",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T08:07:08+00:00",
+  "run": "51752152634",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T08:07:12+00:00",
+  "run": "51752152634",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7736 tokens in, 1267 out"
+ },
+ {
+  "t": "2026-12-25T08:07:12+00:00",
+  "run": "51752152634",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Global market fluctuations causing sudden spikes in gold prices\" (score 88, trend: স্বর্ণের দাম)"
+ },
+ {
+  "t": "2026-12-25T08:07:13+00:00",
+  "run": "51752152634",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "Gold Price Today on December 24, 2026 - USA Today",
+    "What happened to the gold price in 2026? - Yahoo Finance",
+    "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November - Kitco",
+    "Gold Price Forecast: Gold Struggles as Dow Jones Nears 50,000 - FXEmpire"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T08:07:13+00:00",
+  "run": "51752152634",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Global market fluctuations causing sudden spikes in gold prices\" for a short video (score 88)",
+  "detail": {
+   "why": "Gold price updates consistently attract high organic search volume and everyday consumer interest.",
+   "audience": "General public and households tracking daily commodity rates in Bangladesh."
+  }
+ },
+ {
+  "t": "2026-12-25T08:07:13+00:00",
+  "run": "51752152634",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com (www.stonex.com, Fri, 25 Dec 2026)\n- Gold Price Today on December 24, 2026 - USA Today (USA Today, Thu, 24 Dec 2026)\n- What happened to the gold price in 2026? - Yahoo Finance (Yahoo Finance, Thu, 24 Dec 2026)\n- Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November - Kitco (Kitco, Wed, 23 Dec 2026)\n- Gold Price Forecast: Gold Struggles as Dow Jones Nears 50,000 - FXEmpire (FXEmpire, Wed, 23 Dec 2026)\n- Banks predict jump in gold price as government deficits rise - The Telegraph (The Telegraph, Thu, 24 Dec 2026)\n- Gold Price Forecast: XAU/USD bulls come for air ahead of critical US PCE inflation d"
+  }
+ },
+ {
+  "t": "2026-12-25T08:07:13+00:00",
+  "run": "51752152634",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "স্বর্ণের দাম কত",
+    "স্বর্ণের দাম",
+    "স্বর্ণের দাম কত এখন",
+    "স্বর্ণের দাম কত আজকের খবর",
+    "স্বর্ণের দাম কেমন",
+    "স্বর্ণের দাম বর্তমানে কত",
+    "স্বর্ণের দাম কত আজকে",
+    "স্বর্ণের দাম কত টাকা ভরি",
+    "স্বর্ণের দাম কত করে",
+    "স্বর্ণের দাম কত টাকা",
+    "how to tell if news will be positive or negative (forex)",
+    "volume spike trading strategy"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T08:07:15+00:00",
+  "run": "51752152634",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T08:07:40+00:00",
+  "run": "51752152634",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T08:08:25+00:00",
+  "run": "51752152634",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T08:08:29+00:00",
+  "run": "51752152634",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4654 tokens in, 1037 out"
+ },
+ {
+  "t": "2026-12-25T08:08:29+00:00",
+  "run": "51752152634",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "স্বর্ণের দাম কত ভরি ২ লাখ টাকার বেশি কেন? 😱"
+  }
+ },
+ {
+  "t": "2026-12-25T08:09:46+00:00",
+  "run": "51752152634",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-25T08:09:49+00:00",
+  "run": "51752152634",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-25T08:10:15+00:00",
+  "run": "51752152634",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T08:10:37+00:00",
+  "run": "51752152634",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T08:11:20+00:00",
+  "run": "51752152634",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T08:11:23+00:00",
+  "run": "51752152634",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 3798 tokens in, 201 out"
+ },
+ {
+  "t": "2026-12-25T08:11:23+00:00",
+  "run": "51752152634",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 4 of 4 scenes have clips that really fit (64 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 242
+   },
+   "approved": {
+    "0": [
+     "pb165407",
+     "pb175735",
+     "pb173138",
+     "pb90559"
+    ],
+    "1": [
+     "pb3123",
+     "pb3125",
+     "pb3122",
+     "pb11289"
+    ],
+    "2": [
+     "pb204292",
+     "pb88697",
+     "pb31251",
+     "pb166285"
+    ],
+    "3": [
+     "pb88697",
+     "pb5372",
+     "pb204306",
+     "pb31251"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-25T08:11:40+00:00",
+  "run": "51752152634",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 4/4 ready (18s so far, 4 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-25T08:11:48+00:00",
+  "run": "51752152634",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 17.5s"
+ },
+ {
+  "t": "2026-12-25T08:11:49+00:00",
+  "run": "51752152634",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 18 seconds, 5.4 MB"
+ },
+ {
+  "t": "2026-12-25T08:11:51+00:00",
+  "run": "51752152634",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-25T08:30:00+00:00"
+ },
+ {
+  "t": "2026-12-25T08:11:51+00:00",
+  "run": "51752152634",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"

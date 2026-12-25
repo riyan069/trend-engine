@@ -1,174 +1,172 @@
 {
- "checked": "2026-12-24T08:03:56+00:00",
+ "checked": "2026-12-25T08:04:45+00:00",
  "playbook": {
-  "summary": "Currently in Bangladesh, viral short-form videos are dominated by high-curiosity pop culture, celebrity gossip, and emotional storytelling using dramatic hooks and emojis. Faceless channels succeed by combining fast-paced visual reveals, relatable everyday dilemmas, and shocking revelations that trigger immediate emotional reactions. Our channel underperforms because our topics are too niche, our titles lack emotional urgency, and we fail to exploit high-search trending entertainment keywords.",
+  "summary": "Viral content right now is dominated by fast-paced short-form videos featuring high-stakes curiosity gaps, relatable everyday comedy, and pop-culture or cinematic teasers. These videos succeed by triggering immediate emotional responses like fear, shock, or nostalgia within the first three seconds, prompting high rewatch rates and heavy engagement. Faceless channels can easily replicate these formats by leveraging trending topics, high-contrast imagery, and open-ended narrative hooks.",
   "title_formulas": [
-   "[তারকা বা বিষয়] নিয়ে এই সত্যিটা জানলে চমকে যাবেন! 😱",
-   "[বিষয়] এর আসল কারণ কী? 😱",
-   "[ঘটনা] কি সত্যি [প্রশ্ন]? 🤯",
-   "[নাম] কি আর ক্যারিয়ার বাঁচাতে পারছেন না? 💔",
-   "নদীর মাঝখানে [অবাক করা কাজ] হয় কীভাবে? 😱 শেষটা দেখুন!",
-   "যখন আপনি [পরিস্থিতি] 😂❤️",
-   "[ব্যক্তি] বনাম [ব্যক্তি] 💔😱 আসল গল্প"
+   "[Character/Name] কি [Goal/Record] ভাঙতে পারবে? 😱",
+   "[Event/Topic] এর আসল রহস্য কী? 😱",
+   "[Situation]: [Action] করলে কী হবে? #shorts",
+   "[Subject] নিয়ে এই সত্যিটা জানলে চমকে যাবেন! 😱",
+   "[Name] এর নতুন [Movie/Show] নিয়ে বড় রেকর্ড?",
+   "শহরের রাস্তায় [Situation] 😱 শেষটা দেখুন!"
   ],
   "hook_patterns": [
-   "শকিং প্রশ্ন দিয়ে শুরু: \"ভাবুন তো, প্রবল জলস্রোতের মাঝখানে কীভাবে তৈরি হয়...\"",
-   "আবেগঘন স্বীকারোক্তি দিয়ে শুরু: \"সবাই হাসছিল। কেউ ঠিক ছিল না...\"",
-   "রহস্য বা বিপদের আভাস দিয়ে শুরু: \"সান্সান হাইওয়ে, রাত কা ওয়াক্ত, আর হঠাৎ...\"",
-   "কৌতূহলী দাবি দিয়ে শুরু: \"এই একটা জিনিস আপনার জীবনের সব বদলে দেবে...\"",
-   "হাস্যরসাত্মক পরিস্থিতি দিয়ে শুরু: \"যখন রাধারাণী কানুমাকে বিয়ে করেন, জীবন একটা কমেডি শো হয়ে যায়! 😂\""
+   "Fear/Danger Hook: Raat 11 baje, scooty ke bilkul peeche ek headlight. Ghar jaoge?",
+   "Relatable/Childhood Hook: Everyone was smiling. No one was okay.",
+   "Shocking Premise Hook: Sunsaan highway, raat ka waqt, aur achanak car ke sheeshe pe anda aake girta hai.",
+   "Curiosity Gap Hook: 😱 নদীর মাঝখানে এত বিশাল ব্রিজ কীভাবে তৈরি করা হয় জানেন?",
+   "Direct Question Hook: In the world of KING, everyone has a game to play."
   ],
   "hot_topic_types": [
-   "Bollywood and Tollywood celebrity gossip and movie updates",
-   "Relatable school, classroom, and family drama comedy shorts",
-   "Highway safety, survival instincts, and unexpected life-threatening traps",
-   "Bridge building, architecture, and engineering process animations",
-   "Cute animal and pet stories with emotional voiceovers",
-   "Gaming glitches, Minecraft challenges, and Roblox roleplay shorts",
-   "Hair transformations, DIY crafts, and clever life hacks"
+   "Safety and night-time survival scenarios",
+   "Upcoming major movie trailers and celebrity transformations",
+   "Relatable family comedy and school life moments",
+   "Christmas and seasonal festival humor",
+   "Weird animal behaviors and pet antics",
+   "Mind-bending DIY, crafts, and unboxing",
+   "Engineering marvels and construction secrets",
+   "Minecraft and gaming clutch moments"
   ],
-  "best_short_seconds": 45,
+  "best_short_seconds": 55,
   "comment_triggers": [
-   "Asking a cliffhanger question at the very end of the video ('Wait for the look' / 'End tak dekho')",
-   "Creating highly relatable situations where viewers tag their friends or share personal school/family memories",
-   "Presenting an incomplete plot or part-2 setup that forces viewers to demand a continuation in the comments",
-   "Triggering strong empathy through emotional family or tragedy backstories"
+   "Humorous observations or plot twists at the very end of the video",
+   "Relatable real-life situations where viewers debate what they would do in that scenario",
+   "Easter eggs, hidden details, or obvious errors that prompt corrections from viewers"
   ],
   "do": [
-   "Use high-urgency emotional trigger words and emojis like 😱, 🤯, 💔 in every title",
-   "Focus on mainstream entertainment, viral celebrity rumors, and widely known pop culture figures",
-   "Keep short videos tightly paced between 30 to 50 seconds to maximize retention",
-   "Use strong visual hooks and text overlays in the opening 2 seconds to instantly stop the scroll",
-   "Incorporate cliffhangers or 'wait for the end' prompts to boost engagement and watch time",
-   "Select universal topics that appeal to both young and older demographics in Bangladesh"
+   "Use high-curiosity, question-based titles with an emoji like 😱 or 🔥",
+   "Keep faceless shorts strictly under 60 seconds with rapid visual pacing",
+   "Focus on globally trending entertainment, viral cinema updates, and universally relatable situations",
+   "Create a strong visual or narrative hook within the first 2 seconds",
+   "Use dynamic captions and fast image transitions suited for a photo-and-voiceover format"
   ],
   "avoid": [
-   "Making videos on dry, overly niche, or administrative topics like government holiday lists",
-   "Using plain, unoptimized titles that lack curiosity gaps or emotional hooks",
-   "Creating content that is too slow-paced or lacks dynamic visual captions for faceless formats"
+   "Covering niche or overly specific historical/archival sports trivia that lacks broad emotional appeal",
+   "Writing long, descriptive, or dry titles that lack a clear curiosity gap",
+   "Making videos that exceed 90 seconds when the format is meant for fast-paced short consumption"
   ],
-  "our_gap": "While viral videos focus on universal emotional triggers, high-drama celebrity gossip, and relatable humor, our channel relies on dry, informational topics with weak packaging."
+  "our_gap": "Our channel focuses on niche, informative sports and general trivia with dry titles, whereas viral videos rely on high-stakes emotional triggers, cinematic hype, and intense curiosity gaps."
  },
  "top": [
+  {
+   "title": "Raat 11 Baje, Koi Peecha Kar Raha Hai: Ghar Jaoge? #shorts",
+   "channel": "Kaagaz Lab",
+   "format": "short",
+   "seconds": 112,
+   "views": 48502625,
+   "views_per_hour": 1758738
+  },
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
    "format": "long",
    "seconds": 225,
-   "views": 134487097,
-   "views_per_hour": 618866
+   "views": 136581243,
+   "views_per_hour": 565963
+  },
+  {
+   "title": "Indian Santa From Chor Bajar 🎄😭 #shorts #comedy #funny #christmas #santa",
+   "channel": "Lokendra Singh",
+   "format": "short",
+   "seconds": 70,
+   "views": 18175543,
+   "views_per_hour": 432036
   },
   {
    "title": "Who are you smiling for? #shorts #motivation #animation #stickman",
    "channel": "Alteron",
    "format": "short",
    "seconds": 47,
-   "views": 20341861,
-   "views_per_hour": 509701
+   "views": 23717327,
+   "views_per_hour": 371030
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
    "format": "long",
    "seconds": 213,
-   "views": 130128306,
-   "views_per_hour": 386636
+   "views": 130204042,
+   "views_per_hour": 361098
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
    "format": "long",
    "seconds": 900,
-   "views": 38004309,
-   "views_per_hour": 342181
+   "views": 40437620,
+   "views_per_hour": 299364
   },
   {
-   "title": "Simran set a trap💔(Part-2)|SimranMakhija| #shorts #school #schoollife #comedy #funny #sad #viral",
-   "channel": "Simran Makhija",
-   "format": "short",
-   "seconds": 76,
-   "views": 21004612,
-   "views_per_hour": 261548
-  },
-  {
-   "title": "Sheeshe Pe Anda Gira! Wiper Chalaoge Ya Gaadi Bhagaoge? #shorts",
-   "channel": "TareekhLab",
-   "format": "short",
-   "seconds": 89,
-   "views": 11411885,
-   "views_per_hour": 225037
-  },
-  {
-   "title": "নদীর মাঝখানে এত বড় ব্রিজ তৈরি হয় কীভাবে? 😱 শেষটা দেখুন! #shorts",
-   "channel": "Failure Biswajit",
-   "format": "short",
-   "seconds": 88,
-   "views": 5532144,
-   "views_per_hour": 201348
-  },
-  {
-   "title": "Which Fruit Fits Here❓🔹🔺 Shape Match Game #shorts",
-   "channel": "NurSure",
-   "format": "short",
-   "seconds": 40,
-   "views": 17184585,
-   "views_per_hour": 190452
-  },
-  {
-   "title": "Saas vs Bahu 💔😱 Real Family Story 😈 #shorts #video #viral #viralvideo",
-   "channel": "Ruk Jao",
-   "format": "short",
-   "seconds": 129,
-   "views": 17557481,
-   "views_per_hour": 189690
-  },
-  {
-   "title": "Amo quedarme sola 🤭🤣 #shorts #humor #tiktokvideo #comedia #funny #fyp",
+   "title": "Mi familia en Navidad ❤️‍🩹🎄 #shorts #humor #tiktokvideo #comedia #funny #fyp",
    "channel": "Gabriela Flores Villar",
    "format": "short",
-   "seconds": 53,
-   "views": 5298370,
-   "views_per_hour": 170558
+   "seconds": 90,
+   "views": 7828637,
+   "views_per_hour": 282259
+  },
+  {
+   "title": "BANGUN RUMAH RUMAHAN CHECKKK😭🤣🏠🙏 #shorts #itsmeissie",
+   "channel": "itsmeissie",
+   "format": "short",
+   "seconds": 135,
+   "views": 9700791,
+   "views_per_hour": 225202
+  },
+  {
+   "title": "When Santa Becomes Part of Your Family🎅🏻😂|| Gulshan Kalra #shorts #funny #viral #comedy",
+   "channel": "Gulshan Kalra",
+   "format": "short",
+   "seconds": 60,
+   "views": 16208747,
+   "views_per_hour": 223774
+  },
+  {
+   "title": "Grandma Tired To Filled Roof With Water 😅 #ghibli #shorts #shortvideo",
+   "channel": "Usama Sisverse",
+   "format": "short",
+   "seconds": 16,
+   "views": 10051883,
+   "views_per_hour": 200796
   },
   {
    "title": "FAIL!🤣😭 - Jasmin and James #blooper #funny #couple #shorts",
    "channel": "Jasmin and James",
    "format": "short",
    "seconds": 23,
-   "views": 8050993,
-   "views_per_hour": 168681
+   "views": 12553180,
+   "views_per_hour": 174975
   },
   {
-   "title": "THAT WANNABE COOL GUY #shorts #school #comedy #funny #fun #explore #relatable #schoollife #aura",
-   "channel": "Baccha Mat Bolna",
+   "title": "Sheeshe Pe Anda Gira! Wiper Chalaoge Ya Gaadi Bhagaoge? #shorts",
+   "channel": "TareekhLab",
    "format": "short",
-   "seconds": 110,
-   "views": 15441770,
-   "views_per_hour": 166692
+   "seconds": 89,
+   "views": 12517221,
+   "views_per_hour": 167511
   },
   {
-   "title": "POV: Surviving the family gathering…🤫 #theboys #viral #shorts #christmas",
-   "channel": "The Johnson Brothers",
+   "title": "WHO ADDED THESE COLORS???😂😂Minecraft colors clutch memes #minecraft #shorts #minecraftshorts",
+   "channel": "Wallibear",
    "format": "short",
-   "seconds": 62,
-   "views": 10041645,
-   "views_per_hour": 158410
+   "seconds": 60,
+   "views": 5225240,
+   "views_per_hour": 167348
   },
   {
-   "title": "Dad has bought a new bed for Billu  #shorts #cat",
-   "channel": "M Facts Recipe ",
+   "title": "Chote bhai ka patang aur jagiya🪁🔥| Indian family😂|| #shorts #indian #relatable #patang #bachpan",
+   "channel": "Jagiya the fun",
    "format": "short",
-   "seconds": 27,
-   "views": 6132698,
-   "views_per_hour": 139183
+   "seconds": 39,
+   "views": 6138481,
+   "views_per_hour": 156449
   },
   {
-   "title": "When You Marry Krishna 😂❤️ | Radha Krishna Husband Wife Comedy #Shorts",
-   "channel": "@itsakshaya",
+   "title": "Who won the prize?🏆❤️|SimranMakhija| #shorts #school #trending #viral #sad #comedy #funny #fyp #yt",
+   "channel": "Simran Makhija",
    "format": "short",
-   "seconds": 43,
-   "views": 9235038,
-   "views_per_hour": 137592
+   "seconds": 67,
+   "views": 4584806,
+   "views_per_hour": 141819
   }
  ]
 }
