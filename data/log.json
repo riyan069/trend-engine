@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-24T13:26:53+00:00",
-  "run": "51593974887",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "সোশ্যাল মিডিয়া অ্যাকাউন্ট কি সত্যিই নিরাপদ? 😱"
-  }
- },
- {
-  "t": "2026-12-24T13:27:56+00:00",
-  "run": "51593974887",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-24T13:27:58+00:00",
-  "run": "51593974887",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-24T13:28:03+00:00",
-  "run": "51593974887",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T13:28:23+00:00",
-  "run": "51593974887",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-24T13:29:03+00:00",
   "run": "51593974887",
   "step": "footage",
@@ -7894,6 +7856,41 @@
  {
   "t": "2026-12-25T16:04:48+00:00",
   "run": "51811551998",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T16:13:36+00:00",
+  "run": "51812668106",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T16:13:36+00:00",
+  "run": "51812668106",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T16:13:36+00:00",
+  "run": "51812668106",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 56 views in total"
+ },
+ {
+  "t": "2026-12-25T16:13:36+00:00",
+  "run": "51812668106",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-25T16:13:36+00:00",
+  "run": "51812668106",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
