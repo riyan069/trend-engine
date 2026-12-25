@@ -1,344 +1,5 @@
 [
  {
-  "t": "2026-12-24T08:05:23+00:00",
-  "run": "51541587625",
-  "step": "learn",
-  "level": "info",
-  "msg": "Studied 75 viral videos: Currently in Bangladesh, viral short-form videos are dominated by high-curiosity pop culture, celebrity gossip, and emotional storytelling using dramatic hooks and emojis. Faceless channels succeed by",
-  "detail": {
-   "gap": "While viral videos focus on universal emotional triggers, high-drama celebrity gossip, and relatable humor, our channel relies on dry, informational topics with weak packaging."
-  }
- },
- {
-  "t": "2026-12-24T08:05:23+00:00",
-  "run": "51541587625",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-24T08:05:23+00:00",
-  "run": "51541587625",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "earthquake (20,000+)",
-    "earthquake today (5,000+)",
-    "ভূমিকম্প (5,000+)",
-    "earthquakes today (2,000+)",
-    "সম্মিলিত ইসলামী ব্যাংক (2,000+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T08:05:24+00:00",
-  "run": "51541587625",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (618,798/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (386,609/h)",
-    "$100 Every Second You Survive 6 Stars (342,107/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (109,940/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (94,195/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T08:05:24+00:00",
-  "run": "51541587625",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "পরীমনি (654)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (649)",
-    "ডমেস্টিক থ্রি (623)",
-    "বাংলা ভাষা (623)",
-    "বাংলাদেশ (599)"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T08:05:25+00:00",
-  "run": "51541587625",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "earthquake": 10,
-    "earthquake today": 10,
-    "ভূমিকম্প": 10,
-    "earthquakes today": 10,
-    "সম্মিলিত ইসলামী ব্যাংক": 10,
-    "আজকের সোনার দাম": 10,
-    "news": 10,
-    "গোপালগঞ্জ জেলা": 10,
-    "ajker news": 10,
-    "fmc": 10
-   }
-  }
- },
- {
-  "t": "2026-12-24T08:05:26+00:00",
-  "run": "51541587625",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:05:58+00:00",
-  "run": "51541587625",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:06:39+00:00",
-  "run": "51541587625",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:06:43+00:00",
-  "run": "51541587625",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7484 tokens in, 1346 out"
- },
- {
-  "t": "2026-12-24T08:06:43+00:00",
-  "run": "51541587625",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Shah Rukh Khan's KING Movie Release\" (score 98, trend: KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26)"
- },
- {
-  "t": "2026-12-24T08:06:44+00:00",
-  "run": "51541587625",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "King movie release: When to watch Shah Rukh Khan and Suhana Khan’s film, ticket prices and advance booking - The Indian Express",
-    "Shah Rukh Khan Unveils Raghav Juyal's First Look From King, Says 'Danger With A Dash Of Mischief' - NDTV Profit",
-    "King Advance Booking: Shah Rukh Khan Starrer Sells Over 10 Lakh Tickets In India Ahead Of Christmas Release - ETV Bharat",
-    "King jumps past Rs 70 cr in pre-sales: SRK sets new US milestone amid Dunesday competition - The Financial Express",
-    "'King' advance booking: Shah Rukh Khan's film sells big ahead of its release, nears ₹40 crore in India - Business Today"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T08:06:44+00:00",
-  "run": "51541587625",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Shah Rukh Khan's KING Movie Release\" for a short video (score 98)",
-  "detail": {
-   "why": "Leverages massive Bollywood star power currently dominating regional feeds with a debate-style audience engagement hook.",
-   "audience": "Bollywood movie fans across Bangladesh (approx. 70,000+ potential viewers)"
-  }
- },
- {
-  "t": "2026-12-24T08:06:44+00:00",
-  "run": "51541587625",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- King movie release: When to watch Shah Rukh Khan and Suhana Khan’s film, ticket prices and advance booking - The Indian Express (The Indian Express, Thu, 24 Dec 2026)\n- Shah Rukh Khan Unveils Raghav Juyal's First Look From King, Says 'Danger With A Dash Of Mischief' - NDTV Profit (NDTV Profit, Tue, 22 Dec 2026)\n- King Advance Booking: Shah Rukh Khan Starrer Sells Over 10 Lakh Tickets In India Ahead Of Christmas Release - ETV Bharat (ETV Bharat, Tue, 22 Dec 2026)\n- King jumps past Rs 70 cr in pre-sales: SRK sets new US milestone amid Dunesday competition - The Financial Express (The Financial Express, Wed, 23 Dec 2026)\n- 'King' advance booking: Shah Rukh Khan's film sells big ahead of its release, nears ₹40 cror"
-  }
- },
- {
-  "t": "2026-12-24T08:06:44+00:00",
-  "run": "51541587625",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "shah rukh khan king movie release date",
-    "shah rukh khan king film release date",
-    "shah rukh khan king movie trailer release date",
-    "shah rukh khan king cinema release date",
-    "shahrukh khan new movie king khan",
-    "shah rukh khan film list",
-    "shahrukh khan new movie king",
-    "shah rukh khan vanarastra movie"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T08:06:59+00:00",
-  "run": "51541587625",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:07:20+00:00",
-  "run": "51541587625",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:08:03+00:00",
-  "run": "51541587625",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:08:07+00:00",
-  "run": "51541587625",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4344 tokens in, 1172 out"
- },
- {
-  "t": "2026-12-24T08:08:07+00:00",
-  "run": "51541587625",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Shah Rukh Khan King Movie Release নিয়ে রেকর্ড গড়বে?"
-  }
- },
- {
-  "t": "2026-12-24T08:09:09+00:00",
-  "run": "51541587625",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-24T08:09:10+00:00",
-  "run": "51541587625",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-24T08:09:14+00:00",
-  "run": "51541587625",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:15:34+00:00",
-  "run": "51541587625",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini took too long (ReadTimeout), trying again"
- },
- {
-  "t": "2026-12-24T08:15:45+00:00",
-  "run": "51541587625",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:15:46+00:00",
-  "run": "51541587625",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4640 tokens in, 187 out"
- },
- {
-  "t": "2026-12-24T08:15:46+00:00",
-  "run": "51541587625",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 322
-   },
-   "approved": {
-    "0": [
-     "pb144961",
-     "pb5129",
-     "pb1823",
-     "pb1630"
-    ],
-    "1": [
-     "pb144961",
-     "pb5174",
-     "pb10853",
-     "pb558"
-    ],
-    "2": [
-     "pb174007",
-     "pb174006",
-     "pb172892",
-     "pb50622"
-    ],
-    "3": [
-     "pb296958",
-     "pb31956",
-     "pb1044",
-     "pb21116"
-    ],
-    "4": [
-     "pb197970",
-     "pb1823",
-     "pb5129",
-     "pb167939"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-24T08:16:17+00:00",
-  "run": "51541587625",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Shahrukh Khan launches the Tag Heuer Carrera Monaco GP limited edition watch (3).jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-24T08:17:04+00:00",
-  "run": "51541587625",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Shahrukh Khan launches the Tag Heuer Carrera Monaco GP limited edition watch (3).jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-24T08:17:25+00:00",
-  "run": "51541587625",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (23s so far, 1 video clips, 4 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-24T08:17:32+00:00",
-  "run": "51541587625",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 22.7s"
- },
- {
-  "t": "2026-12-24T08:17:33+00:00",
-  "run": "51541587625",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 23 seconds, 6.7 MB"
- },
- {
   "t": "2026-12-24T08:17:36+00:00",
   "run": "51541587625",
   "step": "plan",
@@ -7923,6 +7584,354 @@
  {
   "t": "2026-12-25T10:12:54+00:00",
   "run": "51768530885",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T10:21:37+00:00",
+  "run": "51769645827",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T10:21:37+00:00",
+  "run": "51769645827",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T10:21:38+00:00",
+  "run": "51769645827",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-25T10:21:38+00:00",
+  "run": "51769645827",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "বাংলাদেশ রেলপথ (1,000+)",
+    "রাষ্ট্রপতি (500+)",
+    "সালমান খান (200+)",
+    "ফুটবলার (100+)",
+    "weather forecast (100+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T10:21:38+00:00",
+  "run": "51769645827",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (561,733/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (358,850/h)",
+    "$100 Every Second You Survive 6 Stars (295,627/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (94,541/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (83,482/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T10:21:38+00:00",
+  "run": "51769645827",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (3,450)",
+    "অটল বিহারী বাজপেয়ী (848)",
+    "পরীমনি (701)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (676)",
+    "বুলু ফিল্ম (644)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T10:21:39+00:00",
+  "run": "51769645827",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "বাংলাদেশ রেলপথ": 4,
+    "রাষ্ট্রপতি": 10,
+    "সালমান খান": 10,
+    "ফুটবলার": 10,
+    "weather forecast": 10,
+    "robert eggers werwulf": 10,
+    "brazil": 10,
+    "14": 10,
+    "lottery sambad": 10,
+    "ইরান": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-25T10:22:05+00:00",
+  "run": "51769645827",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7528 tokens in, 1649 out"
+ },
+ {
+  "t": "2026-12-25T10:22:05+00:00",
+  "run": "51769645827",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Messi vs Ronaldo Guardian Top 100 Footballers Ranking Debate\" (score 100, trend: ফুটবলার)"
+ },
+ {
+  "t": "2026-12-25T10:22:06+00:00",
+  "run": "51769645827",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "বিশ্বসেরা ১০০ ফুটবলারের তালিকা প্রকাশ, সেরা দশে নেই রোনালদো - The Daily Ittefaq",
+    "ঋতুপর্ণার সঙ্গে নাইজেরিয়ার ফুটবলার! - Bangla Tribune",
+    "যুব বিশ্বকাপ খেলা নাইজেরিয়ার নারী ফুটবলার আসছেন চাঁদপুরে - প্রথম আলো",
+    "বিশ্বসেরা ১০০ ফুটবলারের সেরা দশে মেসি, পঞ্চাশেও নেই রোনালদো - Tsports",
+    "রাফিনিয়ার মতে ‘মেসি অন্য জগতের ফুটবলার’, তবে তার রেকর্ড ভাঙার স্বপ্ন - dhakapost.com"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T10:22:06+00:00",
+  "run": "51769645827",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Messi vs Ronaldo Guardian Top 100 Footballers Ranking Debate\" for a short video (score 100)",
+  "detail": {
+   "why": "Football topics consistently generate our channel's highest view counts and comment wars between rival fanbases guarantee viral engagement.",
+   "audience": "Bangladeshi football fans, Messi and Ronaldo supporters (huge youth demographic)"
+  }
+ },
+ {
+  "t": "2026-12-25T10:22:06+00:00",
+  "run": "51769645827",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- বিশ্বসেরা ১০০ ফুটবলারের তালিকা প্রকাশ, সেরা দশে নেই রোনালদো - The Daily Ittefaq (The Daily Ittefaq, Fri, 25 Dec 2026)\n- ঋতুপর্ণার সঙ্গে নাইজেরিয়ার ফুটবলার! - Bangla Tribune (Bangla Tribune, Fri, 25 Dec 2026)\n- যুব বিশ্বকাপ খেলা নাইজেরিয়ার নারী ফুটবলার আসছেন চাঁদপুরে - প্রথম আলো (প্রথম আলো, Fri, 25 Dec 2026)\n- বিশ্বসেরা ১০০ ফুটবলারের সেরা দশে মেসি, পঞ্চাশেও নেই রোনালদো - Tsports (Tsports, Fri, 25 Dec 2026)\n- রাফিনিয়ার মতে ‘মেসি অন্য জগতের ফুটবলার’, তবে তার রেকর্ড ভাঙার স্বপ্ন - dhakapost.com (dhakapost.com, Fri, 25 Dec 2026)\n- উৎসবের দিনেও মাঠে ব্যস্ততা; ইংলিশ ফুটবলারদের বড়দিনের গল্পটা ভিন্ন - এখন টিভি (এখন টিভি, Fri, 25 Dec 2026)\n- মেসিকে ‘ভিন্ন গ্রহের ফুটবলার’ তকমা দিয়ে নতুন স্বপ্নে রাফিনহা - দেশ রূপান্তর (দ"
+  }
+ },
+ {
+  "t": "2026-12-25T10:22:06+00:00",
+  "run": "51769645827",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "ফুটবলার",
+    "ফুটবলার তিক্তক",
+    "ফুটবলের রাজা কে",
+    "ফুটবল খেলা",
+    "ফুটবলার ভিডিও",
+    "ফুটবলের গান",
+    "ফুটবলারদের গান",
+    "ফুটবলার পেলে",
+    "ফুটবলার হালান্ড",
+    "ফুটবলার কাকা",
+    "ronaldo vs messi achievements in football",
+    "cr7 vs messi who is the best player",
+    "ronaldo vs messi who is the best player",
+    "ronaldo vs messi all trophy"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T10:22:27+00:00",
+  "run": "51769645827",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4308 tokens in, 1607 out"
+ },
+ {
+  "t": "2026-12-25T10:22:27+00:00",
+  "run": "51769645827",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "ফুটবলের রাজা কে? গার্ডিয়ানের সেরা দশে মেসি, রোনালদো ৫০-এর বাইরে! 😱"
+  }
+ },
+ {
+  "t": "2026-12-25T10:22:50+00:00",
+  "run": "51769645827",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-25T10:22:52+00:00",
+  "run": "51769645827",
+  "step": "footage",
+  "level": "info",
+  "msg": "Found 4 free-licensed clips of Lionel Messi on Wikimedia Commons"
+ },
+ {
+  "t": "2026-12-25T10:22:54+00:00",
+  "run": "51769645827",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-25T10:24:07+00:00",
+  "run": "51769645827",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 5630 tokens in, 321 out"
+ },
+ {
+  "t": "2026-12-25T10:24:07+00:00",
+  "run": "51769645827",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 409
+   },
+   "approved": {
+    "0": [
+     "wc194130377",
+     "pb141074",
+     "wc78855831",
+     "pb158633"
+    ],
+    "1": [
+     "wc194130377",
+     "pb141074",
+     "wc78855831",
+     "pb27070"
+    ],
+    "2": [
+     "wc194130377",
+     "wc78855831",
+     "pb10827",
+     "pb202759"
+    ],
+    "3": [
+     "pb52177",
+     "pb141074",
+     "pb147704",
+     "pb10827"
+    ],
+    "4": [
+     "pb141074",
+     "pb158633",
+     "pb52177",
+     "pb10827"
+    ],
+    "5": [
+     "wc194130377",
+     "pb165713",
+     "pb201011",
+     "pb201013"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-25T10:24:07+00:00",
+  "run": "51769645827",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-25T10:24:16+00:00",
+  "run": "51769645827",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-25T10:24:21+00:00",
+  "run": "51769645827",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-25T10:24:21+00:00",
+  "run": "51769645827",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-25T10:24:53+00:00",
+  "run": "51769645827",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:Brazil vs Serbia WC2022 Raphinha and Pavlovic (cropped).jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-25T10:25:16+00:00",
+  "run": "51769645827",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (40s so far, 1 video clips, 4 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-25T10:25:16+00:00",
+  "run": "51769645827",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
+ },
+ {
+  "t": "2026-12-25T10:25:26+00:00",
+  "run": "51769645827",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (50s so far, 2 video clips, 4 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-25T10:25:40+00:00",
+  "run": "51769645827",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 49.8s"
+ },
+ {
+  "t": "2026-12-25T10:25:40+00:00",
+  "run": "51769645827",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 50 seconds, 26.5 MB"
+ },
+ {
+  "t": "2026-12-25T10:25:44+00:00",
+  "run": "51769645827",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-25T11:30:00+00:00"
+ },
+ {
+  "t": "2026-12-25T10:25:44+00:00",
+  "run": "51769645827",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
