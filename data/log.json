@@ -1,75 +1,5 @@
 [
  {
-  "t": "2026-12-24T13:25:49+00:00",
-  "run": "51593974887",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Cross-border content creator network security and platform policy dispute\" (score 92, trend: ফাঁদ পাতল বাংলাদেশ-পাকিস্তানের অসাধুচক্র, বিপাকে ভারতের ৪০ লাখ কনটেন্ট ক্রিয়েটর! - India Hood Bangla)"
- },
- {
-  "t": "2026-12-24T13:25:49+00:00",
-  "run": "51593974887",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 3 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "সাইবার সুরক্ষা (সংশোধন) আইনের খসড়া নিয়ে মতবিনিময় অনুষ্ঠিত | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-    "সাইবার হামলা ঠেকাতে সরকারসহ সংশ্লিষ্টদের কী করণীয়— জানালেন ঢাবির আইআইটি পরিচালক - ঢাকা ডায়েরি",
-    "এআই হ্যাকিং টুল আরটেক্সের দাপটে বিশ্বজুড়ে সাইবার হামলার নতুন আতঙ্ক - AmaderShomoy.com"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T13:25:49+00:00",
-  "run": "51593974887",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Cross-border content creator network security and platform policy dispute\" for a short video (score 92)",
-  "detail": {
-   "why": "It addresses a massive, trending topic concerning the digital livelihood and security of millions of online creators.",
-   "audience": "Digital creators, tech-savvy youth, and social media enthusiasts in Bangladesh"
-  }
- },
- {
-  "t": "2026-12-24T13:25:49+00:00",
-  "run": "51593974887",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- সাইবার সুরক্ষা (সংশোধন) আইনের খসড়া নিয়ে মতবিনিময় অনুষ্ঠিত | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS) (Bangladesh Sangbad Sangstha (BSS), Thu, 24 Dec 2026)\n- সাইবার হামলা ঠেকাতে সরকারসহ সংশ্লিষ্টদের কী করণীয়— জানালেন ঢাবির আইআইটি পরিচালক - ঢাকা ডায়েরি (ঢাকা ডায়েরি, Wed, 23 Dec 2026)\n- এআই হ্যাকিং টুল আরটেক্সের দাপটে বিশ্বজুড়ে সাইবার হামলার নতুন আতঙ্ক - AmaderShomoy.com (AmaderShomoy.com, Tue, 22 Dec 2026)"
-  }
- },
- {
-  "t": "2026-12-24T13:25:49+00:00",
-  "run": "51593974887",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-24T13:26:09+00:00",
-  "run": "51593974887",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-24T13:26:49+00:00",
-  "run": "51593974887",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-24T13:26:53+00:00",
-  "run": "51593974887",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 3969 tokens in, 911 out"
- },
- {
   "t": "2026-12-24T13:26:53+00:00",
   "run": "51593974887",
   "step": "script",
@@ -7908,6 +7838,62 @@
  {
   "t": "2026-12-25T15:55:52+00:00",
   "run": "51810476615",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T16:04:39+00:00",
+  "run": "51811551998",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T16:04:39+00:00",
+  "run": "51811551998",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T16:04:44+00:00",
+  "run": "51811551998",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/nuQE70fxC6A (public)"
+ },
+ {
+  "t": "2026-12-25T16:04:47+00:00",
+  "run": "51811551998",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-25T16:04:47+00:00",
+  "run": "51811551998",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 250 views in total"
+ },
+ {
+  "t": "2026-12-25T16:04:48+00:00",
+  "run": "51811551998",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-25T16:04:48+00:00",
+  "run": "51811551998",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-25T16:04:48+00:00",
+  "run": "51811551998",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
