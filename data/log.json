@@ -1,33 +1,5 @@
 [
  {
-  "t": "2026-12-24T08:04:15+00:00",
-  "run": "51541587625",
-  "step": "playbook",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:04:38+00:00",
-  "run": "51541587625",
-  "step": "playbook",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:05:19+00:00",
-  "run": "51541587625",
-  "step": "playbook",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T08:05:23+00:00",
-  "run": "51541587625",
-  "step": "playbook",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 8606 tokens in, 830 out"
- },
- {
   "t": "2026-12-24T08:05:23+00:00",
   "run": "51541587625",
   "step": "learn",
@@ -7923,6 +7895,34 @@
  {
   "t": "2026-12-25T10:04:06+00:00",
   "run": "51767395794",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T10:12:54+00:00",
+  "run": "51768530885",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T10:12:54+00:00",
+  "run": "51768530885",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T10:12:54+00:00",
+  "run": "51768530885",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-25T10:12:54+00:00",
+  "run": "51768530885",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
