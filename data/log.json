@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-24T10:25:01+00:00",
-  "run": "51564544748",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-24T10:26:44+00:00",
-  "run": "51564544748",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4934 tokens in, 1367 out"
- },
- {
-  "t": "2026-12-24T10:26:44+00:00",
-  "run": "51564544748",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Jake Fraser-McGurk Batting তাণ্ডব: ৩২ বলে সেঞ্চুরির আসল রহস্য! 😱"
-  }
- },
- {
-  "t": "2026-12-24T10:27:18+00:00",
-  "run": "51564544748",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-24T10:27:20+00:00",
-  "run": "51564544748",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
   "t": "2026-12-24T10:33:23+00:00",
   "run": "51564544748",
   "step": "footage",
@@ -7865,6 +7827,41 @@
  {
   "t": "2026-12-25T12:43:23+00:00",
   "run": "51786847567",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T12:52:09+00:00",
+  "run": "51787908008",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T12:52:09+00:00",
+  "run": "51787908008",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T12:52:09+00:00",
+  "run": "51787908008",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 23 recent videos: 8,480 views in total"
+ },
+ {
+  "t": "2026-12-25T12:52:10+00:00",
+  "run": "51787908008",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-25T12:52:10+00:00",
+  "run": "51787908008",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
