@@ -1,222 +1,5 @@
 [
  {
-  "t": "2026-12-24T10:53:51+00:00",
-  "run": "51569746227",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T10:53:51+00:00",
-  "run": "51569746227",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T10:53:51+00:00",
-  "run": "51569746227",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-24T10:53:51+00:00",
-  "run": "51569746227",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T11:02:36+00:00",
-  "run": "51571157208",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T11:02:36+00:00",
-  "run": "51571157208",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T11:02:36+00:00",
-  "run": "51571157208",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-24T11:02:36+00:00",
-  "run": "51571157208",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T11:11:23+00:00",
-  "run": "51572613673",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T11:11:23+00:00",
-  "run": "51572613673",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T11:11:23+00:00",
-  "run": "51572613673",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-24T11:11:23+00:00",
-  "run": "51572613673",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T11:20:50+00:00",
-  "run": "51574042705",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T11:20:50+00:00",
-  "run": "51574042705",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T11:20:50+00:00",
-  "run": "51574042705",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-24T11:20:50+00:00",
-  "run": "51574042705",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T11:30:11+00:00",
-  "run": "51575551920",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T11:30:11+00:00",
-  "run": "51575551920",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T11:30:17+00:00",
-  "run": "51575551920",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/fVMtnEal3U4 (public)"
- },
- {
-  "t": "2026-12-24T11:30:21+00:00",
-  "run": "51575551920",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'sports'"
- },
- {
-  "t": "2026-12-24T11:30:21+00:00",
-  "run": "51575551920",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-24T11:30:21+00:00",
-  "run": "51575551920",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 37 recent videos: 9,031 views in total"
- },
- {
-  "t": "2026-12-24T11:30:21+00:00",
-  "run": "51575551920",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-24T11:30:21+00:00",
-  "run": "51575551920",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T11:39:14+00:00",
-  "run": "51577083220",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T11:39:14+00:00",
-  "run": "51577083220",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T11:39:15+00:00",
-  "run": "51577083220",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 63 views in total"
- },
- {
-  "t": "2026-12-24T11:39:15+00:00",
-  "run": "51577083220",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-24T11:39:15+00:00",
-  "run": "51577083220",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T11:48:18+00:00",
-  "run": "51578494212",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T11:48:18+00:00",
-  "run": "51578494212",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2026-12-24T11:48:19+00:00",
   "run": "51578494212",
   "step": "plan",
@@ -7839,6 +7622,339 @@
  {
   "t": "2026-12-25T13:19:13+00:00",
   "run": "51791170274",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T13:28:17+00:00",
+  "run": "51792299982",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T13:28:17+00:00",
+  "run": "51792299982",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T13:28:17+00:00",
+  "run": "51792299982",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-25T13:28:17+00:00",
+  "run": "51792299982",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "প্রেম (1,000+)",
+    "গ্রাহক (500+)",
+    "england cricket team (200+)",
+    "নরেন্দ্র মোদী (200+)",
+    "কর্মচারী সুবিধা (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T13:28:18+00:00",
+  "run": "51792299982",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (556,161/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (355,830/h)",
+    "$100 Every Second You Survive 6 Stars (290,702/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (92,997/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (82,674/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T13:28:18+00:00",
+  "run": "51792299982",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (3,450)",
+    "অটল বিহারী বাজপেয়ী (848)",
+    "পরীমনি (701)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (676)",
+    "বুলু ফিল্ম (644)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T13:28:19+00:00",
+  "run": "51792299982",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "প্রেম": 10,
+    "গ্রাহক": 9,
+    "england cricket team": 10,
+    "নরেন্দ্র মোদী": 10,
+    "কর্মচারী সুবিধা": 3,
+    "supermoon": 10,
+    "চীন": 10,
+    "বড়দিন": 10,
+    "fabrizio romano": 10,
+    "17": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-25T13:28:24+00:00",
+  "run": "51792299982",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 29 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "আমিরাতে বিগ টিকিট লটারি জিতে স্বপ্নপূরণের পথে বাংলাদেশি গাড়িচালক - bdnews24.com",
+    "ইউটিউবার থেকে সফল উদ্যোক্তা! - bd-pratidin.com",
+    "ঈদে সস্ত্রীক বাংলাদেশে আসছেন দাউদ কিম - Jugantor",
+    "আমিরাতে সাড়ে ৮ লাখ টাকার লটারি জিতলেন প্রবাসী বাংলাদেশি - dbcnews.tv",
+    "দুবাইয়ে এআই প্রতিযোগিতায় প্রথম বাংলাদেশি বংশোদ্ভূত সামিন - newsg24",
+    "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T13:32:39+00:00",
+  "run": "51792299982",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 2998 tokens in, 575 out"
+ },
+ {
+  "t": "2026-12-25T13:32:39+00:00",
+  "run": "51792299982",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Comedian and streamer Samay Raina shares perspectives on dealing with digital controversy and artistic resilience\" (score 80, trend: বিতর্কের পর জীবনের নতুন উপলব্ধির কথা জানালেন সময় রায়না - দৈনিক এদিন)"
+ },
+ {
+  "t": "2026-12-25T13:32:39+00:00",
+  "run": "51792299982",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 2 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "KWK 9: Samay Raina reveals how IGL controversy changed his perspective on life - Mid-Day",
+    "Samay Raina Opens Up on Koffee With Karan 9: How India's Got Latent Controversy Changed His Outlook on Life - theopenpress.in"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T13:32:39+00:00",
+  "run": "51792299982",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Comedian and streamer Samay Raina shares perspectives on dealing with digital controversy and artistic resilience\" for a short video (score 80)",
+  "detail": {
+   "why": "Stories about popular streamers navigating online backlash and finding growth resonate deeply with active social media users.",
+   "audience": "Comedy lovers, live-stream viewers, digital culture followers"
+  }
+ },
+ {
+  "t": "2026-12-25T13:32:39+00:00",
+  "run": "51792299982",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- KWK 9: Samay Raina reveals how IGL controversy changed his perspective on life - Mid-Day (Mid-Day, Wed, 23 Dec 2026)\n- Samay Raina Opens Up on Koffee With Karan 9: How India's Got Latent Controversy Changed His Outlook on Life - theopenpress.in (theopenpress.in, Thu, 24 Dec 2026)"
+  }
+ },
+ {
+  "t": "2026-12-25T13:32:39+00:00",
+  "run": "51792299982",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "samay raina comedy premium league",
+    "talking about samay raina",
+    "samay raina vs akash gupta",
+    "samay raina new stand up comedy"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T13:33:18+00:00",
+  "run": "51792299982",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 3964 tokens in, 1297 out"
+ },
+ {
+  "t": "2026-12-25T13:33:18+00:00",
+  "run": "51792299982",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Samay Raina বিতর্কের পর কেন মুখ খুললেন? 😱"
+  }
+ },
+ {
+  "t": "2026-12-25T13:33:49+00:00",
+  "run": "51792299982",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-25T13:34:04+00:00",
+  "run": "51792299982",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-25T13:34:05+00:00",
+  "run": "51792299982",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T13:34:25+00:00",
+  "run": "51792299982",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T13:35:05+00:00",
+  "run": "51792299982",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T13:35:06+00:00",
+  "run": "51792299982",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4547 tokens in, 180 out"
+ },
+ {
+  "t": "2026-12-25T13:35:06+00:00",
+  "run": "51792299982",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 350,
+    "Wikimedia Commons": 7
+   },
+   "approved": {
+    "0": [
+     "pb207436",
+     "pb1670",
+     "pb11720",
+     "pb75329"
+    ],
+    "1": [
+     "pb164381",
+     "pb385618",
+     "pb286879",
+     "pb180"
+    ],
+    "2": [
+     "pb1360",
+     "pb174003",
+     "pb202987",
+     "pb38084"
+    ],
+    "3": [
+     "pb203251",
+     "pb126558",
+     "pb122389",
+     "pb203252"
+    ],
+    "4": [
+     "pb1823",
+     "pb320",
+     "pb197970",
+     "pb145631"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-25T13:36:07+00:00",
+  "run": "51792299982",
+  "step": "images",
+  "level": "warn",
+  "msg": "Wikimedia is busy, skipped photo File:Samay Raina at the premiere of Fateh.jpg"
+ },
+ {
+  "t": "2026-12-25T13:36:54+00:00",
+  "run": "51792299982",
+  "step": "images",
+  "level": "warn",
+  "msg": "Wikimedia is busy, skipped photo File:Samay Raina at the premiere of Fateh.jpg"
+ },
+ {
+  "t": "2026-12-25T13:47:35+00:00",
+  "run": "51792299982",
+  "step": "images",
+  "level": "warn",
+  "msg": "Wikimedia is busy, skipped photo File:Samay Raina at the premiere of Fateh.jpg"
+ },
+ {
+  "t": "2026-12-25T13:47:40+00:00",
+  "run": "51792299982",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (27s so far, 4 video clips, 1 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-25T13:47:51+00:00",
+  "run": "51792299982",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 26.7s"
+ },
+ {
+  "t": "2026-12-25T13:47:51+00:00",
+  "run": "51792299982",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 27 seconds, 3.7 MB"
+ },
+ {
+  "t": "2026-12-25T13:47:54+00:00",
+  "run": "51792299982",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-25T14:30:00+00:00"
+ },
+ {
+  "t": "2026-12-25T13:47:54+00:00",
+  "run": "51792299982",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
