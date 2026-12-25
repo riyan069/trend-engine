@@ -1,306 +1,360 @@
 {
- "time": "2026-12-25T13:32:39+00:00",
- "run": "51792299982",
- "summary": "Curated selection of viral creator trends spotlighting entrepreneurial achievements and engaging tech/streaming controversies suitable for faceless Bangla Shorts.",
+ "time": "2026-12-25T14:57:22+00:00",
+ "run": "51803024133",
+ "summary": "Entertainment, gaming, and seasonal festival trends are dominating viewer curiosity in Bangladesh right now. We are selecting high-performing non-political niches with strong search intent to capture maximum audience engagement.",
  "google_trends": [
   {
-   "title": "প্রেম",
-   "searches": 1000,
+   "title": "বিমানবন্দর",
+   "searches": 200,
    "news": [
-    "হাসিনার প্রেম, না বাংলাদেশের জনগণের সঙ্গে বন্ধুত্ব: ভারতকে গয়েশ্বর",
-    "‘হাসিনার প্রেমে মজনু হবেন, নাকি বাংলাদেশের জনগণের সঙ্গে বন্ধুত্ব করবেন; দেখতে চাই’"
+    "শাহজালালে সোয়াট মোতায়েন, প্রস্তুত প্রিজন ভ্যান",
+    "ভারত থেকে আসা ফ্লাইটে বিশেষ নজর, ৩১ ডিসেম্বর পর্যন্ত সতর্কতা বিমানবন্দরে"
    ],
-   "started": "2026-12-25T12:00:00+00:00"
+   "started": "2026-12-25T14:10:00+00:00"
   },
   {
-   "title": "গ্রাহক",
-   "searches": 500,
+   "title": "nusrat faria",
+   "searches": 200,
    "news": [
-    "সাইবার হামলায় ব্যাংক অ্যাকাউন্ট থেকে টাকা খোয়া গেলে কী করবেন?",
-    "নিমিষেই গায়েব গ্রাহকের টাকা, চিন্তার কারণ নগদ-বিকাশ"
+    "Nusrat Faria opens up about her Bangkok trip and rumours of being offloaded",
+    "Nusrat Faria barred from flying to Bangkok from Shahjalal Airport"
    ],
-   "started": "2026-12-25T11:20:00+00:00"
+   "started": "2026-12-25T13:40:00+00:00"
+  },
+  {
+   "title": "jumanji open world",
+   "searches": 200,
+   "news": [
+    "UK-Ireland box office preview: ‘Jumanji’, ‘Angry Birds’ challenge ‘Dunesday’ at Christmas",
+    "‘Jumanji: Open World’ Review: Snipe Hunt of a Safari"
+   ],
+   "started": "2026-12-25T13:00:00+00:00"
   },
   {
    "title": "england cricket team",
    "searches": 200,
    "news": [
-    "England: Elton John, baby Geoffrey Boycott and Mike Gatting's alarm clock - Christmas on tour",
-    "What it’s like for England cricketers spending Christmas on tour"
+    "England enter Boxing Day Test match against South Africa eyeing series victory after 'year of complete convulsion'",
+    "England’s Wanderers win shows power of active coaching and an evolution of Bazball | Simon Burnton"
    ],
    "started": "2026-12-25T12:20:00+00:00"
   },
   {
-   "title": "নরেন্দ্র মোদী",
+   "title": "বড়দিন",
    "searches": 200,
    "news": [
-    "Viksit Bharat Roadmap: বিকশিত ভারতের রূপরেখা, দেশের শীর্ষ আমলা ও ৩৬ জন মুখ্যসচিবের সঙ্গে দু’দিনের বৈঠকে নেতৃত্ব দেবেন প্রধানমন্ত্রী মোদি",
-    "বিকশিত ভারত ২০৪৭’ লক্ষ্যকে সামনে রেখে মুখ্যসচিবদের জাতীয় সম্মেলনে সভাপতিত্ব করবেন প্রধানমন্ত্রী মোদি"
+    "বড়দিনে পৃথিবী সাজে কত রঙে, দেখুন ১২টি ছবি",
+    "আলোয় বর্ণিল গির্জা, বড়দিনের আনুষ্ঠানিকতা শুরুর অপেক্ষা"
    ],
    "started": "2026-12-25T12:10:00+00:00"
   },
   {
-   "title": "কর্মচারী সুবিধা",
-   "searches": 200,
+   "title": "sheikh hasina possible return bangladesh",
+   "searches": 100,
    "news": [
-    "শিক্ষামন্ত্রী ও সচিবের কৃতিত্ব, শিক্ষকদের পে-স্কেলভুক্তির জিওর কপি প্রকাশ",
-    "এএফপির প্রতিবেদন: কবে কোন পথে দেশে ফিরতে চান শেখ হাসিনা"
+    "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+    "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return"
    ],
-   "started": "2026-12-25T11:00:00+00:00"
+   "started": "2026-12-25T14:40:00+00:00"
   },
   {
-   "title": "supermoon",
-   "searches": 200,
+   "title": "আইএফআইসি ব্যাংক",
+   "searches": 100,
    "news": [
-    "Final and biggest supermoon of 2026 brightens night sky around the world",
-    "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the sky"
+    "হঠাৎ আইএফআইসি ব্যাংকের জরুরি বার্তা",
+    "গ্রাহকদের জন্য জরুরি বার্তা, আইএফআইসি ব্যাংকের তিন সেবা বন্ধ"
    ],
-   "started": "2026-12-25T11:00:00+00:00"
+   "started": "2026-12-25T14:30:00+00:00"
+  },
+  {
+   "title": "iraq",
+   "searches": 100,
+   "news": [
+    "Drone strike disrupts oil pumping in southern Iraq",
+    "Muqtada al-Sadr: Iraq was not a launching pad for attacks on Iran, and the country's oil belongs to Iraq and its people"
+   ],
+   "started": "2026-12-25T13:50:00+00:00"
   },
   {
    "title": "চীন",
    "searches": 100,
    "news": [
     "চীন থেকে অত্যাধুনিক যুদ্ধবিমান কিনছে বাংলাদেশ",
-    "চীনের সঙ্গে যুদ্ধবিমান কেনার চুক্তি সাধারণ কোনো চুক্তি নয়: রিজভী কবির রিজভী"
+    "স্বাধীনতা, সার্বভৌমত্ব রক্ষা ও বিদেশি হস্তক্ষেপের বিরুদ্ধে বাংলাদেশের পাশে রয়েছে চীন: চীনা ভারপ্রাপ্ত রাষ্ট্রদূত"
    ],
    "started": "2026-12-25T13:10:00+00:00"
   },
   {
-   "title": "বড়দিন",
+   "title": "marvel avengers secret wars",
    "searches": 100,
    "news": [
-    "বড়দিনে পৃথিবী সাজে কত রঙে, দেখুন ১২টি ছবি",
-    "উৎসবের বড়দিনে শান্তির প্রত্যাশা"
+    "RDJ's Secret Wars Tease Reveals Over 75 Heroes That Could Appear in the Avengers: Doomsday Sequel",
+    "Avengers: Doomsday's Robert Downey Jr. Shares Christmas Hero Checklist; Does It Tease Secret Wars Returns?"
    ],
-   "started": "2026-12-25T12:10:00+00:00"
-  },
-  {
-   "title": "fabrizio romano",
-   "searches": 100,
-   "news": [
-    "VIDEO. Il punto-mercato di Fabrizio Romano",
-    "Inter, chi c'è sotto l'albero: da Chukwuemeka a Mosquera, un centrocampista e un centrale. Chivu vuole più fisicità"
-   ],
-   "started": "2026-12-25T11:50:00+00:00"
-  },
-  {
-   "title": "17",
-   "searches": 100,
-   "news": [
-    "Eos secures production-credit sale with up to $148.5m in cash proceeds",
-    "Eos Energy (NASDAQ:EOSE) Penny Stock Shares Close 17% Higher as $150 Million Tax Credit Sale Adds Cash"
-   ],
-   "started": "2026-12-25T11:40:00+00:00"
+   "started": "2026-12-25T12:30:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 137214895,
-   "views_per_hour": 556161,
+   "views": 137394775,
+   "views_per_hour": 553601,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
    "channel": "Bhansali Music",
-   "views": 130223503,
-   "views_per_hour": 355830,
+   "views": 130228296,
+   "views_per_hour": 354423,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 40835154,
-   "views_per_hour": 290702,
+   "views": 40938866,
+   "views_per_hour": 288430,
    "likes_per_1000_views": 8.6,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 16199087,
-   "views_per_hour": 92997,
+   "views": 16211653,
+   "views_per_hour": 92292,
    "likes_per_1000_views": 14.9,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13",
    "channel": "Techno Gamerz",
-   "views": 12157648,
-   "views_per_hour": 82674,
-   "likes_per_1000_views": 21.4,
+   "views": 12211524,
+   "views_per_hour": 82221,
+   "likes_per_1000_views": 21.3,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Group Stage Match Day | FFBSL Season 1",
    "channel": "Garena Free Fire Bangladesh",
-   "views": 1134166,
-   "views_per_hour": 46478,
+   "views": 1130884,
+   "views_per_hour": 43717,
    "likes_per_1000_views": 15.7,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 866511,
-   "views_per_hour": 36919,
-   "likes_per_1000_views": 7.6,
+   "views": 992191,
+   "views_per_hour": 39788,
+   "likes_per_1000_views": 7.2,
    "comments_per_1000_views": 0.4
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 3862904,
-   "views_per_hour": 32899,
+   "views": 3893725,
+   "views_per_hour": 32753,
    "likes_per_1000_views": 12.6,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 1558946,
-   "views_per_hour": 32162,
+   "views": 1579856,
+   "views_per_hour": 31636,
    "likes_per_1000_views": 9.2,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 606240,
-   "views_per_hour": 18016,
-   "likes_per_1000_views": 3.3,
+   "views": 642545,
+   "views_per_hour": 18298,
+   "likes_per_1000_views": 3.2,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 6707127,
-   "views_per_hour": 17377,
+   "views": 6733977,
+   "views_per_hour": 17380,
    "likes_per_1000_views": 4.8,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Triple R Asian League GRAND FINAL Watch Party | 7M Edition",
    "channel": "Triple R Esports ",
-   "views": 686605,
-   "views_per_hour": 16732,
+   "views": 687116,
+   "views_per_hour": 16167,
    "likes_per_1000_views": 45.0,
    "comments_per_1000_views": 0.2
   },
   {
+   "title": "TRAILER - Bondhu Amar (বন্ধু আমার) | Nirjon | Prottoy | Arohi | Shanti | Jim | BiggB | Khan’s",
+   "channel": "Club 11 Entertainment",
+   "views": 56094,
+   "views_per_hour": 14320,
+   "likes_per_1000_views": 58.4,
+   "comments_per_1000_views": 3.5
+  },
+  {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 4469787,
-   "views_per_hour": 13444,
+   "views": 4533455,
+   "views_per_hour": 13576,
    "likes_per_1000_views": 1.4,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 4810018,
-   "views_per_hour": 12559,
+   "views": 4857815,
+   "views_per_hour": 12636,
    "likes_per_1000_views": 3.9,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Sheru Bhai Life Simulator Gameplay",
    "channel": "Sokher Gamer",
-   "views": 3495497,
-   "views_per_hour": 11771,
+   "views": 3506388,
+   "views_per_hour": 11750,
    "likes_per_1000_views": 6.2,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 1196431,
-   "views_per_hour": 11452,
+   "views": 1223826,
+   "views_per_hour": 11552,
    "likes_per_1000_views": 6.9,
    "comments_per_1000_views": 0.2
   },
   {
+   "title": "$১ IRON MAN থেকে $১,০০০,০০০ GOD SAMURAI IRON MAN এ আপগ্রেড ! GTA 5",
+   "channel": "Gamer Bhai",
+   "views": 277104,
+   "views_per_hour": 8815,
+   "likes_per_1000_views": 4.2,
+   "comments_per_1000_views": 0.0
+  },
+  {
    "title": "Dakatiya Bashi | Official Trailer | Chorki Original Series | Tasnia Farin | Partho Sheikh | I Rafat",
    "channel": "Chorki",
-   "views": 597584,
-   "views_per_hour": 8363,
-   "likes_per_1000_views": 5.6,
+   "views": 612188,
+   "views_per_hour": 8396,
+   "likes_per_1000_views": 5.5,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "Sheru Bhai কে মেরে দিলো কালো সেরু! তারপর যা ঘটলো.. | Indian Theft Auto Simulator Gameplay",
    "channel": "Pro Bangla Gamer",
-   "views": 2989396,
-   "views_per_hour": 8258,
+   "views": 3001000,
+   "views_per_hour": 8257,
    "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.0
-  },
-  {
-   "title": "সেরু ভাইয়ের ছেলেকে পুলিশ জেলখানায় ভরে দিল 🦁🚔 Sheru Bhai Life Simulator Gameplay ",
-   "channel": "PRO BUBAI ",
-   "views": 1594837,
-   "views_per_hour": 7337,
-   "likes_per_1000_views": 0.0,
-   "comments_per_1000_views": 0.1
-  },
-  {
-   "title": "Mayaghor | Official Trailer | Irfan Sajjad | Sunerah | Partho | Priyontee Urbee | New Series 2027",
-   "channel": "Sultan Entertainment",
-   "views": 353432,
-   "views_per_hour": 7028,
-   "likes_per_1000_views": 8.7,
-   "comments_per_1000_views": 0.1
   }
  ],
  "candidates": [
   {
-   "trend": "ইউটিউবার থেকে সফল উদ্যোক্তা! - bd-pratidin.com",
-   "topic": "Content creator transitioning into a thriving entrepreneur and startup founder",
-   "angle": "ভিডিও কনটেন্ট ক্রিয়েটর থেকে সরাসরি সফল উদ্যোক্তা! কীভাবে আজকের ইউটিউবাররা নিজেদের ব্র্যান্ডকে সফল স্টার্টআপে রূপান্তর করছেন?",
-   "query": "ইউটিউবার থেকে সফল উদ্যোক্তা",
-   "kind": "achievement",
+   "trend": "nusrat faria",
+   "topic": "Nusrat Faria's cinematic journey and box-office impact",
+   "angle": "Is Nusrat Faria the most versatile commercial heroine in Dhallywood today or is she typecast? A debate on her box-office hits vs critical roles.",
    "best_format": "short",
-   "score": 88,
-   "audience": "Bangladeshi youth, aspiring creators, young entrepreneurs",
-   "why": "Inspiring success stories of digital creators turning social media popularity into sustainable business empires strongly motivate Gen-Z viewers.",
+   "score": 92,
+   "audience": "Bangladeshi film fans and pop-culture enthusiasts (approx. 200k+ potential viewers)",
+   "signals": "Google Trends searches and high YouTube search suggestions for her movies and songs",
+   "why": "High search volume combined with a divisive celebrity debate format drives massive comment engagement.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "বর্ষসেরা স্মার্টফোন নির্বাচন নিয়ে বিতর্ক সৃষ্টি করেছেন জনপ্রিয় প্রযুক্তি ইউটিউবার। - Vietnam.vn",
-   "topic": "Global tech YouTuber sparks intense community debate over annual Smartphone of the Year awards",
-   "angle": "টেক দুনিয়ার সবচেয়ে বড় ইউটিউবারের স্মার্টফোন অ্যাওয়ার্ড নির্বাচন নিয়ে কেন নেটদুনিয়ায় এত বিতর্ক ও তর্কযুদ্ধ শুরু হলো?",
-   "query": "Smartphone of the year awards tech YouTuber controversy",
-   "kind": "controversy",
+   "trend": "england cricket team",
+   "topic": "England's aggressive Bazball evolution in South Africa",
+   "angle": "How England's ultra-aggressive Test batting style completely redefined modern red-ball cricket and whether it can survive on spinning subcontinental tracks.",
+   "best_format": "short",
+   "score": 100,
+   "audience": "Bangladeshi cricket fanatics who love tactical analyses (approx. 150k+ viewers)",
+   "signals": "Google Trends surge and active Boxing Day Test match news coverage",
+   "why": "Cricket technical breakdowns perform exceptionally well when tied to current global series excitement.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "বড়দিন",
+   "topic": "The global history and colorful traditions of Christmas celebrations",
+   "angle": "Why do we celebrate Christmas on December 25? Uncovering surprising historical facts behind holiday traditions and festive lights.",
    "best_format": "short",
    "score": 85,
-   "audience": "Tech enthusiasts, mobile gamers, gadget buyers",
-   "why": "Smartphone rankings and gadget debates trigger massive organic engagement and passionate discussions in comment sections.",
-   "risk": "high",
-   "creator": true,
-   "from_trends": true,
-   "skipped": "political"
+   "audience": "General curiosity seekers and holiday-season viewers in Bangladesh",
+   "signals": "High Wikipedia reading views and Google Trends interest on Christmas festivities",
+   "why": "Seasonal cultural curiosities attract broad, family-friendly viewership and high retention.",
+   "risk": "low",
+   "from_trends": true
   },
   {
-   "trend": "বিতর্কের পর জীবনের নতুন উপলব্ধির কথা জানালেন সময় রায়না - দৈনিক এদিন",
-   "topic": "Comedian and streamer Samay Raina shares perspectives on dealing with digital controversy and artistic resilience",
-   "angle": "সোশ্যাল মিডিয়া বিতর্ক আর ট্রোলের মুখোমুখি হয়ে কী উপলব্ধি করলেন জনপ্রিয় স্ট্রিমার সময় রায়না? কীভাবে ফিরে এলেন তিনি?",
-   "query": "Samay Raina streaming controversy reflection",
-   "kind": "controversy",
+   "trend": "jumanji open world",
+   "topic": "The evolution of the Jumanji franchise into open-world cinematic storytelling",
+   "angle": "Jumanji: Open World vs classic adventure films: Can modern CGI and survival tropes recreate the magic of the original board game terror?",
    "best_format": "short",
-   "score": 80,
-   "audience": "Comedy lovers, live-stream viewers, digital culture followers",
-   "why": "Stories about popular streamers navigating online backlash and finding growth resonate deeply with active social media users.",
-   "risk": "medium",
-   "creator": true,
+   "score": 82,
+   "audience": "Hollywood movie fans and gamers in Bangladesh",
+   "signals": "Google Trends regional search spike and international box-office preview news",
+   "why": "Global blockbuster movie discussions tap directly into youth entertainment interests.",
+   "risk": "low",
    "from_trends": true
+  },
+  {
+   "trend": "marvel avengers secret wars",
+   "topic": "The massive multiverse lineup in Marvel's upcoming Avengers sequels",
+   "angle": "Over 75 heroes in Secret Wars: Will Robert Downey Jr. and the multiverse return overload ruin the plot or create the ultimate cinematic spectacle?",
+   "best_format": "short",
+   "score": 79,
+   "audience": "Marvel cinematic universe fans and geek culture followers",
+   "signals": "Google Trends continuous interest and recent casting tease news updates",
+   "why": "Superhero franchise debates generate passionate fan theories and high comment rates.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "পরীমনি",
+   "topic": "Pori Moni's cinematic evolution and most talked-about silver screen moments",
+   "angle": "Looking back at Pori Moni's most iconic film performances and her journey in Bangladeshi commercial cinema.",
+   "best_format": "long",
+   "score": 74,
+   "audience": "Bangladeshi cinema followers and lifestyle audience",
+   "signals": "Consistently high Wikipedia reading stats showing enduring public curiosity",
+   "why": "Strong organic Wikipedia search volume proves sustained interest in popular Bangladeshi film stars.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "আইএফআইসি ব্যাংক",
+   "topic": "Understanding digital banking safety and automated financial services in Bangladesh",
+   "angle": "How modern core banking apps and automated customer services work behind the scenes to secure everyday transactions.",
+   "best_format": "short",
+   "score": 68,
+   "audience": "Tech-savvy youth and general banking customers",
+   "signals": "Sudden Google Trends search spike regarding bank services and digital updates",
+   "why": "Utility-based informative content answers immediate public curiosity queries safely.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "অটল বিহারী বাজপেয়ী",
+   "topic": "Atal Bihari Vajpayee's renowned mastery of Hindi poetry and public speech",
+   "angle": "Beyond politics: Exploring how Atal Bihari Vajpayee used classical poetry and oratory art to captivate public audiences.",
+   "best_format": "long",
+   "score": 60,
+   "audience": "History buffs and South Asian literature enthusiasts",
+   "signals": "Steady Wikipedia readership data reflecting historical curiosity",
+   "why": "Focuses strictly on literary and oratorical arts while completely avoiding political commentary.",
+   "risk": "high",
+   "from_trends": true,
+   "skipped": "political"
   }
  ],
  "made": "short",
- "chosen": "Comedian and streamer Samay Raina shares perspectives on dealing with digital controversy and artistic resilience"
+ "chosen": "England's aggressive Bazball evolution in South Africa"
 }

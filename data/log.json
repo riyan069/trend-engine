@@ -1,264 +1,5 @@
 [
  {
-  "t": "2026-12-24T12:02:46+00:00",
-  "run": "51579912637",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (32s so far, 1 video clips, 1 real photos, 3 AI pictures)"
- },
- {
-  "t": "2026-12-24T12:02:47+00:00",
-  "run": "51579912637",
-  "step": "images",
-  "level": "warn",
-  "msg": "Wikipedia photo search failed for 'Rishad Hossain': Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-24T12:02:52+00:00",
-  "run": "51579912637",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (39s so far, 1 video clips, 1 real photos, 4 AI pictures)"
- },
- {
-  "t": "2026-12-24T12:03:01+00:00",
-  "run": "51579912637",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 38.6s"
- },
- {
-  "t": "2026-12-24T12:03:02+00:00",
-  "run": "51579912637",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 39 seconds, 7.2 MB"
- },
- {
-  "t": "2026-12-24T12:03:04+00:00",
-  "run": "51579912637",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-24T13:00:00+00:00"
- },
- {
-  "t": "2026-12-24T12:03:04+00:00",
-  "run": "51579912637",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T12:11:59+00:00",
-  "run": "51582266347",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T12:11:59+00:00",
-  "run": "51582266347",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T12:11:59+00:00",
-  "run": "51582266347",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-24T12:11:59+00:00",
-  "run": "51582266347",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T12:20:47+00:00",
-  "run": "51583705085",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T12:20:47+00:00",
-  "run": "51583705085",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T12:20:49+00:00",
-  "run": "51583705085",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 23 recent videos: 8,191 views in total"
- },
- {
-  "t": "2026-12-24T12:20:49+00:00",
-  "run": "51583705085",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-24T12:20:49+00:00",
-  "run": "51583705085",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T12:30:18+00:00",
-  "run": "51585135637",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T12:30:18+00:00",
-  "run": "51585135637",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T12:30:18+00:00",
-  "run": "51585135637",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-24T12:30:18+00:00",
-  "run": "51585135637",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T12:39:24+00:00",
-  "run": "51586700096",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T12:39:24+00:00",
-  "run": "51586700096",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T12:39:25+00:00",
-  "run": "51586700096",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-24T12:39:25+00:00",
-  "run": "51586700096",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T12:48:20+00:00",
-  "run": "51588164887",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T12:48:20+00:00",
-  "run": "51588164887",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T12:48:21+00:00",
-  "run": "51588164887",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-24T12:48:21+00:00",
-  "run": "51588164887",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-24T12:48:21+00:00",
-  "run": "51588164887",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T12:57:10+00:00",
-  "run": "51589584218",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T12:57:10+00:00",
-  "run": "51589584218",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T12:57:10+00:00",
-  "run": "51589584218",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 509 views in total"
- },
- {
-  "t": "2026-12-24T12:57:10+00:00",
-  "run": "51589584218",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-24T12:57:10+00:00",
-  "run": "51589584218",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-24T13:05:57+00:00",
-  "run": "51591020710",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-24T13:05:57+00:00",
-  "run": "51591020710",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-24T13:06:02+00:00",
-  "run": "51591020710",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/3SrONZ4qgMk (public)"
- },
- {
   "t": "2026-12-24T13:06:06+00:00",
   "run": "51591020710",
   "step": "upload",
@@ -7868,6 +7609,372 @@
  {
   "t": "2026-12-25T14:47:08+00:00",
   "run": "51801963939",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T14:56:15+00:00",
+  "run": "51803024133",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T14:56:15+00:00",
+  "run": "51803024133",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T14:56:15+00:00",
+  "run": "51803024133",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-25T14:56:16+00:00",
+  "run": "51803024133",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "বিমানবন্দর (200+)",
+    "nusrat faria (200+)",
+    "jumanji open world (200+)",
+    "england cricket team (200+)",
+    "বড়দিন (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T14:56:16+00:00",
+  "run": "51803024133",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (553,601/h)",
+    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (354,423/h)",
+    "$100 Every Second You Survive 6 Stars (288,430/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (92,292/h)",
+    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (82,221/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T14:56:16+00:00",
+  "run": "51803024133",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (3,450)",
+    "অটল বিহারী বাজপেয়ী (848)",
+    "পরীমনি (701)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (676)",
+    "বুলু ফিল্ম (644)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T14:56:17+00:00",
+  "run": "51803024133",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "বিমানবন্দর": 10,
+    "nusrat faria": 10,
+    "jumanji open world": 10,
+    "england cricket team": 10,
+    "বড়দিন": 10,
+    "sheikh hasina possible return bangladesh": 7,
+    "আইএফআইসি ব্যাংক": 10,
+    "iraq": 10,
+    "চীন": 10,
+    "marvel avengers secret wars": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-25T14:56:17+00:00",
+  "run": "51803024133",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T14:56:37+00:00",
+  "run": "51803024133",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T14:57:18+00:00",
+  "run": "51803024133",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T14:57:22+00:00",
+  "run": "51803024133",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7610 tokens in, 1261 out"
+ },
+ {
+  "t": "2026-12-25T14:57:22+00:00",
+  "run": "51803024133",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"England's aggressive Bazball evolution in South Africa\" (score 100, trend: england cricket team)"
+ },
+ {
+  "t": "2026-12-25T14:57:22+00:00",
+  "run": "51803024133",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 17 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "South Africa vs England cricket: Asa Tribe ruled out of rest of Test series after illness and eye surgery - Sky Sports",
+    "Tribe to miss rest of England’s cricket tour of South Africa after eye surgery - Yahoo Sports",
+    "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery - The Guardian",
+    "Asa Tribe ruled out against South Africa as England star set for return - The Independent",
+    "Asa Tribe ruled out of remainder of South Africa tour after undergoing eye surgery - The Athletic - The New York Times"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T14:57:22+00:00",
+  "run": "51803024133",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"England's aggressive Bazball evolution in South Africa\" for a short video (score 100)",
+  "detail": {
+   "why": "Cricket technical breakdowns perform exceptionally well when tied to current global series excitement.",
+   "audience": "Bangladeshi cricket fanatics who love tactical analyses (approx. 150k+ viewers)"
+  }
+ },
+ {
+  "t": "2026-12-25T14:57:22+00:00",
+  "run": "51803024133",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- South Africa vs England cricket: Asa Tribe ruled out of rest of Test series after illness and eye surgery - Sky Sports (Sky Sports, Fri, 25 Dec 2026)\n- Tribe to miss rest of England’s cricket tour of South Africa after eye surgery - Yahoo Sports (Yahoo Sports, Fri, 25 Dec 2026)\n- Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery - The Guardian (The Guardian, Fri, 25 Dec 2026)\n- Asa Tribe ruled out against South Africa as England star set for return - The Independent (The Independent, Fri, 25 Dec 2026)\n- Asa Tribe ruled out of remainder of South Africa tour after undergoing eye surgery - The Athletic - The New York Times (The New York Times, Fri, 25 Dec 2026)\n- England: Elton John"
+  }
+ },
+ {
+  "t": "2026-12-25T14:57:23+00:00",
+  "run": "51803024133",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "england cricket team",
+    "england cricket team jersey",
+    "england cricket team and football team",
+    "england cricket team meet england football team",
+    "england cricket team vs england football team",
+    "england cricket team logo",
+    "england cricket team playing football",
+    "england cricket team squad",
+    "england cricket team players name",
+    "england cricket team song",
+    "england vs south africa 1994",
+    "england vs south africa 1997"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-25T14:57:24+00:00",
+  "run": "51803024133",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T15:01:05+00:00",
+  "run": "51803024133",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T15:01:45+00:00",
+  "run": "51803024133",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T15:01:51+00:00",
+  "run": "51803024133",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4563 tokens in, 1201 out"
+ },
+ {
+  "t": "2026-12-25T15:01:51+00:00",
+  "run": "51803024133",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "England Cricket Team যেভাবে টেস্ট ক্রিকেটকে বদলে দিল! 😱"
+  }
+ },
+ {
+  "t": "2026-12-25T15:02:02+00:00",
+  "run": "51803024133",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-25T15:02:04+00:00",
+  "run": "51803024133",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-25T15:02:08+00:00",
+  "run": "51803024133",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T15:02:28+00:00",
+  "run": "51803024133",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-25T15:09:09+00:00",
+  "run": "51803024133",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-25T15:09:19+00:00",
+  "run": "51803024133",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4692 tokens in, 125 out"
+ },
+ {
+  "t": "2026-12-25T15:09:19+00:00",
+  "run": "51803024133",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 317
+   },
+   "approved": {
+    "0": [
+     "pb189845",
+     "pb110945"
+    ],
+    "1": [
+     "pb189845"
+    ],
+    "2": [
+     "pb189845",
+     "pb202749"
+    ],
+    "3": [
+     "pb1630",
+     "pb141074",
+     "pb158633",
+     "pb239964"
+    ],
+    "4": [
+     "pb189845",
+     "pb202749"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-25T15:09:52+00:00",
+  "run": "51803024133",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:English cricket team 1861.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-25T15:10:22+00:00",
+  "run": "51803024133",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:England 2022 T20 World Cup champions.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-25T15:11:05+00:00",
+  "run": "51803024133",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:Joe root.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-25T15:11:42+00:00",
+  "run": "51803024133",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:Joe root.jpg: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discus"
+ },
+ {
+  "t": "2026-12-25T15:11:47+00:00",
+  "run": "51803024133",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (29s so far, 2 video clips, 3 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-25T15:11:56+00:00",
+  "run": "51803024133",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 28.7s"
+ },
+ {
+  "t": "2026-12-25T15:11:57+00:00",
+  "run": "51803024133",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 29 seconds, 6.3 MB"
+ },
+ {
+  "t": "2026-12-25T15:12:08+00:00",
+  "run": "51803024133",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-25T16:00:00+00:00"
+ },
+ {
+  "t": "2026-12-25T15:12:08+00:00",
+  "run": "51803024133",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
