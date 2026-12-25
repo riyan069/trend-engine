@@ -1,70 +1,5 @@
 [
  {
-  "t": "2026-12-24T14:50:35+00:00",
-  "run": "51608321835",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-24T14:50:35+00:00",
-  "run": "51608321835",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-24T14:50:36+00:00",
-  "run": "51608321835",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "india vs sri lanka (50,000+)",
-    "vaibhav sooryavanshi (2,000+)",
-    "রেল পরিবহন (2,000+)",
-    "সংবাদ (500+)",
-    "dushmantha chameera (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T14:50:36+00:00",
-  "run": "51608321835",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Group Stage Match Day | FFBSL Season 1 (621,958/h)",
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (603,040/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (379,074/h)",
-    "$100 Every Second You Survive 6 Stars (328,757/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (105,541/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T14:50:36+00:00",
-  "run": "51608321835",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "পরীমনি (654)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (649)",
-    "ডমেস্টিক থ্রি (623)",
-    "বাংলা ভাষা (623)",
-    "বাংলাদেশ (599)"
-   ]
-  }
- },
- {
   "t": "2026-12-24T14:50:37+00:00",
   "run": "51608321835",
   "step": "trends",
@@ -7854,6 +7789,41 @@
  {
   "t": "2026-12-25T17:59:55+00:00",
   "run": "51825671444",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T18:08:46+00:00",
+  "run": "51826773833",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T18:08:46+00:00",
+  "run": "51826773833",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T18:08:48+00:00",
+  "run": "51826773833",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-25T18:08:48+00:00",
+  "run": "51826773833",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-25T18:08:48+00:00",
+  "run": "51826773833",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
