@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-24T14:50:37+00:00",
-  "run": "51608321835",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "india vs sri lanka": 10,
-    "vaibhav sooryavanshi": 10,
-    "রেল পরিবহন": 10,
-    "সংবাদ": 10,
-    "dushmantha chameera": 10,
-    "shreyas iyer": 10,
-    "ভারত বনাম শ্রীলঙ্কা": 10,
-    "abhishek sharma": 10,
-    "মালয়েশিয়া": 10,
-    "openai ai agents wedding": 1
-   }
-  }
- },
- {
-  "t": "2026-12-24T14:50:44+00:00",
-  "run": "51608321835",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-24T14:51:04+00:00",
-  "run": "51608321835",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-24T14:51:45+00:00",
-  "run": "51608321835",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-24T14:51:53+00:00",
   "run": "51608321835",
   "step": "analyse",
@@ -7824,6 +7782,34 @@
  {
   "t": "2026-12-25T18:08:48+00:00",
   "run": "51826773833",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T18:17:40+00:00",
+  "run": "51827869615",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T18:17:40+00:00",
+  "run": "51827869615",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T18:17:40+00:00",
+  "run": "51827869615",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-25T18:17:40+00:00",
+  "run": "51827869615",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
