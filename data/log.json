@@ -1,46 +1,5 @@
 [
  {
-  "t": "2026-12-24T14:51:53+00:00",
-  "run": "51608321835",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7685 tokens in, 1451 out"
- },
- {
-  "t": "2026-12-24T14:51:53+00:00",
-  "run": "51608321835",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Vaibhav Sooryavanshi's record-breaking rise at age 15 and his audacious goal to break Sachin and Virat's ODI records\" (score 100, trend: vaibhav sooryavanshi)"
- },
- {
-  "t": "2026-12-24T14:51:54+00:00",
-  "run": "51608321835",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Vaibhav Sooryavanshi sets breaking Virat Kohli's century record as career target - Yahoo Sports",
-    "2026’s breakout stars: Vaibhav Sooryavanshi, Kimi Antonelli and the next generation - Firstpost",
-    "'Priceless', 'Too Big A Player': PSL Owner's Big Remark On Signing Vaibhav Sooryavanshi - NDTV Profit",
-    "Vaibhav Sooryavanshi’s breezy 26(11) - BCCI",
-    "Pakistan League Team Owner Asked How Much He Would Offer Vaibhav Sooryavanshi, Virat Kohli. He Says This - NDTV Sports"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T14:51:54+00:00",
-  "run": "51608321835",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Vaibhav Sooryavanshi's record-breaking rise at age 15 and his audacious goal to break Sachin and Virat's ODI records\" for a short video (score 100)",
-  "detail": {
-   "why": "It answers a major curiosity gap about a teen prodigy aiming for impossible legendary records.",
-   "audience": "Bangladeshi cricket fans and youth who love explosive batting milestones, approx 1.5 million potential viewers"
-  }
- },
- {
   "t": "2026-12-24T14:51:54+00:00",
   "run": "51608321835",
   "step": "research",
@@ -7810,6 +7769,34 @@
  {
   "t": "2026-12-25T18:17:40+00:00",
   "run": "51827869615",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T18:26:31+00:00",
+  "run": "51828968140",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T18:26:31+00:00",
+  "run": "51828968140",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T18:26:32+00:00",
+  "run": "51828968140",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-25T18:26:32+00:00",
+  "run": "51828968140",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
