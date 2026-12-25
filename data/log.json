@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-24T14:51:54+00:00",
-  "run": "51608321835",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Vaibhav Sooryavanshi sets breaking Virat Kohli's century record as career target - Yahoo Sports (Yahoo Sports, Thu, 24 Dec 2026)\n- 2026’s breakout stars: Vaibhav Sooryavanshi, Kimi Antonelli and the next generation - Firstpost (Firstpost, Thu, 24 Dec 2026)\n- 'Priceless', 'Too Big A Player': PSL Owner's Big Remark On Signing Vaibhav Sooryavanshi - NDTV Profit (NDTV Profit, Thu, 24 Dec 2026)\n- Vaibhav Sooryavanshi’s breezy 26(11) - BCCI (BCCI, Thu, 24 Dec 2026)\n- Pakistan League Team Owner Asked How Much He Would Offer Vaibhav Sooryavanshi, Virat Kohli. He Says This - NDTV Sports (NDTV Sports, Thu, 24 Dec 2026)\n- Vaibhav Sooryavanshi picks Hardik Pandya for death-overs chase, targets Virat Kohli's ODI record - Th"
-  }
- },
- {
-  "t": "2026-12-24T14:51:54+00:00",
-  "run": "51608321835",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "vaibhav suryavanshi",
-    "vaibhav sooryavanshi batting",
-    "vaibhav suryavanshi ipl",
-    "vaibhav sooryavanshi double century",
-    "vaibhav sooryavanshi interview",
-    "vaibhav sooryavanshi highlights",
-    "vaibhav sooryavanshi 204 runs in 53 balls",
-    "vaibhav sooryavanshi 200",
-    "vaibhav sooryavanshi 204",
-    "vaibhav suryavanshi wedding",
-    "vaibhav biography",
-    "vaibhav kadnar",
-    "vaibhav jadhav",
-    "vaibhav motivation"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T14:51:54+00:00",
-  "run": "51608321835",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-24T14:52:14+00:00",
-  "run": "51608321835",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-24T14:52:54+00:00",
-  "run": "51608321835",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-24T14:52:58+00:00",
   "run": "51608321835",
   "step": "script",
@@ -7797,6 +7741,41 @@
  {
   "t": "2026-12-25T18:26:32+00:00",
   "run": "51828968140",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T18:35:20+00:00",
+  "run": "51830060905",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T18:35:20+00:00",
+  "run": "51830060905",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T18:35:20+00:00",
+  "run": "51830060905",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 39 recent videos: 9,765 views in total"
+ },
+ {
+  "t": "2026-12-25T18:35:20+00:00",
+  "run": "51830060905",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-25T18:35:20+00:00",
+  "run": "51830060905",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
