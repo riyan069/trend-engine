@@ -1,74 +1,5 @@
 [
  {
-  "t": "2026-12-24T13:24:17+00:00",
-  "run": "51593974887",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "india national cricket team vs sri lanka national cricket team match scorecard (2,000+)",
-    "রেল পরিবহন (1,000+)",
-    "avengers secret wars spider man (1,000+)",
-    "সচিব (1,000+)",
-    "দৈনিক শিক্ষা (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T13:24:17+00:00",
-  "run": "51593974887",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (606,240/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (380,653/h)",
-    "$100 Every Second You Survive 6 Stars (331,532/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (106,441/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (92,374/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T13:24:18+00:00",
-  "run": "51593974887",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "পরীমনি (654)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (649)",
-    "ডমেস্টিক থ্রি (623)",
-    "বাংলা ভাষা (623)",
-    "বাংলাদেশ (599)"
-   ]
-  }
- },
- {
-  "t": "2026-12-24T13:24:18+00:00",
-  "run": "51593974887",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "india national cricket team vs sri lanka national cricket team match scorecard": 9,
-    "রেল পরিবহন": 10,
-    "avengers secret wars spider man": 10,
-    "সচিব": 10,
-    "দৈনিক শিক্ষা": 10,
-    "বর্ডার গার্ড বাংলাদেশ": 10,
-    "বাংলাদেশ সরকারি কর্ম কমিশন": 10,
-    "মালয়েশিয়া": 10,
-    "openai ai agents wedding": 1,
-    "চীন": 10
-   }
-  }
- },
- {
   "t": "2026-12-24T13:24:22+00:00",
   "run": "51593974887",
   "step": "analyse",
@@ -7959,6 +7890,34 @@
  {
   "t": "2026-12-25T15:38:29+00:00",
   "run": "51808344965",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-25T15:47:09+00:00",
+  "run": "51809429246",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-25T15:47:09+00:00",
+  "run": "51809429246",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-25T15:47:09+00:00",
+  "run": "51809429246",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-25T15:47:09+00:00",
+  "run": "51809429246",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
