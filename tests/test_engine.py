@@ -92,6 +92,8 @@ class RealClips(unittest.TestCase):
         self.assertEqual(ok("Tornado near road", "", "All rights reserved", "TV", 20), "licence")
         self.assertEqual(ok("Ring camera video of a tornado", "", "CC0", "x", 20), "not a real event")
         self.assertEqual(ok("Speech of the president", "", "CC0", "x", 20), "politics")
+        self.assertEqual(ok("Missile hits a depot", "", "CC BY 4.0", "x", 20), "war")
+        self.assertEqual(ok("Chimney demolition", "", "CC BY 4.0", "x", 20), "")
 
     def test_a_shot_never_runs_past_the_clip(self):
         clip = {"secs": 5.2}
@@ -104,8 +106,12 @@ class RealClips(unittest.TestCase):
 
     def test_script_must_follow_the_footage(self):
         clips = [{"id": "a", "secs": 10}]
-        sc = [{"clip": "a", "start": i, "narration": "একটা দুটো তিনটে চারটে পাঁচটা ছয়টা সাতটা আটটা"} for i in range(8)]
+        sc = [{"clip": "a", "start": i, "narration": "একটা দুটো তিনটে চারটে পাঁচটা ছয়টা সাতটা।"} for i in range(8)]
         self.assertEqual(real.check({"scenes": sc}, clips), [])
+        looks = [{**x, "narration": "দেখুন একটা দুটো তিনটে চারটে পাঁচটা ছয়টা"} for x in sc]
+        found = " ".join(real.check({"scenes": looks}, clips))
+        self.assertIn("too often", found)
+        self.assertIn("not finished", found)
         sc[4] = {"clip": "b", "start": 1, "narration": "Tornado এলো"}
         sc[6] = {**sc[6], "start": 44}
         found = " ".join(real.check({"scenes": sc}, clips))
