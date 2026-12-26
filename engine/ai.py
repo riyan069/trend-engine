@@ -114,6 +114,8 @@ def fix_title(t):
 GAMING = re.compile(r"\b(gameplay|video ?game|gaming|simulator|roblox|minecraft|fortnite|gta|pubg|free fire|playstation|"
                     r"xbox|steam|esports?|walkthrough|mod apk)\b|গেমপ্লে|গেমিং", re.I)
 TECHNIQUE = re.compile(r"bowling action|batting (secret|technique)|action|technique|বোলিং অ্যাকশন|রহস্য", re.I)
+PREVIEW = re.compile(r"\bvs\.?\b|\bversus\b|\bv\b|preview|prediction|fixture|schedule|squad|playing xi|line-?up|সময়সূচি|প্রিভিউ|মুখোমুখি", re.I)
+RESULT = re.compile(r"\bwon|\bwins?\b|beat|record|comeback|history|shock|upset|\d+-\d+|রেকর্ড|ইতিহাস|জয়", re.I)
 BOOST = re.compile(r"cricket|football|fifa|premier league|la liga|champions league|ipl|bpl|world cup|bollywood|"
                    r"shah rukh|salman|messi|ronaldo|ক্রিকেট|ফুটবল|বলিউড|সিনেমা", re.I)
 
@@ -124,6 +126,8 @@ def adjust_score(c):
     sc = c.get("score") or 0
     if GAMING.search(text):
         sc *= 0.4
+    elif PREVIEW.search(text) and not RESULT.search(str(c.get("angle", ""))):
+        sc *= 0.4          # "who will win" previews: 0-60 views, there is no story yet
     elif TECHNIQUE.search(text) and not re.search(r"bangladesh|টাইগার|বাংলাদেশ|মুস্তাফিজ|সাকিব|তামিম|নাহিদ", text, re.I):
         sc *= 0.6          # foreign-cricketer technique explainers flopped (median ~170 views)
     elif BOOST.search(text):
