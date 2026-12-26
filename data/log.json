@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-25T10:22:27+00:00",
-  "run": "51769645827",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "ফুটবলের রাজা কে? গার্ডিয়ানের সেরা দশে মেসি, রোনালদো ৫০-এর বাইরে! 😱"
-  }
- },
- {
-  "t": "2026-12-25T10:22:50+00:00",
-  "run": "51769645827",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-25T10:22:52+00:00",
-  "run": "51769645827",
-  "step": "footage",
-  "level": "info",
-  "msg": "Found 4 free-licensed clips of Lionel Messi on Wikimedia Commons"
- },
- {
-  "t": "2026-12-25T10:22:54+00:00",
-  "run": "51769645827",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-25T10:24:07+00:00",
-  "run": "51769645827",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5630 tokens in, 321 out"
- },
- {
   "t": "2026-12-25T10:24:07+00:00",
   "run": "51769645827",
   "step": "footage",
@@ -7934,6 +7896,41 @@
  {
   "t": "2026-12-26T13:08:55+00:00",
   "run": "51952146328",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T13:18:10+00:00",
+  "run": "51953161741",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T13:18:10+00:00",
+  "run": "51953161741",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T13:18:10+00:00",
+  "run": "51953161741",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 39 recent videos: 9,855 views in total"
+ },
+ {
+  "t": "2026-12-26T13:18:10+00:00",
+  "run": "51953161741",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-26T13:18:11+00:00",
+  "run": "51953161741",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
