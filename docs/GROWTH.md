@@ -52,6 +52,20 @@ Last updated: 2026-12-16.
 - Clips: moving footage for most scenes, each clip approved by the AI as really matching its sentence.
 - If YouTube's upload limit is reached, the finished video waits and is tried again 3 hours later, instead of being thrown away.
 
+## Which Bangla real-footage videos reach millions (checked 2026-12-27)
+YouTube searches in Bangla, sorted by views. These are the winners only, so they show what is possible, not what is usual;
+newer videos in the same searches often had under 3,000 views. Views of most Shorts could not be read.
+
+| Video | Length | Views |
+|---|---|---|
+| Luckiest People Caught On Camera (Noman's Show) | 10:25 | 4.8M |
+| Strangest plane / machine (অদ্ভুত মেশিন) | 4:47 | 4.0M |
+| 10 zoo moments caught on camera (Apni Ki Janen?) | 8:09 | 2.75M |
+| 10 scariest machines (অদ্ভুত মেশিন) | 6:56 | 1.4M |
+| Earthquake CCTV in Bangladesh (Prothom Alo) | 0:47 | 1.36M |
+
+Lesson: countdowns of about 5-10 minutes with real footage and a storyteller, and short clips of events close to home.
+
 ## What only you can do (each one helps a lot)
 
 | Step | Why it matters | How |
