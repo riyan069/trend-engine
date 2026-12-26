@@ -26,8 +26,18 @@ def run(wanted):
     except Exception as e:
         util.log("preview", f"Could not list voice models: {type(e).__name__}", "warn")
     failed = 0
+    from .ai import newest_flash
+    util.log("preview", "Writing models", models=newest_flash(os.environ.get("GEMINI_API_KEY")))
     for n, source in enumerate(wanted):
         try:
+            if source == "story":
+                from . import saga
+                story = saga.write(ctl, float(os.environ.get("STORY_MINUTES", "3")))
+                (out / f"{n}-story.json").write_text(json.dumps(story, ensure_ascii=False, indent=1), encoding="utf-8")
+                res = saga.make("story-test", story, ctl)
+                shutil.copy(res["file"], out / f"{n}-story.mp4")
+                shutil.copy(res["cover"], out / f"{n}-story.jpg")
+                continue
             pick, script = main.evergreen_story(ctl, videos) if source == "evergreen" else main.trend_story(ctl, videos, None, "short")
             if not pick:
                 raise RuntimeError("no story found")
