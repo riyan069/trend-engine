@@ -1,119 +1,5 @@
 [
  {
-  "t": "2026-12-25T08:06:00+00:00",
-  "run": "51752152634",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-25T08:06:00+00:00",
-  "run": "51752152634",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "শাহরুখ খান (500+)",
-    "হাসপাতাল (500+)",
-    "শিক্ষা (500+)",
-    "০৫ (200+)",
-    "four banks nagad cyber breach (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T08:06:00+00:00",
-  "run": "51752152634",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (565,969/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (361,077/h)",
-    "$100 Every Second You Survive 6 Stars (299,318/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (95,687/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (83,991/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T08:06:01+00:00",
-  "run": "51752152634",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "আ. স. ম. আবদুর রব (3,450)",
-    "অটল বিহারী বাজপেয়ী (848)",
-    "পরীমনি (701)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (676)",
-    "বুলু ফিল্ম (644)"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T08:06:02+00:00",
-  "run": "51752152634",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "শাহরুখ খান": 10,
-    "হাসপাতাল": 10,
-    "শিক্ষা": 10,
-    "০৫": 10,
-    "four banks nagad cyber breach": 3,
-    "স্বর্ণের দাম": 10,
-    "richarlison tottenham": 10,
-    "thailand vs uzbekistan": 10,
-    "11": 10,
-    "coloros": 10
-   }
-  }
- },
- {
-  "t": "2026-12-25T08:06:03+00:00",
-  "run": "51752152634",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T08:06:24+00:00",
-  "run": "51752152634",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T08:07:08+00:00",
-  "run": "51752152634",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T08:07:12+00:00",
-  "run": "51752152634",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7736 tokens in, 1267 out"
- },
- {
-  "t": "2026-12-25T08:07:12+00:00",
-  "run": "51752152634",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Global market fluctuations causing sudden spikes in gold prices\" (score 88, trend: স্বর্ণের দাম)"
- },
- {
   "t": "2026-12-25T08:07:13+00:00",
   "run": "51752152634",
   "step": "research",
@@ -7962,6 +7848,123 @@
  {
   "t": "2026-12-26T10:19:58+00:00",
   "run": "51933740280",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T10:28:47+00:00",
+  "run": "51934700464",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T10:28:47+00:00",
+  "run": "51934700464",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T10:28:47+00:00",
+  "run": "51934700464",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-26T10:28:47+00:00",
+  "run": "51934700464",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "south africa vs england (20,000+)",
+    "প্রার্থী (1,000+)",
+    "ফলাফল (500+)",
+    "nico paz (500+)",
+    "ollie robinson (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T10:28:47+00:00",
+  "run": "51934700464",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (519,732/h)",
+    "$100 Every Second You Survive 6 Stars (263,893/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (85,832/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (83,619/h)",
+    "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video) (42,456/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T10:28:48+00:00",
+  "run": "51934700464",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (2,330)",
+    "অটল বিহারী বাজপেয়ী (2,210)",
+    "বড়দিন (1,540)",
+    "বুলু ফিল্ম (894)",
+    "বাইক অ্যাম্বুলেন্স দাদা (786)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T10:28:48+00:00",
+  "run": "51934700464",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "south africa vs england": 10,
+    "প্রার্থী": 10,
+    "ফলাফল": 10,
+    "nico paz": 10,
+    "ollie robinson": 10,
+    "মোরশেদুল ইসলাম": 10,
+    "result": 10,
+    "found": 10,
+    "david bedingham": 10,
+    "j 10ce fighter jets": 5
+   }
+  }
+ },
+ {
+  "t": "2026-12-26T10:31:07+00:00",
+  "run": "51934700464",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7628 tokens in, 1548 out"
+ },
+ {
+  "t": "2026-12-26T10:31:07+00:00",
+  "run": "51934700464",
+  "step": "error",
+  "level": "error",
+  "msg": "KeyError: 'topic'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 659, in generate\n    valid = [ai.adjust_score(c) for c in cands if c[\"from_trends\"] and c.get(\"risk\") != \"high\" and c[\"topic\"] not in recent\n                                                                                                   ~^^^^^^^^^\nKeyError: 'topic'\n"
+  }
+ },
+ {
+  "t": "2026-12-26T10:31:07+00:00",
+  "run": "51934700464",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
