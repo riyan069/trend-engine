@@ -1,148 +1,42 @@
-"""Make a video: natural AI voice + AI pictures matched to each sentence (stock video as backup) + captions, via ffmpeg."""
+"""Make a video: find footage from every free source, let the AI look at it, cut it fast to the voice, add music, effects
+and word-by-word captions."""
 import json
 import os
 import random
 import re
-import subprocess
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import requests
 
-from .images import scene_image, commons_photo, wiki_photos
-from .thumbs import make_thumbnail, pick_source
-from .util import log, use, WORK
-from .voice import make_voice
+from . import captions, edit, memory, sound
+from .edit import run
+from .images import commons_photo, scene_image, wiki_photo_hits
+from .thumbs import find_face, make_thumbnail, pick_source
+from .util import WORK, log, use
+from .voice import duration, make_voice
 
-SIZES = {"short": (1080, 1920), "long": (1920, 1080)}
-BENGALI = re.compile(r"[ঀ-৿]")
-
-
-def run(cmd):
-    p = subprocess.run(cmd, capture_output=True, text=True)
-    if p.returncode != 0:
-        raise RuntimeError(f"{cmd[0]} failed: {p.stderr[-600:]}")
-    return p.stdout
+SIZES = edit.SIZES
+BENGALI = re.compile(r"[\u0980-\u09ff]")
+MAX_CLIP_MB = 70
 
 
-def duration(path):
-    out = run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", str(path)])
-    return float(json.loads(out)["format"]["duration"])
-
-
-# ---------- stock footage ----------
-def _download(url, dest):
-    with requests.get(url, stream=True, timeout=120) as s:
-        s.raise_for_status()
-        with open(dest, "wb") as out:
-            for chunk in s.iter_content(1 << 20):
-                out.write(chunk)
-
-
-def _queries(query):
-    qs = query if isinstance(query, list) else [query]
-    out = []
-    for q in qs:
-        if not q:
-            continue
-        words = q.split()
-        out += [q, " ".join(words[:2])]
-    return list(dict.fromkeys(out or ["city"]))
-
-
-def _relevant(tags, query):
-    """True when at least one meaningful query word appears in the clip's tags."""
-    t = (tags or "").lower()
-    words = [w for w in query.lower().split() if len(w) > 2]
-    return not words or any(w.rstrip("s") in t for w in words)
-
-
-def pixabay_clip(query, kind, dest, used):
-    key = os.environ.get("PIXABAY_API_KEY")
-    if not key:
-        return None
-    for q in _queries(query):
-        try:
-            r = requests.get("https://pixabay.com/api/videos/",
-                             params={"key": key, "q": q[:100], "per_page": 20, "safesearch": "true"}, timeout=30)
-            use("pixabay_calls")
-            hits = [h for h in r.json().get("hits", []) if ("pb", h["id"]) not in used and _relevant(h.get("tags"), q)]
-        except Exception as e:
-            log("footage", f"Pixabay search failed for '{q}': {e}", "warn")
-            continue
-        if not hits:
-            continue
-        def shape(h):
-            m = h["videos"].get("medium") or {}
-            portrait = (m.get("height") or 0) > (m.get("width") or 1)
-            return portrait == (kind == "short")
-        pool = [h for h in hits if shape(h)] or hits
-        h = random.choice(pool[:6])
-        files = [f for f in (h["videos"].get(k) for k in ("large", "medium", "small")) if f and f.get("url")]
-        if not files:
-            continue
-        f = min(files, key=lambda f: abs((f.get("width") or 0) - SIZES[kind][0]))
-        _download(f["url"], dest)
-        used.add(("pb", h["id"]))
-        return {"file": dest, "credit": f"{h.get('user', 'Pixabay')} (Pixabay)", "query": q}
-    return None
-
-
-def pexels_clip(query, kind, dest, used):
-    key = os.environ.get("PEXELS_API_KEY")
-    if not key:
-        return None
-    orient = "portrait" if kind == "short" else "landscape"
-    want_w = SIZES[kind][0]
-    for q in _queries(query):
-        try:
-            r = requests.get("https://api.pexels.com/videos/search", headers={"Authorization": key},
-                             params={"query": q, "orientation": orient, "per_page": 12, "size": "medium"},
-                             timeout=30)
-            use("pexels_calls")
-            vids = [v for v in r.json().get("videos", []) if ("px", v["id"]) not in used]
-        except Exception as e:
-            log("footage", f"Pexels search failed for '{q}': {e}", "warn")
-            continue
-        if not vids:
-            continue
-        v = random.choice(vids[:6])
-        files = [f for f in v["video_files"] if f.get("width") and f.get("file_type") == "video/mp4"]
-        if not files:
-            continue
-        f = min(files, key=lambda f: abs(f["width"] - want_w))
-        _download(f["link"], dest)
-        used.add(("px", v["id"]))
-        return {"file": dest, "credit": f"{v.get('user', {}).get('name', 'Pexels')} (Pexels)", "query": q}
-    return None
-
-
-def stock_clip(query, kind, dest, used):
-    """Try each free stock source in turn (Pixabay, then Pexels)."""
-    sources = [pixabay_clip, pexels_clip]
-    if kind == "short":
-        sources.reverse()  # Pexels has more vertical footage, when a key is available
-    for src in sources:
-        try:
-            clip = src(query, kind, dest, used)
-            if clip:
-                return clip
-        except Exception as e:
-            log("footage", f"{src.__name__} failed: {e}", "warn")
-    return None
-
-
+# ---------- footage search ----------
 CLIP_UA = {"User-Agent": "TrendEngineVideoMaker/1.0 (automated; python-requests)"}
 _commons_busy = [False]
 _pexels_off = [False]
 
 
-def _pick_file(files, want_w):
-    """files: [(url, width, height)] -> the one closest to our frame width (not tiny)."""
-    files = [f for f in files if f[0]]
+def _pick_file(files, kind):
+    """files: [(url, width, height, bytes)] -> sharp enough to fill the frame, but not a giant download.
+    A wide clip is cropped to a tall picture, so its HEIGHT decides how sharp it looks."""
+    want = SIZES[kind][1]
+    files = [f for f in files if f[0] and (f[3] or 0) < MAX_CLIP_MB * 1e6]
     if not files:
         return None
-    return min(files, key=lambda f: abs((f[1] or 0) - want_w) + (0 if (f[1] or 0) >= want_w * 0.6 else 5000))
+    good = [f for f in files if (f[2] or 0) >= want * 0.55]
+    return min(good, key=lambda f: abs((f[2] or 0) - want)) if good else max(files, key=lambda f: f[2] or 0)
 
 
 def pixabay_hits(query, kind):
@@ -152,7 +46,7 @@ def pixabay_hits(query, kind):
         return []
     try:
         r = requests.get("https://pixabay.com/api/videos/", timeout=30,
-                         params={"key": key, "q": query[:100], "per_page": 30, "safesearch": "true"})
+                         params={"key": key, "q": query[:100], "per_page": 40, "safesearch": "true"})
         use("pixabay_calls")
         hits = r.json().get("hits", [])
     except Exception as e:
@@ -161,13 +55,15 @@ def pixabay_hits(query, kind):
     out = []
     for h in hits:
         v = h.get("videos", {})
-        f = _pick_file([(v[x].get("url"), v[x].get("width"), v[x].get("height")) for x in ("large", "medium", "small")
-                        if v.get(x)], SIZES[kind][0])
+        f = _pick_file([(v[x].get("url"), v[x].get("width"), v[x].get("height"), v[x].get("size")) for x in ("large", "medium", "small")
+                        if v.get(x)], kind)
         if not f:
             continue
         slug = re.sub(r"[-_/]+", " ", re.sub(r"https?://[^/]+/videos/|\d+/?$", "", h.get("pageURL", ""))).strip()
         out.append({"id": f"pb{h['id']}", "about": f"{h.get('tags', '')} | {slug}", "url": f[0], "width": f[1],
-                    "height": f[2], "seconds": h.get("duration", 0), "credit": None, "source": "Pixabay"})
+                    "height": f[2], "seconds": h.get("duration", 0), "credit": None, "source": "Pixabay", "type": "clip",
+                    "thumb": next((v[x]["thumbnail"] for x in ("small", "tiny", "medium", "large")
+                                   if (v.get(x) or {}).get("thumbnail")), None)})
     return out
 
 
@@ -178,7 +74,7 @@ def pexels_hits(query, kind):
         return []
     try:
         r = requests.get("https://api.pexels.com/videos/search", headers={"Authorization": key}, timeout=30,
-                         params={"query": query, "per_page": 15, "size": "medium",
+                         params={"query": query, "per_page": 25, "size": "medium",
                                  "orientation": "portrait" if kind == "short" else "landscape"})
         use("pexels_calls")
         if r.status_code != 200:
@@ -191,13 +87,13 @@ def pexels_hits(query, kind):
         return []
     out = []
     for v in vids:
-        f = _pick_file([(x.get("link"), x.get("width"), x.get("height")) for x in v.get("video_files", [])
-                        if x.get("file_type") == "video/mp4"], SIZES[kind][0])
+        f = _pick_file([(x.get("link"), x.get("width"), x.get("height"), x.get("size")) for x in v.get("video_files", [])
+                        if x.get("file_type") == "video/mp4"], kind)
         if not f:
             continue
         slug = re.sub(r"[-_/]+", " ", re.sub(r"https?://[^/]+/video/|\d+/?$", "", v.get("url", ""))).strip()
         out.append({"id": f"px{v['id']}", "about": slug, "url": f[0], "width": f[1], "height": f[2],
-                    "seconds": v.get("duration", 0), "credit": None, "source": "Pexels"})
+                    "seconds": v.get("duration", 0), "credit": None, "source": "Pexels", "type": "clip", "thumb": v.get("image")})
     return out
 
 
@@ -212,7 +108,7 @@ def commons_hits(query, kind):
         r = requests.get("https://commons.wikimedia.org/w/api.php", headers=CLIP_UA, timeout=30, params={
             "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 12,
             "gsrsearch": f"{query} filetype:video", "prop": "videoinfo",
-            "viprop": "url|size|mime|extmetadata|derivatives"})
+            "viprop": "url|size|mime|extmetadata|derivatives", "viurlwidth": 320})
         use("commons_calls")
         if r.status_code == 429 or "too-busy" in r.text[:300]:
             _commons_busy[0] = True
@@ -233,265 +129,218 @@ def commons_hits(query, kind):
             continue
         if not 3 <= float(vi.get("duration") or 0) <= 1200:
             continue
-        ders = [(x.get("src"), x.get("width"), x.get("height")) for x in vi.get("derivatives", [])
+        ders = [(x.get("src"), x.get("width"), x.get("height"), 0) for x in vi.get("derivatives", [])
                 if "webm" in (x.get("type") or "") or "mp4" in (x.get("type") or "")]
-        f = _pick_file(ders, SIZES[kind][0]) or (vi.get("url"), vi.get("width"), vi.get("height"))
+        f = _pick_file(ders, kind) or (vi.get("url"), vi.get("width"), vi.get("height"))
         if not f[0] or (f[1] or 0) < 480:
             continue
         artist = _plain((meta.get("Artist") or {}).get("value", ""))[:60] or "unknown"
         out.append({"id": f"wc{p['pageid']}", "about": f"{title} | {desc}"[:220], "url": f[0], "width": f[1],
-                    "height": f[2], "seconds": float(vi.get("duration") or 0), "source": "Wikimedia Commons",
+                    "height": f[2], "seconds": float(vi.get("duration") or 0), "source": "Wikimedia Commons", "type": "clip",
+                    "thumb": vi.get("thumburl"),
                     "credit": f"Video: {title} by {artist}, {lic} (Wikimedia Commons)"})
     return out
 
 
-def find_clips(ctl, topic, items, kind, star=""):
-    """Search ALL free footage sources for every scene (Pixabay, Pexels, Wikimedia Commons), then let the AI approve
-    only clips that truly fit each sentence. Returns {scene index: [approved clips, best first]}."""
+def _shape(hit, kind):
+    """Clips already shaped like our frame lose nothing when they fill the screen."""
+    w, h = hit.get("width") or 16, hit.get("height") or 9
+    return (h > w) == (kind == "short")
+
+
+def _thumbs(hits):
+    """A small picture of every candidate for the AI to look at. -> {id: jpeg bytes}"""
+    import cv2
+    import numpy as np
+
+    def one(hit):
+        try:
+            r = requests.get(hit["thumb"], headers=CLIP_UA, timeout=20)
+            img = cv2.imdecode(np.frombuffer(r.content, np.uint8), cv2.IMREAD_COLOR)
+            k = 256 / max(img.shape[:2])
+            ok, jpg = cv2.imencode(".jpg", cv2.resize(img, None, fx=k, fy=k, interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 72])
+            return (hit["id"], jpg.tobytes()) if ok else None
+        except Exception:
+            return None
+    wiki = [h for h in hits if h.get("thumb") and "wikimedia" in h["thumb"]]
+    rest = [h for h in hits if h.get("thumb") and "wikimedia" not in h["thumb"]]
+    with ThreadPoolExecutor(8) as fast, ThreadPoolExecutor(2) as gentle:      # Wikimedia asks tools to go slowly
+        a, b = fast.map(one, rest), gentle.map(one, wiki)
+        return dict(x for x in [*a, *b] if x)
+
+
+def find_footage(ctl, topic, items, kind, star="", article=""):
+    """Search every free source for every scene, skip what we showed in earlier videos, and let the AI look at the rest.
+    Returns {scene index: [chosen clips and photos, best first]}."""
     _commons_busy[0] = _pexels_off[0] = False
-    cands, by_id, sentences, per_source = {}, {}, {}, {}
-    star_hits = []
+    shown = memory.recent()
+    shared = []                                # pictures that fit the whole story: its article, its famous person
+    if article:
+        shared += wiki_photo_hits(article, whole_article=True)
     if star:
-        # free-licensed footage of the famous person themself (Wikimedia Commons), searched once for the whole video
-        star_hits = commons_hits(star, kind)
-        for x in star_hits:
-            x["person"] = True
-            x["about"] = f"[{star}] " + x["about"]
-        if star_hits:
-            log("footage", f"Found {len(star_hits)} free-licensed clips of {star} on Wikimedia Commons")
+        shared += wiki_photo_hits(star) + [dict(x, about=f"[{star}] " + x["about"]) for x in commons_hits(star, kind)[:6]]
+    if not shared and kind == "short":
+        shared += commons_hits(topic_words(items), kind)[:5]
+    cands, by_id, sentences, per_source, taken = {}, {}, {}, {}, set()
+    per_scene = 9 if kind == "short" else 5
     for i, sc in enumerate(items):
+        shots = [q for q in (sc.get("shots") or [sc.get("clip_query"), sc.get("visual"), sc.get("visual_backup")]) if isinstance(q, str) and q.strip()]
+        lists = []
+        for q in shots[:3]:
+            hits = pixabay_hits(q, kind) + pexels_hits(q, kind)
+            fresh = [h for h in hits if h["id"] not in shown and h["id"] not in taken and (h["seconds"] or 9) >= 2]
+            fresh.sort(key=lambda h: (not _shape(h, kind)))
+            top = fresh[:10]
+            random.shuffle(top)                # not always the same first results
+            lists.append(sorted(top, key=lambda h: not _shape(h, kind)))
+        lists.append(wiki_photo_hits(sc.get("photo_query"))[:4] if sc.get("photo_query") else [])
+        if sc.get("commons_query"):
+            lists.append([h for h in commons_hits(sc["commons_query"], kind) if h["id"] not in shown][:3])
         found = []
-        if star_hits and (sc.get("visual_type") == "photo" or (sc.get("photo_query") or "").strip().lower() == star.lower()):
-            found.extend(star_hits)
-        main_q = sc.get("clip_query") or sc.get("visual")
-        searches = [(pixabay_hits, q) for q in (main_q, sc.get("visual"), sc.get("visual_backup")) if q]
-        searches += [(pexels_hits, main_q), (commons_hits, sc.get("commons_query") or main_q)]
-        for fn, q in searches:
-            for hit in fn(q, kind):
-                if hit["id"] not in {x["id"] for x in found}:
-                    found.append(hit)
-                    per_source[hit["source"]] = per_source.get(hit["source"], 0) + 1
-        found = found[:16]
-        if found:
-            cands[i] = [{"id": x["id"], "about": x["about"][:160]} for x in found]
-            by_id.update({x["id"]: x for x in found})
-            sentences[i] = sc.get("narration", "")
-    if not cands:
-        log("footage", "No clip candidates found for any scene", "warn")
+        for k in range(max((len(x) for x in lists), default=0)):       # one from each search in turn: variety
+            for x in lists:
+                if k < len(x) and x[k]["id"] not in taken and len(found) < per_scene:
+                    found.append(x[k])
+                    taken.add(x[k]["id"])
+        for h in found:
+            per_source[h["source"]] = per_source.get(h["source"], 0) + 1
+        cands[i] = found + [h for h in shared if h["id"] not in {x["id"] for x in found}][:6]
+        by_id.update({h["id"]: h for h in cands[i]})
+        sentences[i] = sc.get("narration", "")
+    if not by_id:
+        log("footage", "No footage found for any scene", "warn")
         return {}
+    chosen = {}
     try:
-        from .ai import pick_clips
-        chosen = pick_clips(ctl, topic, sentences, cands)
+        from .ai import look_at_clips
+        step = len(items) if kind == "short" else 8
+        for a in range(0, len(items), step):
+            part = range(a, min(len(items), a + step))
+            pictures = _thumbs(list({h["id"]: h for i in part for h in cands[i]}.values()))
+            chosen.update(look_at_clips(ctl, topic, {i: sentences[i] for i in part}, {i: cands[i] for i in part}, pictures))
     except Exception as e:
-        log("footage", f"AI clip check unavailable ({str(e)[:100]}), using strict word matching instead", "warn")
-        chosen = {}
+        log("footage", f"The AI could not look at the clips ({str(e)[:100]}), matching words instead", "warn")
         for i, sc in enumerate(items):
-            words = [w for w in re.findall(r"[a-z]+", (sc.get("clip_query") or "").lower()) if len(w) > 2]
-            need = max(1, -(-len(words) // 2))
-            chosen[i] = [c["id"] for c in cands.get(i, [])
-                         if sum(w.rstrip("s") in by_id[c["id"]]["about"].lower() for w in words) >= need]
-    out = {i: [by_id[x] for x in ids if x in by_id] for i, ids in chosen.items()}
-    log("footage", f"Matched video clips: {sum(1 for v in out.values() if v)} of {len(items)} scenes have clips that "
-                   f"really fit ({sum(len(c) for c in cands.values())} candidates checked)", sources=per_source,
-        approved={str(i): [x["id"] for x in v] for i, v in out.items() if v})
+            words = {w.rstrip("s") for q in (sc.get("shots") or []) for w in re.findall(r"[a-z]{3,}", str(q).lower())}
+            chosen[i] = [h["id"] for h in cands[i] if h["type"] == "photo" or sum(w in h["about"].lower() for w in words) >= 2][:4]
+    out, used = {}, set()
+    for i in range(len(items)):
+        out[i] = [by_id[x] for x in dict.fromkeys(chosen.get(i, [])) if x in by_id and x not in used]
+        used |= {h["id"] for h in out[i]}
+    log("footage", f"Looked at {len(by_id)} clips and photos, {sum(bool(v) for v in out.values())} of {len(items)} scenes have good ones",
+        sources=per_source, skipped_as_already_shown=len(shown), approved={str(i): [x["id"] for x in v] for i, v in out.items() if v})
     return out
 
 
-def scene_clips(approved, kind, dur, d, i, used, credits):
-    """Real moving footage for one scene from the approved clips: 1 clip per ~4.5 s (max 4), all different.
-    Returns the rendered scene parts, or [] when there is no approved footage."""
+def topic_words(items):
+    return next((sc["commons_query"] for sc in items if sc.get("commons_query")), "")
+
+
+# ---------- turning footage into shots ----------
+class Bench:
+    """Downloaded footage of one video, ready to be cut: every clip with its best moments."""
+
+    def __init__(self, folder, kind):
+        self.d, self.kind, self.ready, self.credits, self.shown = folder, kind, {}, [], []
+
+    def load(self, hit):
+        """-> {"file", "still", "spots": [(start, focus x)], ...} or None"""
+        if hit["id"] in self.ready:
+            return self.ready[hit["id"]]
+        item, still = None, hit["type"] == "photo"
+        f = self.d / f"src{len(self.ready):02d}{'.jpg' if still else '.mp4'}"
+        try:
+            for wait in (0, 6, 15):
+                time.sleep(wait + (1 if "wikimedia" in hit["url"] else 0))
+                r = requests.get(hit["url"], stream=True, timeout=90, headers=CLIP_UA)
+                if r.status_code != 429:
+                    break
+            r.raise_for_status()
+            size = 0
+            with open(f, "wb") as out:
+                for chunk in r.iter_content(1 << 20):
+                    size += len(chunk)
+                    if size > MAX_CLIP_MB * 1.5e6:
+                        raise RuntimeError("file is too big")
+                    out.write(chunk)
+            w, h, secs = edit.probe(f)
+            item = {"id": hit["id"], "file": f, "still": still, "w": w, "h": h, "secs": secs, "credit": hit.get("credit")}
+            if still:
+                item["spots"] = [still_focus(f)]
+            else:
+                item["spots"] = edit.windows(edit.study(f), min(2.2, max(0.8, secs - 0.2)), secs, 4)
+                if not item["spots"]:
+                    log("footage", f"Skipped a dark or empty clip ({hit['source']})")
+                    item = None
+        except Exception as e:
+            log("footage", f"Could not use {hit['source']} {hit['type']}: {str(e)[:100]}", "warn")
+            item = None
+        self.ready[hit["id"]] = item
+        return item
+
+    def add_picture(self, path):
+        self.ready[str(path)] = item = {"id": None, "file": path, "still": True, "spots": [still_focus(path)], "credit": None,
+                                        "secs": 0, **dict(zip("wh", edit.probe(path)[:2]))}
+        return item
+
+    def mark(self, item):
+        if item["id"] and item["id"] not in self.shown:
+            self.shown.append(item["id"])
+            if item["credit"]:
+                self.credits.append(item["credit"])
+
+
+def still_focus(path):
+    """Where to look in a photo: the face, else a little above the middle."""
+    face = find_face(path)
+    if face:
+        x, y, w, h, iw, ih = face
+        return ((x + w / 2) / iw, (y + h / 2) / ih)
+    return (0.5, 0.42)
+
+
+def crop_position(centre, visible):
+    """The point `centre` (0-1 of the picture) should be in the middle of a crop showing `visible` (0-1) of it."""
+    return 0.5 if visible >= 0.995 else min(1.0, max(0.0, (centre - visible / 2) / (1 - visible)))
+
+
+def build_scene(bench, sources, frames, kind, i, move, extra):
+    """Cut one scene. sources: items for this scene. extra: items of other scenes, used when a scene has none."""
     w, h = SIZES[kind]
-    n = max(1, min(4, round(dur / 4.5)))
-    picks = [x for x in approved if x["id"] not in used][:n]
-    if not picks:
-        return []
-    parts, part_len = [], dur / len(picks)
-    for k, hit in enumerate(picks):
-        raw = d / f"raw{i:02d}_{k}{Path(hit['url'].split('?')[0]).suffix or '.mp4'}"
-        try:
-            with requests.get(hit["url"], stream=True, timeout=120, headers=CLIP_UA) as s:
-                s.raise_for_status()
-                with open(raw, "wb") as fh:
-                    for chunk in s.iter_content(1 << 20):
-                        fh.write(chunk)
-            src_len = duration(raw)
-        except Exception as e:
-            log("footage", f"Clip download failed ({hit['source']}): {str(e)[:100]}", "warn")
-            raw.unlink(missing_ok=True)
-            continue
-        start = max(0.0, (src_len - part_len) / 2) if src_len > part_len else 0.0
-        # real footage already moves: show it steady and complete, no extra pan or zoom (that looks shaky)
-        try:
-            sw, sh = _dims(raw)
-        except Exception:
-            sw, sh = hit.get("width") or w, hit.get("height") or h
-        tail = "fps=30,setsar=1,format=yuv420p"
-        if kind == "short" and sw > sh * 1.05:
-            # a wide clip in a vertical Short: the whole clip across the full width, over a blurred copy of itself
-            vf = (f"[0:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},boxblur=22:3,"
-                  f"eq=brightness=-0.15[bg];[0:v]scale={w}:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,{tail}")
+    parts, uses = [], {}
+    pool = sources or extra
+    for k, n in enumerate(frames):
+        out, length = bench.d / f"s{i:02d}_{k}.mp4", n / 30
+        order = sorted(range(len(pool)), key=lambda j: (uses.get(j, 0), j))       # least used first
+        for j in order:
+            item = pool[j]
+            turn = uses.get(j, 0)
+            spot = item["spots"][turn % len(item["spots"])]
+            style = "slam" if i == 0 and k == 0 else ("close" if turn and (item["still"] or len(item["spots"]) == 1) else next(move, "in"))
+            shape = item["w"] / item["h"]
+            seen_x, seen_y = min(1.0, (w / h) / shape), min(1.0, shape / (w / h))
+            sweep = (1 if (i + k) % 2 else -1) if item["still"] and seen_x < 0.62 and not turn and spot == (0.5, 0.42) else 0
+            start = 0 if item["still"] else max(0.0, min(spot[0], item["secs"] - length - 0.05))
+            if not item["still"] and item["secs"] < length + 0.05:
+                continue
+            fx = crop_position(spot[0] if item["still"] else spot[1], seen_x)
+            try:
+                edit.render(item["file"], item["still"], start, n, kind, style, out, fx,
+                            crop_position(spot[1] if item["still"] else 0.45, seen_y), flash=k == 0 and i > 0, sweep=sweep)
+            except Exception as e:
+                log("render", f"One shot failed, trying another picture: {str(e)[-160:]}", "warn")
+                uses[j] = uses.get(j, 0) + 5
+                continue
+            uses[j] = turn + 1
+            bench.mark(item)
+            parts.append(out)
+            break
         else:
-            vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},{tail}"
-        out = d / f"v{i:02d}_{k}.mp4"
-        loop = ["-stream_loop", "-1"] if src_len < part_len else []
-        try:
-            run(["ffmpeg", "-y", *loop, "-ss", f"{start:.2f}", "-i", str(raw), "-t", f"{part_len:.3f}",
-                 "-filter_complex" if ";" in vf else "-vf", vf,
-                 "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-video_track_timescale", "15360",
-                 str(out)])
-        except Exception as e:
-            log("footage", f"Clip could not be used ({hit['source']}): {str(e)[:100]}", "warn")
-            continue
-        finally:
-            raw.unlink(missing_ok=True)
-        used.add(hit["id"])
-        if hit.get("credit"):
-            credits.append(hit["credit"])
-        parts.append(out)
-    if not parts:
-        return []
-    if len(parts) < len(picks):           # a download failed: stretch the others to fill the scene
-        return scene_clips_fill(parts, dur, d, i)
+            log("footage", f"No picture for a shot in scene {i + 1}, using a colour background", "warn")
+            run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"gradients=s={w}x{h}:c0=0x1b2a6b:c1=0x7a1b5e:speed=0.03:r=30", "-frames:v", str(n),
+                 "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-video_track_timescale", "15360", str(out)])
+            parts.append(out)
     return parts
-
-
-def scene_clips_fill(parts, dur, d, i):
-    out = d / f"v{i:02d}_fill.mp4"
-    lst = d / f"v{i:02d}_fill.txt"
-    lst.write_text("".join(f"file '{p.name}'\n" for p in parts))
-    run(["ffmpeg", "-y", "-stream_loop", "-1", "-f", "concat", "-safe", "0", "-i", str(lst), "-t", f"{dur:.3f}",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-video_track_timescale", "15360", str(out)])
-    return [out]
-
-
-def join_parts(parts, out):
-    if len(parts) == 1:
-        parts[0].replace(out)
-        return
-    lst = out.with_suffix(".txt")
-    lst.write_text("".join(f"file '{p.name}'\n" for p in parts))
-    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)])
-
-
-# ---------- captions (ASS subtitles, shaped by libass so Bangla renders correctly) ----------
-def _ts(s):
-    s = max(0, s)
-    h, rem = divmod(s, 3600)
-    m, sec = divmod(rem, 60)
-    return f"{int(h)}:{int(m):02d}:{sec:05.2f}"
-
-
-def _clean(t):
-    return t.replace("\\", "").replace("{", "(").replace("}", ")").replace("\n", " ").strip()
-
-
-def ass_header(kind, font, size=None, align=None, margin=None):
-    w, h = SIZES[kind]
-    size = size or (82 if kind == "short" else 58)
-    align = align or 2
-    margin = margin if margin is not None else (400 if kind == "short" else 70)
-    return f"""[Script Info]
-ScriptType: v4.00+
-PlayResX: {w}
-PlayResY: {h}
-WrapStyle: 0
-
-[V4+ Styles]
-Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,{font},{size},&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,{align},70,70,{margin},1
-Style: Hot,{font},{size},&H0000E6FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,{align},70,70,{margin},1
-Style: Hook,{font},{int(size * 1.15)},&H00FFFFFF,&H000000FF,&H005F11E0,&H005F11E0,-1,0,0,0,100,100,0,0,3,18,0,8,80,80,{230 if kind == "short" else 70},1
-Style: Sub,{font},{int(size * 0.95)},&H00FFFFFF,&H000000FF,&H000000CC,&H000000CC,-1,0,0,0,100,100,0,0,3,16,0,8,80,80,{230 if kind == "short" else 70},1
-Style: Fact,{font},{int(size * 1.2)},&H0000E6FF,&H000000FF,&H30101010,&H30101010,-1,0,0,0,100,100,0,0,3,20,0,8,80,80,{560 if kind == "short" else 90},1
-
-[Events]
-Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-"""
-
-
-def caption_lines(scenes, kind):
-    """scenes: [{offset, dur, narration, words}] -> [(start, end, text)]"""
-    per = 3 if kind == "short" else 7
-    lines = []
-    for sc in scenes:
-        words = [w for w in sc["words"] if w["kind"] == "WordBoundary"]
-        if words:
-            for i in range(0, len(words), per):
-                g = words[i:i + per]
-                end = words[i + per]["start"] if i + per < len(words) else sc["dur"]
-                lines.append((sc["offset"] + g[0]["start"], sc["offset"] + end, " ".join(w["text"] for w in g)))
-        else:
-            # no word timing (natural AI voice): time each caption by its share of the characters
-            toks = sc["narration"].split()
-            chunks = [" ".join(toks[i:i + per]) for i in range(0, len(toks), per)] or [""]
-            weights = [len(c) + 2 for c in chunks]
-            t = sc["offset"]
-            for c, wgt in zip(chunks, weights):
-                step = sc["dur"] * wgt / sum(weights)
-                lines.append((t, t + step, c))
-                t += step
-    return lines
-
-
-POP = r"{\fad(60,140)\fscx70\fscy70\t(0,170,\fscx112\fscy112)\t(170,280,\fscx100\fscy100)}"
-
-
-def write_ass(path, kind, font, lines, hook="", total=0, sub_text="", facts=()):
-    out = [ass_header(kind, font)]
-    for a, b, t in facts:
-        if hook:
-            a = max(a, 3.3)
-        if t and b - a >= 0.8:
-            out.append(f"Dialogue: 2,{_ts(a)},{_ts(b)},Fact,,0,0,0,,{POP}{_clean(t)}")
-    if hook:
-        out.append(f"Dialogue: 1,{_ts(0)},{_ts(min(3.2, total))},Hook,,0,0,0,,{_clean(hook)}")
-    if sub_text and total > 12:
-        out.append(f"Dialogue: 1,{_ts(total - 3.0)},{_ts(total)},Sub,,0,0,0,,{_clean(sub_text)}")
-    for i, (a, b, t) in enumerate(lines):
-        style = "Hot" if (kind == "short" and i % 2 == 1) else "Default"
-        out.append(f"Dialogue: 0,{_ts(a)},{_ts(b)},{style},,0,0,0,,{_clean(t)}")
-    Path(path).write_text("\n".join(out), encoding="utf-8")
-
-
-def _esc_filter_path(p):
-    return str(p).replace("\\", "/").replace(":", "\\:")
-
-
-# ---------- render ----------
-def _dims(path):
-    p = run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
-             "-of", "csv=p=0", str(path)])
-    w, h = p.strip().split(",")[:2]
-    return int(w), int(h)
-
-
-def still_to_clip(img, dur, kind, out, i):
-    """Turn one picture into a shot with a slow, gentle zoom, exactly `dur` seconds long."""
-    w, h = SIZES[kind]
-    frames = max(2, int(round(dur * 30)))
-    iw, ih = _dims(img)
-    comp = out.with_suffix(".png")
-    if abs(iw / ih - w / h) > 0.12:
-        # different shape: picture in the middle over a blurred copy of itself
-        run(["ffmpeg", "-y", "-i", str(img), "-filter_complex",
-             f"[0:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},boxblur=28:4,eq=brightness=-0.12[bg];"
-             + (f"[0:v]scale=-2:{int(h * 0.56)},crop='min(iw,{w})':ih[fg];" if (h > w and iw > ih)   # wide photo in a Short: show it big
-                else f"[0:v]scale={w}:{h}:force_original_aspect_ratio=decrease[fg];")
-             + "[bg][fg]overlay=(W-w)/2:(H-h)/2",
-             "-frames:v", "1", str(comp)])
-    else:
-        run(["ffmpeg", "-y", "-i", str(img), "-vf", f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}",
-             "-frames:v", "1", str(comp)])
-    # calm, professional movement: a slow, gentle zoom only (no sideways pans)
-    moves = [
-        ("1+0.06*on/{f}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),                   # gentle zoom in
-        ("1.06-0.06*on/{f}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),                # gentle zoom out
-        ("1.02+0.05*on/{f}", "iw/2-(iw/zoom/2)", "(ih-ih/zoom)*0.35"),               # gentle zoom in, upper part
-    ]
-    z, x, y = (m.format(f=frames) for m in moves[i % len(moves)])
-    run(["ffmpeg", "-y", "-i", str(comp), "-vf",
-         f"scale={w * 2}:{h * 2},zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={w}x{h}:fps=30,format=yuv420p",
-         "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", str(out)])
 
 
 def join_audio(files, out):
@@ -504,7 +353,7 @@ def join_audio(files, out):
     chains = "".join(f"[{i}:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=mono[a{i}];"
                      for i in range(len(files)))
     chains += "".join(f"[a{i}]" for i in range(len(files))) + f"concat=n={len(files)}:v=0:a=1[out]"
-    run(args + ["-filter_complex", chains, "-map", "[out]", "-c:a", "aac", "-b:a", "160k", str(out)])
+    run(args + ["-filter_complex", chains, "-map", "[out]", "-c:a", "pcm_s16le", str(out)])
 
 
 def check_video(path, expected):
@@ -525,182 +374,133 @@ def check_video(path, expected):
     log("render", f"Checked the file: picture and sound both {total:.1f}s")
 
 
-def shot(img, dur, kind, out, i):
-    """One scene from one picture. On Shorts, a long scene becomes 2 quick shots (a punch-in cut half way),
-    so the picture changes about every 2-3 seconds and viewers don't swipe away."""
-    if kind != "short" or dur <= 3.4:
-        return still_to_clip(img, dur, kind, out, i)
-    a, b = out.with_name(out.stem + "a.mp4"), out.with_name(out.stem + "b.mp4")
-    first = round(dur * 0.5, 3)
-    still_to_clip(img, first, kind, a, i)
-    still_to_clip(img, dur - first, kind, b, i + 1)   # a different gentle move for the second shot
-    lst = out.with_name(out.stem + ".txt")
-    lst.write_text(f"file '{a.name}'\nfile '{b.name}'\n")
-    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)])
-
-
 def make_video(vid_id, kind, script, ctl):
     d = WORK / vid_id
     d.mkdir(parents=True, exist_ok=True)
     w, h = SIZES[kind]
-    language = ctl.get("language", "Bangla")
-    font = "Noto Sans Bengali" if (BENGALI.search(json.dumps(script, ensure_ascii=False)) or language.lower().startswith("bang")) else "Noto Sans"
-    items = [sc for sc in script["scenes"] if sc.get("narration", "").strip()]
+    bangla = bool(BENGALI.search(json.dumps(script, ensure_ascii=False)))
+    font = "Noto Sans Bengali" if bangla else "Noto Sans"
+    items = [sc for sc in script["scenes"] if (sc.get("narration") or "").strip()]
     if not items:
         raise RuntimeError("Script had no scenes")
-    voices = make_voice([sc["narration"].strip() for sc in items], ctl, d)
+    mood = script.get("mood") if script.get("mood") in sound.MOODS else "wonder"
     star = (script.get("celebrity") or "").strip()
-    if star:
-        # a famous person is the subject: open on their real photo and come back to it every other scene
-        for n, sc in enumerate(items):
-            if n % 2 == 0 and not (sc.get("photo_query") or "").strip():
-                sc["photo_query"] = star
-            if n % 2 == 0:
-                sc["visual_type"] = "photo"
-    approved = find_clips(ctl, script.get("title_youtube") or script.get("broll", ""), items, kind, star)
-    style = ctl.get("visual_style", "ai")
-    scenes, used, credits, ai_count, real_count, photos_used, clip_count = [], set(), [], 0, 0, set(), 0
-    offset = 0.0
-    total = len(items)
-    thumb_pics = []   # real photos used, the first one becomes the thumbnail
-    for i, (sc, vo) in enumerate(zip(items, voices)):
-        if i == 0:
-            # the voice must start at the very first frame: cut any silence before the first word
-            trimmed = d / ("a_first" + Path(vo["audio"]).suffix)   # same format as the other voice files
-            try:
-                run(["ffmpeg", "-y", "-i", str(vo["audio"]), "-af",
-                     "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05", str(trimmed)])
-                if duration(trimmed) > 0.5:
-                    vo["audio"] = trimmed
-            except Exception:
-                pass
-        dur = duration(vo["audio"])
-        seg = d / f"v{i:02d}.mp4"
-        done = False
-        img = d / f"img{i:02d}.jpg"
-        want_photo = sc.get("visual_type") == "photo" and (sc.get("photo_query") or "").strip()
-        if any(x.get("person") for x in approved.get(i, [])):
-            want_photo = False      # real footage of the famous person exists and was approved: show it before photos
 
-        def try_clips():
-            parts = scene_clips(approved.get(i, []), kind, dur, d, i, used, credits)
-            if parts:
-                join_parts(parts, seg)
-            return bool(parts)
-
-        def try_photo():
-            q = (sc.get("photo_query") or "").strip()
-            if not q:
-                return False
-            # 1) the subject's own Wikipedia article: up to 3 real photos, shown one after another
-            got = wiki_photos(q, d, f"wp{i:02d}", photos_used, 3 if dur > 5 else 1)
-            if got:
-                parts = []
-                for k, (pic, credit) in enumerate(got):
-                    part = d / f"p{i:02d}_{k}.mp4"
-                    shot(pic, dur / len(got), kind, part, i + k)
-                    parts.append(part)
-                    credits.append(credit)
-                    thumb_pics.append(pic)
-                join_parts(parts, seg)
-                return True
-            # 2) Wikimedia Commons search
-            credit = commons_photo(q, img, kind, photos_used)
-            if credit:
-                shot(img, dur, kind, seg, i)
-                credits.append(credit)
-                thumb_pics.append(img)
-            return bool(credit)
-
-        # moving footage first (it holds viewers best); a real photo first only when the named person/thing matters
-        for attempt in ((try_photo, try_clips) if want_photo else (try_clips, try_photo)):
-            if attempt():
-                done = True
-                if attempt is try_clips:
-                    clip_count += 1
-                else:
-                    real_count += 1
-                break
-        if style == "ai" and not done:
-            src = scene_image(sc.get("image_prompt") or sc.get("visual") or script.get("broll", ""), kind, img, ctl)
-            if src:
-                shot(img, dur, kind, seg, i)
-                ai_count += 1
-                done = True
-        if not done:
-            clip = None     # unchecked stock footage is never used: better a plain background than an unrelated clip
-            vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps=30,setsar=1"
-            if clip:
-                credits.append(clip["credit"])
-                run(["ffmpeg", "-y", "-stream_loop", "-1", "-i", str(clip["file"]), "-t", f"{dur:.3f}", "-vf", vf,
-                     "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", str(seg)])
-            else:
-                log("footage", f"No picture or clip for scene {i + 1}, using a colour background", "warn")
-                run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c=0x0b1f4b:s={w}x{h}:r=30", "-t", f"{dur:.3f}",
-                     "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(seg)])
-        scenes.append({"offset": offset, "dur": dur, "narration": sc["narration"].strip(), "words": vo["words"],
-                       "fact": (sc.get("on_screen") or "").strip(),
-                       "audio": vo["audio"], "video": seg, "chapter": (sc.get("chapter") or "").strip()})
+    # 1) voice, and when every word is spoken
+    files, voice = make_voice([sc["narration"].strip() for sc in items], ctl, d, mood, vid_id)
+    offset, scenes, words = 0.0, [], []
+    for sc, f in zip(items, files):
+        dur = duration(f)
+        spoken = captions.align(sc["narration"].strip(), dur, captions.silences(f))
+        scenes.append({"sc": sc, "audio": f, "offset": offset, "dur": dur, "words": spoken})
+        words += [{**x, "start": x["start"] + offset, "end": x["end"] + offset} for x in spoken]
         offset += dur
-        if (i + 1) % 5 == 0 or i + 1 == total:
-            log("render", f"Scene {i + 1}/{total} ready ({offset:.0f}s so far, {clip_count} video clips, {real_count} real photos, {ai_count} AI pictures)")
+    total = offset
 
-    if not scenes:
-        raise RuntimeError("Script had no scenes")
-    (d / "v.txt").write_text("".join(f"file '{s['video'].name}'\n" for s in scenes))
-    (d / "a.txt").write_text("".join(f"file '{s['audio'].name}'\n" for s in scenes))
+    # 2) footage the AI has looked at
+    chosen = find_footage(ctl, script.get("title_english") or script.get("title_youtube") or script.get("broll", ""), items, kind, star,
+                          script.get("article", ""))
+    bench, move = Bench(d, kind), edit.moves(vid_id)
+    plans, ai_count = [], 0
+    for i, s in enumerate(scenes):
+        spans = edit.cut_times(s["dur"], s["words"], first=i == 0, kind=kind)
+        sources = []
+        for hit in chosen.get(i, []):
+            if len(sources) >= min(4, len(spans)):
+                break
+            item = bench.load(hit)
+            if item:
+                sources.append(item)
+        if not sources:
+            q = (s["sc"].get("photo_query") or "").strip()
+            pic = d / f"img{i:02d}.jpg"
+            credit = commons_photo(q, pic, kind, set()) if q else None
+            if credit:
+                bench.credits.append(credit)
+            elif scene_image(s["sc"].get("image_prompt") or script.get("broll", ""), kind, pic, ctl):
+                ai_count += 1
+            if pic.exists():
+                sources.append(bench.add_picture(pic))
+        plans.append((spans, sources))
+
+    # 3) cut
+    every = [x for _, src in plans for x in src]
+    parts = []
+    jobs = []
+    with ThreadPoolExecutor(3) as pool:
+        for i, (s, (spans, sources)) in enumerate(zip(scenes, plans)):
+            mine = iter([next(move) for _ in range(len(spans) * 6)])
+            jobs.append(pool.submit(build_scene, bench, sources, edit.frame_grid(spans, s["offset"]), kind, i, mine,
+                                    every[i % max(1, len(every)):] + every))
+    for job in jobs:
+        parts += job.result()
+    shots = len(parts)
+    log("render", f"{shots} shots, a new picture every {total / max(1, shots):.1f} seconds, {len(bench.shown)} different clips and photos, "
+                  f"{ai_count} AI pictures")
+    (d / "v.txt").write_text("".join(f"file '{p.name}'\n" for p in parts))
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(d / "v.txt"), "-c", "copy", str(d / "video.mp4")])
-    join_audio([sc["audio"] for sc in scenes], d / "audio.m4a")
-    sub_text = ctl.get("subscribe_text") or ("সাবস্ক্রাইব করুন 🔔" if font == "Noto Sans Bengali" else "Subscribe for more")
-    write_ass(d / "subs.ass", kind, font, caption_lines(scenes, kind), script.get("hook_text", ""), offset,
-              sub_text.replace("🔔", "").strip(),
-              [(s["offset"] + 0.15, s["offset"] + min(s["dur"], 3.6), s["fact"]) for s in scenes if s["fact"]])
+
+    # 4) sound: voice + our own music + effects on the cuts, the facts and the twist
+    join_audio([s["audio"] for s in scenes], d / "voice.wav")
+    facts = [(s["offset"] + 0.1, s["offset"] + min(s["dur"], 2.8), (s["sc"].get("on_screen") or "").strip()) for s in scenes]
+    facts = [f for f in facts if f[2]]
+    events = [(0.0, "impact", .85)]
+    for i, s in enumerate(scenes[1:], 1):
+        if s["sc"].get("beat") == "twist":
+            events += [(s["offset"], "riser", .5), (s["offset"], "impact", .9)]
+        elif kind == "short" or i % 3 == 0:
+            events.append((s["offset"], "whoosh", .5))
+    events += [(max(a, 2.5), "pop", .4) for a, b, _ in facts if b - max(a, 2.5) > .7]
+    sub = None
+    if total > 14:
+        at = scenes[max(1, int(len(scenes) * .6))]["offset"] + .2       # in the middle: a call at the end tells people to leave
+        sub = (at, min(total, at + 2.0), ctl.get("subscribe_text") or ("সাবস্ক্রাইব করুন" if bangla else "Subscribe"))
+        events.append((at, "ding", .3))
+    sound.save_wav(d / "music.wav", sound.music(total + .1, mood, vid_id))
+    sound.save_wav(d / "fx.wav", sound.effects(total + .1, events, vid_id))
+    edit.mix(d / "voice.wav", d / "music.wav", d / "fx.wav", d / "audio.m4a", float(ctl.get("music_volume", .30)))
+
+    # 5) captions and the final file
+    captions.write(d / "subs.ass", kind, font, words, total, script.get("hook_text", ""), facts, sub)
     out = d / f"{vid_id}.mp4"
-    vf = f"[0:v]ass={_esc_filter_path(d / 'subs.ass')}[s]"
-    if kind == "short":
-        # thin progress bar along the top: viewers see how little is left, so they stay to the end
-        vf += (f";color=c=0xFFD400:s={w}x12:r=30:d={offset:.2f}[bar];"
-               f"[s][bar]overlay=x='-w+w*t/{offset:.2f}':y=0:eof_action=pass[v]")
-    else:
-        vf += ";[s]null[v]"
-    run(["ffmpeg", "-y", "-i", str(d / "video.mp4"), "-i", str(d / "audio.m4a"),
-         "-filter_complex", vf, "-map", "[v]", "-map", "1:a",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
-         "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)])
+    fonts = f":fontsdir={_esc(ctl['fonts_dir'])}" if ctl.get("fonts_dir") else ""
+    run(["ffmpeg", "-y", "-i", str(d / "video.mp4"), "-i", str(d / "audio.m4a"), "-filter_complex",
+         f"[0:v]ass={_esc(d / 'subs.ass')}{fonts}[v]", "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "fast",
+         "-crf", "20", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p", "-c:a", "copy", "-shortest",
+         "-movflags", "+faststart", str(out)])
+    check_video(out, total)
+    thumb, small = thumbnail(d, script, kind, font, bench, star, ctl, out)
+    log("render", f"Video rendered: {total:.0f} seconds, {out.stat().st_size / 1e6:.1f} MB")
+    clips = sum(1 for x in bench.ready.values() if x and x["id"] in bench.shown and not x["still"])
+    return {"file": out, "thumb": thumb, "thumb_small": small, "seconds": round(total, 1), "credits": list(dict.fromkeys(bench.credits)),
+            "ai_images": ai_count, "real_photos": len(bench.shown) - clips, "video_clips": clips, "shown": bench.shown, "shots": shots,
+            "voice": voice, "mood": mood,
+            "chapters": [(round(s["offset"]), s["sc"]["chapter"].strip()) for s in scenes if (s["sc"].get("chapter") or "").strip()]}
 
-    check_video(out, offset)
 
-    # thumbnail: clean scene picture (no burned-in captions) + punched-up colours + huge two-colour headline + badge
-    thumb = d / "thumb.jpg"
-    frame = d / "frame.jpg"
-    pics = sorted(d.glob("img[0-9][0-9].jpg"))
+def _esc(p):
+    return "'" + str(p).replace("\\", "/").replace(":", "\\:") + "'"
+
+
+def thumbnail(d, script, kind, font, bench, star, ctl, video):
+    """A clean picture (a real photo with a face when there is one), a huge headline and a badge."""
+    w, h = SIZES[kind]
+    thumb, frame, small = d / "thumb.jpg", d / "frame.jpg", d / "thumb_small.jpg"
     try:
-        if star and not thumb_pics:       # the person's footage replaced the photos: fetch their photo just for the thumbnail
-            thumb_pics.extend(pic for pic, _ in wiki_photos(star, d, "thumb", set(), 3))
-        cands = list(thumb_pics) + [p for p in pics if p not in thumb_pics]
-        if cands:
-            src, face = pick_source(cands)      # real photo with a clear face first: faces lift clicks
+        photos = [x["file"] for x in bench.ready.values() if x and x["still"]]
+        if photos:
+            src, face = pick_source(photos)
         else:
-            run(["ffmpeg", "-y", "-ss", str(min(1.5, offset / 2)), "-i", str(d / "video.mp4"), "-frames:v", "1", str(frame)])
+            run(["ffmpeg", "-y", "-ss", "0.6", "-i", str(d / "video.mp4"), "-frames:v", "1", str(frame)])
             src, face = frame, None
-        badges = {"sports": "খেলার খবর", "entertainment": "এক্সক্লুসিভ", "tech": "টেক", "news": "ব্রেকিং"}
-        badge = (ctl.get("thumb_badges") or badges).get(str(script.get("playlist", "")).lower(), "ট্রেন্ডিং") \
-            if font == "Noto Sans Bengali" else "TRENDING"
+        badges = {"sports": "খেলার খবর", "entertainment": "এক্সক্লুসিভ", "tech": "টেক", "news": "অবিশ্বাস্য"}
+        badge = (ctl.get("thumb_badges") or badges).get(str(script.get("playlist", "")).lower(), "অবিশ্বাস্য") \
+            if font == "Noto Sans Bengali" else "TRUE STORY"
         make_thumbnail(run, d, src, script.get("thumbnail_text") or script.get("hook_text") or script.get("title_youtube", ""),
                        font, w, h, badge, ctl.get("channel_name", "Trend Bangla"), thumb, face)
     except Exception as e:
-        # never lose a video over a thumbnail: fall back to the old plain frame + text
-        log("render", f"New thumbnail failed ({str(e)[-200:]}), using the plain one", "warn")
-        run(["ffmpeg", "-y", "-ss", str(min(1.5, offset / 2)), "-i", str(out), "-frames:v", "1", str(frame)])
-        tass = d / "thumb.ass"
-        tsize = 150 if kind == "short" else 130
-        Path(tass).write_text(ass_header(kind, font, tsize, 5, 0) +
-                              f"Dialogue: 0,0:00:00.00,0:00:10.00,Hot,,0,0,0,,{_clean(script.get('thumbnail_text', ''))}",
-                              encoding="utf-8")
-        run(["ffmpeg", "-y", "-i", str(frame), "-vf", f"ass={_esc_filter_path(tass)}", "-frames:v", "1", "-q:v", "3", str(thumb)])
-    small = d / "thumb_small.jpg"
+        # never lose a video over a thumbnail: the first second, with the hook on it, also works
+        log("render", f"Thumbnail failed ({str(e)[-160:]}), using a frame of the video", "warn")
+        run(["ffmpeg", "-y", "-ss", "0.7", "-i", str(video), "-frames:v", "1", "-q:v", "3", str(thumb)])
     run(["ffmpeg", "-y", "-i", str(thumb), "-vf", "scale=360:-2", "-q:v", "5", str(small)])
-    log("render", f"Video rendered: {offset:.0f} seconds, {out.stat().st_size / 1e6:.1f} MB")
-    return {"file": out, "thumb": thumb, "thumb_small": small, "seconds": round(offset, 1),
-            "credits": list(dict.fromkeys(credits)), "ai_images": ai_count, "real_photos": real_count, "video_clips": clip_count,
-            "chapters": [(round(sc["offset"]), sc["chapter"]) for sc in scenes if sc["chapter"]]}
+    return thumb, small

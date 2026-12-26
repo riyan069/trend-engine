@@ -274,26 +274,6 @@ Return JSON: {{"summary": "3 sentences: what is going viral now and why",
     return gemini(prompt, ctl.get("gemini_model"), step="playbook")
 
 
-def pick_clips(ctl, topic, scenes, cands):
-    """The strict relevance check for stock video: for every scene, keep only the candidate clips that really show
-    what the sentence is about. scenes: {i: narration}; cands: {i: [{"id", "about"}]}. Returns {i: [ids]}."""
-    prompt = f"""Video topic: "{topic}". For each scene below you get its spoken sentence and candidate stock video
-clips (described by their tags and title words). A viewer must instantly see the connection between the sentence and the
-clip. ACCEPT clips of the same subject even if not the exact people or match: for a sentence about a cricketer's
-batting, any cricket batting, bowling, ball, bat, stadium or cricket-crowd footage fits; for a phone launch, any
-smartphone footage; for a film, cinema, film-set or audience footage; for money or prices, cash or counting footage.
-REJECT only clips that are unrelated: a different sport, landscapes, offices, random people, or anything that would
-confuse the viewer. Choosing none is better than an unrelated clip, but do not reject fitting same-subject footage. Order the chosen
-ids best first, at most 4 per scene.
-
-SCENES:
-{json.dumps({str(i): {"sentence": scenes[i], "candidates": cands.get(i, [])} for i in scenes}, ensure_ascii=False)}
-
-Return JSON: {{"<scene number>": [chosen clip ids], ...}} with every scene number present."""
-    res = gemini(prompt, ctl.get("gemini_model"), step="footage")
-    return {int(k): [str(x) for x in v] for k, v in (res or {}).items() if str(k).isdigit() and isinstance(v, list)}
-
-
 def look_at_clips(ctl, topic, scenes, cands, pictures):
     """The AI looks at a frame of every candidate (not only its tags) and picks what a viewer should see.
     scenes: {i: sentence}; cands: {i: [{"id", "about", "type"}]}; pictures: {id: jpeg bytes}. -> {i: [ids, best first]}"""
