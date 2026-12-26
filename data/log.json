@@ -1,105 +1,5 @@
 [
  {
-  "t": "2026-12-25T11:54:33+00:00",
-  "run": "51780864838",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T11:54:33+00:00",
-  "run": "51780864838",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T11:54:34+00:00",
-  "run": "51780864838",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-25T11:54:34+00:00",
-  "run": "51780864838",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "রাষ্ট্রপতি (1,000+)",
-    "এরশাদ উল্লাহ (500+)",
-    "কর্মচারী সুবিধা (200+)",
-    "harry potter series hbo (200+)",
-    "16 (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T11:54:34+00:00",
-  "run": "51780864838",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (558,999/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (357,342/h)",
-    "$100 Every Second You Survive 6 Stars (293,206/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (93,771/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (83,168/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T11:54:34+00:00",
-  "run": "51780864838",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "আ. স. ম. আবদুর রব (3,450)",
-    "অটল বিহারী বাজপেয়ী (848)",
-    "পরীমনি (701)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (676)",
-    "বুলু ফিল্ম (644)"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T11:54:35+00:00",
-  "run": "51780864838",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "রাষ্ট্রপতি": 10,
-    "এরশাদ উল্লাহ": 10,
-    "কর্মচারী সুবিধা": 3,
-    "harry potter series hbo": 10,
-    "16": 10,
-    "ফুটবলার": 10,
-    "গ্রাহক": 9,
-    "supermoon": 10,
-    "catherine pollard": 3,
-    "weather forecast": 10
-   }
-  }
- },
- {
-  "t": "2026-12-25T11:54:43+00:00",
-  "run": "51780864838",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-25T11:55:05+00:00",
   "run": "51780864838",
   "step": "analyse",
@@ -8011,6 +7911,62 @@
  {
   "t": "2026-12-26T14:29:47+00:00",
   "run": "51961312387",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T14:38:33+00:00",
+  "run": "51962336890",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T14:38:33+00:00",
+  "run": "51962336890",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T14:38:38+00:00",
+  "run": "51962336890",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/R17VuGF93LQ (public)"
+ },
+ {
+  "t": "2026-12-26T14:38:42+00:00",
+  "run": "51962336890",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'tech'"
+ },
+ {
+  "t": "2026-12-26T14:38:43+00:00",
+  "run": "51962336890",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-26T14:38:43+00:00",
+  "run": "51962336890",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 408 views in total"
+ },
+ {
+  "t": "2026-12-26T14:38:43+00:00",
+  "run": "51962336890",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-26T14:38:43+00:00",
+  "run": "51962336890",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"

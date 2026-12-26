@@ -20582,15 +20582,19 @@
   },
   "posted": "2026-12-26T11:33:26+00:00",
   "stats": {
-   "yt_views": 0,
-   "yt_likes": 0,
-   "yt_comments": 0,
-   "total_views": 0,
-   "checked": "2026-12-26T11:33:26+00:00",
+   "yt_views": 408,
+   "yt_likes": 1,
+   "yt_comments": 1,
+   "total_views": 408,
+   "checked": "2026-12-26T14:38:43+00:00",
    "history": [
     [
      "2026-12-26T11:33:26+00:00",
      0
+    ],
+    [
+     "2026-12-26T14:38:43+00:00",
+     408
     ]
    ]
   }
@@ -20734,7 +20738,26 @@
   "asset": "20261226-1330-6acb.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261226-1330-6acb.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261226-1330-6acb_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-26T14:30:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-26T14:30:00+00:00",
+  "yt_id": "R17VuGF93LQ",
+  "related": {
+   "title": "Sheru Bhai life simulator gameplay আসল রহস্য কী? 😱",
+   "yt_id": "r5tQit0NjY0"
+  },
+  "posted": "2026-12-26T14:38:43+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-26T14:38:43+00:00",
+   "history": [
+    [
+     "2026-12-26T14:38:43+00:00",
+     0
+    ]
+   ]
+  }
  }
 }
