@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-25T10:21:38+00:00",
-  "run": "51769645827",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-25T10:21:38+00:00",
-  "run": "51769645827",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "বাংলাদেশ রেলপথ (1,000+)",
-    "রাষ্ট্রপতি (500+)",
-    "সালমান খান (200+)",
-    "ফুটবলার (100+)",
-    "weather forecast (100+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T10:21:38+00:00",
-  "run": "51769645827",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (561,733/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (358,850/h)",
-    "$100 Every Second You Survive 6 Stars (295,627/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (94,541/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (83,482/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T10:21:38+00:00",
-  "run": "51769645827",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "আ. স. ম. আবদুর রব (3,450)",
-    "অটল বিহারী বাজপেয়ী (848)",
-    "পরীমনি (701)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (676)",
-    "বুলু ফিল্ম (644)"
-   ]
-  }
- },
- {
   "t": "2026-12-25T10:21:39+00:00",
   "run": "51769645827",
   "step": "trends",
@@ -8012,6 +7954,34 @@
  {
   "t": "2026-12-26T12:51:12+00:00",
   "run": "51950201256",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T12:59:58+00:00",
+  "run": "51951129962",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T12:59:58+00:00",
+  "run": "51951129962",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T12:59:58+00:00",
+  "run": "51951129962",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-26T12:59:58+00:00",
+  "run": "51951129962",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
