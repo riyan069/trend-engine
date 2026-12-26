@@ -15,7 +15,7 @@ from . import ai, captions, edit, memory, sound, trends
 from .edit import run
 from .images import FREE_LICENCE, POLITICAL, _plain
 from .util import WORK, log, use
-from .video import CLIP_UA, SIZES, _esc, _pick_file, _thumbs, check_video, crop_position, join_audio
+from .video import CLIP_UA, SIZES, _esc, check_video, crop_position, join_audio
 from .voice import duration, make_voice
 
 API = "https://commons.wikimedia.org/w/api.php"
@@ -34,7 +34,7 @@ BORING = re.compile(r"satellite|\(cira|nolabels|radar|simulation|animation|rende
                     r"podcast|speech|briefing|news ?conference|\bSDO \d|webinar|documentary|flyover map|trailer|hologlobe|relief|airlift|ring (camera|video)", re.I)
 WAR = re.compile(r"missile|warship|air ?strike|attack(s|ed)? (on|near)|centcom|irgc|iskander|kalibr|ukrain|russian|crimea|gaza|israel|hamas|syria|terroris|"
                  r"ordnance|\bbombs?\b|bombing|artillery|\bwar\b|warfare|troops|soldier|combat (mission|footage)|nuclear test|friday prayer|\bdod\b|militant|shelling", re.I)
-MAX_SECONDS, PROXY_SECONDS = 420, 75
+MAX_SECONDS, PROXY_SECONDS, MAX_BYTES = 420, 75, 120e6
 
 
 # ---------- finding ----------
@@ -86,13 +86,13 @@ def _clips(pages):
         maker = val("Artist")[:80] or "unknown"
         if usable(title, desc, val("LicenseShortName"), f"{maker} {val('Credit')}", float(vi.get("duration") or 0)):
             continue
-        ders = [(x.get("src"), x.get("width"), x.get("height"), 0) for x in vi.get("derivatives", [])
-                if re.search("webm|mp4", x.get("type") or "")]
-        f = _pick_file([x for x in ders if (x[2] or 0) <= 1100], "long") or (vi.get("url"), vi.get("width"), vi.get("height"))
+        f = (vi.get("url"), vi.get("width"), vi.get("height"))      # their rules for robots: originals only, not the converted copies
+        if (vi.get("size") or 0) > MAX_BYTES:
+            continue
         if not f[0] or min(f[1] or 0, f[2] or 0) < 400:
             continue
         out.append({"id": f"wc{p['pageid']}", "type": "clip", "title": title, "about": f"{title} | {desc}"[:260], "desc": desc,
-                    "when": val("DateTimeOriginal")[:40], "url": f[0], "original": vi.get("url"), "width": f[1], "height": f[2],
+                    "when": val("DateTimeOriginal")[:40], "url": f[0], "width": f[1], "height": f[2],
                     "seconds": float(vi["duration"]), "source": "Wikimedia Commons", "thumb": vi.get("thumburl"),
                     "credit": f"Video: {title} by {maker}, {val('LicenseShortName')} (Wikimedia Commons)"})
     return out
@@ -137,7 +137,8 @@ def pool():
             found += collection(name) + collection(name, "asc")
     for words in ("caught on camera", "CCTV footage", "demolition", "robot combat", "train Bangladesh", "wild animal"):
         found += search(words)
-    found += nasa("launch slow motion")
+    for words in ("launch slow motion", "rocket launch", "engine test fire", "splashdown"):
+        found += nasa(words)
     found = [x for x in {x["id"]: x for x in found}.values() if x["id"] not in shown]
     log("footage", f"Hunting through {len(found)} real clips we may use and have not shown",
         sources={k: sum(x["source"] == k for x in found) for k in {x["source"] for x in found}})
@@ -155,10 +156,10 @@ In the news now: {json.dumps(news, ensure_ascii=False)}
 Trending in Bangladesh: {json.dumps(rising, ensure_ascii=False)}
 Our last Shorts were about: {list(done)[-12:] or 'nothing'} (choose clearly different kinds of events)
 
-Choose the 24 clips most likely to show ONE unbelievable moment that needs no explanation: something huge breaking, falling, exploding, escaping,
+Choose the 14 clips most likely to show ONE unbelievable moment that needs no explanation: something huge breaking, falling, exploding, escaping,
 fighting or appearing, filmed by a witness, a security camera or close up. Prefer events like those in the news now, events in Asia, and
 events many people have heard of. NOT: ceremonies, factory or transport work, aid deliveries, aftermath and ruins, maps, press films, people talking,
-wars or attacks, politics. At most 4 clips of the same kind of event.
+wars or attacks, politics. At most 3 clips of the same kind of event.
 {chr(10).join(listing)}
 Return JSON: {{"numbers": [..]}}, best first."""
     res = ai.gemini(prompt, ctl.get("gemini_model"), step="hunt", temperature=0.4)
@@ -167,20 +168,21 @@ Return JSON: {{"numbers": [..]}}, best first."""
 
 
 # ---------- watching ----------
-def shortlist(ctl, clips, most=10):
-    pictures = _thumbs(clips)
-    clips = [c for c in clips if c["id"] in pictures]
-    if not clips:
-        return []
-    prompt = f"""You pick real clips for viral Shorts. One frame and the description of each clip follow.
-Choose up to {most} that most likely contain a jaw-dropping, clearly visible moment, best first. Prefer action close to the camera, daylight,
-real people's or security cameras catching something unbelievable, and different events. Skip fog, darkness, maps, talking heads, computer
-graphics, dead or badly hurt people, and anything political or military.
-{json.dumps({c['id']: c['about'] for c in clips}, ensure_ascii=False)}
-Return JSON: {{"ids": ["..."]}}"""
-    res = ai.gemini(prompt, ctl.get("gemini_model"), step="shortlist", images=[(f"[{k}]", v) for k, v in pictures.items()], temperature=0.3)
-    by = {c["id"]: c for c in clips}
-    return [by[i] for i in dict.fromkeys(str(x).strip("[]") for x in (res or {}).get("ids", [])) if i in by][:most]
+def _get(url, patience=420):
+    """Download politely: one file at a time, and when the archive says "wait", wait as long as it asks."""
+    waited = 0
+    while True:
+        r = requests.get(url, stream=True, timeout=90, headers=CLIP_UA)
+        if r.status_code != 429:
+            return r
+        asked = _number(r.headers.get("retry-after"))
+        pause = max(asked or 0, 30 + waited)              # at least what they ask, and longer every time
+        r.close()
+        if waited + pause > patience:
+            raise RuntimeError(f"the archive still asks us to wait (retry-after: {asked})")
+        log("footage", f"The archive asks us to slow down, waiting {pause:.0f} seconds")
+        time.sleep(pause)
+        waited += pause
 
 
 def _download(clip, d, n):
@@ -192,11 +194,8 @@ def _download(clip, d, n):
             raise RuntimeError("no file of a sensible size")
         clip["url"] = url.replace("http:", "https:").replace(" ", "%20")
     f = d / f"real{n:02d}.bin"
-    for wait, url in ((2, clip["url"]), (12, clip.get("original") or clip["url"]), (30, clip["url"])):
-        time.sleep(wait)
-        r = requests.get(url, stream=True, timeout=90, headers=CLIP_UA)
-        if r.ok:
-            break
+    time.sleep(3)
+    r = _get(clip["url"])
     if not r.ok:
         raise RuntimeError(f"the archive answered {r.status_code}")
     size = 0
@@ -216,9 +215,11 @@ def _download(clip, d, n):
     return clip
 
 
-def fetch(clips, d):
-    out = []
+def fetch(clips, d, most=8):
+    out, since = [], time.time()
     for n, c in enumerate(clips):
+        if len(out) >= most or (len(out) >= 3 and time.time() - since > 900):
+            break
         try:
             out.append(_download(c, d, n))
         except Exception as e:
@@ -510,8 +511,10 @@ def story(ctl, vid_id, done=(), learn=""):
     """Hunt, watch, choose the most unbelievable clip and tell its story. -> (subject, script, watched clips)"""
     d = WORK / vid_id
     d.mkdir(parents=True, exist_ok=True)
-    chosen = shortlist(ctl, hunt(ctl, pool(), done))
-    good = watch(ctl, fetch(chosen, d))
+    files = fetch(hunt(ctl, pool(), done), d)
+    if not files:
+        raise RuntimeError("The archives gave us no clips this time")
+    good = watch(ctl, files)
     if not good or _number(good[0]["notes"]["wow"]) < 7:
         raise RuntimeError("No clip today is strong enough")
     hero = good[0]
