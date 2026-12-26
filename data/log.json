@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-25T08:05:13+00:00",
-  "run": "51752152634",
-  "step": "playbook",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T08:05:56+00:00",
-  "run": "51752152634",
-  "step": "playbook",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T08:06:00+00:00",
-  "run": "51752152634",
-  "step": "playbook",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 9085 tokens in, 743 out"
- },
- {
-  "t": "2026-12-25T08:06:00+00:00",
-  "run": "51752152634",
-  "step": "learn",
-  "level": "info",
-  "msg": "Studied 75 viral videos: Viral content right now is dominated by fast-paced short-form videos featuring high-stakes curiosity gaps, relatable everyday comedy, and pop-culture or cinematic teasers. These videos succeed by trig",
-  "detail": {
-   "gap": "Our channel focuses on niche, informative sports and general trivia with dry titles, whereas viral videos rely on high-stakes emotional triggers, cinematic hype, and intense curiosity gaps."
-  }
- },
- {
   "t": "2026-12-25T08:06:00+00:00",
   "run": "51752152634",
   "step": "analyse",
@@ -7965,6 +7934,34 @@
  {
   "t": "2026-12-26T10:11:10+00:00",
   "run": "51932757340",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T10:19:58+00:00",
+  "run": "51933740280",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T10:19:58+00:00",
+  "run": "51933740280",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T10:19:58+00:00",
+  "run": "51933740280",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-26T10:19:58+00:00",
+  "run": "51933740280",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
