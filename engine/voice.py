@@ -2,6 +2,7 @@
 import asyncio
 import base64
 import os
+import random
 import re
 import subprocess
 import time
@@ -9,11 +10,33 @@ import time
 import edge_tts
 import requests
 
+from .captions import silences
 from .util import log, use
 
 TTS_API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 TTS_MODELS = ["gemini-2.5-flash-preview-tts", "gemini-2.5-flash-tts", "gemini-2.5-pro-preview-tts"]
 GEMINI_VOICES = ["Puck", "Kore", "Charon", "Fenrir", "Aoede", "Leda", "Orus", "Zephyr", "Sadachbia", "Achird"]
+
+
+# the narrator fits the story: (Gemini voices to choose from, how to perform it)
+MOODS = {
+    "tense": (["Charon", "Algenib", "Fenrir"],
+              "Tell it like the best true-mystery storyteller: start low and close to the microphone, as if sharing a secret. "
+              "Slow down for half a second right before a reveal, then hit the reveal hard."),
+    "hype": (["Fenrir", "Puck", "Sadachbia"],
+             "Tell it like an excited sports commentator talking to his best friend: fast, breathless and full of energy, "
+             "voice rising towards the big moment, punching every number and name."),
+    "wonder": (["Puck", "Achird", "Leda"],
+               "Tell it with honest amazement, like someone who has just found out something unbelievable and cannot wait "
+               "to share it. Eyes wide, smiling, quick, with real surprise on the surprising words."),
+    "fun": (["Puck", "Zephyr", "Sadachbia"],
+            "Tell it like a stand-up comedian telling a true story: playful, teasing, amused, a hint of laughter in the voice, "
+            "with perfect comic timing before the funny part."),
+    "emotion": (["Achird", "Kore", "Charon"],
+                "Tell it warmly and personally, like a friend telling a story that moved them: soft at first, then stronger "
+                "and proud at the turning point."),
+}
+WORDS_PER_SECOND = 2.75      # lively Bangla storytelling; slower recordings are gently sped up
 
 
 class QuotaError(RuntimeError):
@@ -73,33 +96,64 @@ def gemini_tts(text, voice_name, out_wav, model=None):
     raise RuntimeError(f"Gemini voice unavailable: {last}")
 
 
-def _silences(wav):
-    p = subprocess.run(["ffmpeg", "-i", str(wav), "-af", "silencedetect=noise=-38dB:d=0.22", "-f", "null", "-"],
-                       capture_output=True, text=True)
-    st = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", p.stderr)]
-    en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", p.stderr)]
-    return [(a + b) / 2 for a, b in zip(st, en)]
+def _cut_points(total, weights, gaps):
+    """Which pauses separate the scenes? Pick one pause per boundary, in order, preferring long pauses close to the
+    expected place (dynamic programming over all pauses, so one wrong guess cannot shift every later scene)."""
+    want, acc = [], 0
+    for w in weights[:-1]:
+        acc += w
+        want.append(total * acc / sum(weights))
+    if len(gaps) < len(want):
+        return want
+    cost = lambda k, g: abs((g[0] + g[1]) / 2 - want[k]) - 6 * min(g[1] - g[0], 1.0)
+    best = [[(cost(0, g), None) for g in gaps]]
+    for k in range(1, len(want)):
+        row, low, arg = [], float("inf"), None
+        for j, g in enumerate(gaps):
+            row.append((low + cost(k, g), arg))
+            if best[k - 1][j][0] < low:
+                low, arg = best[k - 1][j][0], j
+        best.append(row)
+    j = min(range(len(gaps)), key=lambda j: best[-1][j][0])
+    picks = []
+    for k in range(len(want) - 1, -1, -1):
+        picks.append(gaps[j])
+        j = best[k][j][1]
+        if j is None and k:
+            return want
+    return [(a + b) / 2 for a, b in reversed(picks)]
 
 
 def _split(wav, texts, d, start_index):
-    """Cut one narration file into per-scene files at the pauses nearest each expected boundary."""
+    """Cut one narration recording into one file per scene."""
     total = duration(wav)
-    weights = [max(1, len(t)) for t in texts]
-    mids = _silences(wav)
-    bounds, acc = [0.0], 0
-    for k in range(len(texts) - 1):
-        acc += weights[k]
-        expect = total * acc / sum(weights)
-        cands = [m for m in mids if m > bounds[-1] + 0.6 and abs(m - expect) < 2.5]
-        bounds.append(min(cands, key=lambda m: abs(m - expect)) if cands else expect)
-    bounds.append(total)
+    gaps = [g for g in silences(wav, -38, 0.16) if g[0] > 0.4 and g[1] < total - 0.4]
+    bounds = [0.0] + _cut_points(total, [max(1, len(t)) for t in texts], gaps) + [total]
     out = []
     for k in range(len(texts)):
-        mp3 = d / f"a{start_index + k:02d}.mp3"
-        _run(["ffmpeg", "-y", "-i", str(wav), "-ss", f"{bounds[k]:.3f}", "-to", f"{bounds[k + 1]:.3f}",
-              "-af", "afade=t=in:d=0.03", "-c:a", "libmp3lame", "-q:a", "3", str(mp3)])
-        out.append(mp3)
+        f = d / f"a{start_index + k:02d}_raw.wav"
+        _run(["ffmpeg", "-y", "-i", str(wav), "-ss", f"{bounds[k]:.3f}", "-to", f"{bounds[k + 1]:.3f}", str(f)])
+        out.append(f)
     return out
+
+
+def tighten(files, texts, d, start_index=0, target=WORDS_PER_SECOND):
+    """Cut dead air and bring a slow reading up to storytelling speed (pitch stays the same)."""
+    cut = ("silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.03,"
+           "silenceremove=stop_periods=-1:stop_duration=0.26:stop_threshold=-40dB")
+    trimmed = []
+    for k, f in enumerate(files):
+        t = d / f"a{start_index + k:02d}_cut.wav"
+        _run(["ffmpeg", "-y", "-i", str(f), "-af", cut, "-ar", "44100", "-ac", "1", str(t)])
+        trimmed.append(t if duration(t) > 0.4 else f)
+    spoken = sum(duration(t) for t in trimmed)
+    speed = min(1.22, max(1.0, target * spoken / max(1, sum(len(t.split()) for t in texts))))
+    out = []
+    for k, t in enumerate(trimmed):
+        f = d / f"a{start_index + k:02d}.wav"
+        _run(["ffmpeg", "-y", "-i", str(t), "-af", f"atempo={speed:.3f},apad=pad_dur=0.05", "-ar", "44100", "-ac", "1", str(f)])
+        out.append(f)
+    return out, speed
 
 
 def _chunks(texts, limit=1400):
@@ -114,14 +168,15 @@ def _chunks(texts, limit=1400):
         yield group
 
 
-def gemini_voice(texts, ctl, d):
-    voice = ctl.get("gemini_voice") or "Puck"
+def gemini_voice(texts, ctl, d, mood="", seed=""):
+    voices, acting = MOODS.get(mood) or MOODS["wonder"]
+    fixed = ctl.get("gemini_voice")
+    voice = fixed if fixed and fixed != "auto" else random.Random(f"{seed}{mood}").choice(voices)
     style = ctl.get("voice_style") or (
-        "Read this aloud as a gripping, high-energy YouTube storyteller who is genuinely excited to share it. "
-        "Grab attention on the first line. Build suspense just before each surprising fact, then reveal it with punch; "
-        "stress the key names and numbers; lower your voice for mysteries and lift it for shocks. Vary pace and pitch, "
-        "keep it natural and human, never robotic, never shouting, clear pronunciation, like telling a friend something "
-        "amazing. Pause briefly at each blank line.")
+        "You are a young Bangladeshi storyteller with millions of Shorts viewers, speaking natural, everyday Dhaka Bangla. "
+        + acting + " Sound like a real person talking, never like someone reading: change speed and pitch all the time, stress "
+        "the surprising words, breathe naturally. The very first words must grab people instantly. No long pauses inside a "
+        "paragraph; a short pause at each blank line. Read only the text below, exactly as written.")
     files = [None] * len(texts)
     for n, idx in enumerate(_chunks(texts)):
         part = [texts[i] for i in idx]
@@ -132,16 +187,16 @@ def gemini_voice(texts, ctl, d):
             files[i] = f
         use("tts_chars", sum(len(t) for t in part))
         if n == 0:
-            log("voice", f"Natural AI voice '{voice}' ({model})")
-    return [{"audio": f, "words": []} for f in files]
+            log("voice", f"Natural AI voice '{voice}', {mood or 'wonder'} style ({model})")
+    return files, voice
 
 
 # ---------- Edge TTS (fallback) ----------
 async def _edge(text, voice, mp3):
     try:
-        com = edge_tts.Communicate(text, voice, boundary="WordBoundary")
+        com = edge_tts.Communicate(text, voice, rate="+12%", boundary="WordBoundary")
     except TypeError:
-        com = edge_tts.Communicate(text, voice)
+        com = edge_tts.Communicate(text, voice, rate="+12%")
     words = []
     with open(mp3, "wb") as f:
         async for ch in com.stream():
@@ -153,30 +208,37 @@ async def _edge(text, voice, mp3):
     return words
 
 
-def edge_voice(texts, ctl, d):
-    voice = ctl.get("voice") or "bn-BD-NabanitaNeural"
+def edge_voice(texts, ctl, d, seed=""):
+    voice = random.Random(str(seed)).choice(["bn-BD-PradeepNeural", "bn-BD-NabanitaNeural"]) \
+        if str(ctl.get("language", "")).lower().startswith("bang") else (ctl.get("voice") or "en-US-AndrewNeural")
     out = []
     for i, t in enumerate(texts):
-        mp3 = d / f"a{i:02d}.mp3"
+        mp3 = d / f"a{i:02d}_raw.mp3"
         use("tts_chars", len(t))
         for attempt in range(3):
             try:
-                words = asyncio.run(_edge(t, voice, mp3))
+                asyncio.run(_edge(t, voice, mp3))
                 break
             except Exception as e:
                 log("voice", f"Voice attempt {attempt + 1} failed: {e}", "warn")
                 time.sleep(5 * (attempt + 1))
         else:
             raise RuntimeError("Voice generation failed 3 times")
-        out.append({"audio": mp3, "words": words})
+        out.append(mp3)
     log("voice", f"Microsoft voice '{voice}'")
-    return out
+    return out, voice
 
 
-def make_voice(texts, ctl, d):
+def make_voice(texts, ctl, d, mood="", seed=""):
+    """-> ([one sound file per text], name of the voice)"""
+    files = None
     if ctl.get("voice_engine", "gemini") == "gemini":
         try:
-            return gemini_voice(texts, ctl, d)
+            files, voice = gemini_voice(texts, ctl, d, mood, seed)
         except Exception as e:
             log("voice", f"Natural AI voice not available ({str(e)[:120]}). Using the Microsoft voice instead.", "warn")
-    return edge_voice(texts, ctl, d)
+    if not files:
+        files, voice = edge_voice(texts, ctl, d, seed)
+    files, speed = tighten(files, texts, d)
+    log("voice", f"Voice tightened: {sum(duration(f) for f in files):.1f} seconds, speed x{speed:.2f}")
+    return files, voice
