@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-25T05:34:10+00:00",
-  "run": "51732721884",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-25T05:34:10+00:00",
-  "run": "51732721884",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T05:43:00+00:00",
-  "run": "51733811334",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T05:43:00+00:00",
-  "run": "51733811334",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T05:43:00+00:00",
-  "run": "51733811334",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-25T05:43:00+00:00",
-  "run": "51733811334",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-25T05:51:48+00:00",
   "run": "51734912554",
   "step": "start",
@@ -7863,6 +7821,48 @@
  {
   "t": "2026-12-26T08:34:53+00:00",
   "run": "51919229967",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T08:35:55+00:00",
+  "run": "51922174812",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T08:35:55+00:00",
+  "run": "51922174812",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T08:35:55+00:00",
+  "run": "51922174812",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 9 recent videos: 716 views in total"
+ },
+ {
+  "t": "2026-12-26T08:35:57+00:00",
+  "run": "51922174812",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-26T08:35:57+00:00",
+  "run": "51922174812",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
+ },
+ {
+  "t": "2026-12-26T08:35:57+00:00",
+  "run": "51922174812",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
