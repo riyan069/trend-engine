@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-25T13:32:39+00:00",
-  "run": "51792299982",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Comedian and streamer Samay Raina shares perspectives on dealing with digital controversy and artistic resilience\" (score 80, trend: বিতর্কের পর জীবনের নতুন উপলব্ধির কথা জানালেন সময় রায়না - দৈনিক এদিন)"
- },
- {
-  "t": "2026-12-25T13:32:39+00:00",
-  "run": "51792299982",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 2 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "KWK 9: Samay Raina reveals how IGL controversy changed his perspective on life - Mid-Day",
-    "Samay Raina Opens Up on Koffee With Karan 9: How India's Got Latent Controversy Changed His Outlook on Life - theopenpress.in"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T13:32:39+00:00",
-  "run": "51792299982",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Comedian and streamer Samay Raina shares perspectives on dealing with digital controversy and artistic resilience\" for a short video (score 80)",
-  "detail": {
-   "why": "Stories about popular streamers navigating online backlash and finding growth resonate deeply with active social media users.",
-   "audience": "Comedy lovers, live-stream viewers, digital culture followers"
-  }
- },
- {
-  "t": "2026-12-25T13:32:39+00:00",
-  "run": "51792299982",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- KWK 9: Samay Raina reveals how IGL controversy changed his perspective on life - Mid-Day (Mid-Day, Wed, 23 Dec 2026)\n- Samay Raina Opens Up on Koffee With Karan 9: How India's Got Latent Controversy Changed His Outlook on Life - theopenpress.in (theopenpress.in, Thu, 24 Dec 2026)"
-  }
- },
- {
-  "t": "2026-12-25T13:32:39+00:00",
-  "run": "51792299982",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "samay raina comedy premium league",
-    "talking about samay raina",
-    "samay raina vs akash gupta",
-    "samay raina new stand up comedy"
-   ]
-  }
- },
- {
   "t": "2026-12-25T13:33:18+00:00",
   "run": "51792299982",
   "step": "script",
@@ -7953,6 +7897,41 @@
  {
   "t": "2026-12-26T16:08:51+00:00",
   "run": "51972865205",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T16:17:46+00:00",
+  "run": "51974012650",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T16:17:46+00:00",
+  "run": "51974012650",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T16:17:47+00:00",
+  "run": "51974012650",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 70 views in total"
+ },
+ {
+  "t": "2026-12-26T16:17:47+00:00",
+  "run": "51974012650",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-26T16:17:47+00:00",
+  "run": "51974012650",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
