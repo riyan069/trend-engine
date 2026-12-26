@@ -100,7 +100,7 @@ WHITE, YELLOW, BLACK, RED = "&H00FFFFFF", "&H0000E6FF", "&H00000000", "&H002222E
 def header(kind, font):
     w, h = SIZES[kind]
     s = kind == "short"
-    cap, hook, fact = (128, 170, 150) if s else (66, 92, 84)
+    cap, hook, fact = (146, 184, 158) if s else (66, 92, 84)
     y_cap, y_fact = (560, 330) if s else (80, 90)
 
     def style(name, size, colour, edge, align, margin, back=BLACK, box=1, outline=8):
