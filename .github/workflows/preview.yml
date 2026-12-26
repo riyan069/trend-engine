@@ -1,0 +1,47 @@
+name: preview
+
+# Makes test videos with the real keys but posts nothing. Runs when you push to a quality-* branch with [preview] in the
+# commit message, or from the Actions tab. The videos are in the run's "preview" artifact.
+on:
+  push:
+    branches: ["quality-*"]
+  workflow_dispatch:
+    inputs:
+      kinds:
+        description: "Which videos: evergreen, trend"
+        default: "evergreen trend"
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[preview]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install ffmpeg, fonts and packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core > /dev/null
+          pip install -q -r requirements.txt
+      - name: Make the test videos
+        env:
+          KINDS: ${{ inputs.kinds || 'evergreen trend' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: python -m engine.preview $KINDS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preview
+          path: work/preview
+          retention-days: 7
