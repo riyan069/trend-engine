@@ -362,9 +362,9 @@ def plan_shot(clip, start, speed, length):
     return max(0.0, min(start, room - length * speed)), speed
 
 
-def shot(clip, start, speed, frames, focus, whole, close, out):
+def shot(clip, start, speed, frames, focus, whole, close, out, kind="short"):
     """One moving picture. `whole`: the clip's full height of action in a big square on a dark blurred copy of itself."""
-    w, h = SIZES["short"]
+    w, h = SIZES[kind]
     length = frames / 30
     z = f"({1.16 if close else 1.0}+0.05*t/{length:.3f})"
     ratio = clip["w"] / clip["h"]
@@ -372,7 +372,10 @@ def shot(clip, start, speed, frames, focus, whole, close, out):
     if speed < 0.75:
         head = f"setpts=(PTS-STARTPTS)/{speed:.4f},minterpolate=fps=30:mi_mode=blend,tpad=stop_mode=clone:stop_duration=2"
     tail = f"{edit.LOOK},setsar=1,format=yuv420p"
-    if whole and ratio > 1:
+    if kind == "long" and ratio < 1.2:                 # a phone clip in a wide video: all of it, on a blurred copy
+        vf = (f"[0:v]{head},split[a][b];[a]scale={w // 6}:-2,crop={w // 6}:{h // 6},boxblur=8:2,scale={w}:{h},eq=brightness=-0.22[bg];"
+              f"[b]scale=-2:{h}[fg];[bg][fg]overlay=(W-w)/2:0,{tail}[v]")
+    elif kind == "short" and whole and ratio > 1:
         size = 1240                                  # taller than a square: the action stays big on a phone
         seen = min(1.0, (w / size) / ratio)
         x = crop_position(focus, seen)
@@ -401,8 +404,8 @@ def natural(clip, start, speed, length, out):
     return out
 
 
-def make(vid_id, script, clips, ctl):
-    """-> {"file", "seconds", "credits", "shown", "voice"}"""
+def make(vid_id, script, clips, ctl, kind="short"):
+    """-> {"file", "seconds", "credits", "shown", "voice", "mood", "chapters"}"""
     d = WORK / vid_id
     d.mkdir(parents=True, exist_ok=True)
     by = {c["id"]: c for c in clips}
@@ -429,7 +432,7 @@ def make(vid_id, script, clips, ctl):
                 if n > 0:
                     out = d / f"r{i:02d}_{k}.mp4"
                     videos.append(out)
-                    jobs.append(pool.submit(shot, clip, start + skip / 30 * speed, speed, n, focus, bool(s.get("whole")), k == 1, out))
+                    jobs.append(pool.submit(shot, clip, start + skip / 30 * speed, speed, n, focus, bool(s.get("whole")), k == 1, out, kind))
             own.append(natural(clip, start, speed, r["len"], d / f"own{i:02d}.wav"))
             full = d / f"say{i:02d}.wav"
             run(["ffmpeg", "-y", "-i", str(f), "-af", f"aresample=44100,apad,atrim=0:{r['len']:.4f}", "-ac", "1", "-c:a", "pcm_s16le", str(full)])
@@ -455,7 +458,7 @@ def make(vid_id, script, clips, ctl):
     has_own = any(by[r["s"]["clip"]]["notes"].get("sound") == "natural" and by[r["s"]["clip"]]["has_sound"] for r in rows)
     edit.mix(d / "voice.wav", d / "music.wav", d / "fx.wav", d / "audio.m4a", .20 if has_own else .30, own=d / "own.wav")
     font = "Noto Sans Bengali"
-    captions.write(d / "subs.ass", "short", font, words, total, script.get("hook_text", ""), facts, None)
+    captions.write(d / "subs.ass", kind, font, words, total, script.get("hook_text", ""), facts, None)
     out = d / f"{vid_id}.mp4"
     fonts = f":fontsdir={_esc(ctl['fonts_dir'])}" if ctl.get("fonts_dir") else ""
     run(["ffmpeg", "-y", "-i", str(d / "video.mp4"), "-i", str(d / "audio.m4a"), "-filter_complex", f"[0:v]ass={_esc(d / 'subs.ass')}{fonts}[v]",
@@ -464,7 +467,8 @@ def make(vid_id, script, clips, ctl):
     check_video(out, total)
     used = list(dict.fromkeys(s["clip"] for s in scenes))
     log("render", f"Real-clip video: {total:.0f} seconds, {len(used)} real clips, {len(videos)} shots")
-    return {"file": out, "seconds": round(total, 1), "shown": used, "credits": [by[i]["credit"] for i in used], "voice": voice, "mood": mood}
+    return {"file": out, "seconds": round(total, 1), "shown": used, "credits": [by[i]["credit"] for i in used], "voice": voice, "mood": mood,
+            "chapters": [(round(r["at"]), r["s"]["chapter"]) for r in rows if r["s"].get("chapter")]}
 
 
 def story(ctl, vid_id, done=(), learn=""):
@@ -484,3 +488,117 @@ def story(ctl, vid_id, done=(), learn=""):
         facts = ai.research(ctl, good[0]["title"], subject["subject"], lambda q, region: trends.google_news(q, "US", limit=8, days=14))
         return subject, write(ctl, subject, good[:6], facts, learn), good[:6]
     raise RuntimeError("No subject today has real footage good enough")
+
+
+# ---------- the countdown: 8 real moments in one long video ----------
+# Research of 27 December 2026 (docs/GROWTH.md): the Bangla real-footage videos with millions of views are mostly 7-12 minute countdowns.
+THEMES = {
+    "প্রকৃতির ভয়ংকর মুহূর্ত, ক্যামেরায় ধরা পড়া": (["tornado", "volcano", "tsunami", "lightning", "flood"], ["avalanche", "landslide"], ""),
+    "মাটি যখন কেঁপে ওঠে: ক্যামেরায় ধরা ভূমিকম্প ও সুনামি": (["earthquake", "tsunami"], ["earthquake CCTV"], ""),
+    "কয়েক সেকেন্ডে সব শেষ: বিস্ফোরণ ও ধ্বংস": (["explosion", "volcano"], ["building demolition", "bridge collapse"], ""),
+    "পৃথিবীর সবচেয়ে অদ্ভুত মেশিন ও রোবট": (["robot", "rocket"], ["robot combat", "giant machine"], "robot"),
+    "মহাকাশের অবিশ্বাস্য আসল ভিডিও": (["rocket"], [], "launch astronaut"),
+    "বন্য প্রাণীর অবিশ্বাস্য মুহূর্ত": (["whale"], ["elephant", "crocodile", "bear", "shark"], ""),
+}
+PART = """{"clip": "id", "start": s, "speed": 1 or 0.5, "narration": "one or two spoken Bangla sentences, 8-20 words", "hold": 0-2.5,
+ "replay": true/false, "focus_x": 0.0-1.0, "on_screen": "1-4 Bangla words or empty", "beat": "hook" | "build" | "twist" | "end"}"""
+
+
+def background(clip):
+    """What an encyclopedia knows about the event, so the storyteller has true details."""
+    words = re.sub(r"[^A-Za-z0-9 ]+", " ", clip["title"])[:120]
+    try:
+        r = requests.get("https://en.wikipedia.org/w/api.php", headers=CLIP_UA, timeout=30, params={
+            "action": "query", "format": "json", "generator": "search", "gsrsearch": words, "gsrlimit": 2, "prop": "extracts",
+            "exintro": 1, "explaintext": 1, "exlimit": 2})
+        return [f"{p['title']}: {p.get('extract', '')[:900]}" for p in r.json().get("query", {}).get("pages", {}).values()]
+    except Exception:
+        return []
+
+
+def best_clips(ctl, theme, d, items):
+    collections, words, space = THEMES[theme]
+    shown, found = memory.recent(), []
+    for c in collections:
+        for name in COLLECTIONS[c]:
+            found += collection(name)
+    for w in words:
+        found += search(w)
+    if space:
+        found += nasa(space)
+    found = [x for x in {x["id"]: x for x in found}.values() if x["id"] not in shown]
+    random.shuffle(found)
+    log("footage", f"{theme}: {len(found)} real clips we may use")
+    picked = []
+    for a in range(0, min(len(found), 90), 45):
+        picked += shortlist(ctl, theme, found[a:a + 45], items)
+    files, good = fetch(picked, d), []
+    for a in range(0, len(files), 6):                 # a few at a time, so the AI really watches each one
+        good += watch(ctl, theme, files[a:a + 6])
+    good.sort(key=lambda c: -_number(c["notes"]["wow"]))
+    return good[:items]
+
+
+def countdown(ctl, vid_id, theme=None, done=(), items=8):
+    """-> (theme, script, clips): the clips in rising order, the wildest last, with a taste of it in the first seconds."""
+    d = WORK / vid_id
+    d.mkdir(parents=True, exist_ok=True)
+    left = [t for t in THEMES if t not in done] or list(THEMES)
+    for theme in [theme] if theme else random.sample(left, min(2, len(left))):
+        clips = best_clips(ctl, theme, d, items)
+        if len(clips) >= min(5, items):
+            break
+        log("footage", f"{theme}: only {len(clips)} good clips, trying another theme", "warn")
+    else:
+        raise RuntimeError("Not enough good real clips for a countdown")
+    clips = clips[::-1]
+    notes = [{"id": c["id"], "number": len(clips) - i, "archive": c["about"], "filmed": c["when"], "seconds": round(c["secs"], 1),
+              "what_happens": c["notes"].get("what_happens"), "moments": c["notes"]["moments"], "encyclopedia (may be about something else)": background(c)}
+             for i, c in enumerate(clips)]
+    rules = f"""You are the storyteller of a hit Bangla YouTube channel that counts down REAL filmed moments. Theme: {theme}.
+{ai.RULES}
+- Say only what the notes, the archive text or a clearly matching encyclopedia text support. No invented deaths, names, places or numbers.
+- Say where and when it was filmed when known. Never present an old clip as new.
+- Every sentence belongs to what the eye sees at that second: tell people where to look, then what the eye cannot know.
+- Everyday Dhaka Bangla, excited friend, no newspaper words, no greetings, no "subscribe". Foreign names in Bangla script, numbers in words.
+"""
+    scenes, last = [], ""
+    for a in range(0, len(clips), 2):
+        pair = notes[a:a + 2]
+        extra = (f"Before the first one, write 3 opening scenes using clip {clips[-1]['id']} (number one): show its wildest second, stop before the ending, "
+                 "and promise that it comes last.\n" if a == 0 else "") + ("Finish with one closing sentence that leaves people amazed.\n" if a + 2 >= len(clips) else "")
+        prompt = f"""{rules}
+Write this part of the countdown: {json.dumps(pair, ensure_ascii=False)}
+{extra}For EACH clip: 7 to 9 scenes, 90 to 120 words. Build it like a small story: a calm or strange start, a question, the moment itself with "hold" so people
+hear and see it, a slow-motion replay with a detail nobody noticed, then the surprising fact. Say its number aloud at the start. End each clip with one
+line that makes people wait for the next. Previous part ended with: "{last}"
+Return JSON: {{"parts": [{{"clip": "id", "name": "2-5 Bangla words for the chapter", "scenes": [{PART}]}}], "opening": [{PART}]}}"""
+        res = ai.gemini(prompt, ctl.get("gemini_model"), step="script", temperature=0.9) or {}
+        ok = {c["id"]: c for c in clips}
+        parts = [p for p in res.get("parts", []) if isinstance(p, dict) and p.get("scenes")]
+        blocks = ([{"name": "শুরু", "scenes": res.get("opening") or []}] if a == 0 else []) + parts
+        for b in blocks:
+            kept = [x for x in b["scenes"] if x.get("clip", b.get("clip")) in ok and (x.get("narration") or "").strip()]
+            for i, x in enumerate(kept):
+                x["clip"] = x.get("clip", b.get("clip"))
+                if i == 0:
+                    x["chapter"] = b.get("name", "")
+            scenes += kept
+        last = scenes[-1]["narration"] if scenes else ""
+    if len({x["clip"] for x in scenes}) < min(4, items):
+        raise RuntimeError("The countdown script does not use the footage")
+    text = [x["narration"] for x in scenes]
+    check_prompt = f"""{rules}
+Footage notes: {json.dumps(notes, ensure_ascii=False)}
+Narration, numbered: {json.dumps(dict(enumerate(text)), ensure_ascii=False)}
+You are the fact checker and Bangla editor. Correct every line that the notes do not support, sounds translated, or repeats an earlier line. Keep the length.
+Also write the packaging. Return JSON: {{"fixes": {{"line number": "new line"}}, "title_youtube": "Bangla, under 70 characters, curiosity without lying",
+"title_english": "...", "hook_text": "2-4 Bangla words", "thumbnail_text": "2-4 Bangla words", "description_body": "5-6 Bangla lines",
+"comment": "one easy question", "tags": ["15 tags"], "hashtags": ["#..", "#.."], "playlist": "news", "category_id": "28", "mood": "tense or wonder"}}"""
+    pack = ai.gemini(check_prompt, ctl.get("gemini_model"), step="editor", temperature=0.4) or {}
+    fixes = pack.pop("fixes", None) or {}
+    for k, v in fixes.items():
+        if str(k).isdigit() and int(k) < len(scenes) and isinstance(v, str) and v.strip():
+            scenes[int(k)]["narration"] = v.strip()
+    log("script", f"Countdown written: {len(clips)} moments, {sum(len(x['narration'].split()) for x in scenes)} words, {len(fixes)} lines corrected")
+    return theme, {**pack, "scenes": scenes}, clips
