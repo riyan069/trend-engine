@@ -15,7 +15,7 @@ import traceback
 import uuid
 from zoneinfo import ZoneInfo
 
-from . import ai, trends, upload, video
+from . import ai, evergreen, memory, story, trends, upload, video
 from .util import (DATA, ROOT, control, flush_log, flush_usage, iso, load, log, now_utc,
                    parse_iso, save, tz, yt_units_left)
 
@@ -251,6 +251,15 @@ def learn_notes(videos, ytpop, feedback):
             + ". Watched least: " + "; ".join(f'"{v["title_youtube"][:60]}" {v["stats"]["yt_avg_pct"]:.0f}%'
                                                for v in watched[-2:])
             + ". Copy the hook and pacing of the long-watched ones.")
+    for key, label in (("format", "story format"), ("mood", "mood"), ("playlist", "subject")):
+        seen = {}
+        for v in videos.values():
+            if v.get("engine") == 3 and v.get(key) and (v.get("stats") or {}).get("total_views") is not None:
+                seen.setdefault(v[key], []).append(v["stats"]["total_views"])
+        seen = {k: sorted(x)[len(x) // 2] for k, x in seen.items() if len(x) >= 3}
+        if len(seen) >= 2:
+            lines.append(f"- Typical views of our new videos by {label}: "
+                         + ", ".join(f"{k} {n}" for k, n in sorted(seen.items(), key=lambda t: -t[1])))
     pb = load("playbook.json", {}).get("playbook") or {}
     if pb:
         lines.append("- VIRAL PLAYBOOK (from today's most-viewed Bangla videos; follow it closely):")
@@ -616,7 +625,63 @@ def creator_candidates(ctl, past, recent):
     return ai.rank_creators(ctl, news[:60], recent)
 
 
+def evergreen_slot(ctl, videos):
+    """About half of the day's Shorts are timeless amazing true stories instead of today's trends."""
+    want = int(ctl.get("evergreen_per_day", 3))
+    day = now_utc().astimezone(ZoneInfo("America/Los_Angeles")).date()
+    today = [v for v in videos.values() if parse_iso(v["created"]).astimezone(ZoneInfo("America/Los_Angeles")).date() == day
+             and v["status"] not in ("rejected", "failed", "removed")]
+    return sum(1 for v in today if v.get("evergreen")) < want and len(today) % 2 == 0
+
+
+def evergreen_story(ctl, videos):
+    """-> (idea, script) for an unusual true story, or (None, None)"""
+    done = evergreen.done_titles()
+    ideas = evergreen.ideas(done)
+    if not ideas:
+        return None, None
+    for c in story.rank_evergreen(ctl, ideas, videos)[:4]:
+        if POLITICAL_TOPIC.search(c["title"] + " " + c["topic"]):
+            continue
+        facts = evergreen.article(c["title"])
+        if len(facts) < 700:
+            continue                       # too little is known to tell a real story
+        log("evergreen", f"Trying \"{c['title']}\" (score {c.get('score')}): {c['topic']}")
+        script = story.write_short(ctl, c, facts, videos, learn_notes(videos, [], load("feedback.json", {})),
+                                   trends.yt_suggest(c["title"], ctl["region"], "en")[:6])
+        evergreen.mark_done(c["title"])
+        if script:
+            script["article"] = c["title"]
+            return {**c, "trend": c["title"], "evergreen": True}, script
+    return None, None
+
+
+def background(pick):
+    """Known facts about the subject of a trend: headlines alone gave the writer nothing to tell."""
+    name = pick.get("query") or pick.get("trend") or pick["topic"]
+    for title in trends.wiki_find(name) or trends.wiki_find(pick["topic"]):
+        text = evergreen.article(title, 3500)
+        if len(text) > 400:
+            return f"\n\nBackground from Wikipedia, article \"{title}\" (use only if it is really about this subject):\n{text}"
+    return ""
+
+
 def generate(ctl, videos, yt, kind):
+    if kind == "short" and evergreen_slot(ctl, videos):
+        try:
+            pick, script = evergreen_story(ctl, videos)
+            if pick:
+                return publish(ctl, videos, kind, pick, script)
+            log("evergreen", "No evergreen story worked out, using a trend", "warn")
+        except Exception as e:
+            log("evergreen", f"Evergreen story failed ({type(e).__name__}: {str(e)[:150]}), using a trend", "warn")
+    pick, script = trend_story(ctl, videos, yt, kind)
+    if pick:
+        publish(ctl, videos, kind, pick, script)
+
+
+def trend_story(ctl, videos, yt, kind):
+    """-> (idea, script) about something people talk about right now, or (None, None)"""
     recent = [v["topic"] for v in sorted(videos.values(), key=lambda v: v["created"])[-40:]]
     past = [v for v in videos.values() if v.get("status") != "failed"
             and (parse_iso(v.get("created", "")) or now_utc()) > now_utc() - dt.timedelta(days=3)]
@@ -638,7 +703,7 @@ def generate(ctl, videos, yt, kind):
     if not (ranked or {}).get("candidates"):
         ranked = ai.rank_trends(ctl, gt, yp, list(videos.values()), recent, feedback, demand,
                                 {k: pbk.get(k) for k in ("summary", "hot_topic_types", "our_gap")} if pbk else None, wiki)
-    cands = ranked.get("candidates", [])
+    cands = [c for c in ranked.get("candidates", []) if isinstance(c, dict) and c.get("topic")]   # one idea without a topic stopped a whole cycle (26 Dec)
     analysis = {"time": iso(), "run": os.environ.get("GITHUB_RUN_ID", "local"), "summary": ranked.get("summary", ""),
                 "google_trends": gt[:20], "youtube_trending": yp[:20], "candidates": cands, "made": kind}
     titles = [t["title"].lower().strip() for t in gt + yp + wiki]
@@ -669,37 +734,47 @@ def generate(ctl, videos, yt, kind):
             log("analyse", f"Breakout trend first: {first[0]['topic']}")
     order = [c for c in valid if c.get("best_format") == kind] + [c for c in valid if c.get("best_format") != kind]
     order = first + [c for c in order if c not in first]
-    pick, facts = None, ""
-    for c in order[:4]:
+    script = pick = None
+    for c in order[:5]:
         log("analyse", f"Checking \"{c['topic']}\" (score {c.get('score')}, trend: {c.get('trend')})")
         facts = ai.research(ctl, c["topic"], c.get("angle", ""), trends.google_news, query=c.get("query") or c.get("trend"))
-        if facts:
+        if not facts:
+            log("research", f"No recent news found for \"{c.get('trend')}\", trying the next idea", "warn")
+            continue
+        facts += background(c)
+        log("research", "Fact sheet ready for the script", facts=facts[:800])
+        searches = list(dict.fromkeys(trends.yt_suggest(c.get("trend") or c["topic"], ctl["region"], "bn")
+                                      + trends.yt_suggest(c["topic"][:50], ctl["region"], "en")))[:15]
+        if searches:
+            log("research", "What people search on YouTube about it", searches=searches)
+        if c.get("creator"):
+            c["angle"] = (c.get("angle", "") + " | SAFETY: a Bangladeshi creator story (" + str(c.get("kind")) +
+                          "). Use only facts in the fact sheet; neutral and fair tone, no accusations, no private life, "
+                          "no insults; for a controversy give both sides' public statements; end with a question to viewers.")
+        notes = learn_notes(videos, yp, feedback)
+        script = (story.write_short(ctl, c, facts, videos, notes, searches) if kind == "short"
+                  else ai.write_script(ctl, c, kind, facts, notes, searches))
+        if script:                         # None: only headlines, no story. Better the next idea than an empty video.
             pick = c
             break
-        log("research", f"No recent news found for \"{c.get('trend')}\", trying the next idea", "warn")
-    if not pick:
-        analysis["chosen"] = None
-        save("trends.json", analysis)
-        log("analyse", "No trend with verifiable facts this hour. Will try again next cycle.", "warn")
-        return
-    analysis["chosen"] = pick["topic"]
+    analysis["chosen"] = pick["topic"] if pick else None
     save("trends.json", analysis)
+    if not pick:
+        log("analyse", "No trend with a real story this hour. Will try again next cycle.", "warn")
+        return None, None
     log("analyse", f"Chose \"{pick['topic']}\" for a {kind} video (score {pick.get('score')})",
         why=pick.get("why"), audience=pick.get("audience"))
-    log("research", "Fact sheet ready for the script", facts=facts[:800])
-    searches = list(dict.fromkeys(trends.yt_suggest(pick.get("trend") or pick["topic"], ctl["region"], "bn")
-                                  + trends.yt_suggest(pick["topic"][:50], ctl["region"], "en")))[:15]
-    if searches:
-        log("research", "What people search on YouTube about it", searches=searches)
-    if pick.get("creator"):
-        pick["angle"] = (pick.get("angle", "") + " | SAFETY: a Bangladeshi creator story (" + str(pick.get("kind")) +
-                         "). Use only facts in the fact sheet; neutral and fair tone, no accusations, no private life, "
-                         "no insults; for a controversy give both sides' public statements; end with a question to viewers.")
-    script = ai.write_script(ctl, pick, kind, facts, learn_notes(videos, yp, feedback), searches)
-    log("script", f"Script ready: {len(script.get('scenes', []))} scenes", title=script.get("title_youtube"))
+    return pick, script
 
+
+def publish(ctl, videos, kind, pick, script):
+    """Render the script, store the file and queue it for posting."""
+    log("script", f"Script ready: {len(script.get('scenes', []))} scenes, {script.get('format', kind)}", title=script.get("title_youtube"))
     vid_id = now_utc().strftime("%Y%m%d-%H%M") + "-" + uuid.uuid4().hex[:4]
     out = video.make_video(vid_id, kind, script, ctl)
+    memory.remember(out["shown"])
+    if os.environ.get("PREVIEW"):
+        return out                         # a test video: nothing is stored or posted
     ensure_release()
     name = f"{vid_id}.mp4"
     tname = f"{vid_id}_thumb.jpg"
@@ -709,7 +784,8 @@ def generate(ctl, videos, yt, kind):
 
     v = {
         "id": vid_id, "type": kind, "created": iso(), "topic": pick["topic"], "trend": pick.get("trend"), "angle": pick.get("angle"),
-        "score": pick.get("score"), "creator": bool(pick.get("creator")), "why": pick.get("why"), "audience": pick.get("audience"),
+        "score": pick.get("score"), "creator": bool(pick.get("creator")), "evergreen": bool(pick.get("evergreen")),
+        "format": script.get("format", ""), "mood": out["mood"], "voice": out["voice"], "shots": out["shots"], "engine": 3, "why": pick.get("why"), "audience": pick.get("audience"),
         "title_youtube": script.get("title_youtube", pick["topic"]),
         "title_facebook": script.get("title_facebook") or script.get("title_youtube", pick["topic"]),
         "description": build_description(ctl, script, kind, out.get("chapters", []), videos),
