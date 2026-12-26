@@ -1,109 +1,5 @@
 [
  {
-  "t": "2026-12-25T10:21:39+00:00",
-  "run": "51769645827",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "বাংলাদেশ রেলপথ": 4,
-    "রাষ্ট্রপতি": 10,
-    "সালমান খান": 10,
-    "ফুটবলার": 10,
-    "weather forecast": 10,
-    "robert eggers werwulf": 10,
-    "brazil": 10,
-    "14": 10,
-    "lottery sambad": 10,
-    "ইরান": 10
-   }
-  }
- },
- {
-  "t": "2026-12-25T10:22:05+00:00",
-  "run": "51769645827",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7528 tokens in, 1649 out"
- },
- {
-  "t": "2026-12-25T10:22:05+00:00",
-  "run": "51769645827",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Messi vs Ronaldo Guardian Top 100 Footballers Ranking Debate\" (score 100, trend: ফুটবলার)"
- },
- {
-  "t": "2026-12-25T10:22:06+00:00",
-  "run": "51769645827",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "বিশ্বসেরা ১০০ ফুটবলারের তালিকা প্রকাশ, সেরা দশে নেই রোনালদো - The Daily Ittefaq",
-    "ঋতুপর্ণার সঙ্গে নাইজেরিয়ার ফুটবলার! - Bangla Tribune",
-    "যুব বিশ্বকাপ খেলা নাইজেরিয়ার নারী ফুটবলার আসছেন চাঁদপুরে - প্রথম আলো",
-    "বিশ্বসেরা ১০০ ফুটবলারের সেরা দশে মেসি, পঞ্চাশেও নেই রোনালদো - Tsports",
-    "রাফিনিয়ার মতে ‘মেসি অন্য জগতের ফুটবলার’, তবে তার রেকর্ড ভাঙার স্বপ্ন - dhakapost.com"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T10:22:06+00:00",
-  "run": "51769645827",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Messi vs Ronaldo Guardian Top 100 Footballers Ranking Debate\" for a short video (score 100)",
-  "detail": {
-   "why": "Football topics consistently generate our channel's highest view counts and comment wars between rival fanbases guarantee viral engagement.",
-   "audience": "Bangladeshi football fans, Messi and Ronaldo supporters (huge youth demographic)"
-  }
- },
- {
-  "t": "2026-12-25T10:22:06+00:00",
-  "run": "51769645827",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- বিশ্বসেরা ১০০ ফুটবলারের তালিকা প্রকাশ, সেরা দশে নেই রোনালদো - The Daily Ittefaq (The Daily Ittefaq, Fri, 25 Dec 2026)\n- ঋতুপর্ণার সঙ্গে নাইজেরিয়ার ফুটবলার! - Bangla Tribune (Bangla Tribune, Fri, 25 Dec 2026)\n- যুব বিশ্বকাপ খেলা নাইজেরিয়ার নারী ফুটবলার আসছেন চাঁদপুরে - প্রথম আলো (প্রথম আলো, Fri, 25 Dec 2026)\n- বিশ্বসেরা ১০০ ফুটবলারের সেরা দশে মেসি, পঞ্চাশেও নেই রোনালদো - Tsports (Tsports, Fri, 25 Dec 2026)\n- রাফিনিয়ার মতে ‘মেসি অন্য জগতের ফুটবলার’, তবে তার রেকর্ড ভাঙার স্বপ্ন - dhakapost.com (dhakapost.com, Fri, 25 Dec 2026)\n- উৎসবের দিনেও মাঠে ব্যস্ততা; ইংলিশ ফুটবলারদের বড়দিনের গল্পটা ভিন্ন - এখন টিভি (এখন টিভি, Fri, 25 Dec 2026)\n- মেসিকে ‘ভিন্ন গ্রহের ফুটবলার’ তকমা দিয়ে নতুন স্বপ্নে রাফিনহা - দেশ রূপান্তর (দ"
-  }
- },
- {
-  "t": "2026-12-25T10:22:06+00:00",
-  "run": "51769645827",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "ফুটবলার",
-    "ফুটবলার তিক্তক",
-    "ফুটবলের রাজা কে",
-    "ফুটবল খেলা",
-    "ফুটবলার ভিডিও",
-    "ফুটবলের গান",
-    "ফুটবলারদের গান",
-    "ফুটবলার পেলে",
-    "ফুটবলার হালান্ড",
-    "ফুটবলার কাকা",
-    "ronaldo vs messi achievements in football",
-    "cr7 vs messi who is the best player",
-    "ronaldo vs messi who is the best player",
-    "ronaldo vs messi all trophy"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T10:22:27+00:00",
-  "run": "51769645827",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4308 tokens in, 1607 out"
- },
- {
   "t": "2026-12-25T10:22:27+00:00",
   "run": "51769645827",
   "step": "script",
@@ -7982,6 +7878,62 @@
  {
   "t": "2026-12-26T12:59:58+00:00",
   "run": "51951129962",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T13:08:46+00:00",
+  "run": "51952146328",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T13:08:46+00:00",
+  "run": "51952146328",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T13:08:50+00:00",
+  "run": "51952146328",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/MqvXfGgcLO4 (public)"
+ },
+ {
+  "t": "2026-12-26T13:08:54+00:00",
+  "run": "51952146328",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-26T13:08:55+00:00",
+  "run": "51952146328",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-26T13:08:55+00:00",
+  "run": "51952146328",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 30 views in total"
+ },
+ {
+  "t": "2026-12-26T13:08:55+00:00",
+  "run": "51952146328",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-26T13:08:55+00:00",
+  "run": "51952146328",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
