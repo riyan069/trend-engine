@@ -1,60 +1,5 @@
 [
  {
-  "t": "2026-12-25T11:55:05+00:00",
-  "run": "51780864838",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T11:55:49+00:00",
-  "run": "51780864838",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T11:55:53+00:00",
-  "run": "51780864838",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7490 tokens in, 833 out"
- },
- {
-  "t": "2026-12-25T11:55:53+00:00",
-  "run": "51780864838",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"The science and visual wonder behind the final and biggest supermoon of the year\" (score 85, trend: supermoon)"
- },
- {
-  "t": "2026-12-25T11:55:53+00:00",
-  "run": "51780864838",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "In Photos: 2026’s Biggest, Best And Final Supermoon — A 239-Year Event - Forbes",
-    "Cold Moon supermoon photos capture Houston night sky - Houston Chronicle",
-    "December supermoon is the closest full moon of 2026 - WRAL",
-    "Stunning supermoon lights up Christmas Eve sky - The Guardian",
-    "BRIGHTEST SUPERMOON OF 2026  🌕\n\nDecember’s full moon, considered the biggest and brightest supermoon of the year, appears through cloudy skies as seen from  Quezon City on Wednesday night, December 23, 2026.\n\nThe moon will reach perigee, or its closest point to Earth, at 4:31 PM on Thursday, December 24, 2026 at a distance of 359,444.751 kilometers. (Photos by Miguel de Guzman/The Philippine STAR) - Facebook"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T11:55:53+00:00",
-  "run": "51780864838",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"The science and visual wonder behind the final and biggest supermoon of the year\" for a short video (score 85)",
-  "detail": {
-   "why": "Universally appealing visual phenomenon with a clear, quick educational curiosity gap.",
-   "audience": "Science enthusiasts, students, and general viewers fascinated by celestial events"
-  }
- },
- {
   "t": "2026-12-25T11:55:53+00:00",
   "run": "51780864838",
   "step": "research",
@@ -7967,6 +7912,48 @@
  {
   "t": "2026-12-26T14:38:43+00:00",
   "run": "51962336890",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T14:47:35+00:00",
+  "run": "51963352934",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T14:47:35+00:00",
+  "run": "51963352934",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T14:47:35+00:00",
+  "run": "51963352934",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 9 recent videos: 726 views in total"
+ },
+ {
+  "t": "2026-12-26T14:47:36+00:00",
+  "run": "51963352934",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-26T14:47:36+00:00",
+  "run": "51963352934",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-26T14:47:36+00:00",
+  "run": "51963352934",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
