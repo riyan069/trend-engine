@@ -7,7 +7,8 @@ Every change to the engine, newest first, with what happened and why. Times are 
 **New `engine/real.py`:** finds real filmed events first (Wikimedia Commons collections, NASA), checks the licence, lets the AI watch each clip with sound, keeps only striking and clear ones, then writes the voice-over around what is visible. The clip's own sound is heard when the voice stops. Slow motion and replays. Two forms: a Short, and a long countdown (`countdown`).
 **Rights:** only CC0, CC BY / BY-SA (credited) and public domain from bodies whose films are free (NASA, NOAA, USGS ...). Match footage, films, TV and other people's viral clips are not used: they bring copyright strikes. The Internet Archive was rejected because its licence labels are unreliable.
 **Tested so far:** 17 unit tests pass; both shapes rendered locally with two real clips and a stand-in voice. Subject choice, watching, script and the real voice are only tested in the cloud preview.
-**Not connected to the live engine yet.** The owner asked for Shorts only on 2026-12-20, so long countdowns need the owner's yes.
+**Not connected to the live engine yet.**
+**Owner's decision (2026-12-27): Shorts only, no long videos.** Our own data agrees: long videos averaged about 40 views, Shorts about 400 (2026-12-20). `countdown` stays in the code unused; `long_per_day` stays 0.
 
 ## 2026-12-20 Dhaka: niche tuning (applies to the next videos)
 **Owner's request:** find the best niche. **Data (posted Shorts, views each):** football 5 videos median 802 (avg 538); oddity/news 2 videos 1,015; film/celebrity 10 videos median 285 (best 1,288); cricket 16 videos median 170 (avg 279, best 1,108 for Bangladesh-linked/Sri Lankan-batter stories); tech 2 videos ~14; gaming ~14. Small sample, so treat as a lean, not proof.

@@ -64,7 +64,8 @@ newer videos in the same searches often had under 3,000 views. Views of most Sho
 | 10 scariest machines (অদ্ভুত মেশিন) | 6:56 | 1.4M |
 | Earthquake CCTV in Bangladesh (Prothom Alo) | 0:47 | 1.36M |
 
-Lesson: countdowns of about 5-10 minutes with real footage and a storyteller, and short clips of events close to home.
+Lesson: real footage with a storyteller, the wildest moment last, and events close to home. These channels win with long videos, but ours
+does not (about 40 views on average against about 400 for Shorts), so we use the idea in Shorts only.
 
 ## What only you can do (each one helps a lot)
 
