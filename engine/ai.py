@@ -11,6 +11,23 @@ from .util import log, use
 API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 
 
+_flash = []
+
+
+def newest_flash(key):
+    """The full (not lite) Flash models by name. Each has its own free allowance, so a good model is nearly always available."""
+    if not _flash:
+        try:
+            r = requests.get("https://generativelanguage.googleapis.com/v1beta/models", params={"key": key, "pageSize": 300}, timeout=30)
+            names = [m["name"].split("/")[-1] for m in r.json().get("models", [])]
+            _flash.extend(sorted((n for n in names if re.fullmatch(r"gemini-\d+(\.\d+)?-flash(-preview)?", n)),
+                                 key=lambda n: -float(re.search(r"\d+(\.\d+)?", n).group()))[:3])
+        except Exception:
+            pass
+        _flash.append("gemini-flash-latest")
+    return _flash
+
+
 def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, step="ai", tries=3, images=(), temperature=0.8):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
@@ -23,7 +40,7 @@ def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, st
         body["generationConfig"]["responseMimeType"] = "application/json"
     if search:
         body["tools"] = [{"google_search": {}}]
-    models = list(dict.fromkeys([model or "gemini-flash-latest", "gemini-flash-latest", "gemini-flash-lite-latest",
+    models = list(dict.fromkeys([model or "gemini-flash-latest", "gemini-flash-latest", *newest_flash(key), "gemini-flash-lite-latest",
                                  "gemini-pro-latest"]))
     # Google's "high demand" spikes usually pass in a few minutes: go through all models, wait, then once more
     models = models + ["WAIT"] + models
@@ -48,6 +65,10 @@ def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, st
             use("gemini_calls")
             if r.status_code == 429 or r.status_code >= 500:
                 last = f"{r.status_code} {r.text[:200]}"
+                if "PerDay" in r.text:         # used up for today: waiting cannot help, ask the next model
+                    log(step, f"Gemini {m}: free limit for today reached, trying the next model", "warn")
+                    missing.add(m)
+                    break
                 log(step, f"Gemini busy ({r.status_code}), waiting before retry", "warn")
                 if attempt + 1 < tries:
                     time.sleep(20 * (attempt + 1))
