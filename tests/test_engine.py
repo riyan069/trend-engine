@@ -8,7 +8,7 @@ from pathlib import Path
 os.environ["DATA_DIR"] = tempfile.mkdtemp()
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from engine import ai, captions, edit, evergreen, main, memory, sound, story, util, voice  # noqa: E402
+from engine import ai, captions, edit, evergreen, main, memory, real, sound, story, util, voice  # noqa: E402
 
 
 class Script(unittest.TestCase):
@@ -81,6 +81,36 @@ class State(unittest.TestCase):
 
     def test_trend_without_topic_is_ignored(self):
         self.assertIn('c.get("topic")]', Path(main.__file__).read_text(encoding="utf-8"))
+
+
+class RealClips(unittest.TestCase):
+    def test_only_footage_we_may_use(self):
+        ok = real.usable
+        self.assertEqual(ok("Tornado near road", "", "CC BY 4.0", "someone", 20), "")
+        self.assertEqual(ok("Tornado near road", "", "Public domain", "National Weather Service", 20), "")
+        self.assertEqual(ok("Tornado near road", "", "Public domain", "unknown", 20), "not sure it is really free")
+        self.assertEqual(ok("Tornado near road", "", "All rights reserved", "TV", 20), "licence")
+        self.assertEqual(ok("Ring camera video of a tornado", "", "CC0", "x", 20), "not a real event")
+        self.assertEqual(ok("Speech of the president", "", "CC0", "x", 20), "politics")
+
+    def test_a_shot_never_runs_past_the_clip(self):
+        clip = {"secs": 5.2}
+        for start in (0, 3, 5):
+            for speed in (1, .5):
+                for length in (1.5, 4, 9):
+                    a, v = real.plan_shot(clip, start, speed, length)
+                    self.assertGreaterEqual(a, 0)
+                    self.assertLessEqual(a + length * v, 5.2)
+
+    def test_script_must_follow_the_footage(self):
+        clips = [{"id": "a", "secs": 10}]
+        sc = [{"clip": "a", "start": i, "narration": "একটা দুটো তিনটে চারটে পাঁচটা ছয়টা সাতটা আটটা"} for i in range(8)]
+        self.assertEqual(real.check({"scenes": sc}, clips), [])
+        sc[4] = {"clip": "b", "start": 1, "narration": "Tornado এলো"}
+        sc[6] = {**sc[6], "start": 44}
+        found = " ".join(real.check({"scenes": sc}, clips))
+        for word in ("clip id b", "scene 7", "Tornado"):
+            self.assertIn(word, found)
 
 
 if __name__ == "__main__":
