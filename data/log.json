@@ -1,71 +1,5 @@
 [
  {
-  "t": "2026-12-25T13:34:25+00:00",
-  "run": "51792299982",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-25T13:35:05+00:00",
-  "run": "51792299982",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-25T13:35:06+00:00",
-  "run": "51792299982",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4547 tokens in, 180 out"
- },
- {
-  "t": "2026-12-25T13:35:06+00:00",
-  "run": "51792299982",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 350,
-    "Wikimedia Commons": 7
-   },
-   "approved": {
-    "0": [
-     "pb207436",
-     "pb1670",
-     "pb11720",
-     "pb75329"
-    ],
-    "1": [
-     "pb164381",
-     "pb385618",
-     "pb286879",
-     "pb180"
-    ],
-    "2": [
-     "pb1360",
-     "pb174003",
-     "pb202987",
-     "pb38084"
-    ],
-    "3": [
-     "pb203251",
-     "pb126558",
-     "pb122389",
-     "pb203252"
-    ],
-    "4": [
-     "pb1823",
-     "pb320",
-     "pb197970",
-     "pb145631"
-    ]
-   }
-  }
- },
- {
   "t": "2026-12-25T13:36:07+00:00",
   "run": "51792299982",
   "step": "images",
@@ -7929,6 +7863,34 @@
  {
   "t": "2026-12-26T16:26:33+00:00",
   "run": "51975105857",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T16:35:32+00:00",
+  "run": "51976168908",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T16:35:32+00:00",
+  "run": "51976168908",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T16:35:33+00:00",
+  "run": "51976168908",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-26T16:35:33+00:00",
+  "run": "51976168908",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
