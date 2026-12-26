@@ -8,8 +8,8 @@ on:
   workflow_dispatch:
     inputs:
       kinds:
-        description: "Which videos: story, evergreen, trend"
-        default: "evergreen trend"
+        description: "Which videos: real, story, evergreen, trend"
+        default: "real"
 
 permissions:
   contents: read
@@ -32,7 +32,7 @@ jobs:
           pip install -q -r requirements.txt
       - name: Make the test videos
         env:
-          KINDS: ${{ inputs.kinds || 'story' }}
+          KINDS: ${{ inputs.kinds || 'real real' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}

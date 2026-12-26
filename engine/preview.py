@@ -25,7 +25,7 @@ def run(wanted):
         util.log("preview", "Voice models offered by Google", models=models(), known=voice.TTS_MODELS)
     except Exception as e:
         util.log("preview", f"Could not list voice models: {type(e).__name__}", "warn")
-    failed = 0
+    failed, done = 0, []
     from .ai import newest_flash
     util.log("preview", "Writing models", models=newest_flash(os.environ.get("GEMINI_API_KEY")))
     for n, source in enumerate(wanted):
@@ -37,6 +37,15 @@ def run(wanted):
                 res = saga.make("story-test", story, ctl)
                 shutil.copy(res["file"], out / f"{n}-story.mp4")
                 shutil.copy(res["cover"], out / f"{n}-story.jpg")
+                continue
+            if source == "real":
+                from . import real
+                name = f"real-test-{n}"
+                subject, script, clips = real.story(ctl, name, done)
+                done.append(subject["subject"])
+                (out / f"{n}-real.json").write_text(json.dumps({"subject": subject, "script": script, "clips": [
+                    {k: str(v) if k in ("file", "small") else v for k, v in c.items()} for c in clips]}, ensure_ascii=False, indent=1), encoding="utf-8")
+                shutil.copy(real.make(name, script, clips, ctl)["file"], out / f"{n}-real.mp4")
                 continue
             pick, script = main.evergreen_story(ctl, videos) if source == "evergreen" else main.trend_story(ctl, videos, None, "short")
             if not pick:
