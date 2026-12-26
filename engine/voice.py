@@ -14,7 +14,7 @@ from .captions import silences
 from .util import log, use
 
 TTS_API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
-TTS_MODELS = ["gemini-2.5-flash-preview-tts", "gemini-2.5-flash-tts", "gemini-2.5-pro-preview-tts"]
+TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts", "gemini-2.5-flash-tts", "gemini-2.5-pro-preview-tts"]
 GEMINI_VOICES = ["Puck", "Kore", "Charon", "Fenrir", "Aoede", "Leda", "Orus", "Zephyr", "Sadachbia", "Achird"]
 
 
@@ -75,8 +75,10 @@ def gemini_tts(text, voice_name, out_wav, model=None):
         if r.status_code == 404 or (r.status_code == 400 and "not supported" in r.text.lower()):
             last = f"{m} unavailable"
             continue
-        if r.status_code == 429:
-            raise QuotaError("Gemini voice daily free limit reached")
+        if r.status_code == 429:           # every voice model has its own free allowance: try the next one
+            last = f"{m} free limit reached"
+            log("voice", last, "warn")
+            continue
         if r.status_code != 200:
             last = f"{r.status_code} {r.text[:200]}"
             continue
@@ -229,7 +231,7 @@ def edge_voice(texts, ctl, d, seed=""):
     return out, voice
 
 
-def make_voice(texts, ctl, d, mood="", seed=""):
+def make_voice(texts, ctl, d, mood="", seed="", story=False):
     """-> ([one sound file per text], name of the voice)"""
     files = None
     if ctl.get("voice_engine", "gemini") == "gemini":
@@ -239,6 +241,14 @@ def make_voice(texts, ctl, d, mood="", seed=""):
             log("voice", f"Natural AI voice not available ({str(e)[:120]}). Using the Microsoft voice instead.", "warn")
     if not files:
         files, voice = edge_voice(texts, ctl, d, seed)
+    if story:                              # a story needs its silences: only the edges are trimmed
+        out = []
+        for i, f in enumerate(files):
+            t = d / f"a{i:03d}.wav"
+            _run(["ffmpeg", "-y", "-i", str(f), "-af", "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,"
+                  "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,apad=pad_dur=0.42", "-ar", "44100", "-ac", "1", str(t)])
+            out.append(t)
+        return out, voice
     files, speed = tighten(files, texts, d)
     log("voice", f"Voice tightened: {sum(duration(f) for f in files):.1f} seconds, speed x{speed:.2f}")
     return files, voice
