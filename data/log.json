@@ -1,273 +1,5 @@
 [
  {
-  "t": "2026-12-25T09:06:19+00:00",
-  "run": "51758593340",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-25T09:06:21+00:00",
-  "run": "51758593340",
-  "step": "footage",
-  "level": "info",
-  "msg": "Found 1 free-licensed clips of Karan Johar on Wikimedia Commons"
- },
- {
-  "t": "2026-12-25T09:06:23+00:00",
-  "run": "51758593340",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-25T09:06:33+00:00",
-  "run": "51758593340",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T09:06:53+00:00",
-  "run": "51758593340",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-25T09:07:35+00:00",
-  "run": "51758593340",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T09:07:36+00:00",
-  "run": "51758593340",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4673 tokens in, 179 out"
- },
- {
-  "t": "2026-12-25T09:07:36+00:00",
-  "run": "51758593340",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 250
-   },
-   "approved": {
-    "0": [
-     "pb1985",
-     "pb162047",
-     "pb254922",
-     "pb198901"
-    ],
-    "1": [
-     "wc59749427",
-     "pb649",
-     "pb5130",
-     "pb992"
-    ],
-    "2": [
-     "pb198901",
-     "pb198890",
-     "pb1985",
-     "pb162047"
-    ],
-    "3": [
-     "pb198890",
-     "pb198901",
-     "pb1985",
-     "pb103269"
-    ],
-    "4": [
-     "pb202987",
-     "pb38084",
-     "pb174003",
-     "pb736"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-25T09:08:07+00:00",
-  "run": "51758593340",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:CarryMinati promoting Playground.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-25T09:08:48+00:00",
-  "run": "51758593340",
-  "step": "images",
-  "level": "warn",
-  "msg": "Wikimedia is busy, skipped photo File:CarryMinati promoting Playground in 2024.jpg"
- },
- {
-  "t": "2026-12-25T09:08:50+00:00",
-  "run": "51758593340",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-25T09:09:21+00:00",
-  "run": "51758593340",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Karan Johar filmfare.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-25T09:09:55+00:00",
-  "run": "51758593340",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Karan Johar filmfare.jpg: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discus"
- },
- {
-  "t": "2026-12-25T09:10:35+00:00",
-  "run": "51758593340",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Karan Johar filmfare.jpg: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discus"
- },
- {
-  "t": "2026-12-25T09:10:39+00:00",
-  "run": "51758593340",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (30s so far, 2 video clips, 3 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-25T09:10:49+00:00",
-  "run": "51758593340",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 30.1s"
- },
- {
-  "t": "2026-12-25T09:10:50+00:00",
-  "run": "51758593340",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 30 seconds, 5.4 MB"
- },
- {
-  "t": "2026-12-25T09:11:03+00:00",
-  "run": "51758593340",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-25T10:00:00+00:00"
- },
- {
-  "t": "2026-12-25T09:11:03+00:00",
-  "run": "51758593340",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T09:19:55+00:00",
-  "run": "51761862499",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T09:19:55+00:00",
-  "run": "51761862499",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T09:19:55+00:00",
-  "run": "51761862499",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 39 recent videos: 9,603 views in total"
- },
- {
-  "t": "2026-12-25T09:19:55+00:00",
-  "run": "51761862499",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-25T09:19:55+00:00",
-  "run": "51761862499",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T09:28:47+00:00",
-  "run": "51763005258",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T09:28:47+00:00",
-  "run": "51763005258",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T09:28:47+00:00",
-  "run": "51763005258",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-25T09:28:47+00:00",
-  "run": "51763005258",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T09:37:24+00:00",
-  "run": "51764146562",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T09:37:24+00:00",
-  "run": "51764146562",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T09:37:25+00:00",
-  "run": "51764146562",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-25T09:37:25+00:00",
-  "run": "51764146562",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-25T09:37:25+00:00",
-  "run": "51764146562",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-25T09:46:19+00:00",
   "run": "51765221156",
   "step": "start",
@@ -7939,6 +7671,347 @@
  {
   "t": "2026-12-26T11:42:15+00:00",
   "run": "51942618770",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T11:51:03+00:00",
+  "run": "51943558970",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T11:51:03+00:00",
+  "run": "51943558970",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T11:51:04+00:00",
+  "run": "51943558970",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-26T11:51:04+00:00",
+  "run": "51943558970",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "sydney sixers vs brisbane heat standings (1,000+)",
+    "বেনাপোল (500+)",
+    "নোটিশ (500+)",
+    "result (500+)",
+    "aston villa vs leeds (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T11:51:04+00:00",
+  "run": "51943558970",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (517,680/h)",
+    "$100 Every Second You Survive 6 Stars (262,215/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (88,759/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (83,082/h)",
+    "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video) (42,616/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T11:51:04+00:00",
+  "run": "51943558970",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (2,330)",
+    "অটল বিহারী বাজপেয়ী (2,210)",
+    "বড়দিন (1,540)",
+    "বুলু ফিল্ম (894)",
+    "বাইক অ্যাম্বুলেন্স দাদা (786)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T11:51:05+00:00",
+  "run": "51943558970",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "sydney sixers vs brisbane heat standings": 2,
+    "বেনাপোল": 10,
+    "নোটিশ": 10,
+    "result": 10,
+    "aston villa vs leeds": 10,
+    "sydney sixers vs brisbane heat": 10,
+    "ভিসা": 10,
+    "roadlife europe truckers": 10,
+    "আন্তরিক": 10,
+    "aaradhya bachchan": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-26T11:57:05+00:00",
+  "run": "51943558970",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-26T11:57:22+00:00",
+  "run": "51943558970",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T11:59:50+00:00",
+  "run": "51943558970",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7796 tokens in, 1651 out"
+ },
+ {
+  "t": "2026-12-26T11:59:50+00:00",
+  "run": "51943558970",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Aston Villa vs Leeds historic football rivalry and drama\" (score 98, trend: aston villa vs leeds)"
+ },
+ {
+  "t": "2026-12-26T11:59:51+00:00",
+  "run": "51943558970",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 12 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Aston Villa vs Leeds United Predictions: Tight battle tipped at Villa Park - Goal.com",
+    "Aston Villa v Leeds United - Yahoo Sports",
+    "How to watch Aston Villa vs Leeds: live stream Premier League online from anywhere - Tom's Guide",
+    "You can watch Leeds United face Aston Villa streaming live for free today - Here’s how - OregonLive.com",
+    "Aston Villa vs Leeds Confirmed Lineups - WhoScored.com"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T11:59:51+00:00",
+  "run": "51943558970",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Aston Villa vs Leeds historic football rivalry and drama\" for a short video (score 98)",
+  "detail": {
+   "why": "Football match stories and iconic rivalries reliably bring the highest engagement among Bangladeshi male sports viewers.",
+   "audience": "Bangladeshi Premier League football fans and sports lovers (50k+ active community)."
+  }
+ },
+ {
+  "t": "2026-12-26T11:59:51+00:00",
+  "run": "51943558970",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Aston Villa vs Leeds United Predictions: Tight battle tipped at Villa Park - Goal.com (Goal.com, Sat, 26 Dec 2026)\n- Aston Villa v Leeds United - Yahoo Sports (Yahoo Sports, Sat, 26 Dec 2026): Aston Villa v Leeds United &nbsp;&nbsp; Yahoo Sports\n- How to watch Aston Villa vs Leeds: live stream Premier League online from anywhere - Tom's Guide (Tom's Guide, Sat, 26 Dec 2026)\n- You can watch Leeds United face Aston Villa streaming live for free today - Here’s how - OregonLive.com (OregonLive.com, Sat, 26 Dec 2026)\n- Aston Villa vs Leeds Confirmed Lineups - WhoScored.com (WhoScored.com, Sat, 26 Dec 2026)\n- What channel is Aston Villa v Leeds Premier League match on? TV coverage, live stream and kick-off time - Rad"
+  }
+ },
+ {
+  "t": "2026-12-26T11:59:51+00:00",
+  "run": "51943558970",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "aston villa vs leeds united",
+    "aston villa vs leeds",
+    "aston villa vs leeds controversial goal",
+    "aston villa vs leeds 2019",
+    "aston villa vs leeds coca cola cup final",
+    "aston villa vs leeds highlights",
+    "aston villa vs leeds 2-1",
+    "aston villa vs leeds 3-3",
+    "aston villa vs leeds fight",
+    "aston villa vs leeds united 2019",
+    "leeds vs aston villa controversy"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T12:03:37+00:00",
+  "run": "51943558970",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4554 tokens in, 1358 out"
+ },
+ {
+  "t": "2026-12-26T12:03:37+00:00",
+  "run": "51943558970",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Aston Villa vs Leeds দ্বৈরথে এত ড্রামা কেন? 😱"
+  }
+ },
+ {
+  "t": "2026-12-26T12:03:51+00:00",
+  "run": "51943558970",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-26T12:03:53+00:00",
+  "run": "51943558970",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-26T12:03:59+00:00",
+  "run": "51943558970",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T12:04:19+00:00",
+  "run": "51943558970",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T12:05:05+00:00",
+  "run": "51943558970",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T12:05:06+00:00",
+  "run": "51943558970",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4756 tokens in, 157 out"
+ },
+ {
+  "t": "2026-12-26T12:05:06+00:00",
+  "run": "51943558970",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 307
+   },
+   "approved": {
+    "0": [
+     "pb165713",
+     "pb359322",
+     "pb141074"
+    ],
+    "1": [
+     "pb147704",
+     "pb10783",
+     "pb202749"
+    ],
+    "2": [
+     "pb80860",
+     "pb185808",
+     "pb185809"
+    ],
+    "3": [
+     "pb158633",
+     "pb202749",
+     "pb5264"
+    ],
+    "4": [
+     "pb52177",
+     "pb74914",
+     "pb115008"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-26T12:05:30+00:00",
+  "run": "51943558970",
+  "step": "images",
+  "level": "warn",
+  "msg": "Wikipedia photo search failed for 'Marcelo Bielsa': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-26T12:05:30+00:00",
+  "run": "51943558970",
+  "step": "images",
+  "level": "warn",
+  "msg": "Photo search failed for 'Marcelo Bielsa': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-26T12:05:33+00:00",
+  "run": "51943558970",
+  "step": "images",
+  "level": "warn",
+  "msg": "Photo search failed for 'Marcelo Bielsa': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-26T12:05:40+00:00",
+  "run": "51943558970",
+  "step": "images",
+  "level": "warn",
+  "msg": "Photo search failed for 'Marcelo Bielsa': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-26T12:05:54+00:00",
+  "run": "51943558970",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (32s so far, 2 video clips, 3 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-26T12:06:02+00:00",
+  "run": "51943558970",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 31.6s"
+ },
+ {
+  "t": "2026-12-26T12:06:03+00:00",
+  "run": "51943558970",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 32 seconds, 7.5 MB"
+ },
+ {
+  "t": "2026-12-26T12:06:16+00:00",
+  "run": "51943558970",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-26T13:00:00+00:00"
+ },
+ {
+  "t": "2026-12-26T12:06:16+00:00",
+  "run": "51943558970",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
