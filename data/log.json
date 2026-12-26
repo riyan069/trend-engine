@@ -1,68 +1,5 @@
 [
  {
-  "t": "2026-12-25T15:09:09+00:00",
-  "run": "51803024133",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini took too long (ReadTimeout), trying again"
- },
- {
-  "t": "2026-12-25T15:09:19+00:00",
-  "run": "51803024133",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4692 tokens in, 125 out"
- },
- {
-  "t": "2026-12-25T15:09:19+00:00",
-  "run": "51803024133",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 317
-   },
-   "approved": {
-    "0": [
-     "pb189845",
-     "pb110945"
-    ],
-    "1": [
-     "pb189845"
-    ],
-    "2": [
-     "pb189845",
-     "pb202749"
-    ],
-    "3": [
-     "pb1630",
-     "pb141074",
-     "pb158633",
-     "pb239964"
-    ],
-    "4": [
-     "pb189845",
-     "pb202749"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-25T15:09:52+00:00",
-  "run": "51803024133",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:English cricket team 1861.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-25T15:10:22+00:00",
-  "run": "51803024133",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:England 2022 T20 World Cup champions.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
   "t": "2026-12-25T15:11:05+00:00",
   "run": "51803024133",
   "step": "images",
@@ -7798,6 +7735,41 @@
  {
   "t": "2026-12-26T18:39:32+00:00",
   "run": "51991185577",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T18:48:27+00:00",
+  "run": "51992244841",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T18:48:27+00:00",
+  "run": "51992244841",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T18:48:28+00:00",
+  "run": "51992244841",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 48 views in total"
+ },
+ {
+  "t": "2026-12-26T18:48:28+00:00",
+  "run": "51992244841",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-26T18:48:28+00:00",
+  "run": "51992244841",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
