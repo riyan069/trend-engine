@@ -19,7 +19,7 @@ ROW = re.compile(r"^\|\s*(?:\{\{[^}]*\}\}\s*)*'*\[\[([^\]|#]+)(?:\|[^\]]*)?\]\]'
 # not for a family channel, or against our own rules (politics, religion, tragedies)
 UNFIT = re.compile(r"sex|penis|vagina|breast|genital|masturbat|orgasm|erotic|porn|nud(e|ity)|prostitut|rape|fetish|condom|"
                    r"castrat|testic|scrotum|fart|flatul|feces|faeces|excrement|toilet|urin|butt\b|fuck|shit|"
-                   r"suicid|murder|kill(ed|er|ing)?\b|attack|prison|assault|crime|massacre|genocide|holocaust|nazi|hitler|terror|bomb|execut|slave|cannibal|"
+                   r"suicid|murder|\bkill(ed|er|ing|s)?\b|attack|prison|assault|crime|massacre|genocide|holocaust|nazi|hitler|terror|bomb|execut|slave|cannibal|"
                    r"corpse|human sacrifice|president|minister|politic|election|parliament|war\b|army|military|"
                    r"jesus|christ|allah|muhammad|prophet|islam|muslim|hindu|jew|church|pope|bible|quran|god\b|racis|"
                    r"drug|cocaine|heroin|marijuana|cannabis|alcohol|beer|wine|whisky|dwarf", re.I)
