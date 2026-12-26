@@ -1,6 +1,7 @@
 """Shared helpers: state files, control settings, logging and usage (credits) tracking."""
 import json
 import os
+import re
 import time
 import datetime as dt
 from pathlib import Path
@@ -91,12 +92,20 @@ def parse_iso(s):
 _events = []
 
 
+def scrub(text):
+    """The log is public: remove any API key that an error message (for example a failed web address) may contain."""
+    for k, v in os.environ.items():
+        if len(v) >= 12 and re.search(r"KEY|TOKEN|SECRET", k):
+            text = text.replace(v, "***")
+    return text
+
+
 def log(step, msg, level="info", **detail):
-    ev = {"t": iso(), "run": RUN_ID, "step": step, "level": level, "msg": msg}
+    ev = {"t": iso(), "run": RUN_ID, "step": step, "level": level, "msg": scrub(str(msg))}
     if detail:
-        ev["detail"] = detail
+        ev["detail"] = json.loads(scrub(json.dumps(detail, ensure_ascii=False, default=str)))
     _events.append(ev)
-    line = f"[{level.upper():5}] {step}: {msg}" + (f" {detail}" if detail else "")
+    line = f"[{level.upper():5}] {step}: {ev['msg']}" + (f" {ev['detail']}" if detail else "")
     try:
         print(line, flush=True)
     except UnicodeEncodeError:
