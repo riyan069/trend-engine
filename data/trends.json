@@ -1,360 +1,357 @@
 {
- "time": "2026-12-25T14:57:22+00:00",
- "run": "51803024133",
- "summary": "Entertainment, gaming, and seasonal festival trends are dominating viewer curiosity in Bangladesh right now. We are selecting high-performing non-political niches with strong search intent to capture maximum audience engagement.",
+ "time": "2026-12-26T08:15:02+00:00",
+ "run": "51919229967",
+ "summary": "Sports records and entertainment releases are dominating non-political audience interest across Bangladesh today. Viewers are actively seeking cricket oddity stories, local pop culture developments, and inspiring real-life human feats.",
  "google_trends": [
   {
-   "title": "বিমানবন্দর",
+   "title": "সংবাদ",
+   "searches": 5000,
+   "news": [
+    "রাজশাহী শহর রক্ষা বাঁধ সংস্কার ও সম্প্রসারণে সম্ভাব্যতা যাচাইয়ের নির্দেশ প্রতিমন্ত্রীর",
+    "শেখ হাসিনার ফেরার ঘোষণা: বেনাপোল সীমান্ত ও গোপালগঞ্জে পরিস্থিতি কী?"
+   ],
+   "started": "2026-12-26T05:20:00+00:00"
+  },
+  {
+   "title": "south africa vs england",
+   "searches": 2000,
+   "news": [
+    "SA vs ENG 2026/27, SA vs ENG 2nd Test Match Preview - Can upbeat England breach South Africa's fortress?",
+    "Bavuma urges grit as Proteas fight to save England series"
+   ],
+   "started": "2026-12-26T08:00:00+00:00"
+  },
+  {
+   "title": "৬ জানুয়ারি",
+   "searches": 2000,
+   "news": [
+    "৬ জানুয়ারি কি সরকারি ছুটি, যা জানা গেল",
+    "আগামী ৫ জানুয়ারি শবে মেরাজ, ছুটি নিয়ে যা জানা গেল"
+   ],
+   "started": "2026-12-26T05:30:00+00:00"
+  },
+  {
+   "title": "মোরশেদুল ইসলাম",
    "searches": 200,
    "news": [
-    "শাহজালালে সোয়াট মোতায়েন, প্রস্তুত প্রিজন ভ্যান",
-    "ভারত থেকে আসা ফ্লাইটে বিশেষ নজর, ৩১ ডিসেম্বর পর্যন্ত সতর্কতা বিমানবন্দরে"
+    "সময় টিভির সাবেক চেয়ারম্যান ও চলচ্চিত্র নির্মাতা মোরশেদুল ইসলাম গ্রেপ্তার",
+    "সময় টিভির সাবেক চেয়ারম্যান মোরশেদুল গ্রেফতার"
    ],
-   "started": "2026-12-25T14:10:00+00:00"
+   "started": "2026-12-26T07:40:00+00:00"
   },
   {
-   "title": "nusrat faria",
+   "title": "তাপমাত্রা",
    "searches": 200,
    "news": [
-    "Nusrat Faria opens up about her Bangkok trip and rumours of being offloaded",
-    "Nusrat Faria barred from flying to Bangkok from Shahjalal Airport"
+    "তাপমাত্রা আরও বাড়ল! বড়দিনের পরও শীতের দেখা নেই কলকাতায়, পারদ আবার নামবে কবে থেকে? রইল পূর্বাভাস",
+    "Weather Update: বাধা পশ্চিমি ঝঞ্ঝা, বড়দিনে কলকাতায় সর্বনিম্ন তাপমাত্রা স্বাভাবিকের"
    ],
-   "started": "2026-12-25T13:40:00+00:00"
+   "started": "2026-12-26T06:40:00+00:00"
   },
   {
-   "title": "jumanji open world",
+   "title": "গুরুত্বপূর্ণ",
    "searches": 200,
-   "news": [
-    "UK-Ireland box office preview: ‘Jumanji’, ‘Angry Birds’ challenge ‘Dunesday’ at Christmas",
-    "‘Jumanji: Open World’ Review: Snipe Hunt of a Safari"
-   ],
-   "started": "2026-12-25T13:00:00+00:00"
+   "news": [],
+   "started": "2026-12-26T05:50:00+00:00"
   },
   {
-   "title": "england cricket team",
-   "searches": 200,
-   "news": [
-    "England enter Boxing Day Test match against South Africa eyeing series victory after 'year of complete convulsion'",
-    "England’s Wanderers win shows power of active coaching and an evolution of Bazball | Simon Burnton"
-   ],
-   "started": "2026-12-25T12:20:00+00:00"
-  },
-  {
-   "title": "বড়দিন",
-   "searches": 200,
-   "news": [
-    "বড়দিনে পৃথিবী সাজে কত রঙে, দেখুন ১২টি ছবি",
-    "আলোয় বর্ণিল গির্জা, বড়দিনের আনুষ্ঠানিকতা শুরুর অপেক্ষা"
-   ],
-   "started": "2026-12-25T12:10:00+00:00"
-  },
-  {
-   "title": "sheikh hasina possible return bangladesh",
+   "title": "j 10ce fighter jets",
    "searches": 100,
    "news": [
-    "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
-    "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return"
+    "China fighter jet deal reflects Bangladesh’s commitment to sovereignty: Rizvi",
+    "Bangladesh buys Rafale-rival J-10CE: What makes this aircraft special?"
    ],
-   "started": "2026-12-25T14:40:00+00:00"
+   "started": "2026-12-26T07:50:00+00:00"
   },
   {
-   "title": "আইএফআইসি ব্যাংক",
+   "title": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল",
    "searches": 100,
    "news": [
-    "হঠাৎ আইএফআইসি ব্যাংকের জরুরি বার্তা",
-    "গ্রাহকদের জন্য জরুরি বার্তা, আইএফআইসি ব্যাংকের তিন সেবা বন্ধ"
+    "দেশে ফেরার নাটক করে আওয়ামী লীগ নেতারা মানুষকে বিভ্রান্ত করছেন",
+    "গোপালগঞ্জে সহিংসতা-নাশকতার বিচার ট্রাইব্যুনালের আওতায় আনা হবে: চিফ প্রসিকিউটর"
    ],
-   "started": "2026-12-25T14:30:00+00:00"
+   "started": "2026-12-26T07:20:00+00:00"
   },
   {
-   "title": "iraq",
+   "title": "ঈশান কিষাণ",
    "searches": 100,
    "news": [
-    "Drone strike disrupts oil pumping in southern Iraq",
-    "Muqtada al-Sadr: Iraq was not a launching pad for attacks on Iran, and the country's oil belongs to Iraq and its people"
+    "অভিষেক হল না, তার আগেই ভারতের জার্সিতে মাঠে নেমে পড়লেন ক্রিকেটার! টি২০ ম‍্যাচে অদ্ভুত ঘটনার নেপথ্যে ঈশান",
+    "চোট নিয়েও লড়াকু ইনিংসে বিশ্বরেকর্ড ঈশানের, পাক তারকাকে টপকে যা বললেন…"
    ],
-   "started": "2026-12-25T13:50:00+00:00"
+   "started": "2026-12-26T05:40:00+00:00"
   },
   {
-   "title": "চীন",
+   "title": "kyle jamieson",
    "searches": 100,
    "news": [
-    "চীন থেকে অত্যাধুনিক যুদ্ধবিমান কিনছে বাংলাদেশ",
-    "স্বাধীনতা, সার্বভৌমত্ব রক্ষা ও বিদেশি হস্তক্ষেপের বিরুদ্ধে বাংলাদেশের পাশে রয়েছে চীন: চীনা ভারপ্রাপ্ত রাষ্ট্রদূত"
+    "Jamieson matches Hadlee with 100th wicket but rain spoils Boxing Day",
+    "Kyle Jamieson matches 45-year-old Richard Hadlee record in Boxing Day Test"
    ],
-   "started": "2026-12-25T13:10:00+00:00"
-  },
-  {
-   "title": "marvel avengers secret wars",
-   "searches": 100,
-   "news": [
-    "RDJ's Secret Wars Tease Reveals Over 75 Heroes That Could Appear in the Avengers: Doomsday Sequel",
-    "Avengers: Doomsday's Robert Downey Jr. Shares Christmas Hero Checklist; Does It Tease Secret Wars Returns?"
-   ],
-   "started": "2026-12-25T12:30:00+00:00"
+   "started": "2026-12-26T05:20:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 137394775,
-   "views_per_hour": 553601,
+   "views": 138894437,
+   "views_per_hour": 523220,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.7
   },
   {
-   "title": "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranbir Kapoor | Alia Bhatt | Vicky Kaushal",
-   "channel": "Bhansali Music",
-   "views": 130228296,
-   "views_per_hour": 354423,
-   "likes_per_1000_views": 2.1,
-   "comments_per_1000_views": 0.2
-  },
-  {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 40938866,
-   "views_per_hour": 288430,
-   "likes_per_1000_views": 8.6,
+   "views": 42454900,
+   "views_per_hour": 266653,
+   "likes_per_1000_views": 8.4,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 16211653,
-   "views_per_hour": 92292,
-   "likes_per_1000_views": 14.9,
+   "views": 16307469,
+   "views_per_hour": 84524,
+   "likes_per_1000_views": 14.8,
    "comments_per_1000_views": 1.0
   },
   {
-   "title": "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13",
-   "channel": "Techno Gamerz",
-   "views": 12211524,
-   "views_per_hour": 82221,
-   "likes_per_1000_views": 21.3,
-   "comments_per_1000_views": 1.3
-  },
-  {
-   "title": "Group Stage Match Day | FFBSL Season 1",
-   "channel": "Garena Free Fire Bangladesh",
-   "views": 1130884,
-   "views_per_hour": 43717,
-   "likes_per_1000_views": 15.7,
-   "comments_per_1000_views": 0.0
+   "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
+   "channel": "Netflix India",
+   "views": 1904011,
+   "views_per_hour": 80287,
+   "likes_per_1000_views": 6.9,
+   "comments_per_1000_views": 0.1
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 992191,
-   "views_per_hour": 39788,
-   "likes_per_1000_views": 7.2,
-   "comments_per_1000_views": 0.4
+   "views": 1733248,
+   "views_per_hour": 41058,
+   "likes_per_1000_views": 6.8,
+   "comments_per_1000_views": 0.3
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 3893725,
-   "views_per_hour": 32753,
-   "likes_per_1000_views": 12.6,
+   "views": 4063049,
+   "views_per_hour": 29840,
+   "likes_per_1000_views": 12.3,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 1579856,
-   "views_per_hour": 31636,
-   "likes_per_1000_views": 9.2,
+   "views": 1786406,
+   "views_per_hour": 26577,
+   "likes_per_1000_views": 8.7,
    "comments_per_1000_views": 0.6
   },
   {
-   "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
-   "channel": "SHUDU HASI FS ",
-   "views": 642545,
-   "views_per_hour": 18298,
-   "likes_per_1000_views": 3.2,
-   "comments_per_1000_views": 0.1
+   "title": "Group Stage Match Day | FFBSL Season 1",
+   "channel": "Garena Free Fire Bangladesh",
+   "views": 1133580,
+   "views_per_hour": 26273,
+   "likes_per_1000_views": 15.7,
+   "comments_per_1000_views": 0.0
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 6733977,
-   "views_per_hour": 17380,
+   "views": 6915846,
+   "views_per_hour": 17088,
    "likes_per_1000_views": 4.8,
    "comments_per_1000_views": 0.1
   },
   {
-   "title": "Triple R Asian League GRAND FINAL Watch Party | 7M Edition",
-   "channel": "Triple R Esports ",
-   "views": 687116,
-   "views_per_hour": 16167,
-   "likes_per_1000_views": 45.0,
-   "comments_per_1000_views": 0.2
+   "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
+   "channel": "SHUDU HASI FS ",
+   "views": 805816,
+   "views_per_hour": 15380,
+   "likes_per_1000_views": 3.1,
+   "comments_per_1000_views": 0.1
   },
   {
-   "title": "TRAILER - Bondhu Amar (বন্ধু আমার) | Nirjon | Prottoy | Arohi | Shanti | Jim | BiggB | Khan’s",
-   "channel": "Club 11 Entertainment",
-   "views": 56094,
-   "views_per_hour": 14320,
-   "likes_per_1000_views": 58.4,
-   "comments_per_1000_views": 3.5
+   "title": "Never Trust SUZY | Suzy Says Horror Game",
+   "channel": "Sokher Gamer",
+   "views": 393803,
+   "views_per_hour": 14218,
+   "likes_per_1000_views": 8.5,
+   "comments_per_1000_views": 1.5
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 4533455,
-   "views_per_hour": 13576,
-   "likes_per_1000_views": 1.4,
+   "views": 4991935,
+   "views_per_hour": 14213,
+   "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 4857815,
-   "views_per_hour": 12636,
+   "views": 5257582,
+   "views_per_hour": 13087,
    "likes_per_1000_views": 3.9,
    "comments_per_1000_views": 0.0
   },
   {
-   "title": "Sheru Bhai Life Simulator Gameplay",
-   "channel": "Sokher Gamer",
-   "views": 3506388,
-   "views_per_hour": 11750,
-   "likes_per_1000_views": 6.2,
-   "comments_per_1000_views": 0.8
+   "title": "Triple R Asian League GRAND FINAL Watch Party | 7M Edition",
+   "channel": "Triple R Esports ",
+   "views": 691378,
+   "views_per_hour": 11565,
+   "likes_per_1000_views": 44.8,
+   "comments_per_1000_views": 0.2
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 1223826,
-   "views_per_hour": 11552,
-   "likes_per_1000_views": 6.9,
+   "views": 1381456,
+   "views_per_hour": 11212,
+   "likes_per_1000_views": 6.8,
    "comments_per_1000_views": 0.2
   },
   {
-   "title": "$১ IRON MAN থেকে $১,০০০,০০০ GOD SAMURAI IRON MAN এ আপগ্রেড ! GTA 5",
-   "channel": "Gamer Bhai",
-   "views": 277104,
-   "views_per_hour": 8815,
-   "likes_per_1000_views": 4.2,
+   "title": "Mohabbat Si Zamana Si (Visualizer Video) | Shahzad Ali | Paras Queen | New Punjabi Song 2027",
+   "channel": "Shahzad Ali",
+   "views": 1539812,
+   "views_per_hour": 9320,
+   "likes_per_1000_views": 9.5,
+   "comments_per_1000_views": 0.1
+  },
+  {
+   "title": "TRAILER - Bondhu Amar (বন্ধু আমার) | Nirjon | Prottoy | Arohi | Shanti | Jim | BiggB | Khan’s",
+   "channel": "Club 11 Entertainment",
+   "views": 183342,
+   "views_per_hour": 8650,
+   "likes_per_1000_views": 32.0,
+   "comments_per_1000_views": 1.9
+  },
+  {
+   "title": "Sheru Bhai কে মেরে দিলো কালো সেরু! তারপর যা ঘটলো.. | Indian Theft Auto Simulator Gameplay",
+   "channel": "Pro Bangla Gamer",
+   "views": 3062979,
+   "views_per_hour": 8045,
+   "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Dakatiya Bashi | Official Trailer | Chorki Original Series | Tasnia Farin | Partho Sheikh | I Rafat",
    "channel": "Chorki",
-   "views": 612188,
-   "views_per_hour": 8396,
-   "likes_per_1000_views": 5.5,
-   "comments_per_1000_views": 0.3
+   "views": 704686,
+   "views_per_hour": 7813,
+   "likes_per_1000_views": 5.2,
+   "comments_per_1000_views": 0.2
   },
   {
-   "title": "Sheru Bhai কে মেরে দিলো কালো সেরু! তারপর যা ঘটলো.. | Indian Theft Auto Simulator Gameplay",
-   "channel": "Pro Bangla Gamer",
-   "views": 3001000,
-   "views_per_hour": 8257,
+   "title": "সেরু ভাইয়ের ছেলেকে পুলিশ জেলখানায় ভরে দিল 🦁🚔 Sheru Bhai Life Simulator Gameplay ",
+   "channel": "PRO BUBAI ",
+   "views": 1787855,
+   "views_per_hour": 7572,
    "likes_per_1000_views": 0.0,
-   "comments_per_1000_views": 0.0
+   "comments_per_1000_views": 0.1
   }
  ],
  "candidates": [
   {
-   "trend": "nusrat faria",
-   "topic": "Nusrat Faria's cinematic journey and box-office impact",
-   "angle": "Is Nusrat Faria the most versatile commercial heroine in Dhallywood today or is she typecast? A debate on her box-office hits vs critical roles.",
+   "trend": "ঈশান কিষাণ",
+   "topic": "Ishan Kishan's bizarre substitute fielding incident and comeback world record",
+   "angle": "Explain the bizarre incident where Ishan Kishan took the field in national colors in an unexpected turn of events, alongside his record-breaking heroic knock while battling injury.",
    "best_format": "short",
    "score": 92,
-   "audience": "Bangladeshi film fans and pop-culture enthusiasts (approx. 200k+ potential viewers)",
-   "signals": "Google Trends searches and high YouTube search suggestions for her movies and songs",
-   "why": "High search volume combined with a divisive celebrity debate format drives massive comment engagement.",
+   "audience": "Cricket lovers and youth sports followers in BD (2.5M+ potential reach)",
+   "signals": "Google Trends breakout with 100+ searches, high active YouTube search volume for batting and recent match highlights",
+   "why": "Cricket oddities and comeback stories consistently perform as our channel's highest retention drivers.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "england cricket team",
-   "topic": "England's aggressive Bazball evolution in South Africa",
-   "angle": "How England's ultra-aggressive Test batting style completely redefined modern red-ball cricket and whether it can survive on spinning subcontinental tracks.",
+   "trend": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
+   "topic": "Pritom Hasan's new track '35' and evolution of Bangla electronic pop",
+   "angle": "Did Pritom Hasan and Sanjoy redefine the modern Bangla soundscape with '35'? An engaging breakdown of Pritom's musical evolution and audience verdict on whether it tops his previous hits.",
    "best_format": "short",
-   "score": 100,
-   "audience": "Bangladeshi cricket fanatics who love tactical analyses (approx. 150k+ viewers)",
-   "signals": "Google Trends surge and active Boxing Day Test match news coverage",
-   "why": "Cricket technical breakdowns perform exceptionally well when tied to current global series excitement.",
+   "score": 88,
+   "audience": "Bangladeshi youth, urban music enthusiasts, and pop culture fans (1.5M+ audience)",
+   "signals": "YouTube trending #5 with over 41,000 views per hour and strong local engagement",
+   "why": "Pritom Hasan commands massive organic youth appeal in Bangladesh, making lifestyle/music debates go viral rapidly.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "বড়দিন",
-   "topic": "The global history and colorful traditions of Christmas celebrations",
-   "angle": "Why do we celebrate Christmas on December 25? Uncovering surprising historical facts behind holiday traditions and festive lights.",
+   "trend": "বাইক অ্যাম্বুলেন্স দাদা",
+   "topic": "Karimul Haque: The incredible story of Bike Ambulance Dada",
+   "angle": "How a simple tea garden worker turned his motorcycle into an emergency ambulance and saved over 6,000 lives for free, earning national accolades.",
    "best_format": "short",
    "score": 85,
-   "audience": "General curiosity seekers and holiday-season viewers in Bangladesh",
-   "signals": "High Wikipedia reading views and Google Trends interest on Christmas festivities",
-   "why": "Seasonal cultural curiosities attract broad, family-friendly viewership and high retention.",
+   "audience": "General audience curious about inspiring, emotional human-interest stories (2M+ audience)",
+   "signals": "786 Wikipedia views yesterday, showing a sudden organic curiosity surge in BD",
+   "why": "Real-life heroic oddities and inspiring survival narratives deliver top retention and watch time on Facebook and YouTube Shorts.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "jumanji open world",
-   "topic": "The evolution of the Jumanji franchise into open-world cinematic storytelling",
-   "angle": "Jumanji: Open World vs classic adventure films: Can modern CGI and survival tropes recreate the magic of the original board game terror?",
+   "trend": "TRAILER - Bondhu Amar (বন্ধু আমার) | Nirjon | Prottoy | Arohi | Shanti | Jim | BiggB | Khan’s",
+   "topic": "Bangladeshi content creator ensemble cast in web drama 'Bondhu Amar'",
+   "angle": "Can top YouTube content creators successfully transition to mainstream web drama acting? An analytical review comparing creator-led fiction vs traditional TV actors.",
    "best_format": "short",
-   "score": 82,
-   "audience": "Hollywood movie fans and gamers in Bangladesh",
-   "signals": "Google Trends regional search spike and international box-office preview news",
-   "why": "Global blockbuster movie discussions tap directly into youth entertainment interests.",
+   "score": 83,
+   "audience": "Teens and young adults who follow BD YouTuber collectives (1M+ audience)",
+   "signals": "YouTube trending #17 with an exceptionally high 32 likes per 1000 views, indicating heavy fanbase loyalty",
+   "why": "Engaging youth drama debates tap into ready-made fan communities who passionately comment and share.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "marvel avengers secret wars",
-   "topic": "The massive multiverse lineup in Marvel's upcoming Avengers sequels",
-   "angle": "Over 75 heroes in Secret Wars: Will Robert Downey Jr. and the multiverse return overload ruin the plot or create the ultimate cinematic spectacle?",
+   "trend": "kyle jamieson",
+   "topic": "Kyle Jamieson equaling Richard Hadlee's 45-year-old Test milestone",
+   "angle": "How towering Kiwi pacer Kyle Jamieson bounced back from career-threatening back surgeries to equal legendary Richard Hadlee's historic 100-wicket record in Boxing Day Test history.",
    "best_format": "short",
    "score": 79,
-   "audience": "Marvel cinematic universe fans and geek culture followers",
-   "signals": "Google Trends continuous interest and recent casting tease news updates",
-   "why": "Superhero franchise debates generate passionate fan theories and high comment rates.",
+   "audience": "Pace bowling fans and Test cricket purists (800K+ audience)",
+   "signals": "Google Trends breakout and international sports coverage",
+   "why": "Pace bowling records and mechanical redemption arcs resonate well with cricket-loving demographics in Bangladesh.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "পরীমনি",
-   "topic": "Pori Moni's cinematic evolution and most talked-about silver screen moments",
-   "angle": "Looking back at Pori Moni's most iconic film performances and her journey in Bangladeshi commercial cinema.",
-   "best_format": "long",
-   "score": 74,
-   "audience": "Bangladeshi cinema followers and lifestyle audience",
-   "signals": "Consistently high Wikipedia reading stats showing enduring public curiosity",
-   "why": "Strong organic Wikipedia search volume proves sustained interest in popular Bangladeshi film stars.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "আইএফআইসি ব্যাংক",
-   "topic": "Understanding digital banking safety and automated financial services in Bangladesh",
-   "angle": "How modern core banking apps and automated customer services work behind the scenes to secure everyday transactions.",
+   "trend": "Dakatiya Bashi | Official Trailer | Chorki Original Series | Tasnia Farin | Partho Sheikh | I Rafat",
+   "topic": "Tasnia Farin's dark thriller transformation in 'Dakatiya Bashi'",
+   "angle": "Is Tasnia Farin becoming the ultimate thriller queen of Bangladeshi OTT? A breakdown of her gritty new role in 'Dakatiya Bashi' compared to her previous hit roles.",
    "best_format": "short",
-   "score": 68,
-   "audience": "Tech-savvy youth and general banking customers",
-   "signals": "Sudden Google Trends search spike regarding bank services and digital updates",
-   "why": "Utility-based informative content answers immediate public curiosity queries safely.",
+   "score": 76,
+   "audience": "Bangla OTT viewers, drama and thriller buffs (700K+ audience)",
+   "signals": "YouTube trending #19 with over 700k views and sustained 7,800 views per hour",
+   "why": "OTT series teasers featuring top-tier Bangladeshi actresses generate strong local buzz and debate over acting performances.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "অটল বিহারী বাজপেয়ী",
-   "topic": "Atal Bihari Vajpayee's renowned mastery of Hindi poetry and public speech",
-   "angle": "Beyond politics: Exploring how Atal Bihari Vajpayee used classical poetry and oratory art to captivate public audiences.",
-   "best_format": "long",
-   "score": 60,
-   "audience": "History buffs and South Asian literature enthusiasts",
-   "signals": "Steady Wikipedia readership data reflecting historical curiosity",
-   "why": "Focuses strictly on literary and oratorical arts while completely avoiding political commentary.",
+   "trend": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
+   "topic": "Dulquer Salmaan's pan-Indian appeal and script selection formula",
+   "angle": "Why Dulquer Salmaan rarely gives a flop: Analyzing how his diverse multi-lingual project choices set him apart from conventional commercial superstars.",
+   "best_format": "short",
+   "score": 74,
+   "audience": "South Indian cinema followers and Pan-India movie lovers in Bangladesh (1M+ audience)",
+   "signals": "YouTube trending #4 pulling over 80,000 views per hour",
+   "why": "South Indian cinema has a passionate following in Bangladesh, and star comparison debates ignite comment section interactions.",
    "risk": "high",
    "from_trends": true,
    "skipped": "political"
+  },
+  {
+   "trend": "ঘোড়া",
+   "topic": "Mind-blowing biological secrets and sleep mechanics of horses",
+   "angle": "How horses can sleep standing up without falling, sprint at 70 km/h, and why they can never breathe through their mouth: 4 shocking facts about horses.",
+   "best_format": "short",
+   "score": 71,
+   "audience": "General knowledge seekers, students, and animal lovers (1.2M+ audience)",
+   "signals": "Steady organic curiosity spike on Bangla Wikipedia with 341 views",
+   "why": "Oddity and animal biology explainers are completely safe, evergreen, and boast high completion rates when paced fast.",
+   "risk": "low",
+   "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "England's aggressive Bazball evolution in South Africa"
+ "chosen": "Ishan Kishan's bizarre substitute fielding incident and comeback world record"
 }
