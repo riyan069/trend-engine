@@ -197,3 +197,14 @@ def search_demand(terms, region="BD"):
         log("trends", f"Checked YouTube search demand for {len(out)} trends",
             searched={k: len(v) for k, v in list(out.items())[:12]})
     return out
+
+
+def wiki_find(name):
+    """English Wikipedia articles whose title really matches `name` (Google Trends terms, people, clubs, films)."""
+    try:
+        r = requests.get("https://en.wikipedia.org/w/api.php", timeout=20, headers={"User-Agent": "trend-engine/1.0 (automated)"},
+                         params={"action": "query", "format": "json", "list": "search", "srsearch": name[:120], "srlimit": 3})
+        words = {w for w in re.findall(r"\w{4,}", name.lower())}
+        return [x["title"] for x in r.json()["query"]["search"] if words & set(re.findall(r"\w{4,}", x["title"].lower()))][:1]
+    except Exception:
+        return []
