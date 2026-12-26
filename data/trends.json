@@ -1,358 +1,277 @@
 {
- "time": "2026-12-26T11:59:50+00:00",
- "run": "51943558970",
- "summary": "Sports rivalries and viral Bangladeshi entertainment trailers are driving high digital curiosity alongside strange real-life human interest stories. Viewers are actively seeking breakdowns of pop culture phenomena, cricket oddities, and practical facts that touch their everyday lives.",
+ "time": "2026-12-26T13:28:58+00:00",
+ "run": "51954208803",
+ "summary": "Curated high-potential YouTube Shorts ideas based on recent non-political news stories concerning creators, tech, and achievements relevant to Bangladeshi youth.",
  "google_trends": [
   {
-   "title": "sydney sixers vs brisbane heat standings",
-   "searches": 1000,
+   "title": "sheffield united vs middlesbrough",
+   "searches": 2000,
    "news": [
-    "BBL16 Match Predictions: Sydney Sixers vs Brisbane Heat & Perth Scorchers vs Melbourne Stars – December 26",
-    "Big Bash League 2026-27 LIVE: Sydney Sixers vs Brisbane Heat - cricket score & commentary"
+    "Preview: Sheffield United vs Middlesbrough - prediction, team news, lineups",
+    "Blades v Boro - confirmed teams"
    ],
-   "started": "2026-12-26T11:00:00+00:00"
+   "started": "2026-12-26T11:50:00+00:00"
   },
   {
-   "title": "বেনাপোল",
+   "title": "গ্রেফতার",
+   "searches": 2000,
+   "news": [
+    "ঢাকায় বিমান থেকে নামতেই গ্রেফতার হাসিনার দলের তিন নেতা! শুক্রবার রাতের উড়ানে যান কলকাতা থেকে",
+    "কলকাতা থেকে বিমানে ঢাকায় আসা কার্যক্রম নিষিদ্ধ আ. লীগের ৩ নেতা গ্রেপ্তার"
+   ],
+   "started": "2026-12-26T11:50:00+00:00"
+  },
+  {
+   "title": "মার্কিন যুক্তরাষ্ট্র",
    "searches": 500,
    "news": [
-    "বেনাপোল থেকে সব পথে বাস-ট্রেন বন্ধ, বিপাকে যাত্রীরা",
-    "ফের বন্ধ গোপালগঞ্জ হয়ে খুলনা-ঢাকা বাস চলাচল"
+    "কিউবার উপকূলে যুক্তরাষ্ট্রের যুদ্ধজাহাজ, বাড়ছে হামলার আশঙ্কা",
+    "কিউবায় সামরিক হামলার ভাবনা ট্রাম্পের, সম্পর্ক ছিন্ন করলো ত্রিনিদাদ ও টোবাগো"
    ],
-   "started": "2026-12-26T11:20:00+00:00"
+   "started": "2026-12-26T12:20:00+00:00"
   },
   {
-   "title": "নোটিশ",
+   "title": "দৈনিক প্রথম আলো",
    "searches": 500,
    "news": [
-    "‘কিং’: পরতে পরতে চমক, ছিলেন শাহরুখপুত্র আরিয়ানও",
-    "প্রথম দিন ১০০ কোটির ব্যবসা করেও ‘জওয়ান’-কে টপকাতে পারল না ‘কিং’"
+    "সাবেক সচিব মোহাম্মদ আসাফউদ্দৌলার মাগফিরাত কামনায় দোয়া আজ",
+    "একুশে পদকপ্রাপ্ত সাবেক সচিব মোহাম্মদ আসাফুদ্দৌলা আর নেই"
    ],
-   "started": "2026-12-26T10:30:00+00:00"
+   "started": "2026-12-26T12:20:00+00:00"
   },
   {
-   "title": "result",
+   "title": "club brugge vs charleroi",
    "searches": 500,
    "news": [
-    "Washington Lottery Mega Millions, Cash Pop results for Dec. 25, 2026",
-    "Hit 5 Jackpot Survives — Washington Lottery Winning Numbers for December 18, 2026: Pick 3 5-6-7, Hit 5 03-10-20-36-37 — Did Your Ticket Win?"
+    "Club Brugge KV vs Charleroi – Prediction, Where to Watch, Kick-off Time and Lineups 26-12",
+    "Club Brugge Faces Charleroi in Belgian Pro League Clash"
    ],
-   "started": "2026-12-26T09:30:00+00:00"
+   "started": "2026-12-26T12:10:00+00:00"
   },
   {
-   "title": "aston villa vs leeds",
+   "title": "জিম্মি",
    "searches": 200,
    "news": [
-    "Aston Villa vs Leeds United Prediction, Betting Tips, Odds & Lineups (26 Dec 2026)",
-    "Daniel Farke makes two changes at Villa due to injury and suspension"
+    "কেএনএফ এর হাতে জিম্মি তিন জনের মুক্তি মেলেনি তিন সপ্তাহেও",
+    "২১ দিনেও ফেরেননি বিজিবি সদস্য, স্বামীকে ফিরে পেতে স্ত্রীর আকুতি"
    ],
-   "started": "2026-12-26T11:40:00+00:00"
+   "started": "2026-12-26T13:20:00+00:00"
   },
   {
-   "title": "sydney sixers vs brisbane heat",
+   "title": "বাংলাদেশ আওয়ামী স্বেচ্ছাসেবক লীগ",
    "searches": 200,
    "news": [
-    "‘Absolute calamity’: Marnus run out in farcical fashion",
-    "BBL16 Match Predictions: Sydney Sixers vs Brisbane Heat & Perth Scorchers vs Melbourne Stars – December 26"
+    "ব্যাপক প্রচারণার পরেও ভারত ও ফ্যাসিস্ট আ. লীগ সমার্থিত গণমঞ্চের ডাকে শাহাবাগে কেউ আসেনি",
+    "‘বাংলাদেশ গণমঞ্চ’র আড়ালে সক্রিয় স্বেচ্ছাসেবক লীগ ও সাবেক ছাত্রলীগ নেতারা!"
    ],
-   "started": "2026-12-26T11:40:00+00:00"
+   "started": "2026-12-26T13:10:00+00:00"
   },
   {
-   "title": "ভিসা",
+   "title": "মাংস",
    "searches": 200,
    "news": [
-    "যুক্তরাষ্ট্রে প্রবেশে স্থায়ী নিষেধাজ্ঞা নিয়ে মার্কিন দূতাবাসের সতর্কতা",
-    "ভিসার অপব্যবহার করলে যুক্তরাষ্ট্রে প্রবেশে স্থায়ী নিষেধাজ্ঞার সতর্কতা"
+    "এক দেশেই আটকে আছে বাংলাদেশের মাংস রপ্তানি",
+    "মুরগির মাংস সেদ্ধ করেও দূর হয় না অ্যান্টিবায়োটিক"
    ],
-   "started": "2026-12-26T11:30:00+00:00"
+   "started": "2026-12-26T12:20:00+00:00"
   },
   {
-   "title": "roadlife europe truckers",
-   "searches": 200,
-   "news": [
-    "RoadLife Europe: Truckers Open Beta: Can a Phone Game Teach Us That Drivers Get Tired?"
-   ],
-   "started": "2026-12-26T10:20:00+00:00"
-  },
-  {
-   "title": "আন্তরিক",
+   "title": "emiliano buendía",
    "searches": 100,
    "news": [
-    "নতুন পে স্কেলে যুক্ত হচ্ছেন ৬ লাখ এমপিওভুক্ত শিক্ষক-কর্মচারী",
-    "আগে শিক্ষানীতি ঠিক হতো ‘বাইরে থেকে’: রিজভী"
+    "Aston Villa’s Emiliano Buendia signs new contract through to 2029",
+    "Aston Villa transfer news: Christmas Day contract renewal for key player"
    ],
-   "started": "2026-12-26T10:40:00+00:00"
+   "started": "2026-12-26T13:20:00+00:00"
   },
   {
-   "title": "aaradhya bachchan",
+   "title": "bolton vs burnley",
    "searches": 100,
    "news": [
-    "Amitabh Bachchan's granddaughter Aaradhya dances to 1974 hit, Shah Rukh Khan's son AbRam recreates DDLJ",
-    "From Aishwarya Rai’s black-on-black set to Kareena Kapoor's golden hour glam: Who wore what to Bollywood's coolest school function"
+    "Current Form - Bolton",
+    "English Premier League live streams from anywhere"
    ],
-   "started": "2026-12-26T09:30:00+00:00"
+   "started": "2026-12-26T13:00:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 139306415,
-   "views_per_hour": 517680,
+   "views": 139454668,
+   "views_per_hour": 515170,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 42701791,
-   "views_per_hour": 262215,
+   "views": 42802577,
+   "views_per_hour": 260278,
    "likes_per_1000_views": 8.4,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
    "channel": "Netflix India",
-   "views": 2427691,
-   "views_per_hour": 88759,
+   "views": 2602355,
+   "views_per_hour": 89890,
    "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 16331393,
-   "views_per_hour": 83082,
+   "views": 16341247,
+   "views_per_hour": 82461,
    "likes_per_1000_views": 14.8,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 1953951,
-   "views_per_hour": 42616,
+   "views": 2019877,
+   "views_per_hour": 42569,
    "likes_per_1000_views": 6.5,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 4137782,
-   "views_per_hour": 29599,
+   "views": 4162048,
+   "views_per_hour": 29435,
    "likes_per_1000_views": 12.2,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 1814183,
-   "views_per_hour": 25605,
-   "likes_per_1000_views": 8.7,
+   "views": 1825248,
+   "views_per_hour": 25193,
+   "likes_per_1000_views": 8.6,
    "comments_per_1000_views": 0.6
   },
   {
    "title": "Group Stage Match Day | FFBSL Season 1",
    "channel": "Garena Free Fire Bangladesh",
-   "views": 1133997,
-   "views_per_hour": 24240,
+   "views": 1134139,
+   "views_per_hour": 23442,
    "likes_per_1000_views": 15.7,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "DON’T SLIP, Don’t Fall - ROBLOX",
    "channel": "Sokher Gamer Pro",
-   "views": 161912,
-   "views_per_hour": 20667,
-   "likes_per_1000_views": 8.1,
+   "views": 182582,
+   "views_per_hour": 19355,
+   "likes_per_1000_views": 7.9,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
    "channel": "T-Series",
-   "views": 6979249,
-   "views_per_hour": 17091,
+   "views": 7003366,
+   "views_per_hour": 17083,
    "likes_per_1000_views": 4.8,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 869392,
-   "views_per_hour": 15516,
+   "views": 889995,
+   "views_per_hour": 15443,
    "likes_per_1000_views": 3.1,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 5163477,
-   "views_per_hour": 14551,
-   "likes_per_1000_views": 1.4,
+   "views": 5226047,
+   "views_per_hour": 14661,
+   "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Never Trust SUZY | Suzy Says Horror Game",
    "channel": "Sokher Gamer",
-   "views": 448914,
-   "views_per_hour": 14327,
-   "likes_per_1000_views": 7.9,
+   "views": 465426,
+   "views_per_hour": 14133,
+   "likes_per_1000_views": 7.8,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 5387419,
-   "views_per_hour": 13290,
+   "views": 5439692,
+   "views_per_hour": 13367,
    "likes_per_1000_views": 3.9,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 1453235,
-   "views_per_hour": 11456,
+   "views": 1478709,
+   "views_per_hour": 11512,
    "likes_per_1000_views": 6.7,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Triple R Asian League GRAND FINAL Watch Party | 7M Edition",
    "channel": "Triple R Esports ",
-   "views": 692435,
-   "views_per_hour": 10919,
+   "views": 692905,
+   "views_per_hour": 10658,
    "likes_per_1000_views": 44.7,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Mr Triple R Is Stuck In A Horror Elevator",
    "channel": "Mr. No Face",
-   "views": 183910,
-   "views_per_hour": 9756,
-   "likes_per_1000_views": 21.2,
-   "comments_per_1000_views": 1.2
+   "views": 201274,
+   "views_per_hour": 9842,
+   "likes_per_1000_views": 20.9,
+   "comments_per_1000_views": 1.1
   },
   {
    "title": "Mohabbat Si Zamana Si (Visualizer Video) | Shahzad Ali | Paras Queen | New Punjabi Song 2027",
    "channel": "Shahzad Ali",
-   "views": 1603999,
-   "views_per_hour": 9499,
-   "likes_per_1000_views": 9.4,
+   "views": 1627834,
+   "views_per_hour": 9550,
+   "likes_per_1000_views": 9.3,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "TRAILER - Bondhu Amar (বন্ধু আমার) | Nirjon | Prottoy | Arohi | Shanti | Jim | BiggB | Khan’s",
    "channel": "Club 11 Entertainment",
-   "views": 212448,
-   "views_per_hour": 8555,
-   "likes_per_1000_views": 29.8,
+   "views": 224874,
+   "views_per_hour": 8508,
+   "likes_per_1000_views": 29.0,
    "comments_per_1000_views": 1.8
   },
   {
    "title": "Dakatiya Bashi | Official Trailer | Chorki Original Series | Tasnia Farin | Partho Sheikh | I Rafat",
    "channel": "Chorki",
-   "views": 728648,
-   "views_per_hour": 7765,
-   "likes_per_1000_views": 5.1,
+   "views": 739261,
+   "views_per_hour": 7746,
+   "likes_per_1000_views": 5.0,
    "comments_per_1000_views": 0.2
   }
  ],
  "candidates": [
   {
-   "trend": "বাইক অ্যাম্বুলেন্স দাদা",
-   "topic": "Karimul Haque's inspiring real-life bike ambulance story",
-   "angle": "How a simple tea-garden worker converted his motorbike into an ambulance and saved over 4,000 lives: the remarkable story of 'Bike Ambulance Dada'.",
+   "trend": "দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন",
+   "topic": "Bangladeshi youth Samin winning the AI contest in Dubai",
+   "angle": "Start with a fast-paced hook: 'কীভাবে দুবাইয়ের বিশ্বমঞ্চে কোডিংয়ে সবাইকে পেছনে ফেলল এক বাংলাদেশি তরুণ?' Show how youth are dominating global tech fields.",
+   "query": "Samin Dubai AI contest",
+   "kind": "achievement",
    "best_format": "short",
-   "score": 88,
-   "audience": "Broad Bangladeshi youth and family audience passionate about unbelievable true stories and inspirational real-life oddities (~100k+ potential).",
-   "signals": "Bangla Wikipedia trend with 786 curious readers yesterday; oddity stories on our channel consistently average 1,000+ views with high retention.",
-   "why": "Human-interest oddities deliver the highest view retention on our channel, and there is almost no concise Bangla explainer Short on his life.",
+   "score": 95,
+   "audience": "Tech enthusiasts, students, and young gamers in Bangladesh",
+   "why": "Massive national pride and inspiration for tech-savvy youth.",
    "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "aston villa vs leeds",
-   "topic": "Aston Villa vs Leeds historic football rivalry and drama",
-   "angle": "From Bielsa's legendary fair-play goal to heated Premier League clashes: why Aston Villa vs Leeds always guarantees pure drama on the pitch.",
-   "best_format": "short",
-   "score": 98,
-   "audience": "Bangladeshi Premier League football fans and sports lovers (50k+ active community).",
-   "signals": "Google Trends Bangladesh breakout and strong YouTube search queries for iconic Villa vs Leeds moments; football content is our top-performing niche (median ~800 views).",
-   "why": "Football match stories and iconic rivalries reliably bring the highest engagement among Bangladeshi male sports viewers.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "TRAILER - Bondhu Amar (বন্ধু আমার) | Nirjon | Prottoy | Arohi | Shanti | Jim | BiggB | Khan’s",
-   "topic": "Bangladeshi YouTube creators transitioning to cinematic drama",
-   "angle": "Can internet comedy creators redefine mainstream Bangladeshi Natok? Analyzing the massive hype behind Prottoy Heron's new project 'Bondhu Amar'. Which era of BD YouTube creator was better?",
-   "best_format": "short",
-   "score": 82,
-   "audience": "Gen-Z and young Bangladeshi social media users following local YouTubers (200k+ potential).",
-   "signals": "YouTube trending video with exceptionally high engagement (29.8 likes and 1.8 comments per 1,000 views).",
-   "why": "Debating whether top social media creators make better actors than traditional stars sparks heavy comment debates.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
-   "topic": "Pritom Hasan's sonic evolution and musical storytelling",
-   "angle": "From wedding dance tracks to experimental synth-pop: how Pritom Hasan became Bangladesh's boldest music producer. Is '35' his most creative project yet?",
-   "best_format": "short",
-   "score": 80,
-   "audience": "Urban BD youth, music enthusiasts, and pop-culture fans (100k+ potential).",
-   "signals": "YouTube trending music video with 42,600+ views per hour and 1.95M total views.",
-   "why": "Pritom Hasan has a fiercely passionate cult following in Bangladesh that loves debating his artistic evolution.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "sydney sixers vs brisbane heat",
-   "topic": "Marnus Labuschagne's comical run-out mix-up in BBL",
-   "angle": "Cricket's funniest running mix-ups: analyzing Marnus Labuschagne's bizarre BBL dismissal and why running between the wickets breaks down in T20 pressure.",
-   "best_format": "short",
-   "score": 90,
-   "audience": "Cricket lovers and casual sports comedy viewers across BD (150k+ reach).",
-   "signals": "Google Trends breakout and active YouTube searches for match highlights following Labuschagne's bizarre run-out.",
-   "why": "On-field sports bloopers and bizarre mix-ups hold strong visual appeal without falling into technical foreign-cricketer analysis.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "Dakatiya Bashi | Official Trailer | Chorki Original Series | Tasnia Farin | Partho Sheikh | I Rafat",
-   "topic": "Tasnia Farin's dramatic shift in Chorki's 'Dakatiya Bashi'",
-   "angle": "Can Tasnia Farin's rustic bandit avatar surpass the historic records set by 'Karagar' and 'Syndicate'? Honest trailer analysis and audience expectations.",
-   "best_format": "short",
-   "score": 75,
-   "audience": "Bangladeshi OTT streaming fans, natok and movie enthusiasts (80k+ viewers).",
-   "signals": "Rapidly climbing on YouTube trending with over 720k views and solid engagement.",
-   "why": "Chorki original thriller breakdowns generate natural audience debates on whether new releases can beat past masterpieces.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "ভিসা",
-   "topic": "Rules and pitfalls behind permanent visa bans",
-   "angle": "3 common document and application mistakes that can lead to permanent international travel bans: what consular warnings actually mean for applicants.",
-   "best_format": "short",
-   "score": 74,
-   "audience": "Study-abroad aspirants, travel seekers, and young professionals in BD (200k+ high-interest searchers).",
-   "signals": "Google Trends breakout with news on official embassy advisories regarding permanent visa penalties.",
-   "why": "Immigration rules and visa advisory explainers have huge organic search demand in Bangladesh with almost zero non-misleading concise videos.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
-   "topic": "Dulquer Salmaan and the pan-Indian dominance of romance over pure action",
-   "angle": "Are audiences experiencing action fatigue? How South Indian stars like Dulquer Salmaan are reviving deep emotional romance films on global streaming.",
-   "best_format": "short",
-   "score": 42,
-   "audience": "Indian cinema buffs in Bangladesh who actively follow Netflix Hindi releases and South stars (50k+).",
-   "signals": "88,000+ views per hour on YouTube trending for the Hindi trailer.",
-   "why": "Framing the video around whether viewers prefer mindless big-budget action or heartfelt romantic drama invites active audience comments.",
-   "risk": "low",
+   "creator": true,
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Aston Villa vs Leeds historic football rivalry and drama"
+ "chosen": "Bangladeshi youth Samin winning the AI contest in Dubai"
 }

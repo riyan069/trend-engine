@@ -1,293 +1,5 @@
 [
  {
-  "t": "2026-12-25T10:24:07+00:00",
-  "run": "51769645827",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 409
-   },
-   "approved": {
-    "0": [
-     "wc194130377",
-     "pb141074",
-     "wc78855831",
-     "pb158633"
-    ],
-    "1": [
-     "wc194130377",
-     "pb141074",
-     "wc78855831",
-     "pb27070"
-    ],
-    "2": [
-     "wc194130377",
-     "wc78855831",
-     "pb10827",
-     "pb202759"
-    ],
-    "3": [
-     "pb52177",
-     "pb141074",
-     "pb147704",
-     "pb10827"
-    ],
-    "4": [
-     "pb141074",
-     "pb158633",
-     "pb52177",
-     "pb10827"
-    ],
-    "5": [
-     "wc194130377",
-     "pb165713",
-     "pb201011",
-     "pb201013"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-25T10:24:07+00:00",
-  "run": "51769645827",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-25T10:24:16+00:00",
-  "run": "51769645827",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-25T10:24:21+00:00",
-  "run": "51769645827",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-25T10:24:21+00:00",
-  "run": "51769645827",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-25T10:24:53+00:00",
-  "run": "51769645827",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Brazil vs Serbia WC2022 Raphinha and Pavlovic (cropped).jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-25T10:25:16+00:00",
-  "run": "51769645827",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (40s so far, 1 video clips, 4 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-25T10:25:16+00:00",
-  "run": "51769645827",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-25T10:25:26+00:00",
-  "run": "51769645827",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (50s so far, 2 video clips, 4 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-25T10:25:40+00:00",
-  "run": "51769645827",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 49.8s"
- },
- {
-  "t": "2026-12-25T10:25:40+00:00",
-  "run": "51769645827",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 50 seconds, 26.5 MB"
- },
- {
-  "t": "2026-12-25T10:25:44+00:00",
-  "run": "51769645827",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-25T11:30:00+00:00"
- },
- {
-  "t": "2026-12-25T10:25:44+00:00",
-  "run": "51769645827",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T10:34:33+00:00",
-  "run": "51771245315",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T10:34:33+00:00",
-  "run": "51771245315",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T10:34:33+00:00",
-  "run": "51771245315",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 6 recent videos: 596 views in total"
- },
- {
-  "t": "2026-12-25T10:34:33+00:00",
-  "run": "51771245315",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-25T10:34:33+00:00",
-  "run": "51771245315",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T10:43:22+00:00",
-  "run": "51772303116",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T10:43:22+00:00",
-  "run": "51772303116",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T10:43:22+00:00",
-  "run": "51772303116",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 68 views in total"
- },
- {
-  "t": "2026-12-25T10:43:22+00:00",
-  "run": "51772303116",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-25T10:43:22+00:00",
-  "run": "51772303116",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T10:52:05+00:00",
-  "run": "51773356939",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T10:52:05+00:00",
-  "run": "51773356939",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T10:52:05+00:00",
-  "run": "51773356939",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-25T10:52:05+00:00",
-  "run": "51773356939",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T11:00:49+00:00",
-  "run": "51774377164",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T11:00:49+00:00",
-  "run": "51774377164",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T11:00:49+00:00",
-  "run": "51774377164",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-25T11:00:49+00:00",
-  "run": "51774377164",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T11:09:39+00:00",
-  "run": "51775512070",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T11:09:39+00:00",
-  "run": "51775512070",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T11:09:39+00:00",
-  "run": "51775512070",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-25T11:09:39+00:00",
-  "run": "51775512070",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-25T11:18:26+00:00",
   "run": "51776612901",
   "step": "start",
@@ -7931,6 +7643,360 @@
  {
   "t": "2026-12-26T13:18:11+00:00",
   "run": "51953161741",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T13:27:00+00:00",
+  "run": "51954208803",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T13:27:00+00:00",
+  "run": "51954208803",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T13:27:00+00:00",
+  "run": "51954208803",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-26T13:27:00+00:00",
+  "run": "51954208803",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "sheffield united vs middlesbrough (2,000+)",
+    "গ্রেফতার (2,000+)",
+    "মার্কিন যুক্তরাষ্ট্র (500+)",
+    "দৈনিক প্রথম আলো (500+)",
+    "club brugge vs charleroi (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T13:27:00+00:00",
+  "run": "51954208803",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (515,170/h)",
+    "$100 Every Second You Survive 6 Stars (260,278/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (89,890/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (82,461/h)",
+    "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video) (42,569/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T13:27:01+00:00",
+  "run": "51954208803",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (2,330)",
+    "অটল বিহারী বাজপেয়ী (2,210)",
+    "বড়দিন (1,540)",
+    "বুলু ফিল্ম (894)",
+    "বাইক অ্যাম্বুলেন্স দাদা (786)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T13:27:01+00:00",
+  "run": "51954208803",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "sheffield united vs middlesbrough": 4,
+    "গ্রেফতার": 10,
+    "মার্কিন যুক্তরাষ্ট্র": 10,
+    "দৈনিক প্রথম আলো": 7,
+    "club brugge vs charleroi": 4,
+    "জিম্মি": 10,
+    "বাংলাদেশ আওয়ামী স্বেচ্ছাসেবক লীগ": 4,
+    "মাংস": 10,
+    "emiliano buendía": 10,
+    "bolton vs burnley": 5
+   }
+  }
+ },
+ {
+  "t": "2026-12-26T13:27:04+00:00",
+  "run": "51954208803",
+  "step": "research",
+  "level": "warn",
+  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
+ },
+ {
+  "t": "2026-12-26T13:27:05+00:00",
+  "run": "51954208803",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 29 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "আমিরাতে বিগ টিকিট লটারি জিতে স্বপ্নপূরণের পথে বাংলাদেশি গাড়িচালক - bdnews24.com",
+    "আমিরাতে সাড়ে ৮ লাখ টাকার লটারি জিতলেন প্রবাসী বাংলাদেশি - dbcnews.tv",
+    "আরব আমিরাতে লটারি জিতলেন বাংলাদেশি - প্রথম আলো",
+    "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা",
+    "দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন - Ajkalerkhobor",
+    "আমিরাতে লটারিতে ৮ লাখ টাকা জিতলেন বাংলাদেশি গাড়িচালক - Dhaka Mail"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T13:27:10+00:00",
+  "run": "51954208803",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T13:28:10+00:00",
+  "run": "51954208803",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T13:28:52+00:00",
+  "run": "51954208803",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T13:28:58+00:00",
+  "run": "51954208803",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 2930 tokens in, 184 out"
+ },
+ {
+  "t": "2026-12-26T13:28:58+00:00",
+  "run": "51954208803",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Bangladeshi youth Samin winning the AI contest in Dubai\" (score 95, trend: দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন)"
+ },
+ {
+  "t": "2026-12-26T13:28:58+00:00",
+  "run": "51954208803",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Bangladeshi-origin youth wins 1m dirhams at Dubai AI contest - The Financial Express",
+    "Bangladeshi-origin youth Samin wins global AI contest in Dubai - The Country Today",
+    "Bangladeshi-origin youth Samin wins global AI contest in Dubai - The Country Today",
+    "দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন - Ajkalerkhobor",
+    "দুবাইয়ে এআই প্রতিযোগিতায় বাংলাদেশী বংশোদ্ভূত সামিন ইয়াসার প্রথম - Daily Naya Diganta"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T13:28:58+00:00",
+  "run": "51954208803",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Bangladeshi youth Samin winning the AI contest in Dubai\" for a short video (score 95)",
+  "detail": {
+   "why": "Massive national pride and inspiration for tech-savvy youth.",
+   "audience": "Tech enthusiasts, students, and young gamers in Bangladesh"
+  }
+ },
+ {
+  "t": "2026-12-26T13:28:58+00:00",
+  "run": "51954208803",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Bangladeshi-origin youth wins 1m dirhams at Dubai AI contest - The Financial Express (The Financial Express, Sat, 26 Dec 2026)\n- Bangladeshi-origin youth Samin wins global AI contest in Dubai - The Country Today (The Country Today, Thu, 24 Dec 2026)\n- Bangladeshi-origin youth Samin wins global AI contest in Dubai - The Country Today (The Country Today, Thu, 24 Dec 2026)\n- দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন - Ajkalerkhobor (Ajkalerkhobor, Thu, 24 Dec 2026)\n- দুবাইয়ে এআই প্রতিযোগিতায় বাংলাদেশী বংশোদ্ভূত সামিন ইয়াসার প্রথম - Daily Naya Diganta (Daily Naya Diganta, Thu, 24 Dec 2026)\n- ২০ দেশের প্রতিযোগীকে হারিয়ে এআই চ্যাম্পিয়ন বাংলাদেশি সামিন - Jugantor (Jugantor, Thu, 24 Dec 2026)\n- দুব"
+  }
+ },
+ {
+  "t": "2026-12-26T13:28:58+00:00",
+  "run": "51954208803",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "বাংলাদেশ বনাম আরব আমিরাত"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T13:29:03+00:00",
+  "run": "51954208803",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T13:29:27+00:00",
+  "run": "51954208803",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T13:30:44+00:00",
+  "run": "51954208803",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T13:30:47+00:00",
+  "run": "51954208803",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4438 tokens in, 1066 out"
+ },
+ {
+  "t": "2026-12-26T13:30:47+00:00",
+  "run": "51954208803",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 4 scenes",
+  "detail": {
+   "title": "বাংলাদেশ বনাম আরব আমিরাত এআই চ্যাম্পিয়ন সামিন 😱"
+  }
+ },
+ {
+  "t": "2026-12-26T13:31:00+00:00",
+  "run": "51954208803",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-26T13:31:02+00:00",
+  "run": "51954208803",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-26T13:31:04+00:00",
+  "run": "51954208803",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T13:31:24+00:00",
+  "run": "51954208803",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T13:36:53+00:00",
+  "run": "51954208803",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T13:36:54+00:00",
+  "run": "51954208803",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 3763 tokens in, 154 out"
+ },
+ {
+  "t": "2026-12-26T13:36:54+00:00",
+  "run": "51954208803",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 4 of 4 scenes have clips that really fit (64 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 242
+   },
+   "approved": {
+    "0": [
+     "pb1625",
+     "pb1058",
+     "pb3188",
+     "pb10822"
+    ],
+    "1": [
+     "pb177224",
+     "pb177220",
+     "pb176897",
+     "pb31642"
+    ],
+    "2": [
+     "pb172894",
+     "pb174007",
+     "pb172892",
+     "pb50622"
+    ],
+    "3": [
+     "pb1630",
+     "pb1275",
+     "pb326677",
+     "pb187509"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-26T13:37:13+00:00",
+  "run": "51954208803",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 4/4 ready (22s so far, 4 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-26T13:37:22+00:00",
+  "run": "51954208803",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 22.4s"
+ },
+ {
+  "t": "2026-12-26T13:37:22+00:00",
+  "run": "51954208803",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 22 seconds, 7.1 MB"
+ },
+ {
+  "t": "2026-12-26T13:37:25+00:00",
+  "run": "51954208803",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-26T14:30:00+00:00"
+ },
+ {
+  "t": "2026-12-26T13:37:25+00:00",
+  "run": "51954208803",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
