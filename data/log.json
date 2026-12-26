@@ -1,65 +1,5 @@
 [
  {
-  "t": "2026-12-25T14:56:16+00:00",
-  "run": "51803024133",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (553,601/h)",
-    "Love & War | Official Trailer | Sanjay Leela Bhansali | Ranb (354,423/h)",
-    "$100 Every Second You Survive 6 Stars (288,430/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (92,292/h)",
-    "MY NEW CAR COLLECTION | GTA 6 GAMEPLAY #13 (82,221/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T14:56:16+00:00",
-  "run": "51803024133",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "আ. স. ম. আবদুর রব (3,450)",
-    "অটল বিহারী বাজপেয়ী (848)",
-    "পরীমনি (701)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (676)",
-    "বুলু ফিল্ম (644)"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T14:56:17+00:00",
-  "run": "51803024133",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "বিমানবন্দর": 10,
-    "nusrat faria": 10,
-    "jumanji open world": 10,
-    "england cricket team": 10,
-    "বড়দিন": 10,
-    "sheikh hasina possible return bangladesh": 7,
-    "আইএফআইসি ব্যাংক": 10,
-    "iraq": 10,
-    "চীন": 10,
-    "marvel avengers secret wars": 10
-   }
-  }
- },
- {
-  "t": "2026-12-25T14:56:17+00:00",
-  "run": "51803024133",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-25T14:56:37+00:00",
   "run": "51803024133",
   "step": "analyse",
@@ -7865,6 +7805,34 @@
  {
   "t": "2026-12-26T17:54:59+00:00",
   "run": "51985743922",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T18:04:09+00:00",
+  "run": "51986809365",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T18:04:09+00:00",
+  "run": "51986809365",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T18:04:09+00:00",
+  "run": "51986809365",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-26T18:04:09+00:00",
+  "run": "51986809365",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
