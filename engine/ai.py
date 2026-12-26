@@ -1,4 +1,5 @@
 """Google Gemini (free tier) for trend ranking, research and script writing."""
+import base64
 import json
 import os
 import re
@@ -10,11 +11,14 @@ from .util import log, use
 API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 
 
-def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, step="ai", tries=3):
+def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, step="ai", tries=3, images=(), temperature=0.8):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise RuntimeError("GEMINI_API_KEY secret is missing")
-    body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.8}}
+    parts = [{"text": prompt}]
+    for label, jpg in images:            # pictures the AI should look at, each with its name in front
+        parts += [{"text": label}, {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(jpg).decode()}}]
+    body = {"contents": [{"parts": parts}], "generationConfig": {"temperature": temperature}}
     if json_mode:
         body["generationConfig"]["responseMimeType"] = "application/json"
     if search:
@@ -288,6 +292,29 @@ SCENES:
 Return JSON: {{"<scene number>": [chosen clip ids], ...}} with every scene number present."""
     res = gemini(prompt, ctl.get("gemini_model"), step="footage")
     return {int(k): [str(x) for x in v] for k, v in (res or {}).items() if str(k).isdigit() and isinstance(v, list)}
+
+
+def look_at_clips(ctl, topic, scenes, cands, pictures):
+    """The AI looks at a frame of every candidate (not only its tags) and picks what a viewer should see.
+    scenes: {i: sentence}; cands: {i: [{"id", "about", "type"}]}; pictures: {id: jpeg bytes}. -> {i: [ids, best first]}"""
+    shown = [(f"[{x}]", jpg) for x, jpg in pictures.items()]
+    listing = {str(i): {"sentence": scenes[i], "candidates": [
+        f'{c["id"]} ({c["type"]}): {c["about"][:110]}' for c in cands.get(i, []) if c["id"] in pictures]} for i in scenes}
+    prompt = f"""You are the picture editor of a hit YouTube Shorts channel. Video topic: "{topic}".
+Below are the spoken sentences with candidate clips and photos, followed by one frame of every candidate, each with its [id].
+LOOK at each frame. For every sentence choose 3 to 5 candidates, best first, that:
+- show exactly what the sentence says, or the same subject in action (an instant, obvious connection);
+- are striking: close, bright, colourful, full of action, surprising, or a clear real photo of the named subject.
+REJECT: dark or empty frames, blurry or dull shots, office and laptop filler, other people presented as the named person,
+visible text, logos or flags of a DIFFERENT team, company or country than the story's, politicians, soldiers, weapons,
+anything unsuitable for a family. Use a candidate for only one sentence. The first sentence gets the most striking picture.
+If nothing fits a sentence, give it an empty list: a wrong picture is worse than none.
+
+{json.dumps(listing, ensure_ascii=False)}
+
+Return JSON: {{"<sentence number>": ["id", "id"], ...}} with every sentence number present."""
+    res = gemini(prompt, ctl.get("gemini_model"), step="footage", images=shown, temperature=0.3)
+    return {int(k): [str(x).strip("[]") for x in v] for k, v in (res or {}).items() if str(k).isdigit() and isinstance(v, list)}
 
 
 def research(ctl, topic, angle, news_fn=None, query=None):
