@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-25T09:46:19+00:00",
-  "run": "51765221156",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T09:46:19+00:00",
-  "run": "51765221156",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T09:46:20+00:00",
-  "run": "51765221156",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 23 recent videos: 8,419 views in total"
- },
- {
-  "t": "2026-12-25T09:46:20+00:00",
-  "run": "51765221156",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-25T09:46:20+00:00",
-  "run": "51765221156",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-25T09:55:10+00:00",
   "run": "51766319837",
   "step": "start",
@@ -8012,6 +7977,41 @@
  {
   "t": "2026-12-26T12:06:16+00:00",
   "run": "51943558970",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T12:15:09+00:00",
+  "run": "51946173653",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T12:15:09+00:00",
+  "run": "51946173653",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T12:15:09+00:00",
+  "run": "51946173653",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 789 views in total"
+ },
+ {
+  "t": "2026-12-26T12:15:09+00:00",
+  "run": "51946173653",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-26T12:15:10+00:00",
+  "run": "51946173653",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
