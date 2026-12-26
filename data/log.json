@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-25T15:01:05+00:00",
-  "run": "51803024133",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T15:01:45+00:00",
-  "run": "51803024133",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-25T15:01:51+00:00",
-  "run": "51803024133",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4563 tokens in, 1201 out"
- },
- {
-  "t": "2026-12-25T15:01:51+00:00",
-  "run": "51803024133",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "England Cricket Team যেভাবে টেস্ট ক্রিকেটকে বদলে দিল! 😱"
-  }
- },
- {
   "t": "2026-12-25T15:02:02+00:00",
   "run": "51803024133",
   "step": "voice",
@@ -7801,6 +7770,34 @@
  {
   "t": "2026-12-26T18:21:54+00:00",
   "run": "51989041391",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T18:30:43+00:00",
+  "run": "51990110670",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T18:30:43+00:00",
+  "run": "51990110670",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T18:30:43+00:00",
+  "run": "51990110670",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-26T18:30:43+00:00",
+  "run": "51990110670",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
