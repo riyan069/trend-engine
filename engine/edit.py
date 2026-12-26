@@ -148,12 +148,17 @@ def moves(seed):
 
 
 # ---------- sound mix ----------
-def mix(voice, music, fx, out, music_volume=0.30):
-    """Clear, close voice in front; music that steps back while somebody speaks; loudness as YouTube plays it (-14 LUFS)."""
+def mix(voice, music, fx, out, music_volume=0.30, own=None):
+    """Clear, close voice in front; music that steps back while somebody speaks; loudness as YouTube plays it (-14 LUFS).
+    own: the real sound of the clips, quiet under the voice and loud when the voice stops."""
     chain = ("[0:a]highpass=f=80,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3300:t=q:w=1.1:g=3.5,"
              "acompressor=threshold=-21dB:ratio=3.5:attack=6:release=110:makeup=2.2,asplit=2[v][key];"
              f"[1:a]volume={music_volume}[m];[m][key]sidechaincompress=threshold=0.035:ratio=5:attack=15:release=260[duck];"
              "[2:a]volume=0.55[fx];[v][duck][fx]amix=inputs=3:duration=first:normalize=0,"
              "loudnorm=I=-14:TP=-1.5:LRA=9,aresample=44100[a]")
-    run(["ffmpeg", "-y", "-i", str(voice), "-i", str(music), "-i", str(fx), "-filter_complex", chain, "-map", "[a]",
+    if own:
+        chain = (chain.replace("asplit=2[v][key]", "asplit=3[v][key][key2]").replace("[v][duck][fx]amix=inputs=3", "[v][duck][fx][real]amix=inputs=4")
+                 .replace("[2:a]volume=0.55[fx];", "[2:a]volume=0.55[fx];[3:a]volume=0.85[o];"
+                          "[o][key2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=300[real];"))
+    run(["ffmpeg", "-y", "-i", str(voice), "-i", str(music), "-i", str(fx), *(["-i", str(own)] if own else []), "-filter_complex", chain, "-map", "[a]",
          "-ac", "2", "-c:a", "aac", "-b:a", "192k", str(out)])
