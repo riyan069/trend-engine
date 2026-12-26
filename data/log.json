@@ -1,309 +1,5 @@
 [
  {
-  "t": "2026-12-25T08:07:13+00:00",
-  "run": "51752152634",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-    "Gold Price Today on December 24, 2026 - USA Today",
-    "What happened to the gold price in 2026? - Yahoo Finance",
-    "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November - Kitco",
-    "Gold Price Forecast: Gold Struggles as Dow Jones Nears 50,000 - FXEmpire"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T08:07:13+00:00",
-  "run": "51752152634",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Global market fluctuations causing sudden spikes in gold prices\" for a short video (score 88)",
-  "detail": {
-   "why": "Gold price updates consistently attract high organic search volume and everyday consumer interest.",
-   "audience": "General public and households tracking daily commodity rates in Bangladesh."
-  }
- },
- {
-  "t": "2026-12-25T08:07:13+00:00",
-  "run": "51752152634",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com (www.stonex.com, Fri, 25 Dec 2026)\n- Gold Price Today on December 24, 2026 - USA Today (USA Today, Thu, 24 Dec 2026)\n- What happened to the gold price in 2026? - Yahoo Finance (Yahoo Finance, Thu, 24 Dec 2026)\n- Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November - Kitco (Kitco, Wed, 23 Dec 2026)\n- Gold Price Forecast: Gold Struggles as Dow Jones Nears 50,000 - FXEmpire (FXEmpire, Wed, 23 Dec 2026)\n- Banks predict jump in gold price as government deficits rise - The Telegraph (The Telegraph, Thu, 24 Dec 2026)\n- Gold Price Forecast: XAU/USD bulls come for air ahead of critical US PCE inflation d"
-  }
- },
- {
-  "t": "2026-12-25T08:07:13+00:00",
-  "run": "51752152634",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "স্বর্ণের দাম কত",
-    "স্বর্ণের দাম",
-    "স্বর্ণের দাম কত এখন",
-    "স্বর্ণের দাম কত আজকের খবর",
-    "স্বর্ণের দাম কেমন",
-    "স্বর্ণের দাম বর্তমানে কত",
-    "স্বর্ণের দাম কত আজকে",
-    "স্বর্ণের দাম কত টাকা ভরি",
-    "স্বর্ণের দাম কত করে",
-    "স্বর্ণের দাম কত টাকা",
-    "how to tell if news will be positive or negative (forex)",
-    "volume spike trading strategy"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T08:07:15+00:00",
-  "run": "51752152634",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T08:07:40+00:00",
-  "run": "51752152634",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T08:08:25+00:00",
-  "run": "51752152634",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T08:08:29+00:00",
-  "run": "51752152634",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4654 tokens in, 1037 out"
- },
- {
-  "t": "2026-12-25T08:08:29+00:00",
-  "run": "51752152634",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "স্বর্ণের দাম কত ভরি ২ লাখ টাকার বেশি কেন? 😱"
-  }
- },
- {
-  "t": "2026-12-25T08:09:46+00:00",
-  "run": "51752152634",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-25T08:09:49+00:00",
-  "run": "51752152634",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-25T08:10:15+00:00",
-  "run": "51752152634",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T08:10:37+00:00",
-  "run": "51752152634",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T08:11:20+00:00",
-  "run": "51752152634",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T08:11:23+00:00",
-  "run": "51752152634",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 3798 tokens in, 201 out"
- },
- {
-  "t": "2026-12-25T08:11:23+00:00",
-  "run": "51752152634",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 4 of 4 scenes have clips that really fit (64 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 242
-   },
-   "approved": {
-    "0": [
-     "pb165407",
-     "pb175735",
-     "pb173138",
-     "pb90559"
-    ],
-    "1": [
-     "pb3123",
-     "pb3125",
-     "pb3122",
-     "pb11289"
-    ],
-    "2": [
-     "pb204292",
-     "pb88697",
-     "pb31251",
-     "pb166285"
-    ],
-    "3": [
-     "pb88697",
-     "pb5372",
-     "pb204306",
-     "pb31251"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-25T08:11:40+00:00",
-  "run": "51752152634",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 4/4 ready (18s so far, 4 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-25T08:11:48+00:00",
-  "run": "51752152634",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 17.5s"
- },
- {
-  "t": "2026-12-25T08:11:49+00:00",
-  "run": "51752152634",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 18 seconds, 5.4 MB"
- },
- {
-  "t": "2026-12-25T08:11:51+00:00",
-  "run": "51752152634",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-25T08:30:00+00:00"
- },
- {
-  "t": "2026-12-25T08:11:51+00:00",
-  "run": "51752152634",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T08:20:35+00:00",
-  "run": "51754248055",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T08:20:35+00:00",
-  "run": "51754248055",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T08:20:35+00:00",
-  "run": "51754248055",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 83 views in total"
- },
- {
-  "t": "2026-12-25T08:20:35+00:00",
-  "run": "51754248055",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-25T08:20:35+00:00",
-  "run": "51754248055",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T08:29:20+00:00",
-  "run": "51755371225",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T08:29:20+00:00",
-  "run": "51755371225",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T08:29:21+00:00",
-  "run": "51755371225",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-25T08:29:21+00:00",
-  "run": "51755371225",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T08:38:45+00:00",
-  "run": "51756531954",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T08:38:45+00:00",
-  "run": "51756531954",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T08:38:51+00:00",
-  "run": "51756531954",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/SPXcgcc3YGk (public)"
- },
- {
-  "t": "2026-12-25T08:38:54+00:00",
-  "run": "51756531954",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'news'"
- },
- {
   "t": "2026-12-25T08:38:54+00:00",
   "run": "51756531954",
   "step": "upload",
@@ -7965,6 +7661,364 @@
  {
   "t": "2026-12-26T10:31:07+00:00",
   "run": "51934700464",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T10:40:13+00:00",
+  "run": "51935913294",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T10:40:13+00:00",
+  "run": "51935913294",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T10:40:13+00:00",
+  "run": "51935913294",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 25 recent videos: 9,217 views in total"
+ },
+ {
+  "t": "2026-12-26T10:40:14+00:00",
+  "run": "51935913294",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-26T10:40:14+00:00",
+  "run": "51935913294",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-26T10:40:14+00:00",
+  "run": "51935913294",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "south africa vs england (20,000+)",
+    "প্রার্থী (1,000+)",
+    "ফলাফল (500+)",
+    "nico paz (500+)",
+    "নোটিশ (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T10:40:14+00:00",
+  "run": "51935913294",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (519,452/h)",
+    "$100 Every Second You Survive 6 Stars (263,665/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (86,632/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (83,542/h)",
+    "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video) (42,530/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T10:40:15+00:00",
+  "run": "51935913294",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (2,330)",
+    "অটল বিহারী বাজপেয়ী (2,210)",
+    "বড়দিন (1,540)",
+    "বুলু ফিল্ম (894)",
+    "বাইক অ্যাম্বুলেন্স দাদা (786)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T10:40:15+00:00",
+  "run": "51935913294",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "south africa vs england": 10,
+    "প্রার্থী": 10,
+    "ফলাফল": 10,
+    "nico paz": 10,
+    "নোটিশ": 10,
+    "result": 10,
+    "found": 10,
+    "david bedingham": 10,
+    "j 10ce fighter jets": 5,
+    "aaradhya bachchan": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-26T10:40:16+00:00",
+  "run": "51935913294",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T10:40:38+00:00",
+  "run": "51935913294",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T10:43:52+00:00",
+  "run": "51935913294",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7658 tokens in, 1677 out"
+ },
+ {
+  "t": "2026-12-26T10:43:52+00:00",
+  "run": "51935913294",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Star Kid Stage Showdown: Aaradhya Bachchan vs AbRam Khan\" (score 100, trend: aaradhya bachchan)"
+ },
+ {
+  "t": "2026-12-26T10:43:52+00:00",
+  "run": "51935913294",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 16 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Aaradhya Bachchan’s Dance On Rajesh Khanna’s Song ‘Jai Jai Shiv Shankar’ Wins Over The Internet (Watch) - Mashable India",
+    "Aaradhya Bachchan goes retro with 1974 Rajesh Khanna classic at school annual day as fans can’t get enough - IndulgExpress",
+    "Abhishek Bachchan and Aishwarya Rai's daughter Aaradhya dances to Rajesh Khanna's iconic song Jai Jai Shiv Shankar at school annual day | Bollywood - Hindustan Times",
+    "Aaradhya Bachchan school dance watch video: Amitabh Bachchan's granddaughter performs to Rajesh Khanna's 1 - The Economic Times",
+    "Watch Aaradhya Bachchan dance to 1970s hit ‘Jai Jai Shiv Shankar’ at school event - Telegraph India"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T10:43:52+00:00",
+  "run": "51935913294",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Star Kid Stage Showdown: Aaradhya Bachchan vs AbRam Khan\" for a short video (score 100)",
+  "detail": {
+   "why": "Celebrity comparison and star-kid debates trigger high comment engagement without violating policy guidelines.",
+   "audience": "Bollywood fans, pop-culture followers, and general youth in Bangladesh (Broad, ~2M+ potential)"
+  }
+ },
+ {
+  "t": "2026-12-26T10:43:52+00:00",
+  "run": "51935913294",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Aaradhya Bachchan’s Dance On Rajesh Khanna’s Song ‘Jai Jai Shiv Shankar’ Wins Over The Internet (Watch) - Mashable India (Mashable India, Sat, 26 Dec 2026)\n- Aaradhya Bachchan goes retro with 1974 Rajesh Khanna classic at school annual day as fans can’t get enough - IndulgExpress (IndulgExpress, Sat, 26 Dec 2026)\n- Abhishek Bachchan and Aishwarya Rai's daughter Aaradhya dances to Rajesh Khanna's iconic song Jai Jai Shiv Shankar at school annual day | Bollywood - Hindustan Times (Hindustan Times, Sat, 26 Dec 2026)\n- Aaradhya Bachchan school dance watch video: Amitabh Bachchan's granddaughter performs to Rajesh Khanna's 1 - The Economic Times (The Economic Times, Sat, 26 Dec 2026)\n- Watch Aaradhya Bachchan dance "
+  }
+ },
+ {
+  "t": "2026-12-26T10:43:52+00:00",
+  "run": "51935913294",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "aaradhya bachchan",
+    "aaradhya bachchan dance",
+    "aaradhya bachchan in kbc",
+    "aaradhya bachchan amitabh bachchan",
+    "aaradhya bachchan 2026",
+    "aaradhya bachchan new look",
+    "aaradhya bachchan speech",
+    "aaradhya bachchan tiktok",
+    "aaradhya bachchan video",
+    "aaradhya bachchan salman khan"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-26T10:43:53+00:00",
+  "run": "51935913294",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T10:47:38+00:00",
+  "run": "51935913294",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4825 tokens in, 1554 out"
+ },
+ {
+  "t": "2026-12-26T10:47:38+00:00",
+  "run": "51935913294",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "Aaradhya Bachchan Dance যেভাবে মঞ্চ কাঁপাল! 😱"
+  }
+ },
+ {
+  "t": "2026-12-26T10:48:54+00:00",
+  "run": "51935913294",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-26T10:48:58+00:00",
+  "run": "51935913294",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-26T10:55:02+00:00",
+  "run": "51935913294",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-26T10:55:12+00:00",
+  "run": "51935913294",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T10:55:57+00:00",
+  "run": "51935913294",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-26T10:55:58+00:00",
+  "run": "51935913294",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 5361 tokens in, 291 out"
+ },
+ {
+  "t": "2026-12-26T10:55:58+00:00",
+  "run": "51935913294",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 328
+   },
+   "approved": {
+    "0": [
+     "pb48071",
+     "pb29438",
+     "pb123072",
+     "pb82395"
+    ],
+    "1": [
+     "pb197970",
+     "pb320",
+     "pb1630",
+     "pb1275"
+    ],
+    "2": [
+     "pb1670",
+     "pb5154",
+     "pb1630",
+     "pb41823"
+    ],
+    "3": [
+     "pb197970",
+     "pb1275",
+     "pb1630",
+     "pb32936"
+    ],
+    "4": [
+     "pb1630",
+     "pb1275",
+     "pb11832",
+     "pb212951"
+    ],
+    "5": [
+     "pb202987",
+     "pb736",
+     "pb148493",
+     "pb169446"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-26T10:56:29+00:00",
+  "run": "51935913294",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:Shahrukh Khan launches the Tag Heuer Carrera Monaco GP limited edition watch (3).jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-26T10:57:11+00:00",
+  "run": "51935913294",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (23s so far, 0 video clips, 5 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-26T10:57:16+00:00",
+  "run": "51935913294",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (30s so far, 1 video clips, 5 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-26T10:57:25+00:00",
+  "run": "51935913294",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 29.7s"
+ },
+ {
+  "t": "2026-12-26T10:57:26+00:00",
+  "run": "51935913294",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 30 seconds, 6.8 MB"
+ },
+ {
+  "t": "2026-12-26T10:57:30+00:00",
+  "run": "51935913294",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-26T11:30:00+00:00"
+ },
+ {
+  "t": "2026-12-26T10:57:30+00:00",
+  "run": "51935913294",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
