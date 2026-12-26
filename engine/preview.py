@@ -7,7 +7,7 @@ import traceback
 
 os.environ["PREVIEW"] = "1"
 
-from . import main, util, voice  # noqa: E402
+from . import main, memory, util, voice  # noqa: E402
 
 
 def models():
@@ -38,18 +38,12 @@ def run(wanted):
                 shutil.copy(res["file"], out / f"{n}-story.mp4")
                 shutil.copy(res["cover"], out / f"{n}-story.jpg")
                 continue
-            if source == "countdown":
-                from . import real
-                theme, script, clips = real.countdown(ctl, "count-test", items=int(os.environ.get("ITEMS", "6")))
-                (out / f"{n}-countdown.json").write_text(json.dumps({"theme": theme, "script": script, "clips": [
-                    {k: str(v) if k in ("file", "small") else v for k, v in c.items()} for c in clips]}, ensure_ascii=False, indent=1), encoding="utf-8")
-                shutil.copy(real.make("count-test", script, clips, ctl, "long")["file"], out / f"{n}-countdown.mp4")
-                continue
             if source == "real":
                 from . import real
                 name = f"real-test-{n}"
                 subject, script, clips = real.story(ctl, name, done)
                 done.append(subject["subject"])
+                memory.remember(subject["ids"])          # the next test must show something else
                 (out / f"{n}-real.json").write_text(json.dumps({"subject": subject, "script": script, "clips": [
                     {k: str(v) if k in ("file", "small") else v for k, v in c.items()} for c in clips]}, ensure_ascii=False, indent=1), encoding="utf-8")
                 shutil.copy(real.make(name, script, clips, ctl)["file"], out / f"{n}-real.mp4")
