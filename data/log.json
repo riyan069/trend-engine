@@ -1,33 +1,5 @@
 [
  {
-  "t": "2026-12-25T13:36:07+00:00",
-  "run": "51792299982",
-  "step": "images",
-  "level": "warn",
-  "msg": "Wikimedia is busy, skipped photo File:Samay Raina at the premiere of Fateh.jpg"
- },
- {
-  "t": "2026-12-25T13:36:54+00:00",
-  "run": "51792299982",
-  "step": "images",
-  "level": "warn",
-  "msg": "Wikimedia is busy, skipped photo File:Samay Raina at the premiere of Fateh.jpg"
- },
- {
-  "t": "2026-12-25T13:47:35+00:00",
-  "run": "51792299982",
-  "step": "images",
-  "level": "warn",
-  "msg": "Wikimedia is busy, skipped photo File:Samay Raina at the premiere of Fateh.jpg"
- },
- {
-  "t": "2026-12-25T13:47:40+00:00",
-  "run": "51792299982",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (27s so far, 4 video clips, 1 real photos, 0 AI pictures)"
- },
- {
   "t": "2026-12-25T13:47:51+00:00",
   "run": "51792299982",
   "step": "render",
@@ -7891,6 +7863,34 @@
  {
   "t": "2026-12-26T16:35:33+00:00",
   "run": "51976168908",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T16:44:14+00:00",
+  "run": "51977238449",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T16:44:14+00:00",
+  "run": "51977238449",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T16:44:15+00:00",
+  "run": "51977238449",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-26T16:44:15+00:00",
+  "run": "51977238449",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
