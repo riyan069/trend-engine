@@ -33,8 +33,8 @@ def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, st
     if not key:
         raise RuntimeError("GEMINI_API_KEY secret is missing")
     parts = [{"text": prompt}]
-    for label, jpg in images:            # pictures the AI should look at, each with its name in front
-        parts += [{"text": label}, {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(jpg).decode()}}]
+    for label, data, *mime in images:    # pictures (or short videos) the AI should look at, each with its name in front
+        parts += [{"text": label}, {"inlineData": {"mimeType": mime[0] if mime else "image/jpeg", "data": base64.b64encode(data).decode()}}]
     body = {"contents": [{"parts": parts}], "generationConfig": {"temperature": temperature}}
     if json_mode:
         body["generationConfig"]["responseMimeType"] = "application/json"
