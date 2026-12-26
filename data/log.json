@@ -1,103 +1,5 @@
 [
  {
-  "t": "2026-12-25T08:55:27+00:00",
-  "run": "51758593340",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "আ. স. ম. আবদুর রব (3,450)",
-    "অটল বিহারী বাজপেয়ী (848)",
-    "পরীমনি (701)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (676)",
-    "বুলু ফিল্ম (644)"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T08:55:28+00:00",
-  "run": "51758593340",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "বাংলাদেশ রেলপথ": 4,
-    "শাহরুখ খান": 10,
-    "richarlison tottenham": 10,
-    "০৫": 10,
-    "lottery sambad": 10,
-    "ইরান": 10,
-    "elephant": 10,
-    "nasa rover challenge bangladesh team": 4,
-    "qazi touqeer": 10,
-    "thailand vs uzbekistan": 10
-   }
-  }
- },
- {
-  "t": "2026-12-25T08:55:33+00:00",
-  "run": "51758593340",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Creator slot: 30 recent headlines about Bangladeshi creators",
-  "detail": {
-   "headlines": [
-    "আমিরাতে বিগ টিকিট লটারি জিতে স্বপ্নপূরণের পথে বাংলাদেশি গাড়িচালক - bdnews24.com",
-    "ইউটিউবার থেকে সফল উদ্যোক্তা! - bd-pratidin.com",
-    "এবার স্ত্রীসহ বাংলাদেশে আসছেন জনপ্রিয় ইউটিউবার দাউদ কিম - Asia Post",
-    "ঈদে সস্ত্রীক বাংলাদেশে আসছেন দাউদ কিম - Jugantor",
-    "আমিরাতে সাড়ে ৮ লাখ টাকার লটারি জিতলেন প্রবাসী বাংলাদেশি - dbcnews.tv",
-    "আরব আমিরাতে লটারি জিতলেন বাংলাদেশি - প্রথম আলো"
-   ]
-  }
- },
- {
-  "t": "2026-12-25T08:55:40+00:00",
-  "run": "51758593340",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-25T09:01:16+00:00",
-  "run": "51758593340",
-  "step": "creators",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 3042 tokens in, 987 out"
- },
- {
-  "t": "2026-12-25T09:01:16+00:00",
-  "run": "51758593340",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Karan Johar addresses CarryMinati roast video and past legal conflict\" (score 92, trend: ক্যারিমিনাটির বিরুদ্ধে মামলা কেন? ‘কফি উইথ করণ’-এ এত দিন পর বিস্ফোরক ব্যাখ্যা করণের! - Indian Express Bengali)"
- },
- {
-  "t": "2026-12-25T09:01:17+00:00",
-  "run": "51758593340",
-  "step": "research",
-  "level": "warn",
-  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
- },
- {
-  "t": "2026-12-25T09:01:17+00:00",
-  "run": "51758593340",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "‘I will make him live in that court’: Karan Johar explains defamation suit against CarryMinati - The Indian Express",
-    "CarryMinati sued by Karan Johar over ‘Coffee with Jalan’ video mocking filmmaker, Johar says he’ll ‘live i - The Economic Times",
-    "What Was The CarryMinati-Karan Johar Controversy About? Filmmaker Explains Why He Took Legal Action - News18",
-    "Karan Johar threatens fresh legal action if CarryMinati mocks his feminine side again - Telegraph India",
-    "Why did Karan Johar take CarryMinati to court? - Brut"
-   ]
-  }
- },
- {
   "t": "2026-12-25T09:01:17+00:00",
   "run": "51758593340",
   "step": "analyse",
@@ -7998,6 +7900,62 @@
  {
   "t": "2026-12-26T11:24:09+00:00",
   "run": "51940670450",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-26T11:33:17+00:00",
+  "run": "51941615933",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-26T11:33:17+00:00",
+  "run": "51941615933",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-26T11:33:22+00:00",
+  "run": "51941615933",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/_n2BBnthMYA (public)"
+ },
+ {
+  "t": "2026-12-26T11:33:25+00:00",
+  "run": "51941615933",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'entertainment'"
+ },
+ {
+  "t": "2026-12-26T11:33:26+00:00",
+  "run": "51941615933",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-26T11:33:26+00:00",
+  "run": "51941615933",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-26T11:33:26+00:00",
+  "run": "51941615933",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-26T11:33:26+00:00",
+  "run": "51941615933",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
