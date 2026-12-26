@@ -83,6 +83,12 @@ class State(unittest.TestCase):
         self.assertIn('c.get("topic")]', Path(main.__file__).read_text(encoding="utf-8"))
 
 
+class Answers(unittest.TestCase):
+    def test_broken_escapes_do_not_lose_the_video(self):
+        self.assertEqual(ai.parse_json('{"a": "x\\\\u09 y", "b": "\\\\u0995\\\\n"}'.replace("\\\\", "\\")), {"a": "x09 y", "b": "ক\n"})
+        self.assertEqual(ai.parse_json(r'{"a": "c\\d \"q\""}'), {"a": 'c\\d "q"'})
+
+
 class RealClips(unittest.TestCase):
     def test_only_footage_we_may_use(self):
         ok = real.usable

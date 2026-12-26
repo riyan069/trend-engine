@@ -40,10 +40,9 @@ def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, st
         body["generationConfig"]["responseMimeType"] = "application/json"
     if search:
         body["tools"] = [{"google_search": {}}]
-    models = list(dict.fromkeys([model or "gemini-flash-latest", "gemini-flash-latest", *newest_flash(key), "gemini-flash-lite-latest",
-                                 "gemini-pro-latest"]))
+    models = list(dict.fromkeys([model or "gemini-flash-latest", "gemini-flash-latest", *newest_flash(key), "gemini-pro-latest"]))
     # Google's "high demand" spikes usually pass in a few minutes: go through all models, wait, then once more
-    models = models + ["WAIT"] + models
+    models = models + ["WAIT"] + models + ["gemini-flash-lite-latest"]       # the small model writes worst: only when all others fail
     last, missing = None, set()
     for m in models:
         if m in missing:
@@ -98,6 +97,7 @@ def gemini(prompt, model="gemini-flash-latest", json_mode=True, search=False, st
 
 def parse_json(text):
     t = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
+    t = re.sub(r"(?<!\\)\\(?:u(?![0-9a-fA-F]{4})|(?![\"\\/bfnrtu]))", "", t)      # broken escapes such as \\u09 lose a letter, not the video
     try:
         return json.loads(t)
     except json.JSONDecodeError:
