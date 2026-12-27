@@ -1,75 +1,5 @@
 [
  {
-  "t": "2026-12-26T04:21:38+00:00",
-  "run": "51895996660",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T04:21:39+00:00",
-  "run": "51895996660",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 23 recent videos: 8,496 views in total"
- },
- {
-  "t": "2026-12-26T04:21:39+00:00",
-  "run": "51895996660",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-26T04:21:39+00:00",
-  "run": "51895996660",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T04:30:19+00:00",
-  "run": "51896910017",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T04:30:19+00:00",
-  "run": "51896910017",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T04:30:19+00:00",
-  "run": "51896910017",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 643 views in total"
- },
- {
-  "t": "2026-12-26T04:30:20+00:00",
-  "run": "51896910017",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-26T04:30:20+00:00",
-  "run": "51896910017",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-26T04:30:20+00:00",
-  "run": "51896910017",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-26T04:39:26+00:00",
   "run": "51897840071",
   "step": "start",
@@ -7794,6 +7724,80 @@
  {
   "t": "2026-12-27T07:23:24+00:00",
   "run": "52074561317",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T07:32:17+00:00",
+  "run": "52075488564",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T07:32:17+00:00",
+  "run": "52075488564",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T07:32:18+00:00",
+  "run": "52075488564",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 20 views in total"
+ },
+ {
+  "t": "2026-12-27T07:32:19+00:00",
+  "run": "52075488564",
+  "step": "comments",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T07:32:39+00:00",
+  "run": "52075488564",
+  "step": "comments",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T07:33:19+00:00",
+  "run": "52075488564",
+  "step": "comments",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T07:33:20+00:00",
+  "run": "52075488564",
+  "step": "comments",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 425 tokens in, 87 out"
+ },
+ {
+  "t": "2026-12-27T07:33:20+00:00",
+  "run": "52075488564",
+  "step": "comments",
+  "level": "info",
+  "msg": "Read 1 new viewer comments",
+  "detail": {
+   "summary": "Viewers are showing appreciation for the content with positive heart emojis on the video about Bangladesh versus UAE.",
+   "requests": []
+  }
+ },
+ {
+  "t": "2026-12-27T07:33:20+00:00",
+  "run": "52075488564",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-27T07:33:20+00:00",
+  "run": "52075488564",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
