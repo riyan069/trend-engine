@@ -1,57 +1,5 @@
 [
  {
-  "t": "2026-12-26T08:12:52+00:00",
-  "run": "51919229967",
-  "step": "learn",
-  "level": "info",
-  "msg": "Studied 75 viral videos:  বর্তমান সময়ে বাংলাদেশে ভাইরাল ভিডিওগুলোর মূল আকর্ষণ হলো হাই-এনার্জি থ্রিল, পপ কালচার বা সেলিব্রিটি হাইপ এবং সাধারণ পরিস্থিতির সাথে হাস্যরসাত্মক বা অপ্রত্যাশিত মোড়। ফেসলেস চ্যানেলগুলো আকর্ষণীয় থাম্বনে",
-  "detail": {
-   "gap": "আমাদের ভিডিওগুলোতে নিখাদ বিনোদন, ট্রেন্ডিং ইমোশন এবং ইনস্ট্যান্ট কৌতূহলের চেয়ে তথ্যের ওপর বেশি জোর দেওয়া হয়, যা ভাইরাল শর্টসের মতো দ্রুত স্ক্রল থামিয়ে দর্শকের মনে আলোড়ন তুলতে ব্যর্থ হয়।"
-  }
- },
- {
-  "t": "2026-12-26T08:12:52+00:00",
-  "run": "51919229967",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-26T08:12:53+00:00",
-  "run": "51919229967",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "সংবাদ (5,000+)",
-    "south africa vs england (2,000+)",
-    "৬ জানুয়ারি (2,000+)",
-    "মোরশেদুল ইসলাম (200+)",
-    "তাপমাত্রা (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-26T08:12:53+00:00",
-  "run": "51919229967",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (523,220/h)",
-    "$100 Every Second You Survive 6 Stars (266,653/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (84,524/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (80,287/h)",
-    "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video) (41,058/h)"
-   ]
-  }
- },
- {
   "t": "2026-12-26T08:12:53+00:00",
   "run": "51919229967",
   "step": "trends",
@@ -8022,6 +7970,34 @@
  {
   "t": "2026-12-27T09:43:14+00:00",
   "run": "52089337812",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T09:52:08+00:00",
+  "run": "52090736582",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T09:52:08+00:00",
+  "run": "52090736582",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T09:52:08+00:00",
+  "run": "52090736582",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-27T09:52:08+00:00",
+  "run": "52090736582",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
