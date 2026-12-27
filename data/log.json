@@ -1,55 +1,5 @@
 [
  {
-  "t": "2026-12-26T09:11:43+00:00",
-  "run": "51926364688",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Creator slot: 31 recent headlines about Bangladeshi creators",
-  "detail": {
-   "headlines": [
-    "আমিরাতে বিগ টিকিট লটারি জিতে স্বপ্নপূরণের পথে বাংলাদেশি গাড়িচালক - bdnews24.com",
-    "আমিরাতে সাড়ে ৮ লাখ টাকার লটারি জিতলেন প্রবাসী বাংলাদেশি - dbcnews.tv",
-    "আরব আমিরাতে লটারি জিতলেন বাংলাদেশি - প্রথম আলো",
-    "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা",
-    "দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন - Ajkalerkhobor",
-    "আমিরাতে ২৫ হাজার দিরহামের লটারি জিতলেন বাংলাদেশি প্রবাসী - dhakapost.com"
-   ]
-  }
- },
- {
-  "t": "2026-12-26T09:11:44+00:00",
-  "run": "51926364688",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-26T09:12:22+00:00",
-  "run": "51926364688",
-  "step": "creators",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 3087 tokens in, 662 out"
- },
- {
-  "t": "2026-12-26T09:12:22+00:00",
-  "run": "51926364688",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Award-winning indie film 'Nishi' premieres at the European Film Festival in Bangladesh\" (score 74, trend: Award winning film ‘Nishi’ premiered at European Film Festival in Bangladesh - New Age BD)"
- },
- {
-  "t": "2026-12-26T09:12:23+00:00",
-  "run": "51926364688",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 1 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Award winning film ‘Nishi’ premiered at European Film Festival in Bangladesh - New Age BD"
-   ]
-  }
- },
- {
   "t": "2026-12-26T09:12:23+00:00",
   "run": "51926364688",
   "step": "analyse",
@@ -7982,6 +7932,41 @@
  {
   "t": "2026-12-27T10:41:45+00:00",
   "run": "52096382701",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T10:50:36+00:00",
+  "run": "52097376639",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T10:50:36+00:00",
+  "run": "52097376639",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T10:50:36+00:00",
+  "run": "52097376639",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 41 recent videos: 10,123 views in total"
+ },
+ {
+  "t": "2026-12-27T10:50:36+00:00",
+  "run": "52097376639",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-27T10:50:36+00:00",
+  "run": "52097376639",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
