@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-26T10:40:15+00:00",
-  "run": "51935913294",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "আ. স. ম. আবদুর রব (2,330)",
-    "অটল বিহারী বাজপেয়ী (2,210)",
-    "বড়দিন (1,540)",
-    "বুলু ফিল্ম (894)",
-    "বাইক অ্যাম্বুলেন্স দাদা (786)"
-   ]
-  }
- },
- {
-  "t": "2026-12-26T10:40:15+00:00",
-  "run": "51935913294",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "south africa vs england": 10,
-    "প্রার্থী": 10,
-    "ফলাফল": 10,
-    "nico paz": 10,
-    "নোটিশ": 10,
-    "result": 10,
-    "found": 10,
-    "david bedingham": 10,
-    "j 10ce fighter jets": 5,
-    "aaradhya bachchan": 10
-   }
-  }
- },
- {
-  "t": "2026-12-26T10:40:16+00:00",
-  "run": "51935913294",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-26T10:40:38+00:00",
-  "run": "51935913294",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-26T10:43:52+00:00",
-  "run": "51935913294",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7658 tokens in, 1677 out"
- },
- {
   "t": "2026-12-26T10:43:52+00:00",
   "run": "51935913294",
   "step": "analyse",
@@ -7959,6 +7901,41 @@
  {
   "t": "2026-12-27T12:05:27+00:00",
   "run": "52104386277",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T12:14:21+00:00",
+  "run": "52106818850",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T12:14:21+00:00",
+  "run": "52106818850",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T12:14:22+00:00",
+  "run": "52106818850",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 854 views in total"
+ },
+ {
+  "t": "2026-12-27T12:14:22+00:00",
+  "run": "52106818850",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-27T12:14:22+00:00",
+  "run": "52106818850",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
