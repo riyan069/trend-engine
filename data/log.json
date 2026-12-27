@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-25T23:54:22+00:00",
-  "run": "51867086656",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T00:03:30+00:00",
-  "run": "51868050012",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T00:03:30+00:00",
-  "run": "51868050012",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T00:03:30+00:00",
-  "run": "51868050012",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 46 views in total"
- },
- {
-  "t": "2026-12-26T00:03:30+00:00",
-  "run": "51868050012",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-26T00:03:30+00:00",
-  "run": "51868050012",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T00:12:16+00:00",
-  "run": "51869069595",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-26T00:12:16+00:00",
   "run": "51869069595",
   "step": "setup",
@@ -7800,6 +7751,59 @@
  {
   "t": "2026-12-27T03:09:30+00:00",
   "run": "52048591212",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T03:18:33+00:00",
+  "run": "52049581580",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T03:18:33+00:00",
+  "run": "52049581580",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T03:18:35+00:00",
+  "run": "52049581580",
+  "step": "comments",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T03:19:53+00:00",
+  "run": "52049581580",
+  "step": "comments",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 425 tokens in, 84 out"
+ },
+ {
+  "t": "2026-12-27T03:19:53+00:00",
+  "run": "52049581580",
+  "step": "comments",
+  "level": "info",
+  "msg": "Read 1 new viewer comments",
+  "detail": {
+   "summary": "Viewers are showing affection and appreciation for the content with heart emojis. There are currently no dislikes, corrections, or specific questions raised in the feedback. The overall sentiment is warm and positive.",
+   "requests": []
+  }
+ },
+ {
+  "t": "2026-12-27T03:19:53+00:00",
+  "run": "52049581580",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-27T03:19:53+00:00",
+  "run": "52049581580",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
