@@ -1,33 +1,5 @@
 [
  {
-  "t": "2026-12-26T14:57:19+00:00",
-  "run": "51964366029",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-26T14:57:19+00:00",
-  "run": "51964366029",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-26T14:57:46+00:00",
-  "run": "51964366029",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7544 tokens in, 1346 out"
- },
- {
-  "t": "2026-12-26T14:57:46+00:00",
-  "run": "51964366029",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Fulham vs Brighton Premier League Clash\" (score 98, trend: fulham vs brighton)"
- },
- {
   "t": "2026-12-26T14:57:47+00:00",
   "run": "51964366029",
   "step": "research",
@@ -7864,6 +7836,34 @@
  {
   "t": "2026-12-27T16:10:54+00:00",
   "run": "52135446368",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T16:19:43+00:00",
+  "run": "52136548929",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T16:19:43+00:00",
+  "run": "52136548929",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T16:19:43+00:00",
+  "run": "52136548929",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-27T16:19:43+00:00",
+  "run": "52136548929",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
