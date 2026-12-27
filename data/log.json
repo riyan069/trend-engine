@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-26T12:24:26+00:00",
-  "run": "51947181731",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T12:24:26+00:00",
-  "run": "51947181731",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-26T12:24:26+00:00",
-  "run": "51947181731",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T12:33:37+00:00",
-  "run": "51948228707",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T12:33:37+00:00",
-  "run": "51948228707",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T12:33:38+00:00",
-  "run": "51948228707",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 48 views in total"
- },
- {
   "t": "2026-12-26T12:33:38+00:00",
   "run": "51948228707",
   "step": "plan",
@@ -7917,6 +7875,48 @@
  {
   "t": "2026-12-27T13:41:44+00:00",
   "run": "52116607802",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T13:50:34+00:00",
+  "run": "52118181278",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T13:50:34+00:00",
+  "run": "52118181278",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T13:50:35+00:00",
+  "run": "52118181278",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 39 views in total"
+ },
+ {
+  "t": "2026-12-27T13:50:36+00:00",
+  "run": "52118181278",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (1 on recent videos)"
+ },
+ {
+  "t": "2026-12-27T13:50:36+00:00",
+  "run": "52118181278",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-27T13:50:36+00:00",
+  "run": "52118181278",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
