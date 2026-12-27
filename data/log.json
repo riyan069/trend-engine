@@ -1,299 +1,5 @@
 [
  {
-  "t": "2026-12-26T04:57:46+00:00",
-  "run": "51899706312",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T04:57:46+00:00",
-  "run": "51899706312",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T04:57:46+00:00",
-  "run": "51899706312",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-26T04:57:46+00:00",
-  "run": "51899706312",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T05:06:34+00:00",
-  "run": "51900668945",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T05:06:34+00:00",
-  "run": "51900668945",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T05:06:34+00:00",
-  "run": "51900668945",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-26T05:06:34+00:00",
-  "run": "51900668945",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T05:15:27+00:00",
-  "run": "51901602078",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T05:15:27+00:00",
-  "run": "51901602078",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T05:15:27+00:00",
-  "run": "51901602078",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-26T05:15:27+00:00",
-  "run": "51901602078",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T05:24:13+00:00",
-  "run": "51902534841",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T05:24:13+00:00",
-  "run": "51902534841",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T05:24:13+00:00",
-  "run": "51902534841",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 8 recent videos: 712 views in total"
- },
- {
-  "t": "2026-12-26T05:24:13+00:00",
-  "run": "51902534841",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-26T05:24:13+00:00",
-  "run": "51902534841",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T05:33:00+00:00",
-  "run": "51903444996",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T05:33:00+00:00",
-  "run": "51903444996",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T05:33:00+00:00",
-  "run": "51903444996",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-26T05:33:00+00:00",
-  "run": "51903444996",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T05:41:48+00:00",
-  "run": "51904348197",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T05:41:48+00:00",
-  "run": "51904348197",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T05:41:48+00:00",
-  "run": "51904348197",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-26T05:41:48+00:00",
-  "run": "51904348197",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T05:50:40+00:00",
-  "run": "51905243960",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T05:50:40+00:00",
-  "run": "51905243960",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T05:50:41+00:00",
-  "run": "51905243960",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-26T05:50:41+00:00",
-  "run": "51905243960",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T05:59:26+00:00",
-  "run": "51906138945",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T05:59:26+00:00",
-  "run": "51906138945",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T05:59:26+00:00",
-  "run": "51906138945",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 84 views in total"
- },
- {
-  "t": "2026-12-26T05:59:26+00:00",
-  "run": "51906138945",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-26T05:59:26+00:00",
-  "run": "51906138945",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T06:08:14+00:00",
-  "run": "51907081580",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T06:08:14+00:00",
-  "run": "51907081580",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T06:08:15+00:00",
-  "run": "51907081580",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 623 views in total"
- },
- {
-  "t": "2026-12-26T06:08:15+00:00",
-  "run": "51907081580",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-26T06:08:15+00:00",
-  "run": "51907081580",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T06:17:02+00:00",
-  "run": "51908017914",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T06:17:02+00:00",
-  "run": "51908017914",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T06:17:03+00:00",
-  "run": "51908017914",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 48 views in total"
- },
- {
   "t": "2026-12-26T06:17:03+00:00",
   "run": "51908017914",
   "step": "plan",
@@ -7798,6 +7504,395 @@
  {
   "t": "2026-12-27T07:58:37+00:00",
   "run": "52078192620",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T08:07:27+00:00",
+  "run": "52079128804",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T08:07:27+00:00",
+  "run": "52079128804",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T08:07:33+00:00",
+  "run": "52079128804",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T08:07:55+00:00",
+  "run": "52079128804",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T08:08:39+00:00",
+  "run": "52079128804",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T08:08:43+00:00",
+  "run": "52079128804",
+  "step": "playbook",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 8972 tokens in, 838 out"
+ },
+ {
+  "t": "2026-12-27T08:08:43+00:00",
+  "run": "52079128804",
+  "step": "learn",
+  "level": "info",
+  "msg": "Studied 75 viral videos: Viral content right now is heavily dominated by high-stakes curiosity, relatable human emotions, unexpected twists, and pop culture shock value presented in short, punchy formats. Successful videos re",
+  "detail": {
+   "gap": "Our channel relies on niche, academic, or overly straightforward information without emotional urgency, whereas viral videos weaponize pure psychological curiosity, shock value, and high-energy storytelling."
+  }
+ },
+ {
+  "t": "2026-12-27T08:08:43+00:00",
+  "run": "52079128804",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-27T08:08:43+00:00",
+  "run": "52079128804",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "australia national cricket team vs new zealand national cricket team (5,000+)",
+    "কৃষক (500+)",
+    "dare nijaat drama episode 42 (200+)",
+    "রশ্মিকা মন্দানা (200+)",
+    "গ্রিনল্যান্ড (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T08:08:43+00:00",
+  "run": "52079128804",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (486,832/h)",
+    "$100 Every Second You Survive 6 Stars (240,966/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (90,231/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (75,907/h)",
+    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (60,541/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T08:08:44+00:00",
+  "run": "52079128804",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (2,231)",
+    "বুলু ফিল্ম (850)",
+    "বাইক অ্যাম্বুলেন্স দাদা (742)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (694)",
+    "শেখ হাসিনা (644)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T08:08:44+00:00",
+  "run": "52079128804",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "australia national cricket team vs new zealand national cricket team": 4,
+    "কৃষক": 10,
+    "dare nijaat drama episode 42": 5,
+    "রশ্মিকা মন্দানা": 10,
+    "গ্রিনল্যান্ড": 10,
+    "inter miami cf": 10,
+    "হাসনাত আবদুল্লাহ": 10,
+    "জন্ম নিবন্ধন অনলাইন যাচাই": 9,
+    "premier league highlights": 10,
+    "76ers": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-27T08:08:48+00:00",
+  "run": "52079128804",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T08:09:09+00:00",
+  "run": "52079128804",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T08:09:52+00:00",
+  "run": "52079128804",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T08:09:56+00:00",
+  "run": "52079128804",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7581 tokens in, 1408 out"
+ },
+ {
+  "t": "2026-12-27T08:09:56+00:00",
+  "run": "52079128804",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"The intense Boxing Day Test tactical battle between Australia and New Zealand\" (score 100, trend: australia national cricket team vs new zealand national cricket team)"
+ },
+ {
+  "t": "2026-12-27T08:09:57+00:00",
+  "run": "52079128804",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 11 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "How to watch Australia vs New Zealand: FREE live streams for 3rd Test - TechRadar",
+    "AUS vs NZ Boxing Day Test lineups: Pat Cummins returns as captain amid four Australia changes - Yahoo Sports",
+    "How to watch Australia vs New Zealand 3rd Test: Live stream cricket for free from anywhere - What Hi-Fi?",
+    "Kyle Jamieson Claims 100th Test Wicket as Australia Slip to 81/3 on Rain-Hit Day 1 - Outlook India",
+    "Steve Smith Joins Joe Root In Elite List After 5,000 WTC Runs - Check Stats - Outlook India"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T08:09:57+00:00",
+  "run": "52079128804",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"The intense Boxing Day Test tactical battle between Australia and New Zealand\" for a short video (score 100)",
+  "detail": {
+   "why": "Cricket strategy breakdowns on exciting Test matches consistently pull high engagement among local fans.",
+   "audience": "Bangladeshi cricket fans who love Test cricket drama and tactical analysis (approx. 500,000+ viewers)"
+  }
+ },
+ {
+  "t": "2026-12-27T08:09:57+00:00",
+  "run": "52079128804",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- How to watch Australia vs New Zealand: FREE live streams for 3rd Test - TechRadar (TechRadar, Sun, 27 Dec 2026)\n- AUS vs NZ Boxing Day Test lineups: Pat Cummins returns as captain amid four Australia changes - Yahoo Sports (Yahoo Sports, Fri, 25 Dec 2026)\n- How to watch Australia vs New Zealand 3rd Test: Live stream cricket for free from anywhere - What Hi-Fi? (What Hi-Fi?, Sat, 26 Dec 2026)\n- Kyle Jamieson Claims 100th Test Wicket as Australia Slip to 81/3 on Rain-Hit Day 1 - Outlook India (Outlook India, Sat, 26 Dec 2026)\n- Steve Smith Joins Joe Root In Elite List After 5,000 WTC Runs - Check Stats - Outlook India (Outlook India, Sun, 27 Dec 2026)\n- Flying Kiwi! Glenn Phillips' One-Handed Stunner Sends Steve "
+  }
+ },
+ {
+  "t": "2026-12-27T08:09:57+00:00",
+  "run": "52079128804",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "australia national cricket team vs new zealand national cricket team",
+    "what is boxing day test match"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T08:10:00+00:00",
+  "run": "52079128804",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T08:16:21+00:00",
+  "run": "52079128804",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-27T08:16:35+00:00",
+  "run": "52079128804",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T08:16:40+00:00",
+  "run": "52079128804",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4354 tokens in, 1335 out"
+ },
+ {
+  "t": "2026-12-27T08:16:40+00:00",
+  "run": "52079128804",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "Boxing Day Test ম্যাচে রবীন্দ্রর চমক! 😱"
+  }
+ },
+ {
+  "t": "2026-12-27T08:19:19+00:00",
+  "run": "52079128804",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-27T08:19:21+00:00",
+  "run": "52079128804",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-27T08:25:24+00:00",
+  "run": "52079128804",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-27T08:29:51+00:00",
+  "run": "52079128804",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 5589 tokens in, 100 out"
+ },
+ {
+  "t": "2026-12-27T08:29:51+00:00",
+  "run": "52079128804",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 4 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 423
+   },
+   "approved": {
+    "0": [
+     "pb189845"
+    ],
+    "1": [
+     "pb189845",
+     "pb78",
+     "pb313",
+     "pb152801"
+    ],
+    "3": [
+     "pb110945",
+     "pb189845"
+    ],
+    "4": [
+     "pb189845"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-27T08:30:22+00:00",
+  "run": "52079128804",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:Australia cricket team 1878.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-27T08:30:59+00:00",
+  "run": "52079128804",
+  "step": "images",
+  "level": "warn",
+  "msg": "Photo search failed for 'Pat Cummins': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-27T08:31:27+00:00",
+  "run": "52079128804",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (24s so far, 2 video clips, 2 real photos, 1 AI pictures)"
+ },
+ {
+  "t": "2026-12-27T08:31:33+00:00",
+  "run": "52079128804",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (29s so far, 2 video clips, 2 real photos, 2 AI pictures)"
+ },
+ {
+  "t": "2026-12-27T08:31:45+00:00",
+  "run": "52079128804",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 28.8s"
+ },
+ {
+  "t": "2026-12-27T08:31:46+00:00",
+  "run": "52079128804",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 29 seconds, 7.1 MB"
+ },
+ {
+  "t": "2026-12-27T08:32:00+00:00",
+  "run": "52079128804",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-27T08:30:00+00:00"
+ },
+ {
+  "t": "2026-12-27T08:32:03+00:00",
+  "run": "52079128804",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/_XOIA01CyOA (public)"
+ },
+ {
+  "t": "2026-12-27T08:32:06+00:00",
+  "run": "52079128804",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-27T08:32:07+00:00",
+  "run": "52079128804",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-27T08:32:07+00:00",
+  "run": "52079128804",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
