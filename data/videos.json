@@ -20756,7 +20756,7 @@
    "yt_likes": 1,
    "yt_comments": 1,
    "total_views": 48,
-   "checked": "2026-12-27T10:05:12+00:00",
+   "checked": "2026-12-27T13:07:47+00:00",
    "history": [
     [
      "2026-12-25T08:38:54+00:00",
@@ -20824,6 +20824,10 @@
     ],
     [
      "2026-12-27T10:05:12+00:00",
+     48
+    ],
+    [
+     "2026-12-27T13:07:47+00:00",
      48
     ]
    ]
@@ -22361,15 +22365,19 @@
   },
   "posted": "2026-12-27T10:01:24+00:00",
   "stats": {
-   "yt_views": 0,
+   "yt_views": 8,
    "yt_likes": 0,
-   "yt_comments": 0,
-   "total_views": 0,
-   "checked": "2026-12-27T10:01:24+00:00",
+   "yt_comments": 1,
+   "total_views": 8,
+   "checked": "2026-12-27T13:07:47+00:00",
    "history": [
     [
      "2026-12-27T10:01:24+00:00",
      0
+    ],
+    [
+     "2026-12-27T13:07:47+00:00",
+     8
     ]
    ]
   }
@@ -22508,7 +22516,26 @@
   "asset": "20261227-1202-0953.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261227-1202-0953.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261227-1202-0953_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-27T13:00:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-27T13:00:00+00:00",
+  "yt_id": "0GJyUXacc4c",
+  "related": {
+   "title": "হাঁসের পেটে মিলল খাঁটি সোনা! আসল রহস্য কী? 😱",
+   "yt_id": "dqmXKinI0nY"
+  },
+  "posted": "2026-12-27T13:07:47+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-27T13:07:47+00:00",
+   "history": [
+    [
+     "2026-12-27T13:07:47+00:00",
+     0
+    ]
+   ]
+  }
  }
 }
