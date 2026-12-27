@@ -1,72 +1,5 @@
 [
  {
-  "t": "2026-12-26T14:56:17+00:00",
-  "run": "51964366029",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (513,001/h)",
-    "$100 Every Second You Survive 6 Stars (258,689/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (92,436/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (81,913/h)",
-    "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video) (42,554/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-26T14:56:18+00:00",
-  "run": "51964366029",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "আ. স. ম. আবদুর রব (2,330)",
-    "অটল বিহারী বাজপেয়ী (2,210)",
-    "বড়দিন (1,540)",
-    "বুলু ফিল্ম (894)",
-    "বাইক অ্যাম্বুলেন্স দাদা (786)"
-   ]
-  }
- },
- {
-  "t": "2026-12-26T14:56:18+00:00",
-  "run": "51964366029",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "spurs vs bournemouth": 5,
-    "everton vs sunderland": 10,
-    "ipswich town vs brentford": 4,
-    "fulham vs brighton": 9,
-    "melbourne stars vs perth scorchers standings": 3,
-    "leicester city vs afc wimbledon": 2,
-    "west ham vs norwich city": 5,
-    "ফারহান আহমেদ জোভান": 10,
-    "pygmy hippopotamus": 5,
-    "রাশেদ খাঁন": 6
-   }
-  }
- },
- {
-  "t": "2026-12-26T14:56:19+00:00",
-  "run": "51964366029",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-26T14:56:39+00:00",
-  "run": "51964366029",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-26T14:57:19+00:00",
   "run": "51964366029",
   "step": "analyse",
@@ -7896,6 +7829,41 @@
  {
   "t": "2026-12-27T16:02:08+00:00",
   "run": "52134259352",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T16:10:54+00:00",
+  "run": "52135446368",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T16:10:54+00:00",
+  "run": "52135446368",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T16:10:54+00:00",
+  "run": "52135446368",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 108 views in total"
+ },
+ {
+  "t": "2026-12-27T16:10:54+00:00",
+  "run": "52135446368",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-27T16:10:54+00:00",
+  "run": "52135446368",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
