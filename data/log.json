@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-26T14:59:15+00:00",
-  "run": "51964366029",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4604 tokens in, 1190 out"
- },
- {
-  "t": "2026-12-26T14:59:15+00:00",
-  "run": "51964366029",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Fulham vs Brighton ম্যাচে কি বড় অঘটন ঘটতে চলেছে?"
-  }
- },
- {
-  "t": "2026-12-26T14:59:25+00:00",
-  "run": "51964366029",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-26T14:59:27+00:00",
-  "run": "51964366029",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
   "t": "2026-12-26T14:59:30+00:00",
   "run": "51964366029",
   "step": "footage",
@@ -7834,6 +7803,34 @@
  {
   "t": "2026-12-27T16:37:24+00:00",
   "run": "52138740950",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T16:46:20+00:00",
+  "run": "52139835861",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T16:46:20+00:00",
+  "run": "52139835861",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T16:46:20+00:00",
+  "run": "52139835861",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-27T16:46:20+00:00",
+  "run": "52139835861",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
