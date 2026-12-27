@@ -1,57 +1,5 @@
 [
  {
-  "t": "2026-12-26T10:43:52+00:00",
-  "run": "51935913294",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "aaradhya bachchan",
-    "aaradhya bachchan dance",
-    "aaradhya bachchan in kbc",
-    "aaradhya bachchan amitabh bachchan",
-    "aaradhya bachchan 2026",
-    "aaradhya bachchan new look",
-    "aaradhya bachchan speech",
-    "aaradhya bachchan tiktok",
-    "aaradhya bachchan video",
-    "aaradhya bachchan salman khan"
-   ]
-  }
- },
- {
-  "t": "2026-12-26T10:43:53+00:00",
-  "run": "51935913294",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-26T10:47:38+00:00",
-  "run": "51935913294",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4825 tokens in, 1554 out"
- },
- {
-  "t": "2026-12-26T10:47:38+00:00",
-  "run": "51935913294",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "Aaradhya Bachchan Dance যেভাবে মঞ্চ কাঁপাল! 😱"
-  }
- },
- {
-  "t": "2026-12-26T10:48:54+00:00",
-  "run": "51935913294",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
   "t": "2026-12-26T10:48:58+00:00",
   "run": "51935913294",
   "step": "footage",
@@ -7920,6 +7868,41 @@
  {
   "t": "2026-12-27T12:23:04+00:00",
   "run": "52107865844",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T12:31:59+00:00",
+  "run": "52108888786",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T12:31:59+00:00",
+  "run": "52108888786",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T12:31:59+00:00",
+  "run": "52108888786",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 9 recent videos: 733 views in total"
+ },
+ {
+  "t": "2026-12-27T12:31:59+00:00",
+  "run": "52108888786",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-27T12:31:59+00:00",
+  "run": "52108888786",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
