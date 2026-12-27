@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-25T21:41:46+00:00",
-  "run": "51852094855",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-25T21:41:46+00:00",
-  "run": "51852094855",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T21:50:29+00:00",
-  "run": "51853077555",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T21:50:29+00:00",
-  "run": "51853077555",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-25T21:50:29+00:00",
-  "run": "51853077555",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-25T21:50:29+00:00",
-  "run": "51853077555",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-25T21:59:08+00:00",
-  "run": "51854057330",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-25T21:59:08+00:00",
-  "run": "51854057330",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2026-12-25T21:59:08+00:00",
   "run": "51854057330",
   "step": "plan",
@@ -7782,6 +7726,66 @@
  {
   "t": "2026-12-27T01:06:20+00:00",
   "run": "52035635732",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T01:15:14+00:00",
+  "run": "52036627255",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T01:15:14+00:00",
+  "run": "52036627255",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T01:15:16+00:00",
+  "run": "52036627255",
+  "step": "comments",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T01:15:36+00:00",
+  "run": "52036627255",
+  "step": "comments",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T01:21:06+00:00",
+  "run": "52036627255",
+  "step": "comments",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 425 tokens in, 106 out"
+ },
+ {
+  "t": "2026-12-27T01:21:06+00:00",
+  "run": "52036627255",
+  "step": "comments",
+  "level": "info",
+  "msg": "Read 1 new viewer comments",
+  "detail": {
+   "summary": "Viewers are showing love and appreciation for the video celebrating AI champion Samin. There are no complaints, corrections, or specific questions in the feedback. The audience reaction remains entirely positive.",
+   "requests": []
+  }
+ },
+ {
+  "t": "2026-12-27T01:21:06+00:00",
+  "run": "52036627255",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-27T01:21:06+00:00",
+  "run": "52036627255",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
