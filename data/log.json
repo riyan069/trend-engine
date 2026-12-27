@@ -2,50 +2,6 @@
  {
   "t": "2026-12-26T10:43:52+00:00",
   "run": "51935913294",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Star Kid Stage Showdown: Aaradhya Bachchan vs AbRam Khan\" (score 100, trend: aaradhya bachchan)"
- },
- {
-  "t": "2026-12-26T10:43:52+00:00",
-  "run": "51935913294",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 16 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Aaradhya Bachchan’s Dance On Rajesh Khanna’s Song ‘Jai Jai Shiv Shankar’ Wins Over The Internet (Watch) - Mashable India",
-    "Aaradhya Bachchan goes retro with 1974 Rajesh Khanna classic at school annual day as fans can’t get enough - IndulgExpress",
-    "Abhishek Bachchan and Aishwarya Rai's daughter Aaradhya dances to Rajesh Khanna's iconic song Jai Jai Shiv Shankar at school annual day | Bollywood - Hindustan Times",
-    "Aaradhya Bachchan school dance watch video: Amitabh Bachchan's granddaughter performs to Rajesh Khanna's 1 - The Economic Times",
-    "Watch Aaradhya Bachchan dance to 1970s hit ‘Jai Jai Shiv Shankar’ at school event - Telegraph India"
-   ]
-  }
- },
- {
-  "t": "2026-12-26T10:43:52+00:00",
-  "run": "51935913294",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Star Kid Stage Showdown: Aaradhya Bachchan vs AbRam Khan\" for a short video (score 100)",
-  "detail": {
-   "why": "Celebrity comparison and star-kid debates trigger high comment engagement without violating policy guidelines.",
-   "audience": "Bollywood fans, pop-culture followers, and general youth in Bangladesh (Broad, ~2M+ potential)"
-  }
- },
- {
-  "t": "2026-12-26T10:43:52+00:00",
-  "run": "51935913294",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Aaradhya Bachchan’s Dance On Rajesh Khanna’s Song ‘Jai Jai Shiv Shankar’ Wins Over The Internet (Watch) - Mashable India (Mashable India, Sat, 26 Dec 2026)\n- Aaradhya Bachchan goes retro with 1974 Rajesh Khanna classic at school annual day as fans can’t get enough - IndulgExpress (IndulgExpress, Sat, 26 Dec 2026)\n- Abhishek Bachchan and Aishwarya Rai's daughter Aaradhya dances to Rajesh Khanna's iconic song Jai Jai Shiv Shankar at school annual day | Bollywood - Hindustan Times (Hindustan Times, Sat, 26 Dec 2026)\n- Aaradhya Bachchan school dance watch video: Amitabh Bachchan's granddaughter performs to Rajesh Khanna's 1 - The Economic Times (The Economic Times, Sat, 26 Dec 2026)\n- Watch Aaradhya Bachchan dance "
-  }
- },
- {
-  "t": "2026-12-26T10:43:52+00:00",
-  "run": "51935913294",
   "step": "research",
   "level": "info",
   "msg": "What people search on YouTube about it",
@@ -7936,6 +7892,34 @@
  {
   "t": "2026-12-27T12:14:22+00:00",
   "run": "52106818850",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T12:23:04+00:00",
+  "run": "52107865844",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T12:23:04+00:00",
+  "run": "52107865844",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T12:23:04+00:00",
+  "run": "52107865844",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-27T12:23:04+00:00",
+  "run": "52107865844",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
