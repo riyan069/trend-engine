@@ -1,319 +1,360 @@
 {
- "time": "2026-12-27T13:38:27+00:00",
- "run": "52116607802",
- "summary": "Selected viral video candidates focusing on creator achievements and entertainment/gaming trends from recent news, completely avoiding politics, tragedies, and previously covered topics.",
+ "time": "2026-12-27T14:54:54+00:00",
+ "run": "52125809557",
+ "summary": "Entertainment, sports milestones, and cultural curiosities are driving high engagement among Bangladeshi viewers. Capitalizing on trending celebrity debates and cricket achievements with unique angles offers the best path for rapid growth.",
  "google_trends": [
   {
-   "title": "india national cricket team vs sri lanka national cricket team match scorecard",
-   "searches": 20000,
+   "title": "vaibhav sooryavanshi",
+   "searches": 5000,
    "news": [
-    "Cricbuzz Live: India vs Sri Lanka, 3rd T20I | Pre-match show",
-    "Live Blog - India eye clean sweep, SL search for consolation"
+    "IND vs SL 2026, 3rd T20I: Vaibhav Sooryavanshi Six",
+    "Live Blog - Sooryavanshi's 25-ball 66 sets India up for big total"
    ],
-   "started": "2026-12-27T13:20:00+00:00"
+   "started": "2026-12-27T13:40:00+00:00"
   },
   {
-   "title": "coventry vs chelsea",
-   "searches": 10000,
+   "title": "বাংলা ট্রিবিউন",
+   "searches": 2000,
    "news": [
-    "Coventry vs Chelsea Prediction, Betting Tips, Odds & Lineups (27 Dec 2026)",
-    "Preview: Coventry City vs. Chelsea - prediction, team news, lineups"
+    "যশোরে আওয়ামী লীগের সঙ্গে সংঘর্ষ, পুলিশ সদস্য নিহত",
+    "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের গুলি ও বোমায় পুলিশ কর্মকর্তা নিহত, আহত ৫"
    ],
-   "started": "2026-12-27T13:10:00+00:00"
+   "started": "2026-12-27T13:40:00+00:00"
   },
   {
-   "title": "শিক্ষাবৃত্তি",
-   "searches": 1000,
+   "title": "জাহাঙ্গীর কবির নানক",
+   "searches": 500,
    "news": [
-    "সরকারি কর্মচারীদের সন্তানদের জন্য সুখবর",
-    "সরকারি কর্মচারীদের সন্তানদের শিক্ষাবৃত্তির আবেদন শুরু"
+    "বরিশালে নানকের পৈত্রিক বাড়িতে ভাঙচুর-অগ্নিসংযোগ",
+    "জাহাঙ্গীর কবির নানকের বাড়িতে হামলা-ভাঙচুর"
    ],
-   "started": "2026-12-27T12:10:00+00:00"
+   "started": "2026-12-27T14:20:00+00:00"
   },
   {
-   "title": "gus atkinson",
-   "searches": 1000,
+   "title": "রমজান",
+   "searches": 500,
    "news": [
-    "South Africa vs England LIVE: Second Test, day two, Centurion - cricket score & updates",
-    "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test"
+    "রমজানে অফিস সময়সূচি মন্ত্রিসভায় অনুমোদন",
+    "রোজায় সরকারি অফিস ৯টা-সাড়ে ৩টা"
    ],
-   "started": "2026-12-27T11:50:00+00:00"
+   "started": "2026-12-27T14:10:00+00:00"
   },
   {
-   "title": "ওবায়দুল কাদের",
-   "searches": 1000,
+   "title": "joão pedro",
+   "searches": 500,
    "news": [
-    "‘শেখ হাসিনার দেশে ফেরাকে কেন্দ্র করে কলকাতায় কাদের ও নানক গ্রুপের মধ্যে হাতাহাতি’",
-    "হাসিনার ঘোষণা ‘ধাপ্পাবাজি’! আদৌ ফিরছেন না বাংলাদেশে, মত তারেকের সহযোগীর, কেন ‘অবাস্তব’? জানালেন তা-ও"
+    "Coventry City x Chelsea",
+    "Domingo de Futebol: Clássicos e Duelos Imperdíveis nas Principais LigAs da Europa e na Ásia"
    ],
-   "started": "2026-12-27T11:10:00+00:00"
+   "started": "2026-12-27T14:00:00+00:00"
   },
   {
-   "title": "শিক্ষা মন্ত্রণালয়",
+   "title": "ভারত বনাম শ্রীলঙ্কা",
+   "searches": 500,
+   "news": [
+    "ধবলধোলাই এড়ানোর লড়াইয়ে বড় ধাক্কা শ্রীলঙ্কার",
+    "ভারতের বিপক্ষে শেষ ম্যাচে নেই চামিরা-ফার্নান্দো"
+   ],
+   "started": "2026-12-27T13:50:00+00:00"
+  },
+  {
+   "title": "tilak varma",
    "searches": 200,
    "news": [
-    "শিক্ষকদের বদলি কবে, যা বলছে শিক্ষা মন্ত্রণালয়",
-    "প্রাথমিক শিক্ষকদের বদলির চিঠি নিয়ে ধোঁয়াশা"
+    "If everything goes well, I will play the ODI World Cup: Tilak Varma",
+    "Tilak Varma targets ICC Men's Cricket World Cup 2027 berth"
    ],
-   "started": "2026-12-27T12:50:00+00:00"
+   "started": "2026-12-27T14:30:00+00:00"
   },
   {
-   "title": "ollie robinson",
+   "title": "নাহিদ ইসলাম",
    "searches": 200,
    "news": [
-    "Ollie Robinson: why the slower he bowls, the more deadly he becomes",
-    "Driving at Ollie Robinson early? You’d think they might know by now..."
+    "এখনও সময় আছে, সংলাপ করুন: সরকারকে নাহিদ ইসলাম",
+    "‘শেখ হাসিনা যদি বাংলাদেশের মাটিতে পা রাখেন, তবে তাকে অবিলম্বে গ্রেপ্তার করা উচিত’"
    ],
-   "started": "2026-12-27T12:50:00+00:00"
+   "started": "2026-12-27T14:20:00+00:00"
   },
   {
-   "title": "mauricio pochettino",
-   "searches": 100,
+   "title": "abhishek sharma",
+   "searches": 200,
    "news": [
-    "Manchester United vs Nottingham Forest Prediction, Betting Tips, Odds & Lineups (27 Dec 2026)",
-    "Preview: Manchester United vs Nottingham Forest - prediction, team news, lineups"
+    "Abhishek can be the next rockstar of Indian cricket: Harsha Bhogle",
+    "Final Match Of Year: Records Team India Can Break Before 2026 Ends"
    ],
-   "started": "2026-12-27T13:20:00+00:00"
+   "started": "2026-12-27T14:10:00+00:00"
   },
   {
-   "title": "চট্টগ্রাম",
+   "title": "emiliano martínez",
    "searches": 100,
    "news": [
-    "হাটহাজারীতে এমপি গিয়াস কাদেরের গাড়ি বহরে হামলা, নগরে পুলিশকে গুলি",
-    "মিছিল নিয়ে এসে চট্টগ্রামে সংসদ সদস্যের গাড়িবহরে হামলা, পুলিশ ভ্যান ভাঙচুর"
+    "Moisés Caicedo, sorprendido por la buena onda de los argentinos: \"Creí que el Dibu Martínez era un...\"",
+    "Moisés Caicedo hablando de Dibu Martínez y cómo cambió la impresión que tenía de él"
    ],
-   "started": "2026-12-27T12:40:00+00:00"
-  },
-  {
-   "title": "jordan cox",
-   "searches": 100,
-   "news": [
-    "Michael Atherton says Jordan Cox's role as England's wicketkeeper is 'his to lose' after taking gloves from Jamie Smith",
-    "Wicketkeeping position is Jordan Cox’s to lose whatever England may say"
-   ],
-   "started": "2026-12-27T12:00:00+00:00"
+   "started": "2026-12-27T14:40:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
    "channel": "Dil Raju",
-   "views": 4190001,
-   "views_per_hour": 756539,
-   "likes_per_1000_views": 47.2,
-   "comments_per_1000_views": 5.3
+   "views": 5140603,
+   "views_per_hour": 755413,
+   "likes_per_1000_views": 41.6,
+   "comments_per_1000_views": 4.5
   },
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 141304104,
-   "views_per_hour": 479211,
+   "views": 141409405,
+   "views_per_hour": 477517,
    "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 44405430,
-   "views_per_hour": 235421,
+   "views": 44478816,
+   "views_per_hour": 234237,
    "likes_per_1000_views": 8.3,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
    "channel": "Netflix India",
-   "views": 4878040,
-   "views_per_hour": 91827,
+   "views": 5008701,
+   "views_per_hour": 92090,
    "likes_per_1000_views": 5.5,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 16510779,
-   "views_per_hour": 74259,
+   "views": 16521687,
+   "views_per_hour": 73887,
    "likes_per_1000_views": 14.6,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
    "channel": "T-Series",
-   "views": 2003370,
-   "views_per_hour": 68695,
+   "views": 2121476,
+   "views_per_hour": 69717,
    "likes_per_1000_views": 8.9,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 2978393,
-   "views_per_hour": 41585,
-   "likes_per_1000_views": 5.6,
+   "views": 3120222,
+   "views_per_hour": 42808,
+   "likes_per_1000_views": 5.5,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 4428120,
-   "views_per_hour": 26745,
+   "views": 4446952,
+   "views_per_hour": 26655,
    "likes_per_1000_views": 11.8,
    "comments_per_1000_views": 1.2
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 2042988,
-   "views_per_hour": 21144,
+   "views": 2051508,
+   "views_per_hour": 20957,
    "likes_per_1000_views": 8.2,
    "comments_per_1000_views": 0.5
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 5994080,
-   "views_per_hour": 15748,
+   "views": 6042439,
+   "views_per_hour": 15822,
    "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 6146135,
-   "views_per_hour": 14256,
+   "views": 6190635,
+   "views_per_hour": 14317,
    "likes_per_1000_views": 3.8,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 1145066,
-   "views_per_hour": 13998,
-   "likes_per_1000_views": 3.0,
+   "views": 1162231,
+   "views_per_hour": 13991,
+   "likes_per_1000_views": 2.9,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Tumhe Apna Banane Ki Kasam ❤️ | 90s Evergreen Romantic Jhankar Beats | Old Hindi Love Songs",
    "channel": "RETRO JHANKAR",
-   "views": 1501839,
-   "views_per_hour": 12298,
+   "views": 1563952,
+   "views_per_hour": 12676,
    "likes_per_1000_views": 1.7,
    "comments_per_1000_views": 0.0
   },
   {
-   "title": "DON’T SLIP, Don’t Fall - ROBLOX",
-   "channel": "Sokher Gamer Pro",
-   "views": 393448,
-   "views_per_hour": 11708,
-   "likes_per_1000_views": 6.1,
-   "comments_per_1000_views": 0.4
-  },
-  {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 1782055,
-   "views_per_hour": 11676,
+   "views": 1800723,
+   "views_per_hour": 11701,
    "likes_per_1000_views": 6.5,
    "comments_per_1000_views": 0.1
   },
   {
-   "title": "Never Trust SUZY | Suzy Says Horror Game",
-   "channel": "Sokher Gamer",
-   "views": 617328,
-   "views_per_hour": 10810,
-   "likes_per_1000_views": 7.1,
-   "comments_per_1000_views": 1.2
+   "title": "DON’T SLIP, Don’t Fall - ROBLOX",
+   "channel": "Sokher Gamer Pro",
+   "views": 407949,
+   "views_per_hour": 11698,
+   "likes_per_1000_views": 6.1,
+   "comments_per_1000_views": 0.4
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে কী করলো! 😂 জ্যাক তো অবাক হয়ে গেল | Indian Theft Auto Simulator Gameplay",
    "channel": "Xtreme PG",
-   "views": 332600,
-   "views_per_hour": 10519,
-   "likes_per_1000_views": 2.2,
-   "comments_per_1000_views": 0.1
+   "views": 354407,
+   "views_per_hour": 10777,
+   "likes_per_1000_views": 2.1,
+   "comments_per_1000_views": 0.0
+  },
+  {
+   "title": "Never Trust SUZY | Suzy Says Horror Game",
+   "channel": "Sokher Gamer",
+   "views": 625958,
+   "views_per_hour": 10724,
+   "likes_per_1000_views": 7.1,
+   "comments_per_1000_views": 1.2
   },
   {
    "title": "NS TWINS VS MUNNA 10K প্রতি কিল ১০০ টাকা চ্যালেঞ্জ 🤯",
    "channel": "Mr. Triple R",
-   "views": 379486,
-   "views_per_hour": 8505,
-   "likes_per_1000_views": 35.7,
-   "comments_per_1000_views": 1.6
+   "views": 387162,
+   "views_per_hour": 8437,
+   "likes_per_1000_views": 35.4,
+   "comments_per_1000_views": 1.5
   },
   {
    "title": "Mr Triple R Is Stuck In A Horror Elevator",
    "channel": "Mr. No Face",
-   "views": 365087,
-   "views_per_hour": 8182,
-   "likes_per_1000_views": 15.7,
+   "views": 375931,
+   "views_per_hour": 8192,
+   "likes_per_1000_views": 15.5,
    "comments_per_1000_views": 0.8
   },
   {
-   "title": "Triple R Asian League GRAND FINAL Watch Party | 7M Edition",
-   "channel": "Triple R Esports ",
-   "views": 699756,
-   "views_per_hour": 7846,
-   "likes_per_1000_views": 44.3,
-   "comments_per_1000_views": 0.2
+   "title": "সেরু ভাইয়ের ছেলেকে পুলিশ জেলখানায় ভরে দিল 🦁🚔 Sheru Bhai Life Simulator Gameplay ",
+   "channel": "PRO BUBAI ",
+   "views": 2072036,
+   "views_per_hour": 7767,
+   "likes_per_1000_views": 0.0,
+   "comments_per_1000_views": 0.1
   }
  ],
  "candidates": [
   {
-   "trend": "ইউটিউবে শিখে রিয়ালের একাডেমি কাঁপিয়ে বাংলাদেশের জাওদাত এখন দুবাইতে - Channel i Online",
-   "topic": "Bangladeshi youth Jawdat learning football skills from YouTube and making it to the Real Madrid academy and Dubai",
-   "angle": "ইউটিউব দেখে রিয়াল মাদ্রিদের একাডেমি পর্যন্ত! কীভাবে সম্ভব হলো এই বাংলাদেশির?",
-   "query": "Jawdat Real Madrid Academy YouTube",
-   "kind": "achievement",
+   "trend": "vaibhav sooryavanshi",
+   "topic": "Vaibhav Sooryavanshi's explosive 66-run innings and future record potential",
+   "angle": "Can this 15-year-old batting sensation actually break the legendary ODI records of Sachin Tendulkar and Virat Kohli, or is the hype too early? Breaking down his aggressive technique and modern T20 mindset.",
+   "best_format": "short",
+   "score": 95,
+   "audience": "Bangladeshi cricket fans and youth tracking rising cricket prodigies (approx. 500,000+ viewers)",
+   "signals": "Google Trends (5,000+ searches, live match news), YouTube search suggestions ('vaibhav sooryavanshi batting', 'highlights'), and our past winner format on young cricket stars.",
+   "why": "High search volume combined with a compelling age-defying record-breaking narrative creates an instant curiosity gap.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "রমজান",
+   "topic": "Ramadan office timing adjustments and lifestyle adaptations in Bangladesh",
+   "angle": "How the new government-approved Ramadan office schedule (9:00 AM to 3:30 PM) impacts daily commuting, traffic congestion, and productivity in Dhaka and major cities.",
+   "best_format": "short",
+   "score": 85,
+   "audience": "General working population, students, and urban commuters across Bangladesh (approx. 400,000+ viewers)",
+   "signals": "Google Trends (cabinet approval news), high everyday public relevance, and widespread anticipation of seasonal schedule changes.",
+   "why": "Directly impacts daily life for millions in Bangladesh, driving high search intent and shareability.",
+   "risk": "high",
+   "from_trends": true,
+   "skipped": "political"
+  },
+  {
+   "trend": "tilak varma",
+   "topic": "Tilak Varma's bold declaration to play the 2027 ODI World Cup",
+   "angle": "Is Tilak Varma ready to cement his spot as India's next permanent middle-order powerhouse, or will fierce competition stall his dream ahead of the 2027 World Cup?",
    "best_format": "short",
    "score": 92,
-   "audience": "Football fans and aspiring young content consumers",
-   "why": "An inspiring story of self-teaching via YouTube reaching international sports recognition.",
+   "audience": "Bangladeshi cricket enthusiasts who closely follow regional cricket superstars (approx. 300,000+ viewers)",
+   "signals": "Google Trends (news on his World Cup 2027 targets) and active YouTube search suggestions.",
+   "why": "Taps into regional cricket fandom with a forward-looking career debate angle.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "Ghorer Bioscope 2026: সেরা কনটেন্ট ক্রিয়েটারের মুকুট জিতলেন বিটকেল বাঙালি ও আরজে প্রিয়াঙ্কা - TV9 Bangla",
-   "topic": "Bitkel Bangali and RJ Priyanka winning the best content creator crowns at Ghorer Bioscope 2026",
-   "angle": "ঘরের বায়োস্কোপ ২০২৬-এ সেরা কনটেন্ট ক্রিয়েটার কে হলেন জানেন কি?",
-   "query": "Ghorer Bioscope 2026 Bitkel Bangali RJ Priyanka",
-   "kind": "achievement",
+   "trend": "abhishek sharma",
+   "topic": "Harsha Bhogle calling Abhishek Sharma the 'next rockstar of Indian cricket'",
+   "angle": "Hit or Hype? Examining whether Abhishek Sharma's ultra-aggressive opening style justifies the 'rockstar' tag or if consistency issues will hold him back.",
    "best_format": "short",
-   "score": 88,
-   "audience": "Bangla YouTube and social media entertainment followers",
-   "why": "Celebrates the official recognition of popular Bangla content creators.",
+   "score": 90,
+   "audience": "Cricket fans, youth, and sports entertainment followers in Bangladesh (approx. 250,000+ viewers)",
+   "signals": "Google Trends news ('Abhishek can be the next rockstar') and YouTube search suggestions.",
+   "why": "A classic 'hit or hype' celebrity athlete debate that drives comments and audience engagement.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "বাংলাদেশে প্রথমবার গেমার ও কনটেন্ট ক্রিয়েটরদের ক্রিকেট টুর্নামেন্ট - Dhaka Xpress",
-   "topic": "First-ever cricket tournament for gamers and content creators held in Bangladesh",
-   "angle": "গেমিং ছেড়ে ব্যাটে-বলে মাঠ কাঁপালেন বাংলাদেশের জনপ্রিয় কন্টেন্ট ক্রিয়েটাররা!",
-   "query": "Bangladesh gamer content creator cricket tournament",
-   "kind": "achievement",
+   "trend": "emiliano martínez",
+   "topic": "Moisés Caicedo's surprising revelation about Dibu Martínez's real personality",
+   "angle": "Why everyone gets 'Dibu' Martínez wrong: How his fierce on-field antics contrast with his surprisingly warm locker-room presence off the pitch.",
    "best_format": "short",
-   "score": 34,
-   "audience": "Gamers, e-sports fans, and YouTube followers",
-   "why": "Brings together top online personalities in an offline sports setting, creating massive youth appeal.",
+   "score": 75,
+   "audience": "Football fans and Argentine national team supporters in Bangladesh (approx. 200,000+ viewers)",
+   "signals": "Google Trends news ('Creí que el Dibu Martínez era un...') and YouTube search suggestions ('emiliano martínez edit').",
+   "why": "Football star human-interest stories perform exceptionally well due to massive local support for Argentina.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা",
-   "topic": "Critically acclaimed film Mahfil releasing on YouTube following international festival recognition",
-   "angle": "আন্তর্জাতিক পুরস্কার জেতার পর এবার ইউটিউবে মুক্তি পেল আলোচিত ছবি 'মাহফিল'",
-   "query": "Mahfil film YouTube international festival",
-   "kind": "achievement",
+   "trend": "জোড়া পিন্টু (joão pedro)",
+   "topic": "João Pedro's crucial European league clashes and rising star status",
+   "angle": "How key European fixtures and high-intensity tactical battles are shaping João Pedro's career trajectory among top global talents.",
    "best_format": "short",
-   "score": 80,
-   "audience": "Movie buffs and digital streaming fans",
-   "why": "Highlights a major indie cinematic release transitioning to open-access digital platforms.",
+   "score": 65,
+   "audience": "Dedicated European football followers in Bangladesh (approx. 150,000+ viewers)",
+   "signals": "Google Trends searches and weekend European football match news.",
+   "why": "Appeals to hardcore European football enthusiasts looking for quick tactical match insights.",
    "risk": "low",
-   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "বড়দিন",
+   "topic": "The cultural history and global traditions of Christmas celebrations",
+   "angle": "Surprising historical facts behind global Christmas traditions that most people get completely wrong.",
+   "best_format": "short",
+   "score": 60,
+   "audience": "General curiosity seekers and trivia lovers in Bangladesh (approx. 100,000+ viewers)",
+   "signals": "Wikipedia top views (596 views) showing lingering seasonal curiosity.",
+   "why": "Evergreen curiosity topic with broad cultural appeal.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "ঘোড়া",
+   "topic": "Astonishing evolutionary and behavioral facts about horses",
+   "angle": "Why horses can sleep while standing up and other unbelievable survival secrets of one of history's most loyal animal companions.",
+   "best_format": "short",
+   "score": 55,
+   "audience": "Animal lovers, students, and fact-trivia enthusiasts in Bangladesh (approx. 80,000+ viewers)",
+   "signals": "Wikipedia top searches (344 views) indicating steady organic interest in animal facts.",
+   "why": "Oddity and nature survival facts consistently perform well as light, engaging short content.",
+   "risk": "low",
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "First-ever cricket tournament for gamers and content creators held in Bangladesh"
+ "chosen": "Tilak Varma's bold declaration to play the 2027 ODI World Cup"
 }
