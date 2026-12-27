@@ -1,318 +1,5 @@
 [
  {
-  "t": "2026-12-26T09:53:11+00:00",
-  "run": "51930838179",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T10:02:00+00:00",
-  "run": "51931775777",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T10:02:00+00:00",
-  "run": "51931775777",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T10:02:04+00:00",
-  "run": "51931775777",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/wPG1iBTAfps (public)"
- },
- {
-  "t": "2026-12-26T10:02:07+00:00",
-  "run": "51931775777",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'entertainment'"
- },
- {
-  "t": "2026-12-26T10:02:07+00:00",
-  "run": "51931775777",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-26T10:02:08+00:00",
-  "run": "51931775777",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2026-12-26T10:02:08+00:00",
-  "run": "51931775777",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-26T10:02:08+00:00",
-  "run": "51931775777",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T10:11:09+00:00",
-  "run": "51932757340",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T10:11:09+00:00",
-  "run": "51932757340",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T10:11:10+00:00",
-  "run": "51932757340",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 39 recent videos: 9,847 views in total"
- },
- {
-  "t": "2026-12-26T10:11:10+00:00",
-  "run": "51932757340",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-26T10:11:10+00:00",
-  "run": "51932757340",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T10:19:58+00:00",
-  "run": "51933740280",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T10:19:58+00:00",
-  "run": "51933740280",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T10:19:58+00:00",
-  "run": "51933740280",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-26T10:19:58+00:00",
-  "run": "51933740280",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T10:28:47+00:00",
-  "run": "51934700464",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T10:28:47+00:00",
-  "run": "51934700464",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T10:28:47+00:00",
-  "run": "51934700464",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-26T10:28:47+00:00",
-  "run": "51934700464",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "south africa vs england (20,000+)",
-    "প্রার্থী (1,000+)",
-    "ফলাফল (500+)",
-    "nico paz (500+)",
-    "ollie robinson (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-26T10:28:47+00:00",
-  "run": "51934700464",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (519,732/h)",
-    "$100 Every Second You Survive 6 Stars (263,893/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (85,832/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (83,619/h)",
-    "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video) (42,456/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-26T10:28:48+00:00",
-  "run": "51934700464",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "আ. স. ম. আবদুর রব (2,330)",
-    "অটল বিহারী বাজপেয়ী (2,210)",
-    "বড়দিন (1,540)",
-    "বুলু ফিল্ম (894)",
-    "বাইক অ্যাম্বুলেন্স দাদা (786)"
-   ]
-  }
- },
- {
-  "t": "2026-12-26T10:28:48+00:00",
-  "run": "51934700464",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "south africa vs england": 10,
-    "প্রার্থী": 10,
-    "ফলাফল": 10,
-    "nico paz": 10,
-    "ollie robinson": 10,
-    "মোরশেদুল ইসলাম": 10,
-    "result": 10,
-    "found": 10,
-    "david bedingham": 10,
-    "j 10ce fighter jets": 5
-   }
-  }
- },
- {
-  "t": "2026-12-26T10:31:07+00:00",
-  "run": "51934700464",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7628 tokens in, 1548 out"
- },
- {
-  "t": "2026-12-26T10:31:07+00:00",
-  "run": "51934700464",
-  "step": "error",
-  "level": "error",
-  "msg": "KeyError: 'topic'",
-  "detail": {
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 659, in generate\n    valid = [ai.adjust_score(c) for c in cands if c[\"from_trends\"] and c.get(\"risk\") != \"high\" and c[\"topic\"] not in recent\n                                                                                                   ~^^^^^^^^^\nKeyError: 'topic'\n"
-  }
- },
- {
-  "t": "2026-12-26T10:31:07+00:00",
-  "run": "51934700464",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T10:40:13+00:00",
-  "run": "51935913294",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T10:40:13+00:00",
-  "run": "51935913294",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T10:40:13+00:00",
-  "run": "51935913294",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 25 recent videos: 9,217 views in total"
- },
- {
-  "t": "2026-12-26T10:40:14+00:00",
-  "run": "51935913294",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-26T10:40:14+00:00",
-  "run": "51935913294",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-26T10:40:14+00:00",
-  "run": "51935913294",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "south africa vs england (20,000+)",
-    "প্রার্থী (1,000+)",
-    "ফলাফল (500+)",
-    "nico paz (500+)",
-    "নোটিশ (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-26T10:40:14+00:00",
-  "run": "51935913294",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (519,452/h)",
-    "$100 Every Second You Survive 6 Stars (263,665/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (86,632/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (83,542/h)",
-    "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video) (42,530/h)"
-   ]
-  }
- },
- {
   "t": "2026-12-26T10:40:15+00:00",
   "run": "51935913294",
   "step": "trends",
@@ -7910,6 +7597,368 @@
  {
   "t": "2026-12-27T11:44:12+00:00",
   "run": "52103395698",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T11:59:23+00:00",
+  "run": "52104386277",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T11:59:23+00:00",
+  "run": "52104386277",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T11:59:23+00:00",
+  "run": "52104386277",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-27T11:59:23+00:00",
+  "run": "52104386277",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "তানজিন তিশা (1,000+)",
+    "ওবায়দুল কাদের (500+)",
+    "কুয়াশা (500+)",
+    "পদ্মা সেতু (500+)",
+    "sydney thunder vs renegades (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T11:59:23+00:00",
+  "run": "52104386277",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (720,976/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (481,480/h)",
+    "$100 Every Second You Survive 6 Stars (237,014/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (91,909/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (74,749/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T11:59:24+00:00",
+  "run": "52104386277",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (2,231)",
+    "বুলু ফিল্ম (850)",
+    "বাইক অ্যাম্বুলেন্স দাদা (742)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (694)",
+    "শেখ হাসিনা (644)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T11:59:24+00:00",
+  "run": "52104386277",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "তানজিন তিশা": 10,
+    "ওবায়দুল কাদের": 10,
+    "কুয়াশা": 10,
+    "পদ্মা সেতু": 10,
+    "sydney thunder vs renegades": 10,
+    "josh brown": 10,
+    "ক্যারেট": 10,
+    "পিঠা": 10,
+    "gus atkinson": 10,
+    "indian air force": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-27T11:59:25+00:00",
+  "run": "52104386277",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T11:59:45+00:00",
+  "run": "52104386277",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T12:01:00+00:00",
+  "run": "52104386277",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T12:01:01+00:00",
+  "run": "52104386277",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T12:01:26+00:00",
+  "run": "52104386277",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7695 tokens in, 1439 out"
+ },
+ {
+  "t": "2026-12-27T12:01:26+00:00",
+  "run": "52104386277",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"The science behind extreme winter fog and its impact on daily life\" (score 85, trend: কুয়াশা)"
+ },
+ {
+  "t": "2026-12-27T12:01:27+00:00",
+  "run": "52104386277",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "ঘন কুয়াশার সঙ্গে শৈত্যপ্রবাহের শঙ্কা, থাকবে যেসব এলাকায় - SAMAKAL",
+    "দুই বিভাগে বৃষ্টির আভাস, কুয়াশায় ঢাকতে পারে নদী অঞ্চল - Gramer Kagoj News",
+    "দুই বিভাগে বৃষ্টি হতে পারে, সারাদেশে ঘন কুয়াশার আভাস - Jagonews24",
+    "সারাদেশে কুয়াশার দাপট, সামান্য কমতে পারে তাপমাত্রা - Dhakatimes24",
+    "যেসব অঞ্চলে বইতে পারে শৈত্যপ্রবাহ, সঙ্গে থাকবে ঘন কুয়াশা - বাংলার আলো নিউজ"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T12:01:27+00:00",
+  "run": "52104386277",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"The science behind extreme winter fog and its impact on daily life\" for a short video (score 85)",
+  "detail": {
+   "why": "Timely weather curiosity provides a great hook for a quick, informative short explainer.",
+   "audience": "General public and students curious about weather anomalies, estimated audience of 1.2 million viewers."
+  }
+ },
+ {
+  "t": "2026-12-27T12:01:27+00:00",
+  "run": "52104386277",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ঘন কুয়াশার সঙ্গে শৈত্যপ্রবাহের শঙ্কা, থাকবে যেসব এলাকায় - SAMAKAL (SAMAKAL, Sun, 27 Dec 2026)\n- দুই বিভাগে বৃষ্টির আভাস, কুয়াশায় ঢাকতে পারে নদী অঞ্চল - Gramer Kagoj News (Gramer Kagoj News, Sun, 27 Dec 2026)\n- দুই বিভাগে বৃষ্টি হতে পারে, সারাদেশে ঘন কুয়াশার আভাস - Jagonews24 (Jagonews24, Sun, 27 Dec 2026)\n- সারাদেশে কুয়াশার দাপট, সামান্য কমতে পারে তাপমাত্রা - Dhakatimes24 (Dhakatimes24, Sun, 27 Dec 2026)\n- যেসব অঞ্চলে বইতে পারে শৈত্যপ্রবাহ, সঙ্গে থাকবে ঘন কুয়াশা - বাংলার আলো নিউজ (বাংলার আলো নিউজ, Sun, 27 Dec 2026)\n- কুয়াশার চাদরে মোড়ানো পাবিপ্রবি ক্যাম্পাস - bvnews24 (bvnews24, Sun, 27 Dec 2026)\n- ঘন কুয়াশার আভাস, আজ কেমন থাকবে দেশের আবহাওয়া - কালবেলা (কালবেলা, Sun, 27 Dec 2026)\n- ঢাকাসহ সারাদেশে শু"
+  }
+ },
+ {
+  "t": "2026-12-27T12:01:27+00:00",
+  "run": "52104386277",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "কুয়াশা",
+    "কুয়াশা জ্যাকেট",
+    "কুয়াশার চাদরে গান",
+    "কুয়াশা ভুত এফএম",
+    "কুয়াশা নতুন পর্ব",
+    "কুয়াশা কুয়াশা",
+    "কুয়াশার গল্প",
+    "কুয়াশা কুয়াশা ভরা রাস্তাতে",
+    "কুয়াশার",
+    "কুয়াশা ক্লাসিক",
+    "why does temperature decrease with altitude",
+    "factors that affect temperature",
+    "the effect of global warming"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T12:01:27+00:00",
+  "run": "52104386277",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T12:01:47+00:00",
+  "run": "52104386277",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T12:02:27+00:00",
+  "run": "52104386277",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T12:02:31+00:00",
+  "run": "52104386277",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4339 tokens in, 1296 out"
+ },
+ {
+  "t": "2026-12-27T12:02:31+00:00",
+  "run": "52104386277",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "কুয়াশা কেন হঠাৎ এত বাড়ছে? আবহাওয়া বিজ্ঞান কী বলে? 😱"
+  }
+ },
+ {
+  "t": "2026-12-27T12:03:27+00:00",
+  "run": "52104386277",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-27T12:03:32+00:00",
+  "run": "52104386277",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-27T12:03:35+00:00",
+  "run": "52104386277",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T12:03:55+00:00",
+  "run": "52104386277",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T12:04:36+00:00",
+  "run": "52104386277",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-27T12:04:37+00:00",
+  "run": "52104386277",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 5756 tokens in, 178 out"
+ },
+ {
+  "t": "2026-12-27T12:04:37+00:00",
+  "run": "52104386277",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 480
+   },
+   "approved": {
+    "0": [
+     "pb9584",
+     "pb28975",
+     "pb260397"
+    ],
+    "1": [
+     "pb31549",
+     "pb253047",
+     "pb253475"
+    ],
+    "2": [
+     "pb28975",
+     "pb260397",
+     "pb9584"
+    ],
+    "3": [
+     "pb246391",
+     "pb329674",
+     "pb15245"
+    ],
+    "4": [
+     "pb11722",
+     "pb28236",
+     "pb168313"
+    ],
+    "5": [
+     "pb999",
+     "pb1694",
+     "pb3627"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-27T12:05:07+00:00",
+  "run": "52104386277",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (27s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-27T12:05:11+00:00",
+  "run": "52104386277",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (30s so far, 6 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-27T12:05:24+00:00",
+  "run": "52104386277",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 29.7s"
+ },
+ {
+  "t": "2026-12-27T12:05:25+00:00",
+  "run": "52104386277",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 30 seconds, 6.5 MB"
+ },
+ {
+  "t": "2026-12-27T12:05:27+00:00",
+  "run": "52104386277",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-27T13:00:00+00:00"
+ },
+ {
+  "t": "2026-12-27T12:05:27+00:00",
+  "run": "52104386277",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"

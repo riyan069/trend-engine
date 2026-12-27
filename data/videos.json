@@ -22398,5 +22398,65 @@
     ]
    ]
   }
+ },
+ "20261227-1202-0953": {
+  "id": "20261227-1202-0953",
+  "type": "short",
+  "created": "2026-12-27T12:05:27+00:00",
+  "topic": "The science behind extreme winter fog and its impact on daily life",
+  "trend": "কুয়াশা",
+  "angle": "চলতি শীতে কেন হঠাৎ এত বেশি কুয়াশার দাপট বাড়ছে? এর পেছনে আবহাওয়া বিজ্ঞান কী বলে?",
+  "score": 85,
+  "creator": false,
+  "why": "Timely weather curiosity provides a great hook for a quick, informative short explainer.",
+  "audience": "General public and students curious about weather anomalies, estimated audience of 1.2 million viewers.",
+  "title_youtube": "কুয়াশা কেন হঠাৎ এত বাড়ছে? আবহাওয়া বিজ্ঞান কী বলে? 😱",
+  "title_facebook": "কুয়াশা কেন হঠাৎ এত বাড়ছে? আসল রহস্য কী? 😱",
+  "description": "চলতি শীতে কেন হঠাৎ এত বেশি কুয়াশার দাপট বাড়ছে? এর পেছনে আবহাওয়া বিজ্ঞান কী বলে জেনে নিন। সারাদেশে শুষ্ক আবহাওয়া ও কুয়াশার দাপট সম্পর্কে নতুন তথ্য।\n\n🔔 প্রতিদিনের ট্রেন্ড আপডেট পেতে সাবস্ক্রাইব করুন: https://www.youtube.com/@trendbanglabd?sub_confirmation=1\n\n▶️ আরও দেখুন:\nতানজিন তিশার নাটক নিয়ে বড় বিপদে? আসল সত্যটা কী! 😱: https://youtu.be/_DdPetmrNnQ\nDigital Storytelling Video Examples: প্রতিযোগিতার সময় বাড়ল! 😱: https://youtu.be/mXbHRunsCY8",
+  "facebook_caption": "চলতি শীতে হঠাৎ এত কুয়াশার দাপট কেন বাড়ল জানেন কি? আবহাওয়া বিজ্ঞান কী বলছে দেখে নিন।\n\nআপনার এলাকায় কি কুয়াশা বেশি পড়ছে?",
+  "title_options": [
+   "কুয়াশা কেন হঠাৎ এত বাড়ছে? আবহাওয়া বিজ্ঞান কী বলে? 😱",
+   "কুয়াশা নিয়ে নতুন বার্তা! শীতে কেন এই দাপট? ❄️",
+   "ঘন কুয়াশার আসল কারণ কী? জানলে চমকে যাবেন! 🤯"
+  ],
+  "hook_text": "হঠাৎ এত কুয়াশা কেন? 🥶",
+  "title_english": "Why is fog increasing suddenly? What does weather science say?",
+  "description_english": "Discover the science behind extreme winter fog and its impact on daily life. Why is fog increasing so much this winter?",
+  "comment": "আপনার এলাকায় এখন কেমন কুয়াশা পড়ছে? কমেন্টে জানান! 👇",
+  "playlist": "news",
+  "tags": [
+   "কুয়াশা",
+   "fog",
+   "winter fog",
+   "weather update bangladesh",
+   "shomoyer alo",
+   "samakal",
+   "dhakatimes24",
+   "weather science",
+   "কুয়াশার চাদর",
+   "শৈত্যপ্রবাহ",
+   "weather news",
+   "bangla news",
+   "আবহাওয়া খবর",
+   "winter weather"
+  ],
+  "hashtags": [
+   "#কুয়াশা",
+   "#WeatherUpdate",
+   "#Shorts"
+  ],
+  "thumbnail_text": "হঠাৎ এত কুয়াশা কেন?",
+  "category_id": "25",
+  "narration": "চলতি শীতে হঠাৎ কেন এত কুয়াশার দাপট বাড়ছে? আবহাওয়া বিজ্ঞান বলছে, শুষ্ক আবহাওয়া আর অতিরিক্ত ঠান্ডার কারণে এমন পরিস্থিতি তৈরি হয়। এর ফলে নদী অঞ্চল থেকে শুরু করে পুরো দেশ ঢাকা পড়ে যায় ঘন কুয়াশার চাদরে। সঙ্গে তাপমাত্রা কমে যাওয়ায় বাড়ছে শৈত্যপ্রবাহের শঙ্কাও। কিছু এলাকায় বৃষ্টির পূর্বাভাসও দিয়েছে আবহাওয়া অফিস। আপনার এলাকায় কি এখন অতিরিক্ত কুয়াশা পড়ছে?",
+  "seconds": 29.7,
+  "credits": [],
+  "ai_images": 0,
+  "real_photos": 0,
+  "video_clips": 6,
+  "asset": "20261227-1202-0953.mp4",
+  "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261227-1202-0953.mp4",
+  "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261227-1202-0953_thumb.jpg",
+  "status": "ready",
+  "post_at": "2026-12-27T13:00:00+00:00"
  }
 }
