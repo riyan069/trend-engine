@@ -1,74 +1,80 @@
 {
- "time": "2026-12-27T09:12:18+00:00",
- "run": "52085696745",
- "summary": "Selected high-impact stories spotlighting Bangladeshi digital creators, including a landmark travel vlogging expedition to Antarctica, a creator-led cricket league, and viral YouTube music records.",
+ "time": "2026-12-27T10:24:22+00:00",
+ "run": "52094272814",
+ "summary": "Bangladeshi audiences are currently captivated by pop culture entertainment, celebrity updates, and trending digital searches, particularly surrounding viral media and regional entertainment. We are leveraging these fresh high-curiosity signals to capture high engagement.",
  "google_trends": [
   {
-   "title": "kagiso rabada",
+   "title": "bbl",
    "searches": 1000,
    "news": [
-    "South Africa vs England LIVE: Second Test, day two, Centurion - cricket score & updates",
-    "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test"
+    "Hyderabad vs Hyderabad: IPL vs PSL Tussle To Continue In Australia In Fight To Acquire Big Bash Team",
+    "'Nobody watches without Indian stars': Ex-PAK captain drops truth bomb on BBL amid SRH's interest in taking over Melbourne Renegades"
    ],
-   "started": "2026-12-27T09:00:00+00:00"
+   "started": "2026-12-27T09:30:00+00:00"
   },
   {
-   "title": "emma watson harry potter",
-   "searches": 500,
+   "title": "matt hennig",
+   "searches": 1000,
    "news": [
-    "Emma Watson Graduates from Oxford University, Earns Her Master’s Degree in Creative Writing",
-    "Emma Watson reveals surprising milestone in career away from Hollywood"
+    "Big Bash League 2026-27 LIVE: Melbourne Stars vs Brisbane Heat - cricket score & commentary",
+    "Callum Vidler takes four as Brisbane Heat bowl out Melbourne Stars for 149"
    ],
-   "started": "2026-12-27T08:40:00+00:00"
-  },
-  {
-   "title": "dare nijaat drama episode 42",
-   "searches": 500,
-   "news": [
-    "Dar-e-Nijaat: Why were new episodes delayed and when will the Pakistani drama's finale air?",
-    "Sheheryar Munawar Teases Surprise Gift for Dar-e-Nijaat Fans"
-   ],
-   "started": "2026-12-27T07:20:00+00:00"
+   "started": "2026-12-27T09:20:00+00:00"
   },
   {
    "title": "sydney thunder vs melbourne renegades match scorecard",
-   "searches": 200,
+   "searches": 1000,
    "news": [
-    "BBL 2026-27: Sydney Thunder vs Melbourne Renegades Predictions",
-    "THU vs REN Dream11 Prediction, Dream11 Playing XI, Today Match 14, Big Bash League 2026-27"
+    "Thunder v Renegades LIVE: Brutal call on Bancroft sparks stunning Thunder onslaught",
+    "Big Bash Tips Matches 15 and 16: The big Short to deliver at 5/2"
    ],
    "started": "2026-12-27T09:00:00+00:00"
   },
   {
-   "title": "ফারহান আহমেদ জোভান",
-   "searches": 200,
+   "title": "তানজিন তিশা",
+   "searches": 500,
    "news": [
-    "১৮ বছর বয়সের ‘অন্যায়’ নিয়ে ক্ষমা চাইলেন জোভান, পায়েলের পাল্টা প্রশ্ন",
-    "সবার কাছে ক্ষমা চাইলেন অভিনেতা জোভান"
+    "শাড়িকাণ্ড: তানজিন তিশার জামিন বাতিল, গ্রেপ্তারি পরোয়ানা জারি",
+    "শাড়ি বিতর্কে বিপাকে তানজিন তিশা, গ্রেফতারি পরোয়ানা জারি"
    ],
-   "started": "2026-12-27T09:00:00+00:00"
+   "started": "2026-12-27T09:40:00+00:00"
   },
   {
-   "title": "thu vs ren",
-   "searches": 200,
+   "title": "mustafizur rahman",
+   "searches": 500,
    "news": [
-    "Live Cricket Score | THU vs REN | bbl 2026/27 | Cricket Scoreboard",
-    "Thunder v Renegades LIVE: Review 'waste' slammed as red-hot 'Gades eye four-year first"
+    "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+    "Full Scorecard of Melbourne Renegades vs Hobart Hurricanes, Big Bash League 2026, 11th Match - Score Report"
    ],
-   "started": "2026-12-27T08:30:00+00:00"
+   "started": "2026-12-27T09:20:00+00:00"
   },
   {
-   "title": "jamie smith",
+   "title": "পদ্মা সেতু",
    "searches": 200,
    "news": [
-    "Asa Tribe ruled out of South Africa tour after eye operation",
-    "England's Asa Tribe out of South Africa Test series after surgery"
+    "কেপিআইয়ের নিরাপত্তায় সেনাসদস্য মোতায়েন",
+    "পদ্মা সেতুসহ জাতীয় গুরুত্বপূর্ণ স্থাপনাসমূহের নিরাপত্তায় সেনাবাহিনী"
    ],
-   "started": "2026-12-27T08:20:00+00:00"
+   "started": "2026-12-27T09:40:00+00:00"
+  },
+  {
+   "title": "sydney thunder vs renegades",
+   "searches": 200,
+   "news": [
+    "BBL 2026-27: Match 14, THU vs REN Match Prediction – Who will win today’s BBL match between Sydney Thunder vs Melbourne Renegades?",
+    "BBL 2026-27: Sydney Thunder vs Melbourne Renegades Predictions"
+   ],
+   "started": "2026-12-27T09:30:00+00:00"
+  },
+  {
+   "title": "bbl live",
+   "searches": 200,
+   "news": [],
+   "started": "2026-12-27T09:10:00+00:00"
   },
   {
    "title": "ধীরেন্দ্র দেবনাথ শম্ভু",
-   "searches": 100,
+   "searches": 200,
    "news": [
     "পুলিশের ওপর হামলা: সাবেক এমপিসহ ৭ শতাধিক আসামি",
     "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ-বিএনপির সংঘর্ষ, রণক্ষেত্র বরগুনা"
@@ -76,258 +82,275 @@
    "started": "2026-12-27T09:00:00+00:00"
   },
   {
-   "title": "বাংলাদেশ জাতীয়তাবাদী দল",
+   "title": "will sutherland",
    "searches": 100,
    "news": [
-    "মিরসরাইয়ে ১৬ ইউনিয়নের ৬৪৪ প্রার্থীর মনোনয়নপত্র দাখিল",
-    "চট্টগ্রামে ৩৮ ইউপি নির্বাচনে মনোনয়ন জমা দিয়েছেন ১৯৫৬ প্রার্থী"
+    "Steve Smith agrees three-year PSL deal with Multan Sultans",
+    "Australian All-Rounder Sutherland, Batter Fraser-McGurk Excited About PSL 12"
    ],
-   "started": "2026-12-27T08:10:00+00:00"
-  },
-  {
-   "title": "premier league highlights",
-   "searches": 100,
-   "news": [
-    "Premier League results today: Reports, full scores and video highlights",
-    "EPL: Newcastle, Leeds win, Arsenal prepare for Manchester United showdown"
-   ],
-   "started": "2026-12-27T07:10:00+00:00"
+   "started": "2026-12-27T09:20:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 140960179,
-   "views_per_hour": 485449,
-   "likes_per_1000_views": 6.4,
+   "views": 141054812,
+   "views_per_hour": 483680,
+   "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 44175850,
-   "views_per_hour": 239924,
+   "views": 44232194,
+   "views_per_hour": 238601,
    "likes_per_1000_views": 8.3,
    "comments_per_1000_views": 0.2
   },
   {
+   "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
+   "channel": "Dil Raju",
+   "views": 537886,
+   "views_per_hour": 234010,
+   "likes_per_1000_views": 241.5,
+   "comments_per_1000_views": 30.9
+  },
+  {
    "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
    "channel": "Netflix India",
-   "views": 4414630,
-   "views_per_hour": 90789,
+   "views": 4554207,
+   "views_per_hour": 91299,
    "likes_per_1000_views": 5.6,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 16470176,
-   "views_per_hour": 75605,
+   "views": 16482404,
+   "views_per_hour": 75227,
    "likes_per_1000_views": 14.7,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
    "channel": "T-Series",
-   "views": 1551609,
-   "views_per_hour": 62905,
-   "likes_per_1000_views": 9.7,
+   "views": 1683547,
+   "views_per_hour": 64943,
+   "likes_per_1000_views": 9.4,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 2946131,
-   "views_per_hour": 43891,
+   "views": 2953678,
+   "views_per_hour": 43194,
    "likes_per_1000_views": 5.6,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 4357519,
-   "views_per_hour": 27053,
+   "views": 4378159,
+   "views_per_hour": 26971,
    "likes_per_1000_views": 11.9,
    "comments_per_1000_views": 1.2
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 2015287,
-   "views_per_hour": 21875,
+   "views": 2022141,
+   "views_per_hour": 21654,
    "likes_per_1000_views": 8.3,
    "comments_per_1000_views": 0.5
   },
   {
-   "title": "Group Stage Match Day | FFBSL Season 1",
-   "channel": "Garena Free Fire Bangladesh",
-   "views": 1134245,
-   "views_per_hour": 16666,
-   "likes_per_1000_views": 15.7,
+   "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
+   "channel": "Chillout Official ",
+   "views": 5852577,
+   "views_per_hour": 15508,
+   "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
-   "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
-   "channel": "Chillout Official ",
-   "views": 5798555,
-   "views_per_hour": 15416,
-   "likes_per_1000_views": 1.5,
+   "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
+   "channel": "Lo-fi 2307",
+   "views": 6029336,
+   "views_per_hour": 14091,
+   "likes_per_1000_views": 3.8,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 1086151,
-   "views_per_hour": 14050,
+   "views": 1104956,
+   "views_per_hour": 14065,
    "likes_per_1000_views": 3.0,
    "comments_per_1000_views": 0.1
   },
   {
-   "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
-   "channel": "Lo-fi 2307",
-   "views": 5987639,
-   "views_per_hour": 14035,
-   "likes_per_1000_views": 3.8,
-   "comments_per_1000_views": 0.0
-  },
-  {
    "title": "DON’T SLIP, Don’t Fall - ROBLOX",
    "channel": "Sokher Gamer Pro",
-   "views": 335595,
-   "views_per_hour": 11529,
-   "likes_per_1000_views": 6.6,
+   "views": 355823,
+   "views_per_hour": 11718,
+   "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.5
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 1701229,
-   "views_per_hour": 11485,
+   "views": 1727256,
+   "views_per_hour": 11562,
    "likes_per_1000_views": 6.6,
    "comments_per_1000_views": 0.1
   },
   {
-   "title": "Never Trust SUZY | Suzy Says Horror Game",
-   "channel": "Sokher Gamer",
-   "views": 574200,
-   "views_per_hour": 10915,
-   "likes_per_1000_views": 7.3,
-   "comments_per_1000_views": 1.3
-  },
-  {
    "title": "Tumhe Apna Banane Ki Kasam ❤️ | 90s Evergreen Romantic Jhankar Beats | Old Hindi Love Songs",
    "channel": "RETRO JHANKAR",
-   "views": 1256645,
-   "views_per_hour": 10684,
-   "likes_per_1000_views": 1.8,
+   "views": 1326969,
+   "views_per_hour": 11163,
+   "likes_per_1000_views": 1.7,
    "comments_per_1000_views": 0.0
   },
   {
-   "title": "NS TWINS VS MUNNA 10K প্রতি কিল ১০০ টাকা চ্যালেঞ্জ 🤯",
-   "channel": "Mr. Triple R",
-   "views": 349464,
-   "views_per_hour": 8710,
-   "likes_per_1000_views": 37.3,
-   "comments_per_1000_views": 1.7
-  },
-  {
-   "title": "Triple R Asian League GRAND FINAL Watch Party | 7M Edition",
-   "channel": "Triple R Esports ",
-   "views": 698547,
-   "views_per_hour": 8248,
-   "likes_per_1000_views": 44.4,
-   "comments_per_1000_views": 0.2
-  },
-  {
-   "title": "Mr Triple R Is Stuck In A Horror Elevator",
-   "channel": "Mr. No Face",
-   "views": 324509,
-   "views_per_hour": 8087,
-   "likes_per_1000_views": 16.9,
-   "comments_per_1000_views": 0.9
+   "title": "Never Trust SUZY | Suzy Says Horror Game",
+   "channel": "Sokher Gamer",
+   "views": 588372,
+   "views_per_hour": 10923,
+   "likes_per_1000_views": 7.2,
+   "comments_per_1000_views": 1.2
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে কী করলো! 😂 জ্যাক তো অবাক হয়ে গেল | Indian Theft Auto Simulator Gameplay",
    "channel": "Xtreme PG",
-   "views": 213095,
-   "views_per_hour": 7857,
+   "views": 249124,
+   "views_per_hour": 8778,
    "likes_per_1000_views": 2.4,
    "comments_per_1000_views": 0.1
+  },
+  {
+   "title": "NS TWINS VS MUNNA 10K প্রতি কিল ১০০ টাকা চ্যালেঞ্জ 🤯",
+   "channel": "Mr. Triple R",
+   "views": 359857,
+   "views_per_hour": 8696,
+   "likes_per_1000_views": 36.7,
+   "comments_per_1000_views": 1.6
+  },
+  {
+   "title": "Mr Triple R Is Stuck In A Horror Elevator",
+   "channel": "Mr. No Face",
+   "views": 338469,
+   "views_per_hour": 8179,
+   "likes_per_1000_views": 16.5,
+   "comments_per_1000_views": 0.9
+  },
+  {
+   "title": "Triple R Asian League GRAND FINAL Watch Party | 7M Edition",
+   "channel": "Triple R Esports ",
+   "views": 698880,
+   "views_per_hour": 8131,
+   "likes_per_1000_views": 44.4,
+   "comments_per_1000_views": 0.2
   }
  ],
  "candidates": [
   {
-   "trend": "Bangladeshi travel blogger Salahuddin Sumon in Antarctica expedition - The Bangladesh Monitor",
-   "topic": "Bangladeshi travel vlogger Salahuddin Sumon embarks on historic Antarctica expedition",
-   "angle": "মাইনাস ডিগ্রির তীব্র ঠান্ডায় সাদা বরফের প্রান্তরে উড়ল বাংলাদেশের পতাকা! কীভাবে অ্যান্টার্কটিকা অভিযান সফল করলেন ভ্লগার সালাহউদ্দিন সুমন?",
-   "query": "Salahuddin Sumon travel blogger Antarctica",
-   "kind": "achievement",
+   "trend": "তানজিন তিশা",
+   "topic": "তানজিন তিশার সাম্প্রতিক শাড়ি বিতর্কের পেছনের সত্যতা",
+   "angle": "শাড়িকান্ড ও আইনি পদক্ষেপের আসল ঘটনাটি আসলে কী ঘটেছিল? তা নিয়ে দর্শকদের মাঝে একটি পরিষ্কার ও তথ্যভিত্তিক বিশ্লেষণ।",
    "best_format": "short",
-   "score": 93,
-   "audience": "Travel enthusiasts, aspiring vloggers, and youth inspired by extreme adventures",
-   "why": "A Bangladeshi creator traveling to Antarctica is an extraordinarily rare and visually captivating feat guaranteed to trigger pride and shares.",
+   "score": 92,
+   "audience": "Bangladeshi youth and entertainment fans who actively search for celebrity news and viral culture (approx. 500k+ potential viewers)",
+   "signals": "High search volume on Google Trends and specific YouTube search suggestions like 'তানজিন তিশার নাটক' and related news updates.",
+   "why": "Celebrity updates and viral culture debates generate immediate curiosity and high comment engagement in Bangladesh.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "বাংলাদেশে প্রথমবার গেমার ও কনটেন্ট ক্রিয়েটরদের ক্রিকেট টুর্নামেন্ট - Dhaka Xpress",
-   "topic": "First-ever cricket tournament featuring Bangladeshi gamers and content creators",
-   "angle": "ক্যামেরা আর কী-বোর্ড ছেড়ে এবার ব্যাট-বল হাতে মাঠে নামছেন দেশের শীর্ষ ইউটিউবার ও গেমাররা! কারা লড়ছে এই মেগা টুর্নামেন্টে?",
-   "query": "Gamer Content Creator Cricket Tournament Bangladesh",
-   "kind": "achievement",
+   "trend": "bbl",
+   "topic": "বিগ ব্যাশ লিগে বাংলাদেশি খেলোয়াড়দের পারফরম্যান্স এবং বিশ্বমঞ্চে চমক",
+   "angle": "বিগ ব্যাশ লিগে আমাদের ক্রিকেটারদের উপস্থিতি এবং আন্তর্জাতিক ফ্র্যাঞ্চাইজি লিগগুলোর ভেতরে কী চলছে তা নিয়ে একটি আকর্ষক বিশ্লেষণ।",
    "best_format": "short",
-   "score": 88,
-   "audience": "Esports fans, YouTube gaming community, and cricket lovers",
-   "why": "Bridging gaming fandom with Bangladesh's most beloved sport creates instant hype and viral curiosity among Gen Z.",
+   "score": 85,
+   "audience": "Bangladeshi cricket enthusiasts and sports fans (approx. 1 million search interest)",
+   "signals": "Massive search spikes in Google Trends and high YouTube search suggestions for BBL highlights and live matches.",
+   "why": "Cricket content involving global leagues naturally attracts massive sports-loving audiences in Bangladesh.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "Top Bangladeshi film songs of 2026 on YouTube led by ‘Bilet Raja’ - Daily Observer",
-   "topic": "Chart-topping Bangladeshi YouTube film songs and music records led by 'Bilet Raja'",
-   "angle": "ইউটিউবে ২০২৬ সালের সব রেকর্ড ভেঙে শীর্ষে কোন গান? কোটি কোটি ভিউ পাওয়া ‘বিলেত রাজা’ কীভাবে বাজিমাত করল?",
-   "query": "Top Bangladeshi songs 2026 YouTube Bilet Raja",
-   "kind": "achievement",
+   "trend": "mustafizur rahman",
+   "topic": "মোস্তাফিজুর রহমানের বোলিং বৈচিত্র্য এবং আন্তর্জাতিক লিগে তার ইউনিক ক্যাচ ও সাফল্যের রহস্য",
+   "angle": "কাটার মাস্টার মোস্তাফিজের স্লোয়ার এবং বৈচিত্র্যময় বোলিংয়ের সামনে কেন বিশ্বমানের ব্যাটাররা বিভ্রান্ত হন, তার একটি প্রযুক্তিগত বিশ্লেষণ।",
    "best_format": "short",
-   "score": 83,
-   "audience": "Music lovers, cinephiles, and pop culture followers",
-   "why": "Leaderboard analysis of viral YouTube music videos consistently drives high organic search and viewer comments.",
+   "score": 47,
+   "audience": "Local cricket fans and sports followers who love analyzing bowling tactics",
+   "signals": "Active search volume on Google Trends and persistent YouTube search interest for his bowling today and league stats.",
+   "why": "Mustafizur Rahman remains a beloved sports icon in Bangladesh with guaranteed search traction.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "‘বাংলাদেশ ৫৫ পেরিয়ে’: জুরি সভাপতি অমিতাভ রেজা, কনটেন্ট জমার সময় বাড়ল - প্রথম আলো",
-   "topic": "Nationwide digital storytelling and content creator competition extended",
-   "angle": "তরুণ কনটেন্ট ক্রিয়েটরদের জন্য বড় সুযোগ! অমিতাভ রেজার জুরিবোর্ডে নিজের কাজ তুলে ধরার শেষ সুযোগ কীভাবে কাজে লাগাবেন?",
-   "query": "Bangladesh 55 Periye content creator competition Amitabh Reza",
-   "kind": "achievement",
+   "trend": "পদ্মা সেতু",
+   "topic": "পদ্মা সেতুর নিরাপত্তায় আধুনিক প্রযুক্তির ব্যবহার ও অসাধারণ কিছু অজানা তথ্য",
+   "angle": "পদ্মা সেতুর নিরাপত্তায় সাম্প্রতিক সেনাসদস্য মোতায়েন এবং এই মেগা স্ট্রাকচারের কিছু অবাক করা প্রকৌশলগত তথ্য।",
    "best_format": "short",
-   "score": 77,
-   "audience": "Young video creators, indie filmmakers, and digital artists",
-   "why": "Provides actionable and motivating information for aspiring creators seeking recognition from renowned filmmakers.",
+   "score": 75,
+   "audience": "General Bangladeshi audience interested in national achievements and infrastructure facts",
+   "signals": "Trending news on Google Trends and strong YouTube search history for bridge length, videos, and updates.",
+   "why": "National infrastructure topics carry broad emotional connection and high native curiosity.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "প্ল্যাটফর্ম কেন দায়ী হবে না - Alokito Bangladesh",
-   "topic": "Debate over tech platform accountability regarding creator copyright and algorithmic strikes",
-   "angle": "প্ল্যাটফর্মের অ্যালগরিদমের ভুলের খেসারত কেন দেবেন সাধারণ ক্রিয়েটররা? প্রযুক্তি জায়ান্টদের দায়িত্বহীনতা নিয়ে শুরু হয়েছে তীব্র বিতর্ক!",
-   "query": "creator platform accountability digital rights",
-   "kind": "controversy",
+   "trend": "বুলু ফিল্ম",
+   "topic": "চলচ্চিত্রের ইতিহাসে 'বুলু ফিল্ম' টার্মটির উৎপত্তি কীভাবে হলো?",
+   "angle": "চলচ্চিত্র জগতের শুরুর দিকে এই বিশেষ জেনারেশন বা নামটির পেছনের ঐতিহাসিক এবং মজার তথ্যগুলো তুলে ধরা।",
    "best_format": "short",
-   "score": 72,
-   "audience": "Freelancers, independent video creators, and tech enthusiasts",
-   "why": "Algorithmic unfairness and channel copyright strikes are passionate discussion triggers for online creators.",
+   "score": 65,
+   "audience": "Curious Wikipedia readers and pop-culture history enthusiasts",
+   "signals": "High organic search curiosity on Bangla Wikipedia yesterday (850 views).",
+   "why": "High organic Wikipedia curiosity indicates a strong knowledge gap that an educational short can easily fill.",
+   "risk": "medium",
+   "from_trends": true
+  },
+  {
+   "trend": "বাইক অ্যাম্বুলেন্স দাদা",
+   "topic": "বাইক অ্যাম্বুলেন্স দাদা: মানবতার এক অনন্য দৃষ্টান্ত",
+   "angle": "কিভাবে একটি সাধারণ বাইক হাজারো মানুষের জীবন বাঁচানোর মাধ্যম হয়ে উঠল, সেই অনুপ্রেরণামূলক গল্প।",
+   "best_format": "short",
+   "score": 62,
+   "audience": "Human interest story lovers and social media scrollers in Bangladesh",
+   "signals": "Strong organic interest on Wikipedia trends with 742 views yesterday.",
+   "why": "Inspirational and emotional real-life stories perform exceptionally well with high retention.",
    "risk": "low",
-   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "জনি সিন্স",
+   "topic": "ইন্টারনেট সংস্করণে সবচেয়ে পরিচিত মুখ জনি সিন্স সম্পর্কে কিছু অজানা তথ্য",
+   "angle": "পপ কালচারে একটি মেমে ও বিশ্বজুড়ে পরিচিত এই চরিত্রের পেছনের পেশাদার জীবনের মজার কিছু তথ্য।",
+   "best_format": "short",
+   "score": 55,
+   "audience": "Internet-savvy youth and meme culture followers",
+   "signals": "Steady organic interest on Bangla Wikipedia search trends.",
+   "why": "High internet recognition ensures instant click-through rates among younger demographics.",
+   "risk": "medium",
+   "from_trends": true
+  },
+  {
+   "trend": "বড়দিন",
+   "topic": "বিশ্বের সবচেয়ে অদ্ভুত কিছু ক্রিসমাস ঐতিহ্য ও সংস্কৃতি",
+   "angle": "বড়দিন উপলক্ষে বিশ্বের বিভিন্ন দেশে পালিত হওয়া সবচেয়ে অদ্ভুত ও চমকপ্রদ কিছু উৎসবের ইতিহাস।",
+   "best_format": "short",
+   "score": 50,
+   "audience": "General curious viewers who enjoy global cultural facts and trivia",
+   "signals": "Persistent seasonal interest reflected in Wikipedia search volume.",
+   "why": "Fascinating global trivia satisfies viewers' appetite for light, educational entertainment.",
+   "risk": "low",
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Nationwide digital storytelling and content creator competition extended"
+ "chosen": "তানজিন তিশার সাম্প্রতিক শাড়ি বিতর্কের পেছনের সত্যতা"
 }
