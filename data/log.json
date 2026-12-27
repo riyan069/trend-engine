@@ -1,96 +1,5 @@
 [
  {
-  "t": "2026-12-26T11:24:09+00:00",
-  "run": "51940670450",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T11:33:17+00:00",
-  "run": "51941615933",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T11:33:17+00:00",
-  "run": "51941615933",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T11:33:22+00:00",
-  "run": "51941615933",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/_n2BBnthMYA (public)"
- },
- {
-  "t": "2026-12-26T11:33:25+00:00",
-  "run": "51941615933",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'entertainment'"
- },
- {
-  "t": "2026-12-26T11:33:26+00:00",
-  "run": "51941615933",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-26T11:33:26+00:00",
-  "run": "51941615933",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2026-12-26T11:33:26+00:00",
-  "run": "51941615933",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2026-12-26T11:33:26+00:00",
-  "run": "51941615933",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-26T11:42:15+00:00",
-  "run": "51942618770",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-26T11:42:15+00:00",
-  "run": "51942618770",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-26T11:42:15+00:00",
-  "run": "51942618770",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 9 recent videos: 721 views in total"
- },
- {
-  "t": "2026-12-26T11:42:15+00:00",
-  "run": "51942618770",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
   "t": "2026-12-26T11:42:15+00:00",
   "run": "51942618770",
   "step": "end",
@@ -7860,6 +7769,151 @@
  {
   "t": "2026-12-27T13:17:08+00:00",
   "run": "52114156480",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T13:26:03+00:00",
+  "run": "52115281278",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T13:26:03+00:00",
+  "run": "52115281278",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T13:26:03+00:00",
+  "run": "52115281278",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-27T13:26:04+00:00",
+  "run": "52115281278",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "শিক্ষাবৃত্তি (1,000+)",
+    "big bash league (1,000+)",
+    "gus atkinson (500+)",
+    "ওবায়দুল কাদের (500+)",
+    "কুয়াশা (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T13:26:04+00:00",
+  "run": "52115281278",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (759,637/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (479,469/h)",
+    "$100 Every Second You Survive 6 Stars (235,611/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (91,798/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (74,315/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T13:26:04+00:00",
+  "run": "52115281278",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "আ. স. ম. আবদুর রব (2,231)",
+    "বুলু ফিল্ম (850)",
+    "বাইক অ্যাম্বুলেন্স দাদা (742)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (694)",
+    "শেখ হাসিনা (644)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T13:26:05+00:00",
+  "run": "52115281278",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "শিক্ষাবৃত্তি": 10,
+    "big bash league": 10,
+    "gus atkinson": 10,
+    "ওবায়দুল কাদের": 10,
+    "কুয়াশা": 10,
+    "coventry vs chelsea": 8,
+    "শিক্ষা মন্ত্রণালয়": 10,
+    "josh brown": 10,
+    "চট্টগ্রাম": 10,
+    "jordan cox": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-27T13:26:07+00:00",
+  "run": "52115281278",
+  "step": "research",
+  "level": "warn",
+  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
+ },
+ {
+  "t": "2026-12-27T13:26:09+00:00",
+  "run": "52115281278",
+  "step": "research",
+  "level": "warn",
+  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
+ },
+ {
+  "t": "2026-12-27T13:26:09+00:00",
+  "run": "52115281278",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 35 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "Bangladeshi-origin youth wins 1m dirhams at Dubai AI contest - The Financial Express",
+    "'দেশ বাঁচাতে দেশে ফিরছি' | Bangladesh News | Sheikh Hasina Returns - YouTube - Howl.link",
+    "Bangladesh Unrest | ২৮শেই হাসিনার প্রত্যাবর্তন, অশান্ত বাংলাদেশ! যেখানে কেউ যেতে পারেনি, গোপালগঞ্জে শুধুমাত্র জি ২৪ ঘণ্টা! | Zee 24 Ghanta \n\nদেখুন Live | https://youtube.com/live/vbsu2puWDz8?feature=share\n\n#BangladeshUnrest #BangladeshNews #SheikhHasina #Zee24Ghanta - Facebook",
+    "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা",
+    "দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন - Ajkalerkhobor",
+    "ইউটিউবে শিখে রিয়ালের একাডেমি কাঁপিয়ে বাংলাদেশের জাওদাত এখন দুবাইতে - Channel i Online"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-27T13:28:16+00:00",
+  "run": "52115281278",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 3369 tokens in, 793 out"
+ },
+ {
+  "t": "2026-12-27T13:28:16+00:00",
+  "run": "52115281278",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "No trend with verifiable facts this hour. Will try again next cycle."
+ },
+ {
+  "t": "2026-12-27T13:28:16+00:00",
+  "run": "52115281278",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
