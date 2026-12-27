@@ -1,76 +1,5 @@
 [
  {
-  "t": "2026-12-26T10:55:58+00:00",
-  "run": "51935913294",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 328
-   },
-   "approved": {
-    "0": [
-     "pb48071",
-     "pb29438",
-     "pb123072",
-     "pb82395"
-    ],
-    "1": [
-     "pb197970",
-     "pb320",
-     "pb1630",
-     "pb1275"
-    ],
-    "2": [
-     "pb1670",
-     "pb5154",
-     "pb1630",
-     "pb41823"
-    ],
-    "3": [
-     "pb197970",
-     "pb1275",
-     "pb1630",
-     "pb32936"
-    ],
-    "4": [
-     "pb1630",
-     "pb1275",
-     "pb11832",
-     "pb212951"
-    ],
-    "5": [
-     "pb202987",
-     "pb736",
-     "pb148493",
-     "pb169446"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-26T10:56:29+00:00",
-  "run": "51935913294",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Shahrukh Khan launches the Tag Heuer Carrera Monaco GP limited edition watch (3).jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-26T10:57:11+00:00",
-  "run": "51935913294",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (23s so far, 0 video clips, 5 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-26T10:57:16+00:00",
-  "run": "51935913294",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (30s so far, 1 video clips, 5 real photos, 0 AI pictures)"
- },
- {
   "t": "2026-12-26T10:57:25+00:00",
   "run": "51935913294",
   "step": "render",
@@ -7903,6 +7832,34 @@
  {
   "t": "2026-12-27T12:40:53+00:00",
   "run": "52109934921",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T12:50:00+00:00",
+  "run": "52110969412",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T12:50:00+00:00",
+  "run": "52110969412",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T12:50:00+00:00",
+  "run": "52110969412",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-27T12:50:00+00:00",
+  "run": "52110969412",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
