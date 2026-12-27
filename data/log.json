@@ -1,37 +1,5 @@
 [
  {
-  "t": "2026-12-26T21:02:07+00:00",
-  "run": "52007869885",
-  "step": "comments",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-26T21:02:49+00:00",
-  "run": "52007869885",
-  "step": "comments",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 425 tokens in, 97 out"
- },
- {
-  "t": "2026-12-26T21:02:49+00:00",
-  "run": "52007869885",
-  "step": "comments",
-  "level": "info",
-  "msg": "Read 1 new viewer comments",
-  "detail": {
-   "summary": "Viewers are showing appreciation for the content with heart emojis, indicating positive engagement. No specific dislikes, corrections, or questions were raised in the comment.",
-   "requests": []
-  }
- },
- {
-  "t": "2026-12-26T21:02:49+00:00",
-  "run": "52007869885",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
   "t": "2026-12-26T21:02:49+00:00",
   "run": "52007869885",
   "step": "end",
@@ -7790,6 +7758,34 @@
  {
   "t": "2026-12-27T23:21:40+00:00",
   "run": "52187371235",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-27T23:30:55+00:00",
+  "run": "52188331690",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-27T23:30:55+00:00",
+  "run": "52188331690",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-27T23:30:55+00:00",
+  "run": "52188331690",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-27T23:30:55+00:00",
+  "run": "52188331690",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
