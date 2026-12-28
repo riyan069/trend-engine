@@ -1,42 +1,5 @@
 [
  {
-  "t": "2026-12-27T13:38:28+00:00",
-  "run": "52116607802",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা\", trying the next idea"
- },
- {
-  "t": "2026-12-27T13:38:28+00:00",
-  "run": "52116607802",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"First-ever cricket tournament for gamers and content creators held in Bangladesh\" (score 34, trend: বাংলাদেশে প্রথমবার গেমার ও কনটেন্ট ক্রিয়েটরদের ক্রিকেট টুর্নামেন্ট - Dhaka Xpress)"
- },
- {
-  "t": "2026-12-27T13:38:29+00:00",
-  "run": "52116607802",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 1 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "৪৯ রানের জয়ে ফ্রি ফায়ার বাংলাদেশ সুপার লিগের চ্যাম্পিয়ন সিলেট-ময়মনসিংহ - সিলেট ভয়েস"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T13:38:29+00:00",
-  "run": "52116607802",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"First-ever cricket tournament for gamers and content creators held in Bangladesh\" for a short video (score 34)",
-  "detail": {
-   "why": "Brings together top online personalities in an offline sports setting, creating massive youth appeal.",
-   "audience": "Gamers, e-sports fans, and YouTube followers"
-  }
- },
- {
   "t": "2026-12-27T13:38:29+00:00",
   "run": "52116607802",
   "step": "research",
@@ -7910,6 +7873,34 @@
  {
   "t": "2026-12-28T15:24:35+00:00",
   "run": "52325325219",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T15:33:32+00:00",
+  "run": "52326939440",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T15:33:32+00:00",
+  "run": "52326939440",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T15:33:33+00:00",
+  "run": "52326939440",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-28T15:33:33+00:00",
+  "run": "52326939440",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
