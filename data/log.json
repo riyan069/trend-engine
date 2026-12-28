@@ -1,50 +1,5 @@
 [
  {
-  "t": "2026-12-27T10:24:23+00:00",
-  "run": "52094272814",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- তানজিন তিশার বিরুদ্ধে গ্রেপ্তারি পরোয়ানা জারির নির্দেশ - প্রথম আলো (প্রথম আলো, Sun, 27 Dec 2026)\n- অভিনেত্রী তানজিন তিশার জামিন বাতিল করে গ্রেপ্তারি পরোয়ানা জারি - The Daily Ittefaq (The Daily Ittefaq, Sun, 27 Dec 2026)\n- গ্রেফতারি পরোয়ানা জারি হলো অভিনেত্রী তানজিন তিশার বিরুদ্ধে, বাতিল হলো জামিন - বাংলার আলো নিউজ (বাংলার আলো নিউজ, Sun, 27 Dec 2026)\n- শাড়ি বিতর্কে বিপাকে তানজিন তিশা, গ্রেফতারি পরোয়ানা জারি - SAMAKAL (SAMAKAL, Sun, 27 Dec 2026)\n- শাড়ি নিয়ে প্রতারণার মামলায় তানজিন তিশার বিচার শুরু - বাংলা টেলিগ্রাফ (বাংলা টেলিগ্রাফ, Sun, 27 Dec 2026)\n- শাড়িকাণ্ড: তানজিন তিশার জামিন বাতিল, গ্রেপ্তারি পরোয়ানা জারি - bdnews24.com (bdnews24.com, Sun, 27 Dec 2026)\n- অভিনেত্রী তানজিন তিশাকে গ্রেপ্তারে পরোয়ানা "
-  }
- },
- {
-  "t": "2026-12-27T10:24:23+00:00",
-  "run": "52094272814",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "তানজিন তিশার নাটক",
-    "তানজিন তিশা নাটক",
-    "তানজিন তিশার গান",
-    "তানজিন তিশার নতুন নাটক ২০২৬",
-    "তানজিন তিশার নাটক নতুন",
-    "তানজিন তিশার মুভি",
-    "তানজিন তিশা নায়িকা",
-    "তানজিন তিশা ফারহানের নাটক",
-    "তানজিন তিশার নাচ",
-    "তানজিন তিশা অপূর্ব নাটক"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T10:24:25+00:00",
-  "run": "52094272814",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-27T10:24:46+00:00",
-  "run": "52094272814",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-27T10:25:26+00:00",
   "run": "52094272814",
   "step": "script",
@@ -7947,6 +7902,34 @@
  {
   "t": "2026-12-28T12:33:07+00:00",
   "run": "52295670203",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T12:41:48+00:00",
+  "run": "52297114387",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T12:41:48+00:00",
+  "run": "52297114387",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T12:41:48+00:00",
+  "run": "52297114387",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-28T12:41:48+00:00",
+  "run": "52297114387",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
