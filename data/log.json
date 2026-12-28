@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-27T14:58:04+00:00",
-  "run": "52125809557",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4631 tokens in, 69 out"
- },
- {
-  "t": "2026-12-27T14:58:04+00:00",
-  "run": "52125809557",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 280
-   },
-   "approved": {
-    "0": [
-     "pb189845"
-    ],
-    "1": [
-     "pb189845"
-    ],
-    "2": [
-     "pb189845",
-     "pb110945"
-    ],
-    "3": [
-     "pb189845"
-    ],
-    "4": [
-     "pb189845"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-27T14:58:38+00:00",
-  "run": "52125809557",
-  "step": "images",
-  "level": "warn",
-  "msg": "Photo search failed for 'Tilak Varma': Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-27T14:58:41+00:00",
-  "run": "52125809557",
-  "step": "images",
-  "level": "warn",
-  "msg": "Photo search failed for 'Tilak Varma': Expecting value: line 1 column 1 (char 0)"
- },
- {
   "t": "2026-12-27T14:58:47+00:00",
   "run": "52125809557",
   "step": "images",
@@ -7766,6 +7715,34 @@
  {
   "t": "2026-12-28T18:22:26+00:00",
   "run": "52356984509",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T18:31:16+00:00",
+  "run": "52358640997",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T18:31:16+00:00",
+  "run": "52358640997",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T18:31:17+00:00",
+  "run": "52358640997",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-28T18:31:17+00:00",
+  "run": "52358640997",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
