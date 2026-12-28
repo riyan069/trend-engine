@@ -1,77 +1,5 @@
 [
  {
-  "t": "2026-12-27T08:08:48+00:00",
-  "run": "52079128804",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-27T08:09:09+00:00",
-  "run": "52079128804",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-27T08:09:52+00:00",
-  "run": "52079128804",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-27T08:09:56+00:00",
-  "run": "52079128804",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7581 tokens in, 1408 out"
- },
- {
-  "t": "2026-12-27T08:09:56+00:00",
-  "run": "52079128804",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"The intense Boxing Day Test tactical battle between Australia and New Zealand\" (score 100, trend: australia national cricket team vs new zealand national cricket team)"
- },
- {
-  "t": "2026-12-27T08:09:57+00:00",
-  "run": "52079128804",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 11 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "How to watch Australia vs New Zealand: FREE live streams for 3rd Test - TechRadar",
-    "AUS vs NZ Boxing Day Test lineups: Pat Cummins returns as captain amid four Australia changes - Yahoo Sports",
-    "How to watch Australia vs New Zealand 3rd Test: Live stream cricket for free from anywhere - What Hi-Fi?",
-    "Kyle Jamieson Claims 100th Test Wicket as Australia Slip to 81/3 on Rain-Hit Day 1 - Outlook India",
-    "Steve Smith Joins Joe Root In Elite List After 5,000 WTC Runs - Check Stats - Outlook India"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T08:09:57+00:00",
-  "run": "52079128804",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"The intense Boxing Day Test tactical battle between Australia and New Zealand\" for a short video (score 100)",
-  "detail": {
-   "why": "Cricket strategy breakdowns on exciting Test matches consistently pull high engagement among local fans.",
-   "audience": "Bangladeshi cricket fans who love Test cricket drama and tactical analysis (approx. 500,000+ viewers)"
-  }
- },
- {
-  "t": "2026-12-27T08:09:57+00:00",
-  "run": "52079128804",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- How to watch Australia vs New Zealand: FREE live streams for 3rd Test - TechRadar (TechRadar, Sun, 27 Dec 2026)\n- AUS vs NZ Boxing Day Test lineups: Pat Cummins returns as captain amid four Australia changes - Yahoo Sports (Yahoo Sports, Fri, 25 Dec 2026)\n- How to watch Australia vs New Zealand 3rd Test: Live stream cricket for free from anywhere - What Hi-Fi? (What Hi-Fi?, Sat, 26 Dec 2026)\n- Kyle Jamieson Claims 100th Test Wicket as Australia Slip to 81/3 on Rain-Hit Day 1 - Outlook India (Outlook India, Sat, 26 Dec 2026)\n- Steve Smith Joins Joe Root In Elite List After 5,000 WTC Runs - Check Stats - Outlook India (Outlook India, Sun, 27 Dec 2026)\n- Flying Kiwi! Glenn Phillips' One-Handed Stunner Sends Steve "
-  }
- },
- {
   "t": "2026-12-27T08:09:57+00:00",
   "run": "52079128804",
   "step": "research",
@@ -7968,6 +7896,62 @@
  {
   "t": "2026-12-28T09:59:27+00:00",
   "run": "52271124871",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T10:08:20+00:00",
+  "run": "52272583997",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T10:08:20+00:00",
+  "run": "52272583997",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T10:08:24+00:00",
+  "run": "52272583997",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/Rb4vgTsbuKU (public)"
+ },
+ {
+  "t": "2026-12-28T10:08:27+00:00",
+  "run": "52272583997",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'entertainment'"
+ },
+ {
+  "t": "2026-12-28T10:08:27+00:00",
+  "run": "52272583997",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-28T10:08:27+00:00",
+  "run": "52272583997",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 10 recent videos: 739 views in total"
+ },
+ {
+  "t": "2026-12-28T10:08:27+00:00",
+  "run": "52272583997",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-28T10:08:27+00:00",
+  "run": "52272583997",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
