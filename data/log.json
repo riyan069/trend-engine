@@ -1,33 +1,5 @@
 [
  {
-  "t": "2026-12-27T14:58:47+00:00",
-  "run": "52125809557",
-  "step": "images",
-  "level": "warn",
-  "msg": "Photo search failed for 'Tilak Varma': Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-27T14:59:08+00:00",
-  "run": "52125809557",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (31s so far, 2 video clips, 1 real photos, 2 AI pictures)"
- },
- {
-  "t": "2026-12-27T14:59:15+00:00",
-  "run": "52125809557",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 30.8s"
- },
- {
-  "t": "2026-12-27T14:59:16+00:00",
-  "run": "52125809557",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 31 seconds, 6.8 MB"
- },
- {
   "t": "2026-12-27T14:59:18+00:00",
   "run": "52125809557",
   "step": "plan",
@@ -7743,6 +7715,34 @@
  {
   "t": "2026-12-28T18:31:17+00:00",
   "run": "52358640997",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T18:40:49+00:00",
+  "run": "52360185069",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T18:40:49+00:00",
+  "run": "52360185069",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T18:40:50+00:00",
+  "run": "52360185069",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-28T18:40:50+00:00",
+  "run": "52360185069",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
