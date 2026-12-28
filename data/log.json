@@ -1,101 +1,5 @@
 [
  {
-  "t": "2026-12-27T13:37:18+00:00",
-  "run": "52116607802",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-27T13:37:18+00:00",
-  "run": "52116607802",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "india national cricket team vs sri lanka national cricket team match scorecard (20,000+)",
-    "coventry vs chelsea (10,000+)",
-    "শিক্ষাবৃত্তি (1,000+)",
-    "gus atkinson (1,000+)",
-    "ওবায়দুল কাদের (1,000+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T13:37:19+00:00",
-  "run": "52116607802",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (756,539/h)",
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (479,211/h)",
-    "$100 Every Second You Survive 6 Stars (235,421/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (91,827/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (74,259/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T13:37:19+00:00",
-  "run": "52116607802",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "আ. স. ম. আবদুর রব (2,231)",
-    "বুলু ফিল্ম (850)",
-    "বাইক অ্যাম্বুলেন্স দাদা (742)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (694)",
-    "শেখ হাসিনা (644)"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T13:37:19+00:00",
-  "run": "52116607802",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "india national cricket team vs sri lanka national cricket team match scorecard": 9,
-    "coventry vs chelsea": 7,
-    "শিক্ষাবৃত্তি": 10,
-    "gus atkinson": 10,
-    "ওবায়দুল কাদের": 10,
-    "শিক্ষা মন্ত্রণালয়": 10,
-    "ollie robinson": 10,
-    "mauricio pochettino": 10,
-    "চট্টগ্রাম": 10,
-    "jordan cox": 10
-   }
-  }
- },
- {
-  "t": "2026-12-27T13:37:23+00:00",
-  "run": "52116607802",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Creator slot: 31 recent headlines about Bangladeshi creators",
-  "detail": {
-   "headlines": [
-    "Bangladeshi-origin youth wins 1m dirhams at Dubai AI contest - The Financial Express",
-    "'দেশ বাঁচাতে দেশে ফিরছি' | Bangladesh News | Sheikh Hasina Returns - YouTube - Howl.link",
-    "Bangladesh Unrest | ২৮শেই হাসিনার প্রত্যাবর্তন, অশান্ত বাংলাদেশ! যেখানে কেউ যেতে পারেনি, গোপালগঞ্জে শুধুমাত্র জি ২৪ ঘণ্টা! | Zee 24 Ghanta \n\nদেখুন Live | https://youtube.com/live/vbsu2puWDz8?feature=share\n\n#BangladeshUnrest #BangladeshNews #SheikhHasina #Zee24Ghanta - Facebook",
-    "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা",
-    "দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন - Ajkalerkhobor",
-    "ইউটিউবে শিখে রিয়ালের একাডেমি কাঁপিয়ে বাংলাদেশের জাওদাত এখন দুবাইতে - Channel i Online"
-   ]
-  }
- },
- {
   "t": "2026-12-27T13:37:23+00:00",
   "run": "52116607802",
   "step": "creators",
@@ -7956,6 +7860,62 @@
  {
   "t": "2026-12-28T14:57:58+00:00",
   "run": "52319372671",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T15:06:46+00:00",
+  "run": "52322045068",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T15:06:46+00:00",
+  "run": "52322045068",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T15:06:47+00:00",
+  "run": "52322045068",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 382 views in total"
+ },
+ {
+  "t": "2026-12-28T15:06:48+00:00",
+  "run": "52322045068",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 77 videos, 20704 views, 32 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 18818,
+    "YouTube search": 876,
+    "subscribers": 462,
+    "channel page": 378,
+    "suggested videos": 115,
+    "other YouTube pages": 40,
+    "links outside YouTube": 6,
+    "hashtag pages": 4,
+    "notifications": 3,
+    "direct or unknown": 1
+   }
+  }
+ },
+ {
+  "t": "2026-12-28T15:06:48+00:00",
+  "run": "52322045068",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-28T15:06:48+00:00",
+  "run": "52322045068",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
