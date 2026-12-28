@@ -1,255 +1,5 @@
 [
  {
-  "t": "2026-12-27T08:16:40+00:00",
-  "run": "52079128804",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "Boxing Day Test ম্যাচে রবীন্দ্রর চমক! 😱"
-  }
- },
- {
-  "t": "2026-12-27T08:19:19+00:00",
-  "run": "52079128804",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-27T08:19:21+00:00",
-  "run": "52079128804",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-27T08:25:24+00:00",
-  "run": "52079128804",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini took too long (ReadTimeout), trying again"
- },
- {
-  "t": "2026-12-27T08:29:51+00:00",
-  "run": "52079128804",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5589 tokens in, 100 out"
- },
- {
-  "t": "2026-12-27T08:29:51+00:00",
-  "run": "52079128804",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 4 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 423
-   },
-   "approved": {
-    "0": [
-     "pb189845"
-    ],
-    "1": [
-     "pb189845",
-     "pb78",
-     "pb313",
-     "pb152801"
-    ],
-    "3": [
-     "pb110945",
-     "pb189845"
-    ],
-    "4": [
-     "pb189845"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-27T08:30:22+00:00",
-  "run": "52079128804",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Australia cricket team 1878.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-27T08:30:59+00:00",
-  "run": "52079128804",
-  "step": "images",
-  "level": "warn",
-  "msg": "Photo search failed for 'Pat Cummins': Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-27T08:31:27+00:00",
-  "run": "52079128804",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (24s so far, 2 video clips, 2 real photos, 1 AI pictures)"
- },
- {
-  "t": "2026-12-27T08:31:33+00:00",
-  "run": "52079128804",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (29s so far, 2 video clips, 2 real photos, 2 AI pictures)"
- },
- {
-  "t": "2026-12-27T08:31:45+00:00",
-  "run": "52079128804",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 28.8s"
- },
- {
-  "t": "2026-12-27T08:31:46+00:00",
-  "run": "52079128804",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 29 seconds, 7.1 MB"
- },
- {
-  "t": "2026-12-27T08:32:00+00:00",
-  "run": "52079128804",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-27T08:30:00+00:00"
- },
- {
-  "t": "2026-12-27T08:32:03+00:00",
-  "run": "52079128804",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/_XOIA01CyOA (public)"
- },
- {
-  "t": "2026-12-27T08:32:06+00:00",
-  "run": "52079128804",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'sports'"
- },
- {
-  "t": "2026-12-27T08:32:07+00:00",
-  "run": "52079128804",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-27T08:32:07+00:00",
-  "run": "52079128804",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T08:40:49+00:00",
-  "run": "52082789878",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T08:40:49+00:00",
-  "run": "52082789878",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T08:40:49+00:00",
-  "run": "52082789878",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 27 recent videos: 9,399 views in total"
- },
- {
-  "t": "2026-12-27T08:40:50+00:00",
-  "run": "52082789878",
-  "step": "learn",
-  "level": "info",
-  "msg": "YouTube Analytics: 71 videos, 18851 views, 29 subscribers gained since 2026-12-13",
-  "detail": {
-   "traffic": {
-    "Shorts feed": 17057,
-    "YouTube search": 797,
-    "subscribers": 454,
-    "channel page": 373,
-    "suggested videos": 114,
-    "other YouTube pages": 40,
-    "links outside YouTube": 6,
-    "notifications": 3,
-    "direct or unknown": 1,
-    "hashtag pages": 1
-   }
-  }
- },
- {
-  "t": "2026-12-27T08:40:50+00:00",
-  "run": "52082789878",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-27T08:40:50+00:00",
-  "run": "52082789878",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T08:49:54+00:00",
-  "run": "52083733582",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T08:49:54+00:00",
-  "run": "52083733582",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T08:49:54+00:00",
-  "run": "52083733582",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-27T08:49:54+00:00",
-  "run": "52083733582",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T08:58:38+00:00",
-  "run": "52084704763",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T08:58:38+00:00",
-  "run": "52084704763",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T08:58:38+00:00",
-  "run": "52084704763",
-  "step": "plan",
-  "level": "info",
-  "msg": "A video was made in the last 35 minutes, waiting a little"
- },
- {
   "t": "2026-12-27T08:58:38+00:00",
   "run": "52084704763",
   "step": "end",
@@ -7946,6 +7696,330 @@
  {
   "t": "2026-12-28T10:17:13+00:00",
   "run": "52274069218",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T10:26:14+00:00",
+  "run": "52275475277",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T10:26:14+00:00",
+  "run": "52275475277",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T10:26:15+00:00",
+  "run": "52275475277",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-28T10:26:15+00:00",
+  "run": "52275475277",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "বাংলাদেশ (20,000+)",
+    "david bedingham (2,000+)",
+    "brisbane heat vs adelaide strikers (1,000+)",
+    "cuba (1,000+)",
+    "temba bavuma (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-28T10:26:15+00:00",
+  "run": "52275475277",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (760,279/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (450,843/h)",
+    "$100 Every Second You Survive 6 Stars (217,102/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (86,066/h)",
+    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (69,274/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-28T10:26:16+00:00",
+  "run": "52275475277",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "শেখ হাসিনা (1,098)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (796)",
+    "বুলু ফিল্ম (728)",
+    "আ. স. ম. আবদুর রব (688)",
+    "পরীমনি (645)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-28T10:26:16+00:00",
+  "run": "52275475277",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "বাংলাদেশ": 10,
+    "david bedingham": 10,
+    "brisbane heat vs adelaide strikers": 10,
+    "cuba": 10,
+    "temba bavuma": 10,
+    "aakasamlo oka tara movie": 10,
+    "12": 10,
+    "বাংলাদেশ সিভিল সার্ভিস": 10,
+    "সব্যসাচী চক্রবর্তী": 10,
+    "polymarket": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-28T10:32:16+00:00",
+  "run": "52275475277",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-28T10:32:31+00:00",
+  "run": "52275475277",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T10:33:20+00:00",
+  "run": "52275475277",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T10:33:25+00:00",
+  "run": "52275475277",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7745 tokens in, 1387 out"
+ },
+ {
+  "t": "2026-12-28T10:33:25+00:00",
+  "run": "52275475277",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"সব্যসাচী চক্রবর্তীর আইকনিক ফেলুদা চরিত্র বনাম অন্যান্য অভিনেতার রূপায়ন: কে সেরা?\" (score 92, trend: সব্যসাচী চক্রবর্তী)"
+ },
+ {
+  "t": "2026-12-28T10:33:26+00:00",
+  "run": "52275475277",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Sabyasachi chakraborty: অসুস্থ সব্যসাচী চক্রবর্তী! খবর রটতেই হইচই, কী জানালেন ছেলে গৌরব ও অর্জুন? - TV9 Bangla",
+    "Sabyasachi Chakraborty: গুরুতর অসুস্থ অভিনেতা সব্যসাচী চক্রবর্তী? বিবৃতি ক্ষুব্ধ গৌরব-অর্জুনের, - ABP Ananda",
+    "গুরুতর অসুস্থ সব্যসাচী চক্রবর্তী? সমাজমাধ্যমে ছড়াল ভুয়ো খবর, বাবার স্বাস্থ্য নিয়ে মুখ খুললেন দুই ছেলে গৌরব ও অর্জুন - Aajkaal",
+    "সব্যসাচী চক্রবর্তীর অসুস্থতা নিয়ে গুজব, বাধ্য হয়ে কড়া বার্তা দুই পুত্র গৌরব-অর্জুনের - Ei Samay",
+    "সব্যসাচী চক্রবর্তীকে হাসপাতালে ভর্তির বিষয়ে যা জানাল পরিবার - Channel 24"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-28T10:33:26+00:00",
+  "run": "52275475277",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"সব্যসাচী চক্রবর্তীর আইকনিক ফেলুদা চরিত্র বনাম অন্যান্য অভিনেতার রূপায়ন: কে সেরা?\" for a short video (score 92)",
+  "detail": {
+   "why": "It taps into regional cultural nostalgia and uses our proven debate framework to drive comments and engagement.",
+   "audience": "Bangla literature and mystery fans, detective story enthusiasts, and movie lovers across Bangladesh and West Bengal (approx. 500k+ potential viewers)."
+  }
+ },
+ {
+  "t": "2026-12-28T10:33:26+00:00",
+  "run": "52275475277",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Sabyasachi chakraborty: অসুস্থ সব্যসাচী চক্রবর্তী! খবর রটতেই হইচই, কী জানালেন ছেলে গৌরব ও অর্জুন? - TV9 Bangla (TV9 Bangla, Mon, 28 Dec 2026)\n- Sabyasachi Chakraborty: গুরুতর অসুস্থ অভিনেতা সব্যসাচী চক্রবর্তী? বিবৃতি ক্ষুব্ধ গৌরব-অর্জুনের, - ABP Ananda (ABP Ananda, Sun, 27 Dec 2026)\n- গুরুতর অসুস্থ সব্যসাচী চক্রবর্তী? সমাজমাধ্যমে ছড়াল ভুয়ো খবর, বাবার স্বাস্থ্য নিয়ে মুখ খুললেন দুই ছেলে গৌরব ও অর্জুন - Aajkaal (Aajkaal, Sun, 27 Dec 2026)\n- সব্যসাচী চক্রবর্তীর অসুস্থতা নিয়ে গুজব, বাধ্য হয়ে কড়া বার্তা দুই পুত্র গৌরব-অর্জুনের - Ei Samay (Ei Samay, Mon, 28 Dec 2026)\n- সব্যসাচী চক্রবর্তীকে হাসপাতালে ভর্তির বিষয়ে যা জানাল পরিবার - Channel 24 (Channel 24, Mon, 28 Dec 2026)\n- নেটদুনিয়ায় অভিনেতা সব্যসাচী চক্রবর্তীর অ"
+  }
+ },
+ {
+  "t": "2026-12-28T10:33:26+00:00",
+  "run": "52275475277",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "সব্যসাচী চক্রবর্তী",
+    "সব্যসাচী চক্রবর্তী পরিবার",
+    "সব্যসাচী চক্রবর্তী কে",
+    "সব্যসাচী চক্রবর্তী ফেলুদা",
+    "সব্যসাচী চক্রবর্তী বাংলা মুভি",
+    "সব্যসাচী চক্রবর্তী কীর্তন",
+    "সব্যসাচী চক্রবর্তী বিগ বস",
+    "সব্যসাচী চক্রবর্তী voice",
+    "সব্যসাচী চক্রবর্তীর ছেলে",
+    "সব্যসাচী চক্রবর্তী bigg boss"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-28T10:36:23+00:00",
+  "run": "52275475277",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T10:36:47+00:00",
+  "run": "52275475277",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T10:37:31+00:00",
+  "run": "52275475277",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T10:37:34+00:00",
+  "run": "52275475277",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4442 tokens in, 1003 out"
+ },
+ {
+  "t": "2026-12-28T10:37:34+00:00",
+  "run": "52275475277",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "সব্যসাচী চক্রবর্তী ফেলুদা সেরা কে?"
+  }
+ },
+ {
+  "t": "2026-12-28T10:37:45+00:00",
+  "run": "52275475277",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-28T10:37:47+00:00",
+  "run": "52275475277",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-28T10:39:51+00:00",
+  "run": "52275475277",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4633 tokens in, 246 out"
+ },
+ {
+  "t": "2026-12-28T10:39:51+00:00",
+  "run": "52275475277",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 245
+   },
+   "approved": {
+    "0": [
+     "pb84006",
+     "pb122234",
+     "pb123514",
+     "pb203252"
+    ],
+    "1": [
+     "pb4050",
+     "pb55248",
+     "pb35175",
+     "pb9597"
+    ],
+    "2": [
+     "pb203251",
+     "pb203252",
+     "pb122389",
+     "pb126557"
+    ],
+    "3": [
+     "pb545",
+     "pb28243",
+     "pb80699",
+     "pb262068"
+    ],
+    "4": [
+     "pb133626",
+     "pb133773",
+     "pb132563",
+     "pb133628"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-28T10:40:11+00:00",
+  "run": "52275475277",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (18s so far, 2 video clips, 3 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-28T10:40:17+00:00",
+  "run": "52275475277",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 17.6s"
+ },
+ {
+  "t": "2026-12-28T10:40:18+00:00",
+  "run": "52275475277",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 18 seconds, 4.1 MB"
+ },
+ {
+  "t": "2026-12-28T10:40:20+00:00",
+  "run": "52275475277",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-28T11:30:00+00:00"
+ },
+ {
+  "t": "2026-12-28T10:40:20+00:00",
+  "run": "52275475277",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
