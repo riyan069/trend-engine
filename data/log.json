@@ -1,129 +1,5 @@
 [
  {
-  "t": "2026-12-27T10:25:26+00:00",
-  "run": "52094272814",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-27T10:25:29+00:00",
-  "run": "52094272814",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4358 tokens in, 1207 out"
- },
- {
-  "t": "2026-12-27T10:25:29+00:00",
-  "run": "52094272814",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "তানজিন তিশার নাটক নিয়ে বড় বিপদে? আসল সত্যটা কী! 😱"
-  }
- },
- {
-  "t": "2026-12-27T10:26:04+00:00",
-  "run": "52094272814",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-27T10:26:06+00:00",
-  "run": "52094272814",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-27T10:26:08+00:00",
-  "run": "52094272814",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-27T10:31:47+00:00",
-  "run": "52094272814",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4585 tokens in, 152 out"
- },
- {
-  "t": "2026-12-27T10:31:47+00:00",
-  "run": "52094272814",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 4 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 300
-   },
-   "approved": {
-    "0": [
-     "pb1360",
-     "pb174003",
-     "pb130650",
-     "pb38084"
-    ],
-    "1": [
-     "pb1985",
-     "pb162047",
-     "pb254922",
-     "pb198901"
-    ],
-    "2": [
-     "pb259799",
-     "pb188721",
-     "pb188720"
-    ],
-    "4": [
-     "pb1112",
-     "pb8252",
-     "pb87593",
-     "pb3132"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-27T10:32:31+00:00",
-  "run": "52094272814",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (26s so far, 4 video clips, 0 real photos, 1 AI pictures)"
- },
- {
-  "t": "2026-12-27T10:32:42+00:00",
-  "run": "52094272814",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 25.6s"
- },
- {
-  "t": "2026-12-27T10:32:44+00:00",
-  "run": "52094272814",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 26 seconds, 4.4 MB"
- },
- {
-  "t": "2026-12-27T10:32:46+00:00",
-  "run": "52094272814",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-27T11:30:00+00:00"
- },
- {
-  "t": "2026-12-27T10:32:46+00:00",
-  "run": "52094272814",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-27T10:41:44+00:00",
   "run": "52096382701",
   "step": "start",
@@ -7930,6 +7806,109 @@
  {
   "t": "2026-12-28T12:41:48+00:00",
   "run": "52297114387",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T12:50:33+00:00",
+  "run": "52298513523",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T12:50:33+00:00",
+  "run": "52298513523",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T12:50:33+00:00",
+  "run": "52298513523",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 952 views in total"
+ },
+ {
+  "t": "2026-12-28T12:50:37+00:00",
+  "run": "52298513523",
+  "step": "comments",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T12:56:57+00:00",
+  "run": "52298513523",
+  "step": "comments",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-28T12:57:13+00:00",
+  "run": "52298513523",
+  "step": "comments",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T12:57:16+00:00",
+  "run": "52298513523",
+  "step": "comments",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 493 tokens in, 158 out"
+ },
+ {
+  "t": "2026-12-28T12:57:16+00:00",
+  "run": "52298513523",
+  "step": "comments",
+  "level": "info",
+  "msg": "Read 2 new viewer comments",
+  "detail": {
+   "summary": "Viewers are showing strong support for Shah Rukh Khan in response to the video discussing his upcoming film 'King'. They express absolute agreement that he is the ultimate king of cinema.",
+   "requests": []
+  }
+ },
+ {
+  "t": "2026-12-28T12:57:17+00:00",
+  "run": "52298513523",
+  "step": "comments",
+  "level": "info",
+  "msg": "Replied to @mugicx9",
+  "detail": {
+   "comment": "Shahrukh all time king",
+   "reply": "Absolutely! King Khan rules forever. 👑"
+  }
+ },
+ {
+  "t": "2026-12-28T12:57:17+00:00",
+  "run": "52298513523",
+  "step": "comments",
+  "level": "info",
+  "msg": "Replied to @mugicx9",
+  "detail": {
+   "comment": "Yes",
+   "reply": "Thanks! Do you think King will break Jawan's record? 😊"
+  }
+ },
+ {
+  "t": "2026-12-28T12:57:17+00:00",
+  "run": "52298513523",
+  "step": "comments",
+  "level": "info",
+  "msg": "Replied to 2 viewers (2/15 today)"
+ },
+ {
+  "t": "2026-12-28T12:57:17+00:00",
+  "run": "52298513523",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-28T12:57:17+00:00",
+  "run": "52298513523",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
