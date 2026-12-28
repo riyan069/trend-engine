@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-27T14:54:55+00:00",
-  "run": "52125809557",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Tilak Varma's bold declaration to play the 2027 ODI World Cup\" for a short video (score 92)",
-  "detail": {
-   "why": "Taps into regional cricket fandom with a forward-looking career debate angle.",
-   "audience": "Bangladeshi cricket enthusiasts who closely follow regional cricket superstars (approx. 300,000+ viewers)"
-  }
- },
- {
-  "t": "2026-12-27T14:54:55+00:00",
-  "run": "52125809557",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Tilak Varma eyes 2027 ODI World Cup spot, sends clear message to selectors - Yahoo Sports (Yahoo Sports, Sun, 27 Dec 2026)\n- Vice-captain Tilak Varma maintains momentum with brisk fifty - BCCI (BCCI, Sun, 27 Dec 2026)\n- Tilak Varma Auction Price & Team - IPL 2026 - Cricbuzz (Cricbuzz, Sun, 27 Dec 2026)\n- Tilak Varma targets ICC Men's Cricket World Cup 2027 berth - ICC (ICC, Sat, 26 Dec 2026)\n- Tilak Varma backs Shreyas Iyer despite twin failures, says one good innings can turn things around - The Economic Times (The Economic Times, Sat, 26 Dec 2026)\n- Tilak Varma ranks Asia Cup final heroics No. 1 in blind-ranking exercise - Telangana Today (Telangana Today, Sun, 27 Dec 2026)\n- ‘Not a big concern’: Tilak Varma "
-  }
- },
- {
-  "t": "2026-12-27T14:54:55+00:00",
-  "run": "52125809557",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "tilak varma",
-    "tilak varma batting",
-    "tilak varma run out",
-    "tilak varma girlfriend",
-    "tilak varma interview",
-    "tilak varma edit",
-    "tilak varma run out today",
-    "tilak varma hairstyle",
-    "tilak varma century",
-    "tilak varma bowling"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T14:54:55+00:00",
-  "run": "52125809557",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-27T14:55:15+00:00",
   "run": "52125809557",
   "step": "script",
@@ -7790,6 +7741,34 @@
  {
   "t": "2026-12-28T17:53:20+00:00",
   "run": "52351968329",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T18:02:41+00:00",
+  "run": "52353487727",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T18:02:41+00:00",
+  "run": "52353487727",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T18:02:42+00:00",
+  "run": "52353487727",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-28T18:02:42+00:00",
+  "run": "52353487727",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
