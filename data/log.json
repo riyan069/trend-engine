@@ -1,310 +1,5 @@
 [
  {
-  "t": "2026-12-27T04:58:21+00:00",
-  "run": "52059726392",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-27T04:58:21+00:00",
-  "run": "52059726392",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T05:07:18+00:00",
-  "run": "52060628500",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T05:07:18+00:00",
-  "run": "52060628500",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T05:07:19+00:00",
-  "run": "52060628500",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-27T05:07:19+00:00",
-  "run": "52060628500",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T05:16:06+00:00",
-  "run": "52061562594",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T05:16:06+00:00",
-  "run": "52061562594",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T05:16:06+00:00",
-  "run": "52061562594",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 25 recent videos: 9,302 views in total"
- },
- {
-  "t": "2026-12-27T05:16:06+00:00",
-  "run": "52061562594",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-27T05:16:06+00:00",
-  "run": "52061562594",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T05:25:05+00:00",
-  "run": "52062457825",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T05:25:05+00:00",
-  "run": "52062457825",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T05:25:07+00:00",
-  "run": "52062457825",
-  "step": "comments",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-27T05:25:27+00:00",
-  "run": "52062457825",
-  "step": "comments",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-27T05:26:07+00:00",
-  "run": "52062457825",
-  "step": "comments",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-27T05:26:09+00:00",
-  "run": "52062457825",
-  "step": "comments",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 425 tokens in, 86 out"
- },
- {
-  "t": "2026-12-27T05:26:09+00:00",
-  "run": "52062457825",
-  "step": "comments",
-  "level": "info",
-  "msg": "Read 1 new viewer comments",
-  "detail": {
-   "summary": "Viewers are showing appreciation for the content with positive heart emojis on the video about Bangladesh versus UAE.",
-   "requests": []
-  }
- },
- {
-  "t": "2026-12-27T05:26:09+00:00",
-  "run": "52062457825",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-27T05:26:09+00:00",
-  "run": "52062457825",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T05:35:12+00:00",
-  "run": "52063473454",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T05:35:12+00:00",
-  "run": "52063473454",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T05:35:13+00:00",
-  "run": "52063473454",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 91 views in total"
- },
- {
-  "t": "2026-12-27T05:35:13+00:00",
-  "run": "52063473454",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-27T05:35:13+00:00",
-  "run": "52063473454",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T05:44:03+00:00",
-  "run": "52064369376",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T05:44:03+00:00",
-  "run": "52064369376",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T05:44:03+00:00",
-  "run": "52064369376",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-27T05:44:03+00:00",
-  "run": "52064369376",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T05:53:20+00:00",
-  "run": "52065248170",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T05:53:20+00:00",
-  "run": "52065248170",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T05:53:20+00:00",
-  "run": "52065248170",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-27T05:53:20+00:00",
-  "run": "52065248170",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T06:02:09+00:00",
-  "run": "52066175519",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T06:02:09+00:00",
-  "run": "52066175519",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T06:02:10+00:00",
-  "run": "52066175519",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 839 views in total"
- },
- {
-  "t": "2026-12-27T06:02:10+00:00",
-  "run": "52066175519",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-27T06:02:10+00:00",
-  "run": "52066175519",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T06:11:10+00:00",
-  "run": "52067071671",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T06:11:10+00:00",
-  "run": "52067071671",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T06:11:10+00:00",
-  "run": "52067071671",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 9 recent videos: 732 views in total"
- },
- {
-  "t": "2026-12-27T06:11:10+00:00",
-  "run": "52067071671",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-27T06:11:10+00:00",
-  "run": "52067071671",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-27T06:19:59+00:00",
   "run": "52067993701",
   "step": "start",
@@ -7774,6 +7469,422 @@
  {
   "t": "2026-12-28T07:56:42+00:00",
   "run": "52252016167",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T08:05:25+00:00",
+  "run": "52253268132",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T08:05:25+00:00",
+  "run": "52253268132",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T08:11:27+00:00",
+  "run": "52253268132",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-28T08:11:38+00:00",
+  "run": "52253268132",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T08:18:18+00:00",
+  "run": "52253268132",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-28T08:18:31+00:00",
+  "run": "52253268132",
+  "step": "playbook",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 8758 tokens in, 680 out"
+ },
+ {
+  "t": "2026-12-28T08:18:31+00:00",
+  "run": "52253268132",
+  "step": "learn",
+  "level": "info",
+  "msg": "Studied 75 viral videos: Viral short-form content in the region is heavily dominated by high-energy pop culture moments, relatable everyday humor, and dramatic hooks driven by curiosity or shock value. Successful faceless vid",
+  "detail": {
+   "gap": "Our videos rely on straightforward informational phrasing, whereas viral videos master high-urgency emotional packaging, dramatic hooks, and trending pop-culture angles."
+  }
+ },
+ {
+  "t": "2026-12-28T08:18:31+00:00",
+  "run": "52253268132",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-28T08:18:32+00:00",
+  "run": "52253268132",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "পেট্রোপোল (2,000+)",
+    "আয়কর (1,000+)",
+    "cuba (500+)",
+    "awami league (500+)",
+    "12 (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-28T08:18:32+00:00",
+  "run": "52253268132",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (707,879/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (453,563/h)",
+    "$100 Every Second You Survive 6 Stars (219,045/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (85,527/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (68,909/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-28T08:18:32+00:00",
+  "run": "52253268132",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "শেখ হাসিনা (1,098)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (796)",
+    "বুলু ফিল্ম (728)",
+    "আ. স. ম. আবদুর রব (688)",
+    "পরীমনি (645)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-28T08:18:33+00:00",
+  "run": "52253268132",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "পেট্রোপোল": 6,
+    "আয়কর": 10,
+    "cuba": 10,
+    "awami league": 10,
+    "12": 10,
+    "ispr": 10,
+    "al jazeera": 10,
+    "reuters": 10,
+    "polymarket": 10,
+    "somoy tv": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-28T08:18:35+00:00",
+  "run": "52253268132",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T08:18:56+00:00",
+  "run": "52253268132",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T08:19:50+00:00",
+  "run": "52253268132",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T08:19:56+00:00",
+  "run": "52253268132",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7460 tokens in, 1465 out"
+ },
+ {
+  "t": "2026-12-28T08:19:56+00:00",
+  "run": "52253268132",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Dropped 2 ideas that were not in the trend data",
+  "detail": {
+   "ideas": [
+    "মায়াতীর ও নতুন ওয়েব সিরিজের ট্রেইলার রিভিউ",
+    "বাংলা উইকিপিডিয়া ট্রেন্ডিং এবং বিশ্ব ইতিহাসের অজানা রাজাদের গল্প"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-28T08:19:56+00:00",
+  "run": "52253268132",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"শাহরুখ খানের পরবর্তী সিনেমা কিং এবং এর বিশাল বাজেট ও অ্যাকশন সিকোয়েন্স\" (score 100, trend: KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26)"
+ },
+ {
+  "t": "2026-12-28T08:19:56+00:00",
+  "run": "52253268132",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "King OTT Release: Shah Rukh Khan And Suhana Khan's Film Set To Stream On This Platform? - Esquire India",
+    "EXPLAINED | Shah Rukh Khan’s King Trailed Jawan by ₹33 Crore in Two Days. Where Did the Gap Open Up? - Open Magazine",
+    "Shah Rukh Khan's King in legal trouble over Durga Puja scene - IndulgExpress",
+    "Legal Notices Sent, Scenes Cut: Hindutva Outrage Descends on Shah Rukh Khans Film King - TheWire.in",
+    "Shah Rukh Khan's King to be re-released with a new and improved version? - India Today"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-28T08:19:56+00:00",
+  "run": "52253268132",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"শাহরুখ খানের পরবর্তী সিনেমা কিং এবং এর বিশাল বাজেট ও অ্যাকশন সিকোয়েন্স\" for a short video (score 100)",
+  "detail": {
+   "why": "Bollywood blockbusters featuring Shah Rukh Khan drive massive organic engagement and debate among Bangladeshi youth.",
+   "audience": "Bollywood movie fans and youth in Bangladesh, massive potential audience."
+  }
+ },
+ {
+  "t": "2026-12-28T08:19:56+00:00",
+  "run": "52253268132",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- King OTT Release: Shah Rukh Khan And Suhana Khan's Film Set To Stream On This Platform? - Esquire India (Esquire India, Sat, 26 Dec 2026)\n- EXPLAINED | Shah Rukh Khan’s King Trailed Jawan by ₹33 Crore in Two Days. Where Did the Gap Open Up? - Open Magazine (Open Magazine, Sat, 26 Dec 2026)\n- Shah Rukh Khan's King in legal trouble over Durga Puja scene - IndulgExpress (IndulgExpress, Sat, 26 Dec 2026)\n- Legal Notices Sent, Scenes Cut: Hindutva Outrage Descends on Shah Rukh Khans Film King - TheWire.in (TheWire.in, Sun, 27 Dec 2026)\n- Shah Rukh Khan's King to be re-released with a new and improved version? - India Today (India Today, Fri, 25 Dec 2026)\n- Shah Rukh Khan’s King May Lose 17 Minutes. Can Bollywood Cha"
+  }
+ },
+ {
+  "t": "2026-12-28T08:19:59+00:00",
+  "run": "52253268132",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T08:26:13+00:00",
+  "run": "52253268132",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4207 tokens in, 1413 out"
+ },
+ {
+  "t": "2026-12-28T08:26:13+00:00",
+  "run": "52253268132",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "Shah Rukh Khan King দিয়ে কি জওয়ানের রেকর্ড ভাঙবে? 😱"
+  }
+ },
+ {
+  "t": "2026-12-28T08:27:17+00:00",
+  "run": "52253268132",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-28T08:27:19+00:00",
+  "run": "52253268132",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-28T08:27:26+00:00",
+  "run": "52253268132",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T08:33:46+00:00",
+  "run": "52253268132",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-28T08:34:02+00:00",
+  "run": "52253268132",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-28T08:34:03+00:00",
+  "run": "52253268132",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 5552 tokens in, 298 out"
+ },
+ {
+  "t": "2026-12-28T08:34:03+00:00",
+  "run": "52253268132",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 426
+   },
+   "approved": {
+    "0": [
+     "pb5129",
+     "pb197970",
+     "pb144961",
+     "pb1823"
+    ],
+    "1": [
+     "pb16647",
+     "pb15562",
+     "pb1295",
+     "pb621"
+    ],
+    "2": [
+     "pb172892",
+     "pb174007",
+     "pb50622",
+     "pb172893"
+    ],
+    "3": [
+     "pb5129",
+     "pb21844",
+     "pb4050",
+     "pb133175"
+    ],
+    "4": [
+     "pb190002",
+     "pb189997",
+     "pb26537",
+     "pb133175"
+    ],
+    "5": [
+     "pb1630",
+     "pb1275",
+     "pb11832",
+     "pb326677"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-28T08:34:24+00:00",
+  "run": "52253268132",
+  "step": "images",
+  "level": "warn",
+  "msg": "Photo search failed for 'Suhana Khan': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-28T08:34:27+00:00",
+  "run": "52253268132",
+  "step": "images",
+  "level": "warn",
+  "msg": "Photo search failed for 'Suhana Khan': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-28T08:34:33+00:00",
+  "run": "52253268132",
+  "step": "images",
+  "level": "warn",
+  "msg": "Photo search failed for 'Suhana Khan': Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "t": "2026-12-28T08:34:48+00:00",
+  "run": "52253268132",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (26s so far, 2 video clips, 3 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-28T08:35:13+00:00",
+  "run": "52253268132",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (34s so far, 2 video clips, 4 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-28T08:35:23+00:00",
+  "run": "52253268132",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 34.2s"
+ },
+ {
+  "t": "2026-12-28T08:35:23+00:00",
+  "run": "52253268132",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 34 seconds, 6.9 MB"
+ },
+ {
+  "t": "2026-12-28T08:35:27+00:00",
+  "run": "52253268132",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-28T08:30:00+00:00"
+ },
+ {
+  "t": "2026-12-28T08:35:32+00:00",
+  "run": "52253268132",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/utRD37_a7wI (public)"
+ },
+ {
+  "t": "2026-12-28T08:35:35+00:00",
+  "run": "52253268132",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'entertainment'"
+ },
+ {
+  "t": "2026-12-28T08:35:36+00:00",
+  "run": "52253268132",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-28T08:35:36+00:00",
+  "run": "52253268132",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"

@@ -1,173 +1,172 @@
 {
- "checked": "2026-12-27T08:07:27+00:00",
+ "checked": "2026-12-28T08:05:25+00:00",
  "playbook": {
-  "summary": "Viral content right now is heavily dominated by high-stakes curiosity, relatable human emotions, unexpected twists, and pop culture shock value presented in short, punchy formats. Successful videos rely on immediate visual or narrative tension in the opening seconds, prompting high engagement through comments and immediate shares. Faceless channels can easily leverage these same psychological triggers using dynamic text overlays, evocative voice-overs, and curated stock visuals or clips.",
+  "summary": "Viral short-form content in the region is heavily dominated by high-energy pop culture moments, relatable everyday humor, and dramatic hooks driven by curiosity or shock value. Successful faceless videos leverage fast-paced visual storytelling, recognizable celebrity or festive themes, and emotionally charged questions. Our channel underperforms because we often target niche or overly broad informational topics with less compelling packaging compared to hyper-engaging viral trends.",
   "title_formulas": [
-   "[নাম/বিষয়] যেভাবে [বিস্ময়কর ঘটনা] ঘটিয়ে ইতিহাস গড়ল! 😱",
-   "[ব্যক্তি/বিষয়] নিয়ে এত নাটক কেন? আসল রহস্য কী? 👀",
-   "[বিষয়] ম্যাচে কি বড় অঘটন ঘটতে চলেছে? ⚠️",
-   "সবাই যা ভাবছে, আসলে কি তাই? এই সত্যিটা জানলে চমকে যাবেন! 🤯",
-   "[তারকা/ঘটনা] নিয়ে বড় বিপদে? কী এমন ঘটল পর্দার আড়ালে? 🚨",
-   "[বিষয়] নিয়ে এবার যা ফাঁস হলো, দেখলে বিশ্বাস করবেন না! 🔥"
+   "[Celebrity/Character] যেভাবে [Action] করে চমকে দিল! 😱",
+   "[Topic] নিয়ে বড় বিপদে? আসল সত্যটা কী! 😱",
+   "[Event/Match] ম্যাচে কি বড় অঘটন ঘটতে চলেছে?",
+   "[Person] বিতর্কের পর কেন মুখ খুললেন? 😱",
+   "এই [Thing]-এর আসল রহস্য কী? 😱",
+   "[Name] যেভাবে বিশ্বরেকর্ড ভেঙে ইতিহাস গড়লেন! 😱"
   ],
   "hook_patterns": [
-   "প্রশ্ন ছুড়ে দিয়ে সরাসরি মনোযোগ আকর্ষণ করা: 'রাত ১১টায় পিছন থেকে কেউ ডাকলে আপনি কী করবেন?'",
-   "চমকে দেওয়ার মতো তথ্য দিয়ে শুরু করা: 'মাত্র ১ সেকেন্ডের ভুলে কীভাবে সব শেষ হয়ে গেল দেখুন!'",
-   "পরিচিত কোনো ঘটনার বিপরীত দাবি করা: 'সবাই যাকে সফল ভাবছে, আসল সত্যিটা কিন্তু অন্যরকম...'",
-   "সামনে বড় কোনো বিপদের আভাস দেওয়া: 'এই ভুলটা আপনিও প্রতিদিন করছেন না তো? সাবধান!'",
-   "রহস্যের জাল তৈরি করা: 'চোখের সামনে যা দেখছেন, আসল ঘটনা তার চেয়েও অনেক বেশি ভয়ানক!'"
+   "Shock/Curiosity: দরজা খোলার মুহূর্ত বা অপ্রত্যাশিত টুইস্ট (যেমন: \"Raat 11:40, baahar tez baarish. Darwaze pe Papa hain...\")",
+   "Relatable Scenario: দৈনন্দিন জীবনের চেনা পরিস্থিতি (যেমন: \"School teachers & Winters 🥶👩‍🏫\")",
+   "Direct Question: সরাসরি দর্শকের কাছে প্রশ্ন ছোঁড়া (যেমন: \"What's the tiny hole on the back of your PS5 controller?\")",
+   "Celebrity Teaser: জনপ্রিয় তারকার গোপন বা নতুন অবতার (যেমন: \"The most loved man in the country. In his most feared avatar yet\")",
+   "Urgent/Mystery Hook: হঠাৎ ঘটে যাওয়া কোনো চমকপ্রদ ঘটনা (যেমন: \"What Happened to Simran? 👀\")"
   ],
   "hot_topic_types": [
-   "Viral pop culture controversies and celebrity updates",
-   "Unexplained mysteries and psychological thrill/fear scenarios",
-   "Nostalgic childhood memories and school life humor",
-   "Surprising sports records and dramatic match moments",
-   "Festive/seasonal relatable family comedy (Christmas, winter, etc.)",
-   "Bizarre facts and animal/nature survival moments",
-   "Trending social media gossip and creator drama",
-   "Unique tech hacks and everyday life secrets"
+   "Celebrity film trailers and title glimpses",
+   "Relatable school, family, and winter comedy sketches",
+   "Christmas and seasonal festive pranks/skits",
+   "Viral internet mysteries and AI voice fraud warnings",
+   "Quick tech/gaming tips and hidden features",
+   "Pop culture drama and unexpected twist animations",
+   "Cricket and sports trivia/unusual match moments"
   ],
   "best_short_seconds": 45,
   "comment_triggers": [
-   "Leaving an unresolved moral dilemma or ambiguous ending that forces viewers to debate in the comments",
-   "A relatable absurdity or 'zero survival instinct' character choice that sparks witty humour",
-   "Deliberate subtle flaws or fake elements that invite sharp-eyed viewers to point them out"
+   "Leaving an open-ended narrative or unexpected ending that forces viewers to debate if it is fake or real",
+   "Announcing upcoming parts or series to build anticipation and prompt excitement",
+   "Referencing nostalgic childhood habits or relatable shared experiences that spark collective memory in the replies"
   ],
   "do": [
-   "Keep short videos tightly paced between 30 to 50 seconds to maintain high viewer retention",
-   "Use high-contrast, emotionally charged Bangla titles with curiosity hooks like 'আসল রহস্য কী? 😱'",
-   "Focus heavily on trending topics like celebrity news, viral internet drama, and sports milestones",
-   "Start the video with an immediate visual or auditory jolt within the first 3 seconds",
-   "Incorporate strong emotional triggers such as shock, fear of missing out, or extreme curiosity",
-   "Design captions and voice-overs to be fast-paced, punchy, and easy to consume for a faceless format"
+   "Keep short videos under 50 seconds to maximize audience retention",
+   "Use high-curiosity emojis like 😱 and 👀 in every title",
+   "Focus on trending entertainment, sports trivia, and viral pop culture rather than heavy news",
+   "Pack the first 3 seconds with a shocking visual or dramatic voice-over hook",
+   "Tap into seasonal and festive trends immediately while they are peaking",
+   "Maintain a fast narrative pacing suitable for faceless photo and caption edits"
   ],
   "avoid": [
-   "Covering niche, slow-paced topics that lack immediate emotional stakes or visual drama",
-   "Writing long, descriptive, or boring titles that fail to spark instant curiosity",
-   "Exceeding 60 seconds on short-form videos when the narrative pacing starts to drag"
+   "Making videos longer than 60 seconds when aiming for quick short-form growth",
+   "Using dry, informational titles without emotional triggers or mystery",
+   "Covering niche or political topics that fail to pull broad audience engagement"
   ],
-  "our_gap": "Our channel relies on niche, academic, or overly straightforward information without emotional urgency, whereas viral videos weaponize pure psychological curiosity, shock value, and high-energy storytelling."
+  "our_gap": "Our videos rely on straightforward informational phrasing, whereas viral videos master high-urgency emotional packaging, dramatic hooks, and trending pop-culture angles."
  },
  "top": [
   {
-   "title": "Raat 11 Baje, Koi Peecha Kar Raha Hai: Ghar Jaoge? #shorts",
-   "channel": "Kaagaz Lab",
+   "title": "This is what happens when you steal Christmas #Grinch #Christmas #Shorts",
+   "channel": "WrongTimelineTV",
    "format": "short",
-   "seconds": 112,
-   "views": 65158220,
-   "views_per_hour": 861617
+   "seconds": 52,
+   "views": 90030809,
+   "views_per_hour": 1383205
+  },
+  {
+   "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
+   "channel": "Dil Raju",
+   "format": "short",
+   "seconds": 141,
+   "views": 16987518,
+   "views_per_hour": 707610
   },
   {
    "title": "What Happened to Simran?👀|Simranshorts| #shorts #school #funny #comedy #viral #sad #fyp #love #yt",
    "channel": " Simran shorts",
    "format": "short",
    "seconds": 62,
-   "views": 49819033,
-   "views_per_hour": 701393
+   "views": 54674848,
+   "views_per_hour": 575557
+  },
+  {
+   "title": "Merry Christmas everyone🎅🏻🎄😂#funny #comedy #christmas #shorts #koushalmonga",
+   "channel": "Koushal Monga",
+   "format": "short",
+   "seconds": 65,
+   "views": 42829866,
+   "views_per_hour": 473226
   },
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
    "format": "long",
    "seconds": 225,
-   "views": 140885021,
-   "views_per_hour": 486867
+   "views": 142205401,
+   "views_per_hour": 453842
   },
   {
-   "title": "Rabbit’s Last Jump Saved Masha 🥕 #MashaAndTheBear #shorts",
-   "channel": "Zooka",
+   "title": "Papa Phone Pe Hain... Toh Darwaze Pe Kaun Hai? #shorts",
+   "channel": "BigLabs",
    "format": "short",
-   "seconds": 32,
-   "views": 32133334,
-   "views_per_hour": 356871
+   "seconds": 72,
+   "views": 20103145,
+   "views_per_hour": 284819
+  },
+  {
+   "title": "Tom 🍓Jerry (Rithvi&Kavi)Real End Twist😂🎈 #shorts",
+   "channel": "KL BRO Biju Rithvik",
+   "format": "short",
+   "seconds": 60,
+   "views": 18991584,
+   "views_per_hour": 266118
+  },
+  {
+   "title": "Modifiqué mi sombrilla para ya no mojarme 🤣 #shorts",
+   "channel": "Jexs",
+   "format": "short",
+   "seconds": 80,
+   "views": 8679301,
+   "views_per_hour": 252214
+  },
+  {
+   "title": "Santa in India🎅🏻💀😂#funny #comedy #christmas #shorts #koushalmonga",
+   "channel": "Koushal Monga",
+   "format": "short",
+   "seconds": 33,
+   "views": 6492963,
+   "views_per_hour": 244229
   },
   {
    "title": "What Should I Be... 🐶 #shorts #roblox #viral",
    "channel": "Bongito",
    "format": "short",
    "seconds": 165,
-   "views": 17412770,
-   "views_per_hour": 300463
+   "views": 18330660,
+   "views_per_hour": 223765
   },
   {
-   "title": "Indian Santa From Chor Bajar 🎄😭 #shorts #comedy #funny #christmas #santa",
-   "channel": "Lokendra Singh",
+   "title": "HIDE IN THE TRASH CAN FROM O ALGO KEYS JUPITER INCIDENT 2011! GMOD 3D ANIMATION Garry’s Mod #shorts",
+   "channel": "slavikmust [СлавикМаст]",
    "format": "short",
-   "seconds": 70,
-   "views": 25643478,
-   "views_per_hour": 284565
+   "seconds": 26,
+   "views": 15819352,
+   "views_per_hour": 222526
   },
   {
-   "title": "What's the tiny hole on the back of your PS5 controller? #shorts",
-   "channel": "So That's Why",
+   "title": "Bachpan ka ghar🔥😂|indian family #shorts #chaman#indian  #relatable#chotabhaibadabhai",
+   "channel": "Fun Too Anuj Rox",
    "format": "short",
-   "seconds": 33,
-   "views": 9255619,
-   "views_per_hour": 249357
-  },
-  {
-   "title": "Tom&jerry ❤️X’mas 🧑‍🎄vibes #shorts #shorts videos",
-   "channel": "𝐊𝐫𝐢𝐬𝐡𝐧𝐚𝐀𝐯𝐲𝐮 𝐄𝐧𝐭𝐞𝐫𝐭𝐚𝐢𝐧𝐦𝐞𝐧𝐭",
-   "format": "short",
-   "seconds": 12,
-   "views": 10058745,
-   "views_per_hour": 228114
+   "seconds": 21,
+   "views": 6305426,
+   "views_per_hour": 209835
   },
   {
    "title": "Wait for last #shorts #viral #trending #comedy #thimingalam #whatsappstatus",
    "channel": "Thimingalam ",
    "format": "short",
    "seconds": 45,
-   "views": 15321412,
-   "views_per_hour": 226567
+   "views": 17435925,
+   "views_per_hour": 190369
   },
   {
-   "title": "Cách Trốn Chủ Nợ!!! #MU #shorts #viral",
-   "channel": "Kuro",
+   "title": "What's the tiny hole on the back of your PS5 controller? #shorts",
+   "channel": "So That's Why",
    "format": "short",
-   "seconds": 75,
-   "views": 13832678,
-   "views_per_hour": 203049
+   "seconds": 33,
+   "views": 11377532,
+   "views_per_hour": 186260
   },
   {
-   "title": "She does this at Christmas... #shorts #shortsfeed #youtubeshorts #cringe #christmas #comedy #funny",
-   "channel": "LouisAyy",
+   "title": "Tom&jerry ❤️X’mas 🧑‍🎄vibes #shorts #shorts videos",
+   "channel": "𝐊𝐫𝐢𝐬𝐡𝐧𝐚𝐀𝐯𝐲𝐮 𝐄𝐧𝐭𝐞𝐫𝐭𝐚𝐢𝐧𝐦𝐞𝐧𝐭",
    "format": "short",
-   "seconds": 31,
-   "views": 11959546,
-   "views_per_hour": 202946
-  },
-  {
-   "title": "Which Bite Can Crush a School Bus? 🦈 #shorts",
-   "channel": "Top Almanac",
-   "format": "short",
-   "seconds": 23,
-   "views": 7622533,
-   "views_per_hour": 194856
-  },
-  {
-   "title": "School teachers & Winters 🥶👩‍🏫 #shorts #ytshorts #sejalgaba #schoollife",
-   "channel": "Sejal Gaba",
-   "format": "short",
-   "seconds": 94,
-   "views": 13750530,
-   "views_per_hour": 191951
-  },
-  {
-   "title": "Eagle Ne Kiya Game Over 💀🦅 | Mini Vlog #shorts #minivlog #ashortaday #vlog #tranding #cats #cat",
-   "channel": "Sirf Shreyansh",
-   "format": "short",
-   "seconds": 46,
-   "views": 17058201,
-   "views_per_hour": 189077
-  },
-  {
-   "title": "Father is The OG Santa 🙌 #shorts #funny #christmas",
-   "channel": "Dean prin",
-   "format": "short",
-   "seconds": 67,
-   "views": 11912517,
-   "views_per_hour": 189014
+   "seconds": 12,
+   "views": 12151880,
+   "views_per_hour": 178543
   }
  ]
 }
