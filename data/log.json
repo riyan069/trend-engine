@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-27T14:55:15+00:00",
-  "run": "52125809557",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-27T14:55:55+00:00",
-  "run": "52125809557",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-27T14:55:57+00:00",
-  "run": "52125809557",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-27T14:56:20+00:00",
-  "run": "52125809557",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4914 tokens in, 1106 out"
- },
- {
-  "t": "2026-12-27T14:56:20+00:00",
-  "run": "52125809557",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Tilak Varma কি ২০২৭ ওয়ানডে বিশ্বকাপ খেলতে পারবেন?"
-  }
- },
- {
   "t": "2026-12-27T14:56:44+00:00",
   "run": "52125809557",
   "step": "voice",
@@ -7769,6 +7731,41 @@
  {
   "t": "2026-12-28T18:02:42+00:00",
   "run": "52353487727",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T18:13:01+00:00",
+  "run": "52355148105",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T18:13:01+00:00",
+  "run": "52355148105",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T18:13:01+00:00",
+  "run": "52355148105",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 389 views in total"
+ },
+ {
+  "t": "2026-12-28T18:13:01+00:00",
+  "run": "52355148105",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-28T18:13:01+00:00",
+  "run": "52355148105",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
