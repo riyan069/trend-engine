@@ -1,20 +1,20 @@
 {
- "time": "2026-12-28T08:19:56+00:00",
- "run": "52253268132",
- "summary": "Current trends in Bangladesh focus heavily on blockbuster movie trailers, digital gaming simulations, and high-interest cultural searches. We have selected safe, highly engaging pop culture and entertainment topics that avoid all restricted categories while maximizing viewer curiosity and search volume.",
+ "time": "2026-12-28T09:15:07+00:00",
+ "run": "52263321642",
+ "summary": "Curated selection of viral, non-political creator and digital entertainment milestones from recent news, focusing on extraordinary earnings, extreme travel vlogging, and record-setting digital music releases.",
  "google_trends": [
   {
-   "title": "পেট্রোপোল",
+   "title": "david bedingham",
    "searches": 2000,
    "news": [
-    "বেনাপোল সীমান্তে কনটেইনার দিয়ে ব্যারিকেড, রাখা আছে প্রিজন ভ্যান",
-    "বেনাপোল বন্দরে নারী পুলিশ মোতায়েন, প্রস্তুত শীতাতপ নিয়ন্ত্রিত প্রিজনভ্যান"
+    "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
+    "South Africa vs England LIVE: Second Test, day two, Centurion - cricket score & updates"
    ],
-   "started": "2026-12-28T06:10:00+00:00"
+   "started": "2026-12-28T08:40:00+00:00"
   },
   {
    "title": "আয়কর",
-   "searches": 1000,
+   "searches": 2000,
    "news": [
     "আয়কর রিটার্ন দাখিলের সময় বাড়ছে",
     "জরিমানা ছাড়া রিটার্ন দাখিলের সময় এক মাস বাড়তে পারে"
@@ -23,10 +23,10 @@
   },
   {
    "title": "cuba",
-   "searches": 500,
+   "searches": 1000,
    "news": [
-    "Live updates: US launches strike on Cuba",
-    "US hit military targets in Cuba, says Trump"
+    "US strikes Cuba live: Trump announces Havana port attacks",
+    "Live updates: US attacks Cuba with ‘precision strikes’"
    ],
    "started": "2026-12-28T07:30:00+00:00"
   },
@@ -38,15 +38,6 @@
     "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return"
    ],
    "started": "2026-12-28T06:20:00+00:00"
-  },
-  {
-   "title": "12",
-   "searches": 200,
-   "news": [
-    "12 reasons to be optimistic about global health in 2026",
-    "Medical Minute: A look back at the biggest health stories of 2026"
-   ],
-   "started": "2026-12-28T06:30:00+00:00"
   },
   {
    "title": "ispr",
@@ -61,17 +52,8 @@
    "title": "al jazeera",
    "searches": 200,
    "news": [
-    "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal",
-    "Pakistan shuts Al Jazeera office over militant attack coverage; network slams ban as 'serious escalation'"
-   ],
-   "started": "2026-12-28T06:00:00+00:00"
-  },
-  {
-   "title": "reuters",
-   "searches": 200,
-   "news": [
-    "Paraguay announces evacuation of town before anticipated El Nino flooding",
-    "Licensable picture: Several people remain missing after a building collapsed in Leverkusen"
+    "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+    "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage"
    ],
    "started": "2026-12-28T06:00:00+00:00"
   },
@@ -92,268 +74,232 @@
     "Children's Film Society Bangladesh condemns arrest of filmmaker Morshedul Islam"
    ],
    "started": "2026-12-28T05:50:00+00:00"
+  },
+  {
+   "title": "ani",
+   "searches": 100,
+   "news": [
+    "Tamara Costache, la 40 de ani după realizarea primului record mondial al înotului românesc: „Visez să duc un sportiv la Jocurile Olimpice”",
+    "Aeroclubul României organizează cursuri gratuite de zbor și salt cu parașuta. Când încep înscrierile și unde se desfășoară pregătirea"
+   ],
+   "started": "2026-12-28T05:50:00+00:00"
+  },
+  {
+   "title": "ling 3.3 flash",
+   "searches": 100,
+   "news": [
+    "Ant's open-weight Ling-3.3-flash ranks No. 2 on Artificial Analysis index",
+    "Ant Group Releases Ling-3.3-flash: A New Benchmark for Open-Source Multimodal AI Agents"
+   ],
+   "started": "2026-12-28T05:40:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
    "channel": "Dil Raju",
-   "views": 17148638,
-   "views_per_hour": 707879,
-   "likes_per_1000_views": 16.7,
+   "views": 17747569,
+   "views_per_hour": 707000,
+   "likes_per_1000_views": 16.4,
    "comments_per_1000_views": 1.6
   },
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 142216936,
-   "views_per_hour": 453563,
+   "views": 142259225,
+   "views_per_hour": 452432,
    "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 45409758,
-   "views_per_hour": 219045,
+   "views": 45433539,
+   "views_per_hour": 218236,
    "likes_per_1000_views": 8.2,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
    "channel": "Netflix India",
-   "views": 6141648,
-   "views_per_hour": 85527,
+   "views": 6232738,
+   "views_per_hour": 85748,
    "likes_per_1000_views": 5.3,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 16609096,
-   "views_per_hour": 68909,
+   "views": 16613683,
+   "views_per_hour": 68678,
    "likes_per_1000_views": 14.6,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
    "channel": "T-Series",
-   "views": 3224410,
-   "views_per_hour": 67385,
-   "likes_per_1000_views": 8.2,
+   "views": 3323317,
+   "views_per_hour": 68202,
+   "likes_per_1000_views": 8.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 3317403,
-   "views_per_hour": 36734,
+   "views": 3330736,
+   "views_per_hour": 36527,
    "likes_per_1000_views": 5.7,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 4555585,
-   "views_per_hour": 24724,
+   "views": 4565386,
+   "views_per_hour": 24660,
    "likes_per_1000_views": 11.6,
    "comments_per_1000_views": 1.2
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 2161593,
-   "views_per_hour": 18746,
+   "views": 2164936,
+   "views_per_hour": 18633,
    "likes_per_1000_views": 8.0,
    "comments_per_1000_views": 0.5
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 6391926,
-   "views_per_hour": 16007,
+   "views": 6425451,
+   "views_per_hour": 16056,
    "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Tumhe Apna Banane Ki Kasam ❤️ | 90s Evergreen Romantic Jhankar Beats | Old Hindi Love Songs",
    "channel": "RETRO JHANKAR",
-   "views": 2145267,
-   "views_per_hour": 15236,
+   "views": 2206949,
+   "views_per_hour": 15577,
    "likes_per_1000_views": 1.7,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে কী করলো! 😂 জ্যাক তো অবাক হয়ে গেল | Indian Theft Auto Simulator Gameplay",
    "channel": "Xtreme PG",
-   "views": 649080,
-   "views_per_hour": 12902,
-   "likes_per_1000_views": 2.3,
+   "views": 695592,
+   "views_per_hour": 13590,
+   "likes_per_1000_views": 2.2,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 1282683,
-   "views_per_hour": 12764,
+   "views": 1292291,
+   "views_per_hour": 12749,
    "likes_per_1000_views": 2.9,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 1916068,
-   "views_per_hour": 11185,
+   "views": 1925824,
+   "views_per_hour": 11184,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "DON’T SLIP, Don’t Fall - ROBLOX",
    "channel": "Sokher Gamer Pro",
-   "views": 489364,
-   "views_per_hour": 9358,
+   "views": 496255,
+   "views_per_hour": 9333,
    "likes_per_1000_views": 5.7,
    "comments_per_1000_views": 0.4
   },
   {
    "title": "Until Love Ends - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 594383,
-   "views_per_hour": 9124,
-   "likes_per_1000_views": 3.5,
+   "views": 607235,
+   "views_per_hour": 9198,
+   "likes_per_1000_views": 3.4,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Never Trust SUZY | Suzy Says Horror Game",
    "channel": "Sokher Gamer",
-   "views": 689981,
-   "views_per_hour": 9103,
-   "likes_per_1000_views": 6.9,
+   "views": 698015,
+   "views_per_hour": 9104,
+   "likes_per_1000_views": 6.8,
    "comments_per_1000_views": 1.2
   },
   {
    "title": "Nazar Lagi (Trending Version)",
    "channel": "Asees Kaur - Topic",
-   "views": 2626741,
-   "views_per_hour": 7885,
+   "views": 2642069,
+   "views_per_hour": 7910,
    "likes_per_1000_views": 6.1,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "সেরু ভাইয়ের ছেলেকে পুলিশ জেলখানায় ভরে দিল 🦁🚔 Sheru Bhai Life Simulator Gameplay ",
    "channel": "PRO BUBAI ",
-   "views": 2174417,
-   "views_per_hour": 7651,
+   "views": 2181503,
+   "views_per_hour": 7652,
    "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "NS TWINS VS MUNNA 10K প্রতি কিল ১০০ টাকা চ্যালেঞ্জ 🤯",
    "channel": "Mr. Triple R",
-   "views": 428097,
-   "views_per_hour": 6762,
-   "likes_per_1000_views": 33.9,
+   "views": 431222,
+   "views_per_hour": 6718,
+   "likes_per_1000_views": 33.8,
    "comments_per_1000_views": 1.4
   }
  ],
  "candidates": [
   {
-   "trend": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
-   "topic": "শাহরুখ খানের পরবর্তী সিনেমা কিং এবং এর বিশাল বাজেট ও অ্যাকশন সিকোয়েন্স",
-   "angle": "কিং সিনেমার ট্রেইলারে শাহরুখ খানের নতুন লুক এবং সিদ্ধার্থ আনন্দের সাথে প্রথম কোলাবোরেশন কতটা বক্স অফিস কাঁপাবে? হিট নাকি ফ্লপ?",
+   "trend": "ইউটিউবে এক ভিডিও থেকেই ৪৬ কোটি টাকা আয় মিস্টার বিস্টের - The Daily Ittefaq",
+   "topic": "MrBeast generates 46 crore BDT from a single YouTube video",
+   "angle": "এক ভিডিও থেকেই ৪৬ কোটি টাকা! ইউটিউব ইতিহাসের এই অবিশ্বাস্য আয়ের রহস্যটা ঠিক কী? চলুন জেনে নেওয়া যাক মিস্টার বিস্টের অনন্য এই আয়ের পেছনের ডিজিটাল স্ট্র্যাটেজি।",
+   "query": "MrBeast single video record revenue earnings",
+   "kind": "achievement",
    "best_format": "short",
-   "score": 100,
-   "audience": "Bollywood movie fans and youth in Bangladesh, massive potential audience.",
-   "signals": "Over 142 million views, massive search volume and high engagement on YouTube trending list.",
-   "why": "Bollywood blockbusters featuring Shah Rukh Khan drive massive organic engagement and debate among Bangladeshi youth.",
+   "score": 55,
+   "audience": "Young creators, tech enthusiasts, and digital entertainment fans",
+   "why": "Astounding creator revenue numbers trigger massive curiosity and high retention among Bangladeshi youth interested in online content creation.",
    "risk": "low",
+   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
-   "topic": "গোলমাল ৫ সিনেমার ট্রেইলার এবং কমেডি ফ্র্যাঞ্চাইজির প্রত্যাবর্তন",
-   "angle": "গোলমাল সিরিজের পঞ্চম কিস্তি কি আগের রেকর্ড ভাঙতে পারবে নাকি এটি ওভাররেটেড? দর্শকরা কি আবার সেই পুরোনো ম্যাজিক দেখতে পাবে?",
+   "trend": "Bangladeshi travel blogger Salahuddin Sumon in Antarctica expedition - The Bangladesh Monitor",
+   "topic": "Bangladeshi travel vlogger Salahuddin Sumon explores Antarctica",
+   "angle": "বরফে ঢাকা অ্যান্টার্কটিকায় লাল-সবুজের পতাকা! ট্রাভেল ভ্লগার সালাহউদ্দিন সুমনের এই রোমাঞ্চকর অভিযানের পেছনের গল্প কী?",
+   "query": "Salahuddin Sumon travel blogger Antarctica expedition",
+   "kind": "achievement",
    "best_format": "short",
-   "score": 98,
-   "audience": "Comedy film lovers and general entertainment seekers in Bangladesh.",
-   "signals": "High views per hour (68k+) and strong positive engagement on the PVR trailer release.",
-   "why": "Comedy franchises have a broad, loyal audience looking for lighthearted debate and nostalgia.",
+   "score": 88,
+   "audience": "Adventure lovers, travel vlogging fans, and general Bangladeshi youth",
+   "why": "A proud, highly visual milestone of a Bangladeshi content creator reaching one of the most remote and extreme corners of the planet.",
    "risk": "low",
+   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "12",
-   "topic": "2026 সালের বৈশ্বিক স্বাস্থ্য ও চিকিৎসাবিজ্ঞানের সবচেয়ে বড় অর্জনসমূহ",
-   "angle": "চলতি বছরে স্বাস্থ্য খাতে ঘটে যাওয়া ১২টি চমৎকার বৈপ্লবিক আবিষ্কার যা মানবসভ্যতাকে বদলে দিয়েছে!",
+   "trend": "Top Bangladeshi film songs of 2026 on YouTube led by ‘Bilet Raja’ - Daily Observer",
+   "topic": "'Bilet Raja' tops YouTube streaming charts as the most viral Bangladeshi film song",
+   "angle": "ইউটিউবে বাংলাদেশি গানের রেকর্ড! 'বিলেত রাজা' কীভাবে ডিজিটাল প্ল্যাটফর্মে দর্শক-শ্রোতাদের মাত করে শীর্ষে পৌঁছাল?",
+   "query": "Bilet Raja Bangladeshi movie song YouTube record",
+   "kind": "achievement",
    "best_format": "short",
-   "score": 70,
-   "audience": "Curious learners, students, and general knowledge enthusiasts.",
-   "signals": "Appearing in Google Trends with solid global news backing on medical milestones.",
-   "why": "Fascinating listicle facts satisfy general curiosity and perform consistently well on short-form feeds.",
+   "score": 81,
+   "audience": "Bangla cinema enthusiasts, music lovers, and pop-culture followers",
+   "why": "Showcases domestic digital pop-culture virality and streaming milestones that prompt discussion on evolving Bangladeshi entertainment trends.",
    "risk": "low",
+   "creator": true,
    "from_trends": true
-  },
-  {
-   "trend": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
-   "topic": "সালমান খান ও নয়নতারা জুটির মনস্টার সিনেমার ফার্স্ট লুক বিশ্লেষণ",
-   "angle": "সালমান খান এবং নয়নতারার প্রথম জুটি: মনস্টার সিনেমার গ্লিম্পস কি দক্ষিণী সিনেমার রেকর্ড ভেঙে দিতে পারবে?",
-   "best_format": "short",
-   "score": 94,
-   "audience": "South Indian and Bollywood film fans in Bangladesh.",
-   "signals": "Extremely high views per hour (707k+) on the Dil Raju channel.",
-   "why": "Pan-India star collaborations generate intense fan curiosity and debate.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "আয়কর",
-   "topic": "অনলাইন আয়কর রিটার্ন দাখিলের নতুন নিয়ম ও সময়সীমা বৃদ্ধি",
-   "angle": "জরিমানা ছাড়া আয়কর রিটার্ন জমা দেওয়ার সময় বাড়ায় সাধারণ মানুষের জন্য কী কী সুবিধা হলো? জেনে নিন সহজ নিয়ম।",
-   "best_format": "long",
-   "score": 65,
-   "audience": "Taxpayers, professionals, and working adults in Bangladesh.",
-   "signals": "High search volume (1,000+ searches) and active related news on deadline extensions.",
-   "why": "Practical utility topics related to taxes see steady search interest when deadlines shift.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "Maya|Official Trailer|Irfan Sajjad|Sunerah|Partho|Priyontee Urbee|New Series 2027",
-   "topic": "মায়াতীর ও নতুন ওয়েব সিরিজের ট্রেইলার রিভিউ",
-   "angle": "আসন্ন নতুন সিরিজ মায়ার ট্রেলারে ইরফান সাজ্জাদ ও সুনেরাহর রহস্যময় উপস্থিতি কি দর্শকদের মন জয় করতে পারবে?",
-   "best_format": "short",
-   "score": 60,
-   "audience": "Local OTT series fans and drama enthusiasts in Bangladesh.",
-   "signals": "Trending on YouTube with solid initial view velocity from Sultan Entertainment.",
-   "why": "Local entertainment releases resonate well with Bangladeshi audiences looking for quality drama updates.",
-   "risk": "low",
-   "from_trends": false
-  },
-  {
-   "trend": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
-   "topic": "কিং সিনেমার গান 'তু মিল যায়ে' এবং অরিজিৎ-এড শিরানের কোলাবোরেশন",
-   "angle": "অরিজিৎ সিং এবং এড শিরানের কণ্ঠে কিং সিনেমার নতুন গান: এটি কি শতাব্দীর সেরা মিউজিক্যাল কোলাবোরেশন?",
-   "best_format": "short",
-   "score": 92,
-   "audience": "Music lovers, Arijit Singh fans, and pop culture followers.",
-   "signals": "High search and streaming velocity on T-Series with massive international artist involvement.",
-   "why": "Unprecedented singer combinations create viral music interest and passionate comment discussions.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "kings",
-   "topic": "বাংলা উইকিপিডিয়া ট্রেন্ডিং এবং বিশ্ব ইতিহাসের অজানা রাজাদের গল্প",
-   "angle": "ইতিহাসের পাতায় এমন কিছু রাজা যারা নিজেদের অদ্ভুত সব নিয়মের জন্য বিখ্যাত ছিলেন—জানেন কি তাদের আসল রহস্য?",
-   "best_format": "short",
-   "score": 58,
-   "audience": "History trivia lovers and general curious viewers.",
-   "signals": "Appearing on Wikipedia trending searches under the keyword 'কিং'.",
-   "why": "Historical curiosities provide evergreen educational content with broad appeal.",
-   "risk": "low",
-   "from_trends": false
   }
  ],
  "made": "short",
- "chosen": "শাহরুখ খানের পরবর্তী সিনেমা কিং এবং এর বিশাল বাজেট ও অ্যাকশন সিকোয়েন্স"
+ "chosen": "MrBeast generates 46 crore BDT from a single YouTube video"
 }
