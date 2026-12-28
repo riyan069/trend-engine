@@ -1,70 +1,5 @@
 [
  {
-  "t": "2026-12-27T10:22:54+00:00",
-  "run": "52094272814",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T10:22:55+00:00",
-  "run": "52094272814",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-27T10:22:55+00:00",
-  "run": "52094272814",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "bbl (1,000+)",
-    "matt hennig (1,000+)",
-    "sydney thunder vs melbourne renegades match scorecard (1,000+)",
-    "তানজিন তিশা (500+)",
-    "mustafizur rahman (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T10:22:55+00:00",
-  "run": "52094272814",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (483,680/h)",
-    "$100 Every Second You Survive 6 Stars (238,601/h)",
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (234,010/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (91,299/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (75,227/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T10:22:55+00:00",
-  "run": "52094272814",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "আ. স. ম. আবদুর রব (2,231)",
-    "বুলু ফিল্ম (850)",
-    "বাইক অ্যাম্বুলেন্স দাদা (742)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (694)",
-    "শেখ হাসিনা (644)"
-   ]
-  }
- },
- {
   "t": "2026-12-27T10:22:56+00:00",
   "run": "52094272814",
   "step": "trends",
@@ -8004,6 +7939,41 @@
  {
   "t": "2026-12-28T12:06:18+00:00",
   "run": "52291270925",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T12:15:15+00:00",
+  "run": "52292711948",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T12:15:15+00:00",
+  "run": "52292711948",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T12:15:15+00:00",
+  "run": "52292711948",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 25 recent videos: 9,431 views in total"
+ },
+ {
+  "t": "2026-12-28T12:15:15+00:00",
+  "run": "52292711948",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-28T12:15:15+00:00",
+  "run": "52292711948",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
