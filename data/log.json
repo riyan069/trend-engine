@@ -1,46 +1,5 @@
 [
  {
-  "t": "2026-12-27T10:24:22+00:00",
-  "run": "52094272814",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7629 tokens in, 1171 out"
- },
- {
-  "t": "2026-12-27T10:24:22+00:00",
-  "run": "52094272814",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"তানজিন তিশার সাম্প্রতিক শাড়ি বিতর্কের পেছনের সত্যতা\" (score 92, trend: তানজিন তিশা)"
- },
- {
-  "t": "2026-12-27T10:24:23+00:00",
-  "run": "52094272814",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "তানজিন তিশার বিরুদ্ধে গ্রেপ্তারি পরোয়ানা জারির নির্দেশ - প্রথম আলো",
-    "অভিনেত্রী তানজিন তিশার জামিন বাতিল করে গ্রেপ্তারি পরোয়ানা জারি - The Daily Ittefaq",
-    "গ্রেফতারি পরোয়ানা জারি হলো অভিনেত্রী তানজিন তিশার বিরুদ্ধে, বাতিল হলো জামিন - বাংলার আলো নিউজ",
-    "শাড়ি বিতর্কে বিপাকে তানজিন তিশা, গ্রেফতারি পরোয়ানা জারি - SAMAKAL",
-    "শাড়ি নিয়ে প্রতারণার মামলায় তানজিন তিশার বিচার শুরু - বাংলা টেলিগ্রাফ"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T10:24:23+00:00",
-  "run": "52094272814",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"তানজিন তিশার সাম্প্রতিক শাড়ি বিতর্কের পেছনের সত্যতা\" for a short video (score 92)",
-  "detail": {
-   "why": "Celebrity updates and viral culture debates generate immediate curiosity and high comment engagement in Bangladesh.",
-   "audience": "Bangladeshi youth and entertainment fans who actively search for celebrity news and viral culture (approx. 500k+ potential viewers)"
-  }
- },
- {
   "t": "2026-12-27T10:24:23+00:00",
   "run": "52094272814",
   "step": "research",
@@ -7960,6 +7919,34 @@
  {
   "t": "2026-12-28T12:24:08+00:00",
   "run": "52294198735",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T12:33:06+00:00",
+  "run": "52295670203",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T12:33:06+00:00",
+  "run": "52295670203",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T12:33:07+00:00",
+  "run": "52295670203",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-28T12:33:07+00:00",
+  "run": "52295670203",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
