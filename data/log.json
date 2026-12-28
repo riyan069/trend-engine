@@ -1,74 +1,5 @@
 [
  {
-  "t": "2026-12-27T08:08:43+00:00",
-  "run": "52079128804",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "australia national cricket team vs new zealand national cricket team (5,000+)",
-    "কৃষক (500+)",
-    "dare nijaat drama episode 42 (200+)",
-    "রশ্মিকা মন্দানা (200+)",
-    "গ্রিনল্যান্ড (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T08:08:43+00:00",
-  "run": "52079128804",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (486,832/h)",
-    "$100 Every Second You Survive 6 Stars (240,966/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (90,231/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (75,907/h)",
-    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (60,541/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T08:08:44+00:00",
-  "run": "52079128804",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "আ. স. ম. আবদুর রব (2,231)",
-    "বুলু ফিল্ম (850)",
-    "বাইক অ্যাম্বুলেন্স দাদা (742)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (694)",
-    "শেখ হাসিনা (644)"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T08:08:44+00:00",
-  "run": "52079128804",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "australia national cricket team vs new zealand national cricket team": 4,
-    "কৃষক": 10,
-    "dare nijaat drama episode 42": 5,
-    "রশ্মিকা মন্দানা": 10,
-    "গ্রিনল্যান্ড": 10,
-    "inter miami cf": 10,
-    "হাসনাত আবদুল্লাহ": 10,
-    "জন্ম নিবন্ধন অনলাইন যাচাই": 9,
-    "premier league highlights": 10,
-    "76ers": 10
-   }
-  }
- },
- {
   "t": "2026-12-27T08:08:48+00:00",
   "run": "52079128804",
   "step": "analyse",
@@ -8009,6 +7940,34 @@
  {
   "t": "2026-12-28T09:50:32+00:00",
   "run": "52269738460",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T09:59:27+00:00",
+  "run": "52271124871",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T09:59:27+00:00",
+  "run": "52271124871",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T09:59:27+00:00",
+  "run": "52271124871",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-28T09:59:27+00:00",
+  "run": "52271124871",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
