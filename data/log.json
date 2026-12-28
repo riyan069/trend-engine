@@ -3,40 +3,6 @@
   "t": "2026-12-27T13:38:28+00:00",
   "run": "52116607802",
   "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2026-12-27T13:38:28+00:00",
-  "run": "52116607802",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"Ghorer Bioscope 2026: সেরা কনটেন্ট ক্রিয়েটারের মুকুট জিতলেন বিটকেল বাঙালি ও আরজে প্রিয়াঙ্কা - TV9 Bangla\", trying the next idea"
- },
- {
-  "t": "2026-12-27T13:38:28+00:00",
-  "run": "52116607802",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Critically acclaimed film Mahfil releasing on YouTube following international festival recognition\" (score 80, trend: আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা)"
- },
- {
-  "t": "2026-12-27T13:38:28+00:00",
-  "run": "52116607802",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2026-12-27T13:38:28+00:00",
-  "run": "52116607802",
-  "step": "research",
   "level": "warn",
   "msg": "No recent news found for \"আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা\", trying the next idea"
  },
@@ -7916,6 +7882,34 @@
  {
   "t": "2026-12-28T15:15:44+00:00",
   "run": "52323697205",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T15:24:35+00:00",
+  "run": "52325325219",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T15:24:35+00:00",
+  "run": "52325325219",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T15:24:35+00:00",
+  "run": "52325325219",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-28T15:24:35+00:00",
+  "run": "52325325219",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
