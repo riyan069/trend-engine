@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-27T14:53:19+00:00",
-  "run": "52125809557",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "আ. স. ম. আবদুর রব (2,231)",
-    "বুলু ফিল্ম (850)",
-    "বাইক অ্যাম্বুলেন্স দাদা (742)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (694)",
-    "শেখ হাসিনা (644)"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T14:53:19+00:00",
-  "run": "52125809557",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "vaibhav sooryavanshi": 10,
-    "বাংলা ট্রিবিউন": 9,
-    "জাহাঙ্গীর কবির নানক": 10,
-    "রমজান": 10,
-    "joão pedro": 10,
-    "ভারত বনাম শ্রীলঙ্কা": 10,
-    "tilak varma": 10,
-    "নাহিদ ইসলাম": 10,
-    "abhishek sharma": 10,
-    "emiliano martínez": 10
-   }
-  }
- },
- {
-  "t": "2026-12-27T14:53:21+00:00",
-  "run": "52125809557",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-27T14:53:45+00:00",
-  "run": "52125809557",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-27T14:54:25+00:00",
   "run": "52125809557",
   "step": "analyse",
@@ -7822,6 +7771,34 @@
  {
   "t": "2026-12-28T17:35:47+00:00",
   "run": "52348898912",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T17:44:36+00:00",
+  "run": "52350434919",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T17:44:36+00:00",
+  "run": "52350434919",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T17:44:36+00:00",
+  "run": "52350434919",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-28T17:44:36+00:00",
+  "run": "52350434919",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
