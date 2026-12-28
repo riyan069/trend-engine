@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-27T13:39:29+00:00",
-  "run": "52116607802",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-27T13:39:33+00:00",
-  "run": "52116607802",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 3978 tokens in, 1235 out"
- },
- {
-  "t": "2026-12-27T13:39:33+00:00",
-  "run": "52116607802",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Youtubers Cricket Tournament ম্যাচ জিতে ইতিহাস! 😱"
-  }
- },
- {
-  "t": "2026-12-27T13:39:43+00:00",
-  "run": "52116607802",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-27T13:39:48+00:00",
-  "run": "52116607802",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
   "t": "2026-12-27T13:39:49+00:00",
   "run": "52116607802",
   "step": "footage",
@@ -7891,6 +7853,41 @@
  {
   "t": "2026-12-28T15:42:51+00:00",
   "run": "52328539655",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T15:51:45+00:00",
+  "run": "52330210446",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T15:51:45+00:00",
+  "run": "52330210446",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T15:51:45+00:00",
+  "run": "52330210446",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 954 views in total"
+ },
+ {
+  "t": "2026-12-28T15:51:45+00:00",
+  "run": "52330210446",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-28T15:51:45+00:00",
+  "run": "52330210446",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
