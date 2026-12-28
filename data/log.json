@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-27T06:28:43+00:00",
-  "run": "52068908492",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-27T06:28:43+00:00",
-  "run": "52068908492",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T06:38:00+00:00",
-  "run": "52069833014",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T06:38:00+00:00",
-  "run": "52069833014",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T06:38:00+00:00",
-  "run": "52069833014",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 3 recent videos: 954 views in total"
- },
- {
   "t": "2026-12-27T06:38:00+00:00",
   "run": "52069833014",
   "step": "plan",
@@ -7885,6 +7850,55 @@
  {
   "t": "2026-12-28T08:44:35+00:00",
   "run": "52259207378",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T08:53:24+00:00",
+  "run": "52260565822",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T08:53:24+00:00",
+  "run": "52260565822",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T08:53:25+00:00",
+  "run": "52260565822",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 77 videos, 20704 views, 32 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 18818,
+    "YouTube search": 876,
+    "subscribers": 462,
+    "channel page": 378,
+    "suggested videos": 115,
+    "other YouTube pages": 40,
+    "links outside YouTube": 6,
+    "hashtag pages": 4,
+    "notifications": 3,
+    "direct or unknown": 1
+   }
+  }
+ },
+ {
+  "t": "2026-12-28T08:53:25+00:00",
+  "run": "52260565822",
+  "step": "plan",
+  "level": "info",
+  "msg": "A video was made in the last 35 minutes, waiting a little"
+ },
+ {
+  "t": "2026-12-28T08:53:25+00:00",
+  "run": "52260565822",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
