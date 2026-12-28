@@ -9366,8 +9366,8 @@
      59
     ]
    ],
-   "yt_avg_pct": 27.2,
-   "yt_avg_sec": 73.0,
+   "yt_avg_pct": 26.5,
+   "yt_avg_sec": 72.0,
    "yt_minutes": 47.0,
    "yt_subs": 0,
    "yt_shares": 0
@@ -14836,8 +14836,8 @@
      311
     ]
    ],
-   "yt_avg_pct": 40.2,
-   "yt_avg_sec": 14.0,
+   "yt_avg_pct": 39.7,
+   "yt_avg_sec": 13.0,
    "yt_minutes": 41.0,
    "yt_subs": 0,
    "yt_shares": 0
@@ -15155,7 +15155,7 @@
      221
     ]
    ],
-   "yt_avg_pct": 39.9,
+   "yt_avg_pct": 39.5,
    "yt_avg_sec": 11.0,
    "yt_minutes": 18.0,
    "yt_subs": 0,
@@ -18464,9 +18464,9 @@
      10
     ]
    ],
-   "yt_avg_pct": 19.3,
-   "yt_avg_sec": 5.0,
-   "yt_minutes": 0.0,
+   "yt_avg_pct": 94.1,
+   "yt_avg_sec": 27.0,
+   "yt_minutes": 1.0,
    "yt_subs": 0,
    "yt_shares": 0
   }
@@ -19262,9 +19262,9 @@
      403
     ]
    ],
-   "yt_avg_pct": 47.0,
+   "yt_avg_pct": 47.3,
    "yt_avg_sec": 13.0,
-   "yt_minutes": 40.0,
+   "yt_minutes": 41.0,
    "yt_subs": 0,
    "yt_shares": 0
   }
@@ -20010,7 +20010,7 @@
      378
     ]
    ],
-   "yt_avg_pct": 89.3,
+   "yt_avg_pct": 88.6,
    "yt_avg_sec": 19.0,
    "yt_minutes": 38.0,
    "yt_subs": 0,
@@ -20723,9 +20723,9 @@
      669
     ]
    ],
-   "yt_avg_pct": 64.9,
+   "yt_avg_pct": 65.0,
    "yt_avg_sec": 14.0,
-   "yt_minutes": 78.0,
+   "yt_minutes": 81.0,
    "yt_subs": 1,
    "yt_shares": 0
   }
@@ -20941,7 +20941,7 @@
      81
     ]
    ],
-   "yt_avg_pct": 36.8,
+   "yt_avg_pct": 35.6,
    "yt_avg_sec": 12.0,
    "yt_minutes": 4.0,
    "yt_subs": 0,
@@ -21160,9 +21160,9 @@
      23
     ]
    ],
-   "yt_avg_pct": 40.1,
-   "yt_avg_sec": 16.0,
-   "yt_minutes": 2.0,
+   "yt_avg_pct": 37.7,
+   "yt_avg_sec": 15.0,
+   "yt_minutes": 3.0,
    "yt_subs": 0,
    "yt_shares": 0
   }
@@ -21805,7 +21805,7 @@
      104
     ]
    ],
-   "yt_avg_pct": 38.8,
+   "yt_avg_pct": 38.5,
    "yt_avg_sec": 12.0,
    "yt_minutes": 8.0,
    "yt_subs": 0,
@@ -22187,9 +22187,9 @@
      91
     ]
    ],
-   "yt_avg_pct": 48.5,
+   "yt_avg_pct": 50.4,
    "yt_avg_sec": 15.0,
-   "yt_minutes": 5.0,
+   "yt_minutes": 6.0,
    "yt_subs": 0,
    "yt_shares": 0
   }
@@ -22386,10 +22386,10 @@
      893
     ]
    ],
-   "yt_avg_pct": 47.0,
-   "yt_avg_sec": 23.0,
-   "yt_minutes": 139.0,
-   "yt_subs": 2,
+   "yt_avg_pct": 44.8,
+   "yt_avg_sec": 22.0,
+   "yt_minutes": 182.0,
+   "yt_subs": 3,
    "yt_shares": 0
   }
  },
@@ -22569,9 +22569,9 @@
      488
     ]
    ],
-   "yt_avg_pct": 48.0,
+   "yt_avg_pct": 47.7,
    "yt_avg_sec": 13.0,
-   "yt_minutes": 46.0,
+   "yt_minutes": 49.0,
    "yt_subs": 1,
    "yt_shares": 0
   }
@@ -22754,7 +22754,7 @@
      122
     ]
    ],
-   "yt_avg_pct": 34.1,
+   "yt_avg_pct": 33.4,
    "yt_avg_sec": 9.0,
    "yt_minutes": 8.0,
    "yt_subs": 0,
@@ -22938,8 +22938,8 @@
    ],
    "yt_avg_pct": 46.9,
    "yt_avg_sec": 13.0,
-   "yt_minutes": 27.0,
-   "yt_subs": 0,
+   "yt_minutes": 32.0,
+   "yt_subs": 1,
    "yt_shares": 0
   }
  },
@@ -23095,7 +23095,12 @@
      "2026-12-28T19:26:12+00:00",
      5
     ]
-   ]
+   ],
+   "yt_avg_pct": 44.3,
+   "yt_avg_sec": 15.0,
+   "yt_minutes": 0.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261226-0913-42ff": {
@@ -23249,7 +23254,12 @@
      "2026-12-28T20:54:41+00:00",
      174
     ]
-   ]
+   ],
+   "yt_avg_pct": 39.3,
+   "yt_avg_sec": 10.0,
+   "yt_minutes": 11.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261226-1047-1ad9": {
@@ -23408,7 +23418,12 @@
      "2026-12-28T18:59:36+00:00",
      877
     ]
-   ]
+   ],
+   "yt_avg_pct": 52.5,
+   "yt_avg_sec": 15.0,
+   "yt_minutes": 77.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261226-1203-c8e3": {
@@ -23564,7 +23579,12 @@
      "2026-12-28T20:54:41+00:00",
      147
     ]
-   ]
+   ],
+   "yt_avg_pct": 41.1,
+   "yt_avg_sec": 13.0,
+   "yt_minutes": 10.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261226-1330-6acb": {
@@ -23709,7 +23729,12 @@
      "2026-12-28T18:59:36+00:00",
      78
     ]
-   ]
+   ],
+   "yt_avg_pct": 35.0,
+   "yt_avg_sec": 8.0,
+   "yt_minutes": 3.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261226-1459-2c69": {
@@ -23855,7 +23880,12 @@
      "2026-12-28T20:54:41+00:00",
      62
     ]
-   ]
+   ],
+   "yt_avg_pct": 59.1,
+   "yt_avg_sec": 15.0,
+   "yt_minutes": 2.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261227-0816-0038": {
