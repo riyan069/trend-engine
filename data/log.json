@@ -1,46 +1,5 @@
 [
  {
-  "t": "2026-12-27T08:09:57+00:00",
-  "run": "52079128804",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "australia national cricket team vs new zealand national cricket team",
-    "what is boxing day test match"
-   ]
-  }
- },
- {
-  "t": "2026-12-27T08:10:00+00:00",
-  "run": "52079128804",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-27T08:16:21+00:00",
-  "run": "52079128804",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini took too long (ReadTimeout), trying again"
- },
- {
-  "t": "2026-12-27T08:16:35+00:00",
-  "run": "52079128804",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-27T08:16:40+00:00",
-  "run": "52079128804",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4354 tokens in, 1335 out"
- },
- {
   "t": "2026-12-27T08:16:40+00:00",
   "run": "52079128804",
   "step": "script",
@@ -7952,6 +7911,41 @@
  {
   "t": "2026-12-28T10:08:27+00:00",
   "run": "52272583997",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-28T10:17:13+00:00",
+  "run": "52274069218",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-28T10:17:13+00:00",
+  "run": "52274069218",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-28T10:17:13+00:00",
+  "run": "52274069218",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 3 recent videos: 1,095 views in total"
+ },
+ {
+  "t": "2026-12-28T10:17:13+00:00",
+  "run": "52274069218",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-28T10:17:13+00:00",
+  "run": "52274069218",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
