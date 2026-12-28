@@ -1,79 +1,88 @@
 {
- "time": "2026-12-28T10:33:25+00:00",
- "run": "52275475277",
- "summary": "Entertainment, sports, and pop culture trends dominate regional search interest right now, creating an ideal opening for debate-driven and curiosity-sparking original videos. We are prioritizing high-engagement topics that avoid all restricted categories and match our channel's proven winning formats.",
+ "time": "2026-12-28T11:54:11+00:00",
+ "run": "52288860758",
+ "summary": "Entertainment and pop culture trends are dominating digital engagement in the region, particularly film milestones and box office achievements. Tapping into high-curiosity debates about cinema and entertainment will drive maximum viewer retention.",
  "google_trends": [
   {
-   "title": "বাংলাদেশ",
+   "title": "শফিকুল আলম",
    "searches": 20000,
    "news": [
-    "‘মা দেশে ফিরুন চাইনি’, হাসিনা জ়িরো পয়েন্ট থেকে ফেরার পরে বললেন পুত্র জয়! দাবি, খুব ঝুঁকি ছিল",
-    "হাসিনা ফিরে যাচ্ছেন: আনন্দবাজার"
+    "Sheikh Hasina: জিরো পয়েন্ট থেকে ফিরে চোখে জল শেখ হাসিনার, আবার চেষ্টা করব, গলায় আক্ষেপের",
+    "ভারতের পেট্রাপোলে গণমাধ্যমের সামনে শেখ হাসিনা | পেট্রাপোল সীমান্তে ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা"
    ],
-   "started": "2026-12-28T08:30:00+00:00"
+   "started": "2026-12-28T10:50:00+00:00"
+  },
+  {
+   "title": "কেন্দ্রীয় কার্যালয়,বাংলাদেশ আওয়ামী লীগ",
+   "searches": 5000,
+   "news": [
+    "গুলিস্তানে আওয়ামী লীগের কার্যালয় এক্সক্যাভেটর দিয়ে ভাঙচুর শুরু",
+    "গুলিস্তানে এক্সকাভেটর দিয়ে ভাঙা হচ্ছে আওয়ামী লীগের কার্যালয়"
+   ],
+   "started": "2026-12-28T11:00:00+00:00"
+  },
+  {
+   "title": "বৈঠক",
+   "searches": 2000,
+   "news": [
+    "প্রধানমন্ত্রীর সঙ্গে জামায়াত–এনসিপি–হেফাজতসহ বিভিন্ন দলের নেতাদের বৈঠক",
+    "প্রধানমন্ত্রীর ডাকা সর্বদলীয় বৈঠকে যাচ্ছেন যারা"
+   ],
+   "started": "2026-12-28T10:30:00+00:00"
+  },
+  {
+   "title": "brisbane heat vs adelaide strikers",
+   "searches": 2000,
+   "news": [
+    "Big Bash League 2026-27 LIVE: Brisbane Heat vs Adelaide Strikers - cricket score & commentary",
+    "HEA vs STR Match 15 Prediction, Match Preview And Playing XIs"
+   ],
+   "started": "2026-12-28T10:10:00+00:00"
   },
   {
    "title": "david bedingham",
    "searches": 2000,
    "news": [
-    "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
-    "South Africa vs England LIVE: Second Test, day three, Centurion - cricket score & updates"
+    "South Africa vs England LIVE: Second Test, day three, Centurion - cricket score & updates",
+    "Atkinson reveals his true character to save England from themselves"
    ],
    "started": "2026-12-28T08:40:00+00:00"
   },
   {
-   "title": "brisbane heat vs adelaide strikers",
-   "searches": 1000,
-   "news": [
-    "Big Bash League 2026-27 Match 15 - Brisbane Heat vs Adelaide Strikers – Cricket Match Predictions: December 28th",
-    "BBL 2026-27: Match 15, HEA vs STR Match Prediction – Who will win today’s BBL match between Brisbane Heat vs Adelaide Strikers?"
-   ],
-   "started": "2026-12-28T10:10:00+00:00"
-  },
-  {
-   "title": "cuba",
-   "searches": 1000,
-   "news": [
-    "US attacks Cuba, Trump says, 'destroying' military facility in Havana - live updates",
-    "Live updates: US attacks Cuba with ‘precision strikes’"
-   ],
-   "started": "2026-12-28T07:30:00+00:00"
-  },
-  {
-   "title": "temba bavuma",
+   "title": "বিনোদন",
    "searches": 200,
    "news": [
-    "Bavuma to be assessed after experiencing 'discomfort' in right hand",
-    "Centurion Test: Bavuma's right-hand discomfort raises concern ahead of third day's play against England"
+    "ষষ্ঠ সপ্তাহেও হাউসফুল ‘সাধক বামাক্ষ্যাপা’, ১২ কোটির ব্যবসা সব্যসাচীর ছবির",
+    "Sabyasachi Chowdhury: উৎসব না হলেও যে ভাল সিনেমা দেখা যায়, মানুষ সেটা আবার প্রমাণ করল, সাধক"
    ],
-   "started": "2026-12-28T09:50:00+00:00"
-  },
-  {
-   "title": "aakasamlo oka tara movie",
-   "searches": 200,
-   "news": [
-    "Dulquer Salmaan’s new film wins hearts",
-    "Aakasamlo Oka Tara Review: A space dream, an understanding husband and a melodramatic story full of heart"
-   ],
-   "started": "2026-12-28T09:30:00+00:00"
-  },
-  {
-   "title": "12",
-   "searches": 200,
-   "news": [
-    "ISPL Season 4: Abhishek Dalhor's 12-ball 42 powers Majhi Mumbai to victory; Lokesh's unbeaten 38 guides Delhi Superheros home in big chase",
-    "Indian Street Premier League - 2026-27"
-   ],
-   "started": "2026-12-28T06:30:00+00:00"
+   "started": "2026-12-28T10:50:00+00:00"
   },
   {
    "title": "বাংলাদেশ সিভিল সার্ভিস",
-   "searches": 100,
+   "searches": 200,
    "news": [
     "বিসিএস পশুসম্পদ ক্যাডারের নাম পরিবর্তন হচ্ছে",
     "পশু ক্যাডারের নাম বদলে প্রাণিসম্পদ"
    ],
    "started": "2026-12-28T10:00:00+00:00"
+  },
+  {
+   "title": "aakasamlo oka tara movie",
+   "searches": 200,
+   "news": [
+    "Satvika Veeravalli Draws Line At Personal Trolling, Steps Away From X",
+    "'Aakasamlo Oka Tara' actress Satvika Veeravalli hits back at trolls criticising her looks: 'I cannot chan"
+   ],
+   "started": "2026-12-28T09:30:00+00:00"
+  },
+  {
+   "title": "benapole border",
+   "searches": 100,
+   "news": [
+    "All eyes on Benapole",
+    "At least 10 journalists injured in BNP activists' attack in Jashore"
+   ],
+   "started": "2026-12-28T09:00:00+00:00"
   },
   {
    "title": "সব্যসাচী চক্রবর্তী",
@@ -83,277 +92,244 @@
     "নেটদুনিয়ায় অভিনেতা সব্যসাচী চক্রবর্তীর অসুস্থতার গুজব! কী বললেন ক্ষুব্ধ স্ত্রী ও ছেলেরা?"
    ],
    "started": "2026-12-28T08:20:00+00:00"
-  },
-  {
-   "title": "polymarket",
-   "searches": 100,
-   "news": [
-    "Polymarket referral code DIMERS brings $70 bonus to Sunday Night Football",
-    "Cowboys vs. Jaguars odds, picks, prediction, time: Use Polymarket promo code CBSSPORTS for $70 bonus on SNF"
-   ],
-   "started": "2026-12-28T07:00:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
    "channel": "Dil Raju",
-   "views": 20036500,
-   "views_per_hour": 760279,
-   "likes_per_1000_views": 14.7,
-   "comments_per_1000_views": 1.4
-  },
-  {
-   "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
-   "channel": "Red Chillies Entertainment",
-   "views": 142323818,
-   "views_per_hour": 450843,
-   "likes_per_1000_views": 6.3,
-   "comments_per_1000_views": 0.7
+   "views": 28468935,
+   "views_per_hour": 1025075,
+   "likes_per_1000_views": 10.4,
+   "comments_per_1000_views": 1.0
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 45469270,
-   "views_per_hour": 217102,
+   "views": 45508605,
+   "views_per_hour": 215828,
    "likes_per_1000_views": 8.2,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
    "channel": "Netflix India",
-   "views": 6363548,
-   "views_per_hour": 86066,
+   "views": 6502722,
+   "views_per_hour": 86293,
    "likes_per_1000_views": 5.3,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
    "channel": "T-Series",
-   "views": 3462280,
-   "views_per_hour": 69274,
-   "likes_per_1000_views": 8.1,
+   "views": 3610189,
+   "views_per_hour": 70240,
+   "likes_per_1000_views": 8.0,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 16620684,
-   "views_per_hour": 68354,
-   "likes_per_1000_views": 14.6,
+   "views": 16627854,
+   "views_per_hour": 67987,
+   "likes_per_1000_views": 14.5,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 3350468,
-   "views_per_hour": 36246,
+   "views": 3375858,
+   "views_per_hour": 35968,
    "likes_per_1000_views": 5.7,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Spending Rs 8,91,45,132 in ROBLOX STEAL AN EGG!",
    "channel": "ProBoii",
-   "views": 4580316,
-   "views_per_hour": 24575,
+   "views": 4596602,
+   "views_per_hour": 24476,
    "likes_per_1000_views": 11.6,
    "comments_per_1000_views": 1.2
   },
   {
+   "title": "Official Trailer | Pran Shokhia | Farhan Ahmed Jovan | Tasnia Farin | MM Kamal Raz |  YT Film 2027",
+   "channel": "CINEMAWALA",
+   "views": 61809,
+   "views_per_hour": 21695,
+   "likes_per_1000_views": 39.7,
+   "comments_per_1000_views": 3.2
+  },
+  {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 2170094,
-   "views_per_hour": 18478,
+   "views": 2176032,
+   "views_per_hour": 18308,
    "likes_per_1000_views": 8.0,
    "comments_per_1000_views": 0.5
   },
   {
-   "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
-   "channel": "Chillout Official ",
-   "views": 6466405,
-   "views_per_hour": 16108,
-   "likes_per_1000_views": 1.5,
+   "title": "Tumhe Apna Banane Ki Kasam ❤️ | 90s Evergreen Romantic Jhankar Beats | Old Hindi Love Songs",
+   "channel": "RETRO JHANKAR",
+   "views": 2365055,
+   "views_per_hour": 16384,
+   "likes_per_1000_views": 1.6,
    "comments_per_1000_views": 0.0
   },
   {
-   "title": "Tumhe Apna Banane Ki Kasam ❤️ | 90s Evergreen Romantic Jhankar Beats | Old Hindi Love Songs",
-   "channel": "RETRO JHANKAR",
-   "views": 2284797,
-   "views_per_hour": 15985,
-   "likes_per_1000_views": 1.7,
+   "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
+   "channel": "Chillout Official ",
+   "views": 6509188,
+   "views_per_hour": 16157,
+   "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে কী করলো! 😂 জ্যাক তো অবাক হয়ে গেল | Indian Theft Auto Simulator Gameplay",
    "channel": "Xtreme PG",
-   "views": 757398,
-   "views_per_hour": 14444,
-   "likes_per_1000_views": 2.2,
+   "views": 812834,
+   "views_per_hour": 15093,
+   "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 1307181,
-   "views_per_hour": 12738,
+   "views": 1320366,
+   "views_per_hour": 12691,
    "likes_per_1000_views": 2.9,
    "comments_per_1000_views": 0.1
   },
   {
-   "title": "Official Trailer | Pran Shokhia | Farhan Ahmed Jovan | Tasnia Farin | MM Kamal Raz |  YT Film 2027",
-   "channel": "CINEMAWALA",
-   "views": 18192,
-   "views_per_hour": 12717,
-   "likes_per_1000_views": 92.5,
-   "comments_per_1000_views": 9.1
-  },
-  {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 1939851,
-   "views_per_hour": 11184,
-   "likes_per_1000_views": 6.4,
+   "views": 1952735,
+   "views_per_hour": 11167,
+   "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.1
-  },
-  {
-   "title": "DON’T SLIP, Don’t Fall - ROBLOX",
-   "channel": "Sokher Gamer Pro",
-   "views": 507985,
-   "views_per_hour": 9334,
-   "likes_per_1000_views": 5.7,
-   "comments_per_1000_views": 0.4
   },
   {
    "title": "Until Love Ends - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 624330,
-   "views_per_hour": 9281,
-   "likes_per_1000_views": 3.4,
+   "views": 643511,
+   "views_per_hour": 9368,
+   "likes_per_1000_views": 3.3,
    "comments_per_1000_views": 0.0
+  },
+  {
+   "title": "DON’T SLIP, Don’t Fall - ROBLOX",
+   "channel": "Sokher Gamer Pro",
+   "views": 517356,
+   "views_per_hour": 9265,
+   "likes_per_1000_views": 5.6,
+   "comments_per_1000_views": 0.4
   },
   {
    "title": "Never Trust SUZY | Suzy Says Horror Game",
    "channel": "Sokher Gamer",
-   "views": 711972,
-   "views_per_hour": 9137,
-   "likes_per_1000_views": 6.8,
+   "views": 723626,
+   "views_per_hour": 9120,
+   "likes_per_1000_views": 6.7,
    "comments_per_1000_views": 1.2
   },
   {
    "title": "Nazar Lagi (Trending Version)",
    "channel": "Asees Kaur - Topic",
-   "views": 2661916,
-   "views_per_hour": 7940,
+   "views": 2682055,
+   "views_per_hour": 7966,
    "likes_per_1000_views": 6.1,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "সেরু ভাইয়ের ছেলেকে পুলিশ জেলখানায় ভরে দিল 🦁🚔 Sheru Bhai Life Simulator Gameplay ",
    "channel": "PRO BUBAI ",
-   "views": 2192628,
-   "views_per_hour": 7657,
+   "views": 2203804,
+   "views_per_hour": 7659,
    "likes_per_1000_views": 0.0,
+   "comments_per_1000_views": 0.1
+  },
+  {
+   "title": "Mayaghor | Official Trailer | Irfan Sajjad | Sunerah | Partho | Priyontee Urbee | New Series 2027",
+   "channel": "Sultan Entertainment",
+   "views": 807510,
+   "views_per_hour": 6691,
+   "likes_per_1000_views": 6.2,
    "comments_per_1000_views": 0.1
   }
  ],
  "candidates": [
   {
-   "trend": "সব্যসাচী চক্রবর্তী",
-   "topic": "সব্যসাচী চক্রবর্তীর আইকনিক ফেলুদা চরিত্র বনাম অন্যান্য অভিনেতার রূপায়ন: কে সেরা?",
-   "angle": "Compare Sabyasachi Chakraborty's legendary portrayal of Feluda with other adaptations, asking viewers in a debate format who truly captured Satyajit Ray's iconic detective best.",
+   "trend": "বিনোদন",
+   "topic": "সব্যসাচীর ছবির অভাবনীয় সাফল্য এবং বক্স অফিসে নতুন রেকর্ড",
+   "angle": "সাধক বামাক্ষ্যাপা ছবির দুর্দান্ত सफलता এবং ১২ কোটির মাইলফলক ছোঁয়ার পেছনে আসল কারণ কী? এটি কি সাম্প্রতিক নাটকের ধারা বদলে দিচ্ছে?",
    "best_format": "short",
    "score": 92,
-   "audience": "Bangla literature and mystery fans, detective story enthusiasts, and movie lovers across Bangladesh and West Bengal (approx. 500k+ potential viewers).",
-   "signals": "Google Trends searches and Bangla Wikipedia views showing high sudden curiosity around the actor.",
-   "why": "It taps into regional cultural nostalgia and uses our proven debate framework to drive comments and engagement.",
+   "audience": "Bangladeshi and regional cinema lovers, casual movie-goers, and fans of biographical dramas.",
+   "signals": "Google Trends searches and related news on Sabyasachi Chowdhury's film running successfully for weeks.",
+   "why": "High public curiosity around successful regional films with massive box office numbers creates an instant hook.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "aakasamlo oka tara movie",
-   "topic": "Dulquer Salmaan's 'Aakasamlo Oka Tara': Masterpiece space drama or overrated melodrama?",
-   "angle": "Break down the box office and critical reception of Dulquer Salmaan's new movie, presenting both sides of the fan debate to spark viewer discussion.",
+   "trend": "সব্যসাচী চক্রবর্তী",
+   "topic": "সব্যসাচী চক্রবর্তীর আইকনিক অভিনয় জীবন এবং মিডিয়ার গুঞ্জন বনাম বাস্তবতা",
+   "angle": "ফেলুদাখ্যাত অভিনেতা সব্যসাচী চক্রবর্তীকে নিয়ে সোশ্যাল মিডিয়ায় ছড়ানো নানা গুজবের সত্যতা এবং তাঁর বর্ণাঢ্য অভিনয় জীবনের অজানা কিছু মুহূর্ত।",
    "best_format": "short",
-   "score": 88,
-   "audience": "South Indian movie fans, romance genre lovers, and young pop-culture followers in Bangladesh.",
-   "signals": "Google Trends and YouTube trending interest showing rapid search volume for the film.",
-   "why": "Leverages major pan-India cinematic buzz with a polarizing review angle that boosts retention and comments.",
+   "score": 85,
+   "audience": "Classic Bengali movie fans, detective fiction lovers, and families who grew up watching Feluda.",
+   "signals": "Google Trends news regarding health rumor clarifications by his family.",
+   "why": "Addresses a viral celebrity rumor with facts while celebrating a beloved cultural icon, driving high sympathy and watch time.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "brisbane heat vs adelaide strikers",
-   "topic": "Big Bash League batting masterclasses: Are T20 opening partnerships winning matches single-handedly?",
-   "angle": "Analyze the tactical shift in modern T20 powerplays using stats from the current BBL season without getting bogged down in match summaries.",
+   "topic": "Big Bash League thrilling finishes and star performance analysis",
+   "angle": "বিগ ব্যাশ লিগে ব্রেসবেন হিট বনাম অ্যাডিলেড স্ট্রাইকার্স ম্যাচের সবচেয়ে রোমাঞ্চকর টার্নিং পয়েন্ট এবং ম্যাচ উইনিং মুহূর্তগুলোর বিশ্লেষণ।",
    "best_format": "short",
-   "score": 82,
-   "audience": "Cricket-loving youth in Bangladesh who actively follow franchise T20 leagues.",
-   "signals": "High YouTube search suggestions and Google Trends activity for BBL match predictions.",
-   "why": "Connects directly with our best-performing sports analysis shorts format.",
+   "score": 78,
+   "audience": "Cricket-loving youth in Bangladesh who actively follow international T20 leagues.",
+   "signals": "Google Trends search activity and live match coverage data.",
+   "why": "T20 league cricket matches consistently attract high short-form engagement among sports fans.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "বাংলাদেশ সিভিল সার্ভিস",
-   "topic": "বিসিএস পশুসম্পদ ক্যাডারের নাম পরিবর্তন: নতুন নামকরণের পেছনের আসল তাৎপর্য কী?",
-   "angle": "Explain the administrative rebranding from 'animal husbandry' to 'livestock' in a clear, educational, and engaging 30-second trivia format.",
+   "trend": "aakasamlo oka tara movie",
+   "topic": "Dulquer Salmaan's new movie release and online trolling debate",
+   "angle": "আকাশমলো ওকা তারা সিনেমার অভিনেত্রীর ট্রোলিংয়ের মুখোমুখি হওয়া এবং ব্যক্তিগত আক্রমণ বনাম অভিনয় দক্ষতার বিতর্ক।",
    "best_format": "short",
-   "score": 78,
-   "audience": "Job seekers, university students, and curious learners in Bangladesh.",
-   "signals": "Google Trends and Wikipedia search spikes regarding BCS updates.",
-   "why": "High search intent among students looking for quick educational updates.",
+   "score": 85,
+   "audience": "Pan-India movie fans, youth following South Indian cinema trends, and pop-culture enthusiasts.",
+   "signals": "Google Trends news on actress Satvika Veeravalli hitting back at personal trolling.",
+   "why": "Tapping into celebrity online controversies with a constructive debate angle drives strong comment section activity.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "david bedingham",
-   "topic": "David Bedingham's Test cricket explosion: Is aggressive red-ball batting the future of the sport?",
-   "angle": "Examine how modern Test batsmen are scoring at ODI speeds, using Bedingham's recent stats as a case study.",
+   "topic": "David Bedingham's test cricket resilience and batting style",
+   "angle": "টেস্ট ক্রিকেটে ডেভিড বেডিঙ্ঘামের অবিশ্বাস্য রিভার্সাল এবং কঠিন উইকেটে টিকে থাকার ব্যাটিং কৌশল।",
    "best_format": "short",
-   "score": 86,
-   "audience": "Test cricket purists and hardcore sports fans in Bangladesh.",
-   "signals": "Active Google Trends and live commentary interest in South Africa vs England series.",
-   "why": "Appeals to cricket fans who love tactical evolution in traditional formats.",
+   "score": 71,
+   "audience": "Hardcore cricket fans interested in Test match techniques.",
+   "signals": "Google Trends matches on South Africa vs England test match updates.",
+   "why": "Fills a niche for technical test cricket analysis, though lower in general audience reach compared to T20 or cinema.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "KING",
-   "topic": "Shah Rukh Khan's KING: Can massive action budgets guarantee a box office blockbuster?",
-   "angle": "Weigh the colossal production budget and expectations against historical box office trends for star-driven action films.",
+   "trend": "বাংলাদেশ সিভিল সার্ভিস",
+   "topic": "বিসিএস ক্যাডার পরিবর্তনের সাম্প্রতিক সিদ্ধান্ত এবং এর পেছনের প্রক্রিয়া",
+   "angle": "বাংলাদেশ সিভিল সার্ভিসে পশুপশু ক্যাডার থেকে প্রাণিসম্পদ ক্যাডার নামকরণের পেছনের কারণ এবং বিসিএস পরীক্ষার কাঠামোগত পরিবর্তন।",
    "best_format": "short",
-   "score": 72,
-   "audience": "Bollywood movie enthusiasts and general entertainment viewers.",
-   "signals": "Massive YouTube trending views and high search volume for SRK's upcoming projects.",
-   "why": "Capitalizes on massive existing search interest while framing it as an objective box-office debate.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "12",
-   "topic": "Indian Street Premier League records: How 12-ball power-hitting is changing tennis-ball cricket forever",
-   "angle": "Highlight the explosive strike rates and tactical innovations seen in recent street cricket tournament matches.",
-   "best_format": "short",
-   "score": 68,
-   "audience": "Young cricket fans and tennis-ball cricket players across South Asia.",
-   "signals": "Google Trends and YouTube highlights showing strong interest in ISPL matches.",
-   "why": "Fast-paced cricket trivia performs reliably well with our audience segments.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "temba bavuma",
-   "topic": "Temba Bavuma's captaincy pressure and injury challenges: Overcoming the odds at the highest level",
-   "angle": "Look at the mental and physical resilience required to lead a national team while dealing with persistent injury scares.",
-   "best_format": "short",
-   "score": 65,
-   "audience": "Global cricket enthusiasts and sports documentary followers.",
-   "signals": "Google Trends searches for Bavuma's health updates during the Centurion Test.",
-   "why": "Human-interest sports angles provide steady, respectful engagement.",
+   "score": 58,
+   "audience": "Job seekers, university students, and career-oriented youth in Bangladesh.",
+   "signals": "Google Trends news regarding the renaming of the BCS livestock cadre.",
+   "why": "High search volume from students and job aspirants looking for quick educational updates.",
    "risk": "low",
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "সব্যসাচী চক্রবর্তীর আইকনিক ফেলুদা চরিত্র বনাম অন্যান্য অভিনেতার রূপায়ন: কে সেরা?"
+ "chosen": "সব্যসাচীর ছবির অভাবনীয় সাফল্য এবং বক্স অফিসে নতুন রেকর্ড"
 }
