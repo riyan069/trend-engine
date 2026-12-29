@@ -1,83 +1,5 @@
 [
  {
-  "t": "2026-12-28T08:34:02+00:00",
-  "run": "52253268132",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T08:34:03+00:00",
-  "run": "52253268132",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 5552 tokens in, 298 out"
- },
- {
-  "t": "2026-12-28T08:34:03+00:00",
-  "run": "52253268132",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 426
-   },
-   "approved": {
-    "0": [
-     "pb5129",
-     "pb197970",
-     "pb144961",
-     "pb1823"
-    ],
-    "1": [
-     "pb16647",
-     "pb15562",
-     "pb1295",
-     "pb621"
-    ],
-    "2": [
-     "pb172892",
-     "pb174007",
-     "pb50622",
-     "pb172893"
-    ],
-    "3": [
-     "pb5129",
-     "pb21844",
-     "pb4050",
-     "pb133175"
-    ],
-    "4": [
-     "pb190002",
-     "pb189997",
-     "pb26537",
-     "pb133175"
-    ],
-    "5": [
-     "pb1630",
-     "pb1275",
-     "pb11832",
-     "pb326677"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-28T08:34:24+00:00",
-  "run": "52253268132",
-  "step": "images",
-  "level": "warn",
-  "msg": "Photo search failed for 'Suhana Khan': Expecting value: line 1 column 1 (char 0)"
- },
- {
-  "t": "2026-12-28T08:34:27+00:00",
-  "run": "52253268132",
-  "step": "images",
-  "level": "warn",
-  "msg": "Photo search failed for 'Suhana Khan': Expecting value: line 1 column 1 (char 0)"
- },
- {
   "t": "2026-12-28T08:34:33+00:00",
   "run": "52253268132",
   "step": "images",
@@ -8091,6 +8013,41 @@
  {
   "t": "2026-12-29T11:07:30+00:00",
   "run": "52507355371",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T11:16:17+00:00",
+  "run": "52508830187",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T11:16:17+00:00",
+  "run": "52508830187",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T11:16:18+00:00",
+  "run": "52508830187",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 15 recent videos: 2,151 views in total"
+ },
+ {
+  "t": "2026-12-29T11:16:18+00:00",
+  "run": "52508830187",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-29T11:16:18+00:00",
+  "run": "52508830187",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
