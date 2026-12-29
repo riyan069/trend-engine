@@ -1,11 +1,29 @@
 {
- "time": "2026-12-29T10:25:27+00:00",
- "run": "52499457386",
- "summary": "Entertainment and innovative human-interest stories are dominating Bangladeshi digital trends right now, driven by Salman Khan's massive 'Monster' title reveal and local buzz around a college student building a DIY airplane for 8,000 taka. Sports interest also spiked around international cricket comebacks and global football figures, offering strong, non-political avenues for high-engagement Shorts.",
+ "time": "2026-12-29T12:00:26+00:00",
+ "run": "52515438370",
+ "summary": "Entertainment trailers and viral cultural formats dominate current Bangladeshi attention alongside active tech-social trends like travel timelines. Safe, engaging content revolving around Bengali pop-culture debates, cinematic showdowns, and fascinating real-world trivia provides the strongest engagement potential.",
  "google_trends": [
   {
+   "title": "south africa cricket",
+   "searches": 5000,
+   "news": [
+    "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
+    "South Africa vs England LIVE: Second Test, day four, Centurion - cricket score & updates"
+   ],
+   "started": "2026-12-29T11:00:00+00:00"
+  },
+  {
+   "title": "৫২তম বিসিএস সার্কুলার",
+   "searches": 2000,
+   "news": [
+    "৫২তম বিশেষ বিসিএসের নিয়োগ বিজ্ঞপ্তি প্রকাশ, প্রশাসনে ৪০০ ও পুলিশে ৩০০ পদ",
+    "৫২তম বিশেষ বিসিএস: নিয়োগ হবে প্রশাসন ও পুলিশ ক্যাডারের ৭০০ কর্মকর্তা"
+   ],
+   "started": "2026-12-29T11:20:00+00:00"
+  },
+  {
    "title": "হুমায়ুন কবির",
-   "searches": 1000,
+   "searches": 2000,
    "news": [
     "শেখ হাসিনার ‘ফেরার চেষ্টা’: ঘটনার পুনরাবৃত্তি হবে না, আশ্বাস পেয়েছি, বললেন হুমায়ুন কবির",
     "প্রত্যর্পণ চুক্তিতে শেখ হাসিনাকে ফেরাতে চায় বাংলাদেশ: পররাষ্ট্র প্রতিমন্ত্রী"
@@ -13,35 +31,17 @@
    "started": "2026-12-29T08:40:00+00:00"
   },
   {
-   "title": "bpsc",
+   "title": "melbourne stars vs hobart hurricanes standings",
    "searches": 1000,
    "news": [
-    "Special BCS: Govt moves to recruit officers for admin, police cadres; exam to carry 300 marks",
-    "BPSC publishes 52nd special BCS circular for admin, police cadres"
+    "Hobart Hurricanes v Melbourne Stars: match preview",
+    "Big Bash Tips Matches 17 and 18: Don't duck Donald return to form"
    ],
-   "started": "2026-12-29T08:10:00+00:00"
-  },
-  {
-   "title": "selima rahman",
-   "searches": 500,
-   "news": [
-    "BNP Standing Committee member Selima Rahman passes away",
-    "Selima Rahman’s first Namaz-e-Janaza held at Naya Paltan"
-   ],
-   "started": "2026-12-29T07:00:00+00:00"
-  },
-  {
-   "title": "jamie smith",
-   "searches": 200,
-   "news": [
-    "Asa Tribe a doubt for Centurion Test",
-    "Asa Tribe ruled out of Test series following successful eye surgery"
-   ],
-   "started": "2026-12-29T10:00:00+00:00"
+   "started": "2026-12-29T11:50:00+00:00"
   },
   {
    "title": "bangladesh army",
-   "searches": 200,
+   "searches": 1000,
    "news": [
     "Army officers deployed at Padma, Jamuna bridges get magistracy powers",
     "Army steps up security at Padma and Jamuna bridges"
@@ -49,31 +49,31 @@
    "started": "2026-12-29T08:40:00+00:00"
   },
   {
-   "title": "sta vs hur",
+   "title": "viral videos",
+   "searches": 500,
+   "news": [
+    "Viral Teacher Student Video 2027 – Hottest School Teacher Viral Footage",
+    "2027 viral video viral tuition teacher trending video"
+   ],
+   "started": "2026-12-29T11:40:00+00:00"
+  },
+  {
+   "title": "travel timeline video",
    "searches": 200,
    "news": [
-    "Hobart Hurricanes v Melbourne Stars: match preview",
-    "Big Bash Tips Matches 17 and 18: Don't duck Donald return to form"
+    "Travel Wrapped 2026: How To Turn Your Google Maps Timeline Into A Viral Video",
+    "My 2026 Journey Video Not Working? How To Fix An Empty Timeline, Missing Export And File Errors"
    ],
-   "started": "2026-12-29T08:40:00+00:00"
+   "started": "2026-12-29T11:30:00+00:00"
   },
   {
    "title": "বিমান",
    "searches": 200,
    "news": [
-    "৮ হাজার টাকায় বিমান তৈরি করে আকাশে ওড়ালেন কলেজছাত্র",
-    "আকাশে নিজের তৈরি বিমান ওড়ালেন নাগরপুরের রাকিবুল"
+    "তিন ঘণ্টা ঠায় বিমানে বসে, ছাতা খুলে ঢাকা হলো হাসিনার মুখ, ঢাকা তবু দূর অস্ত",
+    "হাসিনাকে নিয়ে ভারত এত বড় জুয়া খেলতে গেল কেন"
    ],
    "started": "2026-12-29T08:10:00+00:00"
-  },
-  {
-   "title": "xabi alonso",
-   "searches": 200,
-   "news": [
-    "Xabi Alonso, contundente: \"Tiene que pedir perdón\"",
-    "Fofana se acerca a la salida del Chelsea y su salario frena"
-   ],
-   "started": "2026-12-29T07:50:00+00:00"
   },
   {
    "title": "fortune vs seven rings scorecard",
@@ -85,275 +85,275 @@
    "started": "2026-12-29T10:10:00+00:00"
   },
   {
-   "title": "kagiso rabada",
+   "title": "bangladesh nationalist party",
    "searches": 100,
    "news": [
-    "Temba Bavuma, Kagiso Rabada return for England ODIs",
-    "Miller returns to full-strength South Africa squad for England ODIs"
+    "Citizens' memorial for Khaleda Zia begins ahead of first death anniversary",
+    "Ministers from five South Asian nations pay tribute to Khaleda Zia in Dhaka"
    ],
-   "started": "2026-12-29T09:50:00+00:00"
+   "started": "2026-12-29T09:20:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
    "channel": "Dil Raju",
-   "views": 32994404,
-   "views_per_hour": 656540,
+   "views": 33071006,
+   "views_per_hour": 637423,
    "likes_per_1000_views": 9.7,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 46249060,
-   "views_per_hour": 198206,
+   "views": 46293948,
+   "views_per_hour": 197025,
    "likes_per_1000_views": 8.2,
    "comments_per_1000_views": 0.2
   },
   {
-   "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
-   "channel": "Netflix India",
-   "views": 8062131,
-   "views_per_hour": 82402,
-   "likes_per_1000_views": 5.1,
-   "comments_per_1000_views": 0.1
-  },
-  {
    "title": "Minecraft But Your XP = Wealth!",
    "channel": "ProBoiz 95",
-   "views": 1722857,
-   "views_per_hour": 82269,
-   "likes_per_1000_views": 26.2,
-   "comments_per_1000_views": 2.2
+   "views": 1948044,
+   "views_per_hour": 86315,
+   "likes_per_1000_views": 24.4,
+   "comments_per_1000_views": 2.0
+  },
+  {
+   "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
+   "channel": "Netflix India",
+   "views": 8182196,
+   "views_per_hour": 82261,
+   "likes_per_1000_views": 5.0,
+   "comments_per_1000_views": 0.1
   },
   {
    "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
    "channel": "T-Series",
-   "views": 4994991,
-   "views_per_hour": 67609,
+   "views": 5126590,
+   "views_per_hour": 67895,
    "likes_per_1000_views": 7.7,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 16734662,
-   "views_per_hour": 62663,
+   "views": 16743681,
+   "views_per_hour": 62317,
    "likes_per_1000_views": 14.5,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 3913230,
-   "views_per_hour": 33636,
+   "views": 3944304,
+   "views_per_hour": 33436,
    "likes_per_1000_views": 5.4,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 7047877,
-   "views_per_hour": 16570,
+   "views": 7100470,
+   "views_per_hour": 16630,
    "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 2273436,
-   "views_per_hour": 16085,
+   "views": 2279277,
+   "views_per_hour": 15942,
    "likes_per_1000_views": 7.8,
    "comments_per_1000_views": 0.5
   },
   {
    "title": "Official Trailer | Pran Shokhia | Farhan Ahmed Jovan | Tasnia Farin | MM Kamal Raz |  YT Film 2027",
    "channel": "CINEMAWALA",
-   "views": 379151,
-   "views_per_hour": 14967,
-   "likes_per_1000_views": 13.0,
+   "views": 390391,
+   "views_per_hour": 14481,
+   "likes_per_1000_views": 12.8,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে কী করলো! 😂 জ্যাক তো অবাক হয়ে গেল | Indian Theft Auto Simulator Gameplay",
    "channel": "Xtreme PG",
-   "views": 1098001,
-   "views_per_hour": 14383,
-   "likes_per_1000_views": 2.1,
+   "views": 1116738,
+   "views_per_hour": 14324,
+   "likes_per_1000_views": 2.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 1434748,
-   "views_per_hour": 11340,
+   "views": 1446701,
+   "views_per_hour": 11289,
    "likes_per_1000_views": 2.8,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Until Love Ends - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 965623,
-   "views_per_hour": 10591,
-   "likes_per_1000_views": 3.0,
+   "views": 987509,
+   "views_per_hour": 10641,
+   "likes_per_1000_views": 2.9,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 2083768,
-   "views_per_hour": 10559,
-   "likes_per_1000_views": 6.3,
+   "views": 2097268,
+   "views_per_hour": 10540,
+   "likes_per_1000_views": 6.2,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Nazar Lagi (Trending Version)",
    "channel": "Asees Kaur - Topic",
-   "views": 2959413,
-   "views_per_hour": 8240,
+   "views": 2987789,
+   "views_per_hour": 8281,
    "likes_per_1000_views": 5.9,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Never Trust SUZY | Suzy Says Horror Game",
    "channel": "Sokher Gamer",
-   "views": 820096,
-   "views_per_hour": 8054,
-   "likes_per_1000_views": 6.4,
-   "comments_per_1000_views": 1.2
+   "views": 832866,
+   "views_per_hour": 8051,
+   "likes_per_1000_views": 6.3,
+   "comments_per_1000_views": 1.1
   },
   {
    "title": "DON’T SLIP, Don’t Fall - ROBLOX",
    "channel": "Sokher Gamer Pro",
-   "views": 600560,
-   "views_per_hour": 7667,
+   "views": 611045,
+   "views_per_hour": 7642,
    "likes_per_1000_views": 5.4,
    "comments_per_1000_views": 0.4
   },
   {
    "title": "সেরু ভাইয়ের ছেলেকে পুলিশ জেলখানায় ভরে দিল 🦁🚔 Sheru Bhai Life Simulator Gameplay ",
    "channel": "PRO BUBAI ",
-   "views": 2315646,
-   "views_per_hour": 7464,
+   "views": 2327033,
+   "views_per_hour": 7462,
    "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.1
   },
   {
-   "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে এমন কান্ড ঘটালো 😂 জ্যাক তো অবাক! Indian Theft auto simulator gameplay",
-   "channel": "BG Real Gamer ",
-   "views": 1979744,
-   "views_per_hour": 6259,
-   "likes_per_1000_views": 3.1,
+   "title": "Alfaaz (Lyrics) | Emotional Song | Arafat Sany 99",
+   "channel": "Arafat Sany ",
+   "views": 1339805,
+   "views_per_hour": 6337,
+   "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.0
   },
   {
-   "title": "Alfaaz (Lyrics) | Emotional Song | Arafat Sany 99",
-   "channel": "Arafat Sany ",
-   "views": 1305421,
-   "views_per_hour": 6222,
-   "likes_per_1000_views": 2.1,
+   "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে এমন কান্ড ঘটালো 😂 জ্যাক তো অবাক! Indian Theft auto simulator gameplay",
+   "channel": "BG Real Gamer ",
+   "views": 1991362,
+   "views_per_hour": 6264,
+   "likes_per_1000_views": 3.1,
    "comments_per_1000_views": 0.0
   }
  ],
  "candidates": [
   {
-   "trend": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
-   "topic": "সালমান খানের নতুন মেগা প্রজেক্ট 'Monster' এবং প্যান-ইন্ডিয়া কামব্যাক",
-   "angle": "দক্ষিণী পরিচালক ভামশী ও নয়নতারাকে সাথে নিয়ে সালমান খানের ১০০০ কোটির বাজি: এটা কি সালমানের ক্যারিয়ারের সবচেয়ে বড় মেগা-হিট হবে নাকি অতিরঞ্জিত হাইপ? দর্শকদের মতামত নিয়ে বিতর্ক।",
-   "best_format": "short",
-   "score": 100,
-   "audience": "বলিউড ও অ্যাকশন সিনেমা প্রেমী বাংলাদেশী তরুণ দর্শক (বিশাল অডিয়েন্স)",
-   "signals": "ইউটিউব ট্রেন্ডিংয়ে ঘণ্টায় ৬ লাখ ৫৬ হাজারের বেশি ভিউ এবং আমাদের চ্যানেলে বলিউড আলোচনা সর্বোচ্চ সফল।",
-   "why": "সালমান খানের যেকোনো নতুন প্যান-ইন্ডিয়ান অ্যাকশন সিনেমা বাংলাদেশী দর্শকদের মধ্যে তীব্র বিতর্ক ও উচ্চ কমেন্ট এনগেজমেন্ট তৈরি করে।",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "বিমান",
-   "topic": "নাগরপুরের কলেজছাত্র রাকিবুলের ৮ হাজার টাকায় নিজস্ব ড্রোন-বিমান আবিষ্কার",
-   "angle": "৮ হাজার টাকার স্বল্পমূল্যে কীভাবে আকাশে উড়ল আস্ত এক বিমান? টাঙ্গাইলের কলেজছাত্র রাকিবুলের অবিশ্বাস্য মেকানিক্স এবং বৈজ্ঞানিক কৌশল বিশ্লেষণ।",
-   "best_format": "short",
-   "score": 91,
-   "audience": "বিজ্ঞান, প্রযুক্তি, ইনোভেশন ও ভাইরাল দেশীয় প্রতিভা দেখতে আগ্রহী সাধারণ দর্শক",
-   "signals": "গুগল ট্রেন্ডসে শীর্ষে অবস্থান এবং ইউটিউবে 'বিমান বানানো' ও 'বিমান কিভাবে বানায়' কি-ওয়ার্ডে প্রচুর সার্চ হচ্ছে।",
-   "why": "আমাদের চ্যানেলে 'অদ্ভুত কিন্তু সত্য' ও অনুপ্রেরণামূলক বিজ্ঞান-উদ্ভাবনমূলক কন্টেন্ট ১,০০০+ ভিউয়ের শক্তিশালী গড় বজায় রাখে।",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
    "trend": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
-   "topic": "গোলমাল ৫ এবং রোহিত শেঠির কমেডি ফ্র্যাঞ্চাইজির ভবিষ্যৎ",
-   "angle": "গোলমাল সিরিজের ২০ বছর: আধুনিক দর্শক কি এখনও রোহিত শেঠির পুরনো চড়-থাপ্পড়ের স্ল্যাপস্টিক কমেডি পছন্দ করে, নাকি হিউমার বদলে গেছে? হিট নাকি ফ্লপ বিতর্ক।",
+   "topic": "The legacy and box-office debate of Rohit Shetty's Golmaal franchise",
+   "angle": "'গোলমাল ৫' কি আগের ৪টি ছবির রেকর্ড ভাঙতে পারবে নাকি একই কৌতুক দেখতে দেখতে দর্শক ক্লান্ত? অজয় দেবগন বনাম আরশাদ ওয়ারসির কমেডি টাইমিংয়ের তুলনামূলক বিশ্লেষণ এবং দর্শকের মতামত আহ্বান।",
    "best_format": "short",
-   "score": 87,
-   "audience": "হিন্দি কমেডি সিনেমা অনুরাগী ও তরুণ ইউটিউব দর্শকমহল",
-   "signals": "ইউটিউব ট্রেন্ডিংয়ে ঘণ্টায় ৬২ হাজারের বেশি ভিউ এবং প্রতি ১০০০ ভিউয়ে ১৪.৫ টির বেশি লাইক।",
-   "why": "নস্টালজিয়া ও কমেডি ফ্র্যাঞ্চাইজিগুলোর মান নিয়ে বিতর্ক দর্শদের দ্রুত কমেন্ট সেকশনে টেনে আনে।",
+   "score": 88,
+   "audience": "Bollywood movie lovers and comedy fans across Bangladesh and West Bengal (1M+ potential)",
+   "signals": "YouTube trending #6 with 16.7M views and 62K views/hour",
+   "why": "Bollywood debates generate strong comment polarization and viewership, aligning directly with our proven audience engagement tactics.",
    "risk": "low",
    "from_trends": true
   },
   {
-   "trend": "xabi alonso",
-   "topic": "জাবি আলোনসোর ট্যাকটিকাল বিপ্লব এবং ফুটবল বিশ্বের হট টপিক",
-   "angle": "ইউরোপিয়ান ফুটবলে আলোনসোর অপ্রতিরোধ্য মাইন্ড-গেম এবং সাম্প্রতিক কড়া বক্তব্য: তিনি কি পেপ গার্দিওলার ট্যাকটিক্সকেও ছাড়িয়ে যাচ্ছেন?",
+   "trend": "TRAILER - Bondhu Amar (বন্ধু আমার) | Nirjon | Prottoy | Arohi | Shanti | Jim | BiggB | Khan’s",
+   "topic": "Popular Bangladeshi YouTubers transition into mainstream drama productions",
+   "angle": "ইউটিউব ফানি স্কিট থেকে মেগা ড্রামা: প্রত্যয় হেরন ও তার দলের 'বন্ধু আমার' কি দেশের ইউটিউব কনটেন্টের নতুন মানদণ্ড তৈরি করছে? ইউটিউব স্টার বনাম টিভি অভিনেতাদের অভিনয়ের গভীরতা নিয়ে তুলনামূলক বিতর্ক।",
    "best_format": "short",
-   "score": 97,
-   "audience": "আন্তর্জাতিক ফুটবল ও ট্যাকটিক্স ফলো করা বাংলাদেশী ফুটবল ভক্তরা",
-   "signals": "গুগল ট্রেন্ডস এবং ইউটিউব সার্চ সাজেশনে আলোনসোর ট্রেনিং ও ট্যাকটিক্স ট্রেন্ডিংয়ে রয়েছে।",
-   "why": "আমাদের চ্যানেলে আন্তর্জাতিক ফুটবলের ট্যাকটিক্যাল স্টোরি ও তারকাদের নিয়ে করা ভিডিওতে সর্বোচ্চ ওয়াচ-টাইম ও ভিউ পাওয়া যায়।",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "kagiso rabada",
-   "topic": "কাগিসো রাবাদার বিধ্বংসী ১৫০ কিমি গতির পেস বোলিং মেকানিক্স",
-   "angle": "ইংল্যান্ডের বিপক্ষে দলে ফিরেই রাবাদার পেস তাণ্ডব: কীভাবে নিখুঁত রিলিজ পয়েন্ট ও আর্ম-স্পিডে ১৫০ কিমি গতির বাউন্সার ছোড়েন তিনি?",
-   "best_format": "short",
-   "score": 81,
-   "audience": "গতিপ্রেমী পেস বোলিং ফ্যান ও ক্রিকেটপ্রেমী তরুণ সমাজ",
-   "signals": "গুগল ট্রেন্ডে রাবাদা এবং ইউটিউব সার্চে 'Kagiso Rabada bowling action in slow motion' শীর্ষ সার্চ।",
-   "why": "আমাদের চ্যানেলের সর্বকালের সেরা ভিডিওটি ছিল নাহিদ রানার ১৫০+ কিমি পেস মেকানিক্স নিয়ে, যা প্রমাণ করে দর্শক ফাস্ট বোলিং সাইন্স ভালোবাসে।",
+   "score": 85,
+   "audience": "Bangladeshi youth and followers of homegrown content creators (500K+ potential)",
+   "signals": "Over 19 likes per 1000 views on YouTube trending showing passionate grassroots fandom",
+   "why": "Local youth creators command massive loyalty and strong interaction in comment sections in Bangladesh.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
-   "topic": "প্রীতম হাসানের '৩৫' এবং বাংলাদেশের আধুনিক পপ-ফিউশন ধারা",
-   "angle": "প্রীতম হাসান কেন বাংলা মূলধারার গানের চেয়ে একেবারেই আলাদা? সঞ্জয় ও প্রীতমের এই আন্তর্জাতিক সাউন্ডস্কেপ কীভাবে ট্রেন্ডসেটার হয়ে উঠল।",
+   "topic": "Pritom Hasan's sonic experimentation and storytelling in Bangladeshi pop music",
+   "angle": "প্রীতম হাসানের প্রতিটি গান কেন ট্রেন্ডিংয়ে যায়? ইলেকট্রনিক বিট আর ফোক স্টাইলের ফিউশনে তিনি কি এই প্রজন্মের সবচেয়ে দূরদর্শী সংগীতশিল্পী? দর্শকের কাছে সেরা প্রিয় গানের ভোট আহ্বান।",
    "best_format": "short",
-   "score": 78,
-   "audience": "শহুরে তরুণ-তরুণী ও মিউজিকপ্রেমী সক্রিয় সোশ্যাল মিডিয়া দর্শক",
-   "signals": "ইউটিউব ট্রেন্ডিংয়ে ঘণ্টায় ৩৩ হাজারের বেশি ভিউ নিয়ে বাংলাদেশের মিউজিক সেগমেন্টে টপ র‍্যাঙ্কে।",
-   "why": "প্রীতম হাসানের কন্টেন্ট ও সৃজনশীল ভাবনা নিয়ে সোশ্যাল মিডিয়ায় প্রচুর অর্গানিক আলোচনা ও শেয়ার হয়।",
+   "score": 82,
+   "audience": "Young urban Bangladeshi music enthusiasts and Gen-Z audiences (400K+ potential)",
+   "signals": "YouTube trending #7 with nearly 4M views and 33.4K views/hour",
+   "why": "Pritom Hasan is currently Bangladesh's foremost youth musical icon, guaranteeing positive engagement without controversy.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "Official Trailer | Pran Shokhia | Farhan Ahmed Jovan | Tasnia Farin | MM Kamal Raz |  YT Film 2027",
-   "topic": "জোভান ও তাসনিয়া ফারিণের নতুন রোমান্টিক ড্রামা 'প্রাণ সখিয়া'",
-   "angle": "ইউটিউব নাটকের চেয়ে বড় বাজেটের 'ইউটিউব ফিল্ম': জোভান-ফারিণ জুটি কি ওটিটি প্ল্যাটফর্মের কনসেপ্ট ভেঙে নতুন ট্রেন্ড তৈরি করতে পারছে?",
+   "topic": "Farhan Ahmed Jovan and Tasnia Farin's onscreen chemistry and YouTube drama boom",
+   "angle": "তাসনিয়া ফারিণ ও জোভান জুটি: ওটিটি নাকি ফ্রি ইউটিউব নাটক—কোন প্ল্যাটফর্মে তাদের রসায়ন সবচেয়ে বেশি জনপ্রিয়? দর্শকদের জন্য প্রশ্ন রেখে রোমান্টিক ড্রামার সাফল্যের কারণ বিশ্লেষণ।",
+   "best_format": "short",
+   "score": 78,
+   "audience": "Bangla Natok and romance drama lovers in BD and diaspora (500K+ potential)",
+   "signals": "Strong engagement (12.8 likes/1000 views) on YouTube trending",
+   "why": "Bangladeshi romantic natok fans are exceptionally active on social media and love discussing their favorite actor pairings.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "travel timeline video",
+   "topic": "How to create the viral Google Maps Travel Timeline video recap",
+   "angle": "সোশ্যাল মিডিয়ায় সবার টাইমলাইনে ঘোরাফেরা করা 'Travel Wrapped' বা গুগল ম্যাপস টাইমলাইন ভিডিও কীভাবে ১ মিনিটে নিজের ফোনে বানাবেন এবং 'Empty Timeline' সমস্যা কীভাবে ঠিক করবেন?",
    "best_format": "short",
    "score": 75,
-   "audience": "বাংলা নাটক ও রোমান্টিক টেলিফিল্মের নিয়মিত বাংলাদেশী দর্শক",
-   "signals": "ইউটিউব ট্রেন্ডিংয়ে শীর্ষস্থানীয় দেশীয় কনটেন্ট এবং প্রতি হাজারে ১৩টি লাইক সহ উচ্চ এনগেজমেন্ট রেট।",
-   "why": "দেশীয় ফিকশনের তারকাদের অন-স্ক্রিন রসায়ন নিয়ে সাধারণ দর্শকদের মধ্যে তুমুল আগ্রহ রয়েছে।",
+   "audience": "Smartphone users, tech-curious youth, and social media creators in Bangladesh (300K+ potential)",
+   "signals": "Google Trends breakout search with strong tech/lifestyle curiosity queries",
+   "why": "Provides an immediate utility/how-to hook that satisfies viewer curiosity during year-end travel wrap season.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "south africa cricket",
+   "topic": "The science and speed behind Centurion's extreme pace bowling pitch",
+   "angle": "সেঞ্চুরিয়নের উইকেটে বল কেন হঠাৎ বুলেট গতিতে বাউন্স করে? দক্ষিণ আফ্রিকা বনাম ইংল্যান্ড টেস্টে পেসারদের ভয়ঙ্কর আধিপত্যের পেছনের পিচ সায়েন্স ও ঐতিহাসিক পরিসংখ্যান।",
+   "best_format": "short",
+   "score": 83,
+   "audience": "Cricket enthusiasts in Bangladesh fascinated by fast bowling records (300K+ potential)",
+   "signals": "Google Trends #1 with 5,000+ real-time searches and intense live match search volume",
+   "why": "Fast bowling physics and high-speed pitch breakdowns historically perform best on our channel.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "বাংলা বাগধারার তালিকা",
+   "topic": "The bizarre origins and hidden history of everyday Bengali idioms",
+   "angle": "'ডুমুরের ফুল', 'ঘোড়ার ডিম' বা 'বিড়াল তপস্বী'—আমরা দৈনন্দিন জীবনে যেসব অদ্ভুত বাগধারা ব্যবহার করি, সেগুলোর পেছনের আসল ঐতিহাসিক গল্প কী? ৩টি চমকপ্রদ বাংলা বাগধারার জন্মরহস্য।",
+   "best_format": "short",
+   "score": 42,
+   "audience": "Students, curious general viewers, and trivia lovers across Bangladesh (250K+ potential)",
+   "signals": "Consistently featured among top read Bangla Wikipedia pages",
+   "why": "Oddity and language curiosities bridge educational value and high shareability on Facebook and YouTube Shorts.",
    "risk": "low",
    "from_trends": true
   },
   {
    "trend": "ঘোড়া",
-   "topic": "ঘোড়ার শরীরবৃত্তীয় রহস্য ও দাঁড়িয়ে ঘুমানোর অবিশ্বাস্য বিজ্ঞান",
-   "angle": "ঘোড়া কেন কখনো শুয়ে ঘুমায় না এবং এর পায়ের বিশেষ লক মেকানিজম কীভাবে কাজ করে? প্রাণীজগতের এমন ৩টি অদ্ভুত বৈজ্ঞানিক তথ্য।",
+   "topic": "Surprising biological facts and sensory superpowers of horses",
+   "angle": "ঘোড়া কেন দাঁড়িয়ে ঘুমায় এবং তারা কীভাবে তাদের কান দিয়ে মানুষের না-শোনা শব্দও টের পায়? বিজ্ঞানীদের আবিষ্কৃত ঘোড়ার ৪টি অবিশ্বাস্য শারীরিক সক্ষমতা।",
    "best_format": "short",
-   "score": 42,
-   "audience": "অদ্ভুত পশুপাখি, প্রকৃতি ও বিজ্ঞানমনস্ক কৌতূহলী সাধারণ দর্শক",
-   "signals": "বাংলা উইকিপিডিয়ায় গতকালের সর্বাধিক পঠিত নন-পলিটিক্যাল টপিকগুলোর মধ্যে অন্যতম।",
-   "why": "অ্যানিমেল ও নেচার ফ্যাক্টসের মতো ফ্যামিলি-ফ্রেন্ডলি রহস্যময় তথ্য ড্রপ-অফ রেট ছাড়া পুরো ভিডিও দেখতে দর্শকদের বাধ্য করে।",
+   "score": 68,
+   "audience": "Animal trivia fans, nature lovers, and curiosity seekers (200K+ potential)",
+   "signals": "High organic search curiosity on Bangla Wikipedia",
+   "why": "Strange-but-true nature and animal oddity videos have strong retention and safe family appeal on our faceless channel.",
    "risk": "low",
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "সালমান খানের নতুন মেগা প্রজেক্ট 'Monster' এবং প্যান-ইন্ডিয়া কামব্যাক"
+ "chosen": "The science and speed behind Centurion's extreme pace bowling pitch"
 }

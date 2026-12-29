@@ -1,391 +1,5 @@
 [
  {
-  "t": "2026-12-28T09:02:19+00:00",
-  "run": "52261912824",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T09:02:19+00:00",
-  "run": "52261912824",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T09:02:20+00:00",
-  "run": "52261912824",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 333 views in total"
- },
- {
-  "t": "2026-12-28T09:02:20+00:00",
-  "run": "52261912824",
-  "step": "plan",
-  "level": "info",
-  "msg": "A video was made in the last 35 minutes, waiting a little"
- },
- {
-  "t": "2026-12-28T09:02:20+00:00",
-  "run": "52261912824",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T09:11:09+00:00",
-  "run": "52263321642",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T09:11:09+00:00",
-  "run": "52263321642",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T09:11:10+00:00",
-  "run": "52263321642",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 25 recent videos: 9,430 views in total"
- },
- {
-  "t": "2026-12-28T09:11:10+00:00",
-  "run": "52263321642",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-28T09:11:10+00:00",
-  "run": "52263321642",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "david bedingham (2,000+)",
-    "আয়কর (2,000+)",
-    "cuba (1,000+)",
-    "awami league (500+)",
-    "ispr (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T09:11:10+00:00",
-  "run": "52263321642",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (707,000/h)",
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (452,432/h)",
-    "$100 Every Second You Survive 6 Stars (218,236/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (85,748/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (68,678/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T09:11:10+00:00",
-  "run": "52263321642",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "শেখ হাসিনা (1,098)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (796)",
-    "বুলু ফিল্ম (728)",
-    "আ. স. ম. আবদুর রব (688)",
-    "পরীমনি (645)"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T09:11:10+00:00",
-  "run": "52263321642",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "david bedingham": 10,
-    "আয়কর": 10,
-    "cuba": 10,
-    "awami league": 10,
-    "ispr": 10,
-    "al jazeera": 10,
-    "polymarket": 10,
-    "somoy tv": 10,
-    "ani": 10,
-    "ling 3.3 flash": 5
-   }
-  }
- },
- {
-  "t": "2026-12-28T09:11:15+00:00",
-  "run": "52263321642",
-  "step": "research",
-  "level": "warn",
-  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
- },
- {
-  "t": "2026-12-28T09:11:15+00:00",
-  "run": "52263321642",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Creator slot: 34 recent headlines about Bangladeshi creators",
-  "detail": {
-   "headlines": [
-    "Bangladeshi-origin youth wins 1m dirhams at Dubai AI contest - The Financial Express",
-    "Bangladesh Breaking | আজই ফিরছেন হাসিনা! যে কোনও মুহূর্তে পেট্রোপোলে হাসিনা, বাংলাদেশের সব ছবি, সবার আগে | Zee 24 Ghanta Live  \n\nদেখুন Live | https://youtube.com/live/vbsu2puWDz8?feature=share\n\n#SheikhHasina #BangladeshBreaking #BangladeshNews #Zee24Ghanta #Zee24GhantaLive - Facebook",
-    "ইউটিউবে এক ভিডিও থেকেই ৪৬ কোটি টাকা আয় মিস্টার বিস্টের - The Daily Ittefaq",
-    "আরব আমিরাতে লটারি জিতলেন বাংলাদেশি - প্রথম আলো",
-    "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা",
-    "দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন - Ajkalerkhobor"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T09:12:13+00:00",
-  "run": "52263321642",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T09:15:07+00:00",
-  "run": "52263321642",
-  "step": "creators",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 3411 tokens in, 634 out"
- },
- {
-  "t": "2026-12-28T09:15:07+00:00",
-  "run": "52263321642",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"MrBeast generates 46 crore BDT from a single YouTube video\" (score 55, trend: ইউটিউবে এক ভিডিও থেকেই ৪৬ কোটি টাকা আয় মিস্টার বিস্টের - The Daily Ittefaq)"
- },
- {
-  "t": "2026-12-28T09:15:07+00:00",
-  "run": "52263321642",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "MrBeast reveals shocking YouTube earnings from a single video with 1 billion views - AOL.com",
-    "MrBeast Reveals $3.7M Estimated Revenue From 'Squid Game' Video After 1 Billion Views Since Release - International Business Times UK",
-    "MrBeast's Squid Game video reaches one billion views as creator reveals YouTube advertising earnings - KarloBag.eu",
-    "MrBeast Squid Game Video $3.7M Ad Earnings At 1B Views - Howl.link",
-    "MrBeast Reveals The Mind-Blowing Amount Of Money He Made On A Single YouTube Video That Hit 1 Billion Views - NewsBreak: Local News & Alerts"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T09:15:07+00:00",
-  "run": "52263321642",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"MrBeast generates 46 crore BDT from a single YouTube video\" for a short video (score 55)",
-  "detail": {
-   "why": "Astounding creator revenue numbers trigger massive curiosity and high retention among Bangladeshi youth interested in online content creation.",
-   "audience": "Young creators, tech enthusiasts, and digital entertainment fans"
-  }
- },
- {
-  "t": "2026-12-28T09:15:07+00:00",
-  "run": "52263321642",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- MrBeast reveals shocking YouTube earnings from a single video with 1 billion views - AOL.com (AOL.com, Sat, 26 Dec 2026)\n- MrBeast Reveals $3.7M Estimated Revenue From 'Squid Game' Video After 1 Billion Views Since Release - International Business Times UK (International Business Times UK, Sat, 26 Dec 2026)\n- MrBeast's Squid Game video reaches one billion views as creator reveals YouTube advertising earnings - KarloBag.eu (KarloBag.eu, Sun, 27 Dec 2026)\n- MrBeast Squid Game Video $3.7M Ad Earnings At 1B Views - Howl.link (Howl.link, Sat, 26 Dec 2026)\n- MrBeast Reveals The Mind-Blowing Amount Of Money He Made On A Single YouTube Video That Hit 1 Billion Views - NewsBreak: Local News & Alerts (NewsBreak: Local Ne"
-  }
- },
- {
-  "t": "2026-12-28T09:15:07+00:00",
-  "run": "52263321642",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "mrbeast income per month"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T09:18:57+00:00",
-  "run": "52263321642",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4349 tokens in, 1495 out"
- },
- {
-  "t": "2026-12-28T09:18:57+00:00",
-  "run": "52263321642",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "Mrbeast Income Per Month: এক ভিডিওতেই ৪৬ কোটি! 😱"
-  }
- },
- {
-  "t": "2026-12-28T09:20:01+00:00",
-  "run": "52263321642",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-28T09:20:03+00:00",
-  "run": "52263321642",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-28T09:20:06+00:00",
-  "run": "52263321642",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T09:22:46+00:00",
-  "run": "52263321642",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5419 tokens in, 290 out"
- },
- {
-  "t": "2026-12-28T09:22:46+00:00",
-  "run": "52263321642",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 364
-   },
-   "approved": {
-    "0": [
-     "pb153461",
-     "pb50622",
-     "pb59137",
-     "pb69627"
-    ],
-    "1": [
-     "pb164381",
-     "pb201676",
-     "pb286879"
-    ],
-    "2": [
-     "pb51927",
-     "pb130273",
-     "pb1360",
-     "pb134872"
-    ],
-    "3": [
-     "pb180015",
-     "pb313203",
-     "pb228218",
-     "pb198752"
-    ],
-    "4": [
-     "pb189977",
-     "pb190153",
-     "pb125570",
-     "pb190149"
-    ],
-    "5": [
-     "pb44639",
-     "pb21829",
-     "pb358504",
-     "pb171044"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-28T09:23:23+00:00",
-  "run": "52263321642",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Fidias - How I Won A Lamborghini From MrBeast (W2afl71B7t8 - 1280x720 - 3m56s).png: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-28T09:23:57+00:00",
-  "run": "52263321642",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Fidias - How I Won A Lamborghini From MrBeast (W2afl71B7t8 - 1280x720 - 3m56s).png: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2026-12-28T09:24:44+00:00",
-  "run": "52263321642",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (29s so far, 1 video clips, 4 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-28T09:24:50+00:00",
-  "run": "52263321642",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (35s so far, 2 video clips, 4 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-28T09:25:05+00:00",
-  "run": "52263321642",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 34.6s"
- },
- {
-  "t": "2026-12-28T09:25:06+00:00",
-  "run": "52263321642",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 35 seconds, 9.0 MB"
- },
- {
-  "t": "2026-12-28T09:25:08+00:00",
-  "run": "52263321642",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-28T10:00:00+00:00"
- },
- {
-  "t": "2026-12-28T09:25:08+00:00",
-  "run": "52263321642",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T09:33:54+00:00",
-  "run": "52267063577",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-28T09:33:54+00:00",
   "run": "52267063577",
   "step": "setup",
@@ -8034,6 +7648,388 @@
  {
   "t": "2026-12-29T11:48:45+00:00",
   "run": "52514060844",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T11:57:56+00:00",
+  "run": "52515438370",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T11:57:56+00:00",
+  "run": "52515438370",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T11:57:56+00:00",
+  "run": "52515438370",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 65 views in total"
+ },
+ {
+  "t": "2026-12-29T11:57:56+00:00",
+  "run": "52515438370",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-29T11:57:57+00:00",
+  "run": "52515438370",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "south africa cricket (5,000+)",
+    "৫২তম বিসিএস সার্কুলার (2,000+)",
+    "হুমায়ুন কবির (2,000+)",
+    "melbourne stars vs hobart hurricanes standings (1,000+)",
+    "bangladesh army (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T11:57:57+00:00",
+  "run": "52515438370",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (637,423/h)",
+    "$100 Every Second You Survive 6 Stars (197,025/h)",
+    "Minecraft But Your XP = Wealth! (86,315/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (82,261/h)",
+    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (67,895/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T11:57:57+00:00",
+  "run": "52515438370",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "শেখ হাসিনা (2,302)",
+    "কিউবা (989)",
+    "খালেদা জিয়া (848)",
+    "শেখ ফজলুল করিম সেলিম (821)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (765)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T11:57:57+00:00",
+  "run": "52515438370",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "south africa cricket": 10,
+    "৫২তম বিসিএস সার্কুলার": 3,
+    "হুমায়ুন কবির": 10,
+    "melbourne stars vs hobart hurricanes standings": 2,
+    "bangladesh army": 10,
+    "viral videos": 10,
+    "travel timeline video": 5,
+    "বিমান": 10,
+    "fortune vs seven rings scorecard": 4,
+    "bangladesh nationalist party": 5
+   }
+  }
+ },
+ {
+  "t": "2026-12-29T11:57:57+00:00",
+  "run": "52515438370",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T11:58:21+00:00",
+  "run": "52515438370",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T12:00:26+00:00",
+  "run": "52515438370",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7451 tokens in, 1667 out"
+ },
+ {
+  "t": "2026-12-29T12:00:26+00:00",
+  "run": "52515438370",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"The legacy and box-office debate of Rohit Shetty's Golmaal franchise\" (score 88, trend: Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.)"
+ },
+ {
+  "t": "2026-12-29T12:00:26+00:00",
+  "run": "52515438370",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 0 recent news articles about the topic",
+  "detail": {
+   "headlines": []
+  }
+ },
+ {
+  "t": "2026-12-29T12:00:26+00:00",
+  "run": "52515438370",
+  "step": "research",
+  "level": "warn",
+  "msg": "No recent news found for \"Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.\", trying the next idea"
+ },
+ {
+  "t": "2026-12-29T12:00:26+00:00",
+  "run": "52515438370",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"The science and speed behind Centurion's extreme pace bowling pitch\" (score 83, trend: south africa cricket)"
+ },
+ {
+  "t": "2026-12-29T12:00:35+00:00",
+  "run": "52515438370",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "South Africa England Cricket - Idaho State Journal",
+    "Paceman Rabada wrecks England top order after South Africa sets up 409-run target in 2nd test - Rutland Herald",
+    "How to watch South Africa vs England 2026 2nd Test: Free Streams - TechRadar",
+    "England lose top three in 25 mins against South Africa! - Sky Sports",
+    "David Bedingham spurred South Africa to a commanding 385-run lead over England on day three of the second Test - Sky Sports"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T12:00:35+00:00",
+  "run": "52515438370",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"The science and speed behind Centurion's extreme pace bowling pitch\" for a short video (score 83)",
+  "detail": {
+   "why": "Fast bowling physics and high-speed pitch breakdowns historically perform best on our channel.",
+   "audience": "Cricket enthusiasts in Bangladesh fascinated by fast bowling records (300K+ potential)"
+  }
+ },
+ {
+  "t": "2026-12-29T12:00:35+00:00",
+  "run": "52515438370",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- South Africa England Cricket - Idaho State Journal (Idaho State Journal, Tue, 29 Dec 2026): South Africa England Cricket &nbsp;&nbsp; Idaho State Journal\n- Paceman Rabada wrecks England top order after South Africa sets up 409-run target in 2nd test - Rutland Herald (Rutland Herald, Tue, 29 Dec 2026)\n- How to watch South Africa vs England 2026 2nd Test: Free Streams - TechRadar (TechRadar, Mon, 28 Dec 2026)\n- England lose top three in 25 mins against South Africa! - Sky Sports (Sky Sports, Tue, 29 Dec 2026)\n- David Bedingham spurred South Africa to a commanding 385-run lead over England on day three of the second Test - Sky Sports (Sky Sports, Tue, 29 Dec 2026)\n- Bavuma leads strong South Africa ODI squad again"
+  }
+ },
+ {
+  "t": "2026-12-29T12:00:35+00:00",
+  "run": "52515438370",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "south africa cricket live",
+    "south africa cricket",
+    "south africa cricket team",
+    "south africa cricket khela",
+    "south africa cricket stadium",
+    "south africa cricket match",
+    "south africa cricket league",
+    "south africa cricket live match",
+    "south africa cricket highlights",
+    "south africa cricket league live"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T12:00:38+00:00",
+  "run": "52515438370",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T12:00:58+00:00",
+  "run": "52515438370",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T12:02:09+00:00",
+  "run": "52515438370",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T12:02:09+00:00",
+  "run": "52515438370",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T12:02:34+00:00",
+  "run": "52515438370",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4962 tokens in, 1309 out"
+ },
+ {
+  "t": "2026-12-29T12:02:34+00:00",
+  "run": "52515438370",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "South Africa Cricket খেলায় উইকেটের বুলেট গতি কেন? 😱"
+  }
+ },
+ {
+  "t": "2026-12-29T12:03:16+00:00",
+  "run": "52515438370",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-29T12:03:18+00:00",
+  "run": "52515438370",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-29T12:03:21+00:00",
+  "run": "52515438370",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T12:03:59+00:00",
+  "run": "52515438370",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T12:04:42+00:00",
+  "run": "52515438370",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T12:04:43+00:00",
+  "run": "52515438370",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 5756 tokens in, 232 out"
+ },
+ {
+  "t": "2026-12-29T12:04:43+00:00",
+  "run": "52515438370",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 395
+   },
+   "approved": {
+    "0": [
+     "pb189845"
+    ],
+    "1": [
+     "pb100357",
+     "pb84703",
+     "pb189845"
+    ],
+    "2": [
+     "pb19627",
+     "pb9005",
+     "pb21115"
+    ],
+    "3": [
+     "pb189845",
+     "pb110945",
+     "pb53110",
+     "pb1177"
+    ],
+    "4": [
+     "pb189845",
+     "pb110945"
+    ],
+    "5": [
+     "pb189845",
+     "pb110945",
+     "pb1630",
+     "pb8140"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-29T12:05:14+00:00",
+  "run": "52515438370",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (31s so far, 1 video clips, 4 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-29T12:05:19+00:00",
+  "run": "52515438370",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (38s so far, 2 video clips, 4 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-29T12:05:31+00:00",
+  "run": "52515438370",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 38.0s"
+ },
+ {
+  "t": "2026-12-29T12:05:31+00:00",
+  "run": "52515438370",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 38 seconds, 7.4 MB"
+ },
+ {
+  "t": "2026-12-29T12:05:36+00:00",
+  "run": "52515438370",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-29T13:00:00+00:00"
+ },
+ {
+  "t": "2026-12-29T12:05:36+00:00",
+  "run": "52515438370",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
