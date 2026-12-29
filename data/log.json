@@ -1,88 +1,5 @@
 [
  {
-  "t": "2026-12-28T13:27:32+00:00",
-  "run": "52304052699",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T13:27:56+00:00",
-  "run": "52304052699",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7520 tokens in, 792 out"
- },
- {
-  "t": "2026-12-28T13:27:56+00:00",
-  "run": "52304052699",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Big Bash League cricket match analysis and team standings\" (score 100, trend: brisbane heat vs adelaide strikers)"
- },
- {
-  "t": "2026-12-28T13:27:57+00:00",
-  "run": "52304052699",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 12 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Big Bash League 2026-27 LIVE: Brisbane Heat vs Adelaide Strikers - cricket score & commentary - BBC",
-    "Adelaide Strikers vs Brisbane Heat Live Stream: How to Watch Big Bash League Cricket (Dec. 28, 2026) - Fubo",
-    "Brisbane Heat climb to BBL summit after narrow win vs Adelaide - The News Mill",
-    "Bevon Jacobs celebrates his fifty - Cricinfo",
-    "All Fours: Brisbane Heat vs Adelaide Strikers | BBL 2026-27 - Cricbuzz"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T13:27:57+00:00",
-  "run": "52304052699",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Big Bash League cricket match analysis and team standings\" for a short video (score 100)",
-  "detail": {
-   "why": "Cricket tactical breakdowns perform exceptionally well on our channel when tied to live tournaments.",
-   "audience": "Bangladeshi cricket fans and BBL followers, a massive and highly active audience."
-  }
- },
- {
-  "t": "2026-12-28T13:27:57+00:00",
-  "run": "52304052699",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Big Bash League 2026-27 LIVE: Brisbane Heat vs Adelaide Strikers - cricket score & commentary - BBC (BBC, Sun, 27 Dec 2026)\n- Adelaide Strikers vs Brisbane Heat Live Stream: How to Watch Big Bash League Cricket (Dec. 28, 2026) - Fubo (Fubo, Mon, 28 Dec 2026)\n- Brisbane Heat climb to BBL summit after narrow win vs Adelaide - The News Mill (The News Mill, Mon, 28 Dec 2026)\n- Bevon Jacobs celebrates his fifty - Cricinfo (Cricinfo, Mon, 28 Dec 2026)\n- All Fours: Brisbane Heat vs Adelaide Strikers | BBL 2026-27 - Cricbuzz (Cricbuzz, Mon, 28 Dec 2026)\n- BBL 2026/27 Match 15: Heat beat Strikers by 3 runs in thriller at the GABBA - Cricket World (Cricket World, Mon, 28 Dec 2026)\n- Adelaide Strikers Chase Down 199 to Be"
-  }
- },
- {
-  "t": "2026-12-28T13:27:57+00:00",
-  "run": "52304052699",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "brisbane heat vs adelaide strikers live",
-    "brisbane heat vs adelaide strikers",
-    "brisbane heat vs adelaide strikers highlights women",
-    "brisbane heat vs adelaide strikers women live",
-    "brisbane heat vs adelaide strikers highlights",
-    "brisbane heat vs adelaide strikers prediction",
-    "brisbane heat vs adelaide strikers match prediction",
-    "brisbane heat vs adelaide strikers women prediction",
-    "brisbane heat vs adelaide strikers pitch report",
-    "brisbane heat adelaide strikers",
-    "big bash league cricket game",
-    "big bash league cricket",
-    "big bash t20 league",
-    "big bash league t20 live"
-   ]
-  }
- },
- {
   "t": "2026-12-28T13:27:57+00:00",
   "run": "52304052699",
   "step": "script",
@@ -8022,6 +7939,55 @@
  {
   "t": "2026-12-29T15:52:18+00:00",
   "run": "52556915606",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T16:01:32+00:00",
+  "run": "52558609302",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T16:01:32+00:00",
+  "run": "52558609302",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T16:01:37+00:00",
+  "run": "52558609302",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/UauB1Wk90vk (public)"
+ },
+ {
+  "t": "2026-12-29T16:01:41+00:00",
+  "run": "52558609302",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-29T16:01:41+00:00",
+  "run": "52558609302",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 24 recent videos: 9,829 views in total"
+ },
+ {
+  "t": "2026-12-29T16:01:41+00:00",
+  "run": "52558609302",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-29T16:01:41+00:00",
+  "run": "52558609302",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
