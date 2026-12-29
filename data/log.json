@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-28T11:51:23+00:00",
-  "run": "52288860758",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "শফিকুল আলম": 10,
-    "কেন্দ্রীয় কার্যালয়,বাংলাদেশ আওয়ামী লীগ": 3,
-    "বৈঠক": 10,
-    "brisbane heat vs adelaide strikers": 10,
-    "david bedingham": 10,
-    "বিনোদন": 10,
-    "বাংলাদেশ সিভিল সার্ভিস": 10,
-    "aakasamlo oka tara movie": 10,
-    "benapole border": 10,
-    "সব্যসাচী চক্রবর্তী": 10
-   }
-  }
- },
- {
-  "t": "2026-12-28T11:51:28+00:00",
-  "run": "52288860758",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T11:52:17+00:00",
-  "run": "52288860758",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T11:52:58+00:00",
-  "run": "52288860758",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-28T11:53:01+00:00",
   "run": "52288860758",
   "step": "analyse",
@@ -8045,6 +8003,34 @@
  {
   "t": "2026-12-29T13:40:22+00:00",
   "run": "52531888355",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T13:49:15+00:00",
+  "run": "52534294083",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T13:49:15+00:00",
+  "run": "52534294083",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T13:49:15+00:00",
+  "run": "52534294083",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-29T13:49:15+00:00",
+  "run": "52534294083",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
