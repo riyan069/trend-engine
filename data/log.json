@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-28T11:54:11+00:00",
-  "run": "52288860758",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "যাদের হারিয়েছে বিনোদন অঙ্গন - dhakapost.com",
-    "বিচ্ছেদ থেকে গ্রেপ্তার—২০২৬ সালে বিনোদনের আলোচিত ১০ ঘটনা - Kaler Alo",
-    "‘লায়লা’ হয়ে ফিরছেন নুসরাত ফারিয়া - Daily Bhorer Dak",
-    "মাহির জামিন নামঞ্জুর, রিমান্ড শেষে কারাগারে - Dainik Amader Barta",
-    "‘মাগুরার ফুল’ গানের জন্য সেরা গীতিকারের পুরস্কার পেলেন মাহবুবুল খালিদ - Somoy News"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T11:54:11+00:00",
-  "run": "52288860758",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"সব্যসাচীর ছবির অভাবনীয় সাফল্য এবং বক্স অফিসে নতুন রেকর্ড\" for a short video (score 92)",
-  "detail": {
-   "why": "High public curiosity around successful regional films with massive box office numbers creates an instant hook.",
-   "audience": "Bangladeshi and regional cinema lovers, casual movie-goers, and fans of biographical dramas."
-  }
- },
- {
-  "t": "2026-12-28T11:54:11+00:00",
-  "run": "52288860758",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- যাদের হারিয়েছে বিনোদন অঙ্গন - dhakapost.com (dhakapost.com, Mon, 28 Dec 2026): যাদের হারিয়েছে বিনোদন অঙ্গন &nbsp;&nbsp; dhakapost.com\n- বিচ্ছেদ থেকে গ্রেপ্তার—২০২৬ সালে বিনোদনের আলোচিত ১০ ঘটনা - Kaler Alo (Kaler Alo, Mon, 28 Dec 2026)\n- ‘লায়লা’ হয়ে ফিরছেন নুসরাত ফারিয়া - Daily Bhorer Dak (Daily Bhorer Dak, Mon, 28 Dec 2026)\n- মাহির জামিন নামঞ্জুর, রিমান্ড শেষে কারাগারে - Dainik Amader Barta (Dainik Amader Barta, Mon, 28 Dec 2026)\n- ‘মাগুরার ফুল’ গানের জন্য সেরা গীতিকারের পুরস্কার পেলেন মাহবুবুল খালিদ - Somoy News (Somoy News, Mon, 28 Dec 2026)\n- বিয়ে আসলে লোকদেখানো…: বিয়ে কেবল আনুষ্ঠানিকতা, জ্যাকি ভাগনানির সঙ্গে দাম্পত্য নিয়ে অকপট রকুল প্রীত সিংহ - Aaro Ananda (Aaro Ananda, Mon, 28 Dec 2026)\n- তারকার রা"
-  }
- },
- {
-  "t": "2026-12-28T11:54:12+00:00",
-  "run": "52288860758",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "বিনোদন",
-    "বিনোদন ভিডিও",
-    "বিনোদন নাটক",
-    "বিনোদন টিম 00",
-    "বিনোদন ভাই",
-    "বিনোদন টিম",
-    "বিনোদন হাসপাতাল",
-    "বিনোদন বাজার",
-    "বিনোদনের ভিডিও",
-    "বিনোদন টিভি"
-   ]
-  }
- },
- {
   "t": "2026-12-28T11:54:12+00:00",
   "run": "52288860758",
   "step": "script",
@@ -8031,6 +7973,34 @@
  {
   "t": "2026-12-29T13:58:15+00:00",
   "run": "52535826464",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T14:07:18+00:00",
+  "run": "52537451240",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T14:07:18+00:00",
+  "run": "52537451240",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T14:07:18+00:00",
+  "run": "52537451240",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-29T14:07:18+00:00",
+  "run": "52537451240",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
