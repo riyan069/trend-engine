@@ -1,222 +1,5 @@
 [
  {
-  "t": "2026-12-28T10:33:20+00:00",
-  "run": "52275475277",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T10:33:25+00:00",
-  "run": "52275475277",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7745 tokens in, 1387 out"
- },
- {
-  "t": "2026-12-28T10:33:25+00:00",
-  "run": "52275475277",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"সব্যসাচী চক্রবর্তীর আইকনিক ফেলুদা চরিত্র বনাম অন্যান্য অভিনেতার রূপায়ন: কে সেরা?\" (score 92, trend: সব্যসাচী চক্রবর্তী)"
- },
- {
-  "t": "2026-12-28T10:33:26+00:00",
-  "run": "52275475277",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Sabyasachi chakraborty: অসুস্থ সব্যসাচী চক্রবর্তী! খবর রটতেই হইচই, কী জানালেন ছেলে গৌরব ও অর্জুন? - TV9 Bangla",
-    "Sabyasachi Chakraborty: গুরুতর অসুস্থ অভিনেতা সব্যসাচী চক্রবর্তী? বিবৃতি ক্ষুব্ধ গৌরব-অর্জুনের, - ABP Ananda",
-    "গুরুতর অসুস্থ সব্যসাচী চক্রবর্তী? সমাজমাধ্যমে ছড়াল ভুয়ো খবর, বাবার স্বাস্থ্য নিয়ে মুখ খুললেন দুই ছেলে গৌরব ও অর্জুন - Aajkaal",
-    "সব্যসাচী চক্রবর্তীর অসুস্থতা নিয়ে গুজব, বাধ্য হয়ে কড়া বার্তা দুই পুত্র গৌরব-অর্জুনের - Ei Samay",
-    "সব্যসাচী চক্রবর্তীকে হাসপাতালে ভর্তির বিষয়ে যা জানাল পরিবার - Channel 24"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T10:33:26+00:00",
-  "run": "52275475277",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"সব্যসাচী চক্রবর্তীর আইকনিক ফেলুদা চরিত্র বনাম অন্যান্য অভিনেতার রূপায়ন: কে সেরা?\" for a short video (score 92)",
-  "detail": {
-   "why": "It taps into regional cultural nostalgia and uses our proven debate framework to drive comments and engagement.",
-   "audience": "Bangla literature and mystery fans, detective story enthusiasts, and movie lovers across Bangladesh and West Bengal (approx. 500k+ potential viewers)."
-  }
- },
- {
-  "t": "2026-12-28T10:33:26+00:00",
-  "run": "52275475277",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Sabyasachi chakraborty: অসুস্থ সব্যসাচী চক্রবর্তী! খবর রটতেই হইচই, কী জানালেন ছেলে গৌরব ও অর্জুন? - TV9 Bangla (TV9 Bangla, Mon, 28 Dec 2026)\n- Sabyasachi Chakraborty: গুরুতর অসুস্থ অভিনেতা সব্যসাচী চক্রবর্তী? বিবৃতি ক্ষুব্ধ গৌরব-অর্জুনের, - ABP Ananda (ABP Ananda, Sun, 27 Dec 2026)\n- গুরুতর অসুস্থ সব্যসাচী চক্রবর্তী? সমাজমাধ্যমে ছড়াল ভুয়ো খবর, বাবার স্বাস্থ্য নিয়ে মুখ খুললেন দুই ছেলে গৌরব ও অর্জুন - Aajkaal (Aajkaal, Sun, 27 Dec 2026)\n- সব্যসাচী চক্রবর্তীর অসুস্থতা নিয়ে গুজব, বাধ্য হয়ে কড়া বার্তা দুই পুত্র গৌরব-অর্জুনের - Ei Samay (Ei Samay, Mon, 28 Dec 2026)\n- সব্যসাচী চক্রবর্তীকে হাসপাতালে ভর্তির বিষয়ে যা জানাল পরিবার - Channel 24 (Channel 24, Mon, 28 Dec 2026)\n- নেটদুনিয়ায় অভিনেতা সব্যসাচী চক্রবর্তীর অ"
-  }
- },
- {
-  "t": "2026-12-28T10:33:26+00:00",
-  "run": "52275475277",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "সব্যসাচী চক্রবর্তী",
-    "সব্যসাচী চক্রবর্তী পরিবার",
-    "সব্যসাচী চক্রবর্তী কে",
-    "সব্যসাচী চক্রবর্তী ফেলুদা",
-    "সব্যসাচী চক্রবর্তী বাংলা মুভি",
-    "সব্যসাচী চক্রবর্তী কীর্তন",
-    "সব্যসাচী চক্রবর্তী বিগ বস",
-    "সব্যসাচী চক্রবর্তী voice",
-    "সব্যসাচী চক্রবর্তীর ছেলে",
-    "সব্যসাচী চক্রবর্তী bigg boss"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T10:36:23+00:00",
-  "run": "52275475277",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T10:36:47+00:00",
-  "run": "52275475277",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T10:37:31+00:00",
-  "run": "52275475277",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T10:37:34+00:00",
-  "run": "52275475277",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4442 tokens in, 1003 out"
- },
- {
-  "t": "2026-12-28T10:37:34+00:00",
-  "run": "52275475277",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "সব্যসাচী চক্রবর্তী ফেলুদা সেরা কে?"
-  }
- },
- {
-  "t": "2026-12-28T10:37:45+00:00",
-  "run": "52275475277",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-28T10:37:47+00:00",
-  "run": "52275475277",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-28T10:39:51+00:00",
-  "run": "52275475277",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4633 tokens in, 246 out"
- },
- {
-  "t": "2026-12-28T10:39:51+00:00",
-  "run": "52275475277",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 245
-   },
-   "approved": {
-    "0": [
-     "pb84006",
-     "pb122234",
-     "pb123514",
-     "pb203252"
-    ],
-    "1": [
-     "pb4050",
-     "pb55248",
-     "pb35175",
-     "pb9597"
-    ],
-    "2": [
-     "pb203251",
-     "pb203252",
-     "pb122389",
-     "pb126557"
-    ],
-    "3": [
-     "pb545",
-     "pb28243",
-     "pb80699",
-     "pb262068"
-    ],
-    "4": [
-     "pb133626",
-     "pb133773",
-     "pb132563",
-     "pb133628"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-28T10:40:11+00:00",
-  "run": "52275475277",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (18s so far, 2 video clips, 3 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-28T10:40:17+00:00",
-  "run": "52275475277",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 17.6s"
- },
- {
-  "t": "2026-12-28T10:40:18+00:00",
-  "run": "52275475277",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 18 seconds, 4.1 MB"
- },
- {
-  "t": "2026-12-28T10:40:20+00:00",
-  "run": "52275475277",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-28T11:30:00+00:00"
- },
- {
-  "t": "2026-12-28T10:40:20+00:00",
-  "run": "52275475277",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-28T10:49:10+00:00",
   "run": "52279113174",
   "step": "start",
@@ -7986,6 +7769,213 @@
  {
   "t": "2026-12-29T13:16:24+00:00",
   "run": "52528615170",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T13:25:16+00:00",
+  "run": "52530133126",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T13:25:16+00:00",
+  "run": "52530133126",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T13:25:17+00:00",
+  "run": "52530133126",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 955 views in total"
+ },
+ {
+  "t": "2026-12-29T13:25:17+00:00",
+  "run": "52530133126",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-29T13:25:17+00:00",
+  "run": "52530133126",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "melbourne stars vs hobart hurricanes standings (5,000+)",
+    "ব্যাংক (1,000+)",
+    "তারেক রহমান (500+)",
+    "viral videos (500+)",
+    "travel timeline video (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T13:25:17+00:00",
+  "run": "52530133126",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (621,190/h)",
+    "$100 Every Second You Survive 6 Stars (195,976/h)",
+    "Minecraft But Your XP = Wealth! (86,786/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (81,964/h)",
+    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (68,158/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T13:25:17+00:00",
+  "run": "52530133126",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "শেখ হাসিনা (2,302)",
+    "কিউবা (989)",
+    "খালেদা জিয়া (848)",
+    "শেখ ফজলুল করিম সেলিম (821)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (765)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T13:25:18+00:00",
+  "run": "52530133126",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "melbourne stars vs hobart hurricanes standings": 2,
+    "ব্যাংক": 10,
+    "তারেক রহমান": 10,
+    "viral videos": 10,
+    "travel timeline video": 5,
+    "fortune vs seven rings scorecard": 4,
+    "jamie smith": 10,
+    "যশোর": 10,
+    "globe soccer awards": 10,
+    "gta v": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-29T13:25:22+00:00",
+  "run": "52530133126",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 41 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "Bangladeshi-origin youth wins 1m dirhams at Dubai AI contest - The Financial Express",
+    "Bangladesh Breaking | আজই ফিরছেন হাসিনা! যে কোনও মুহূর্তে পেট্রাপোলে হাসিনা, বাংলাদেশের সব ছবি, সবার আগে | Zee 24 Ghanta Live  \n\nদেখুন Live | https://youtube.com/live/vbsu2puWDz8?feature=share\n\n#SheikhHasina #BangladeshBreaking #BangladeshNews #Zee24Ghanta #Zee24GhantaLive - Facebook",
+    "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা",
+    "দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন - Ajkalerkhobor",
+    "ইউটিউবে এক ভিডিও থেকেই ৪৬ কোটি টাকা আয় মিস্টার বিস্টের - The Daily Ittefaq",
+    "আমিরাতে লটারিতে ৮ লাখ টাকা জিতলেন বাংলাদেশি গাড়িচালক - Dhaka Mail"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T13:25:26+00:00",
+  "run": "52530133126",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T13:25:46+00:00",
+  "run": "52530133126",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T13:26:26+00:00",
+  "run": "52530133126",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T13:26:31+00:00",
+  "run": "52530133126",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 3783 tokens in, 1092 out"
+ },
+ {
+  "t": "2026-12-29T13:26:31+00:00",
+  "run": "52530133126",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Critically acclaimed film 'Mahfil' releasing on YouTube after international festival recognition\" (score 94, trend: আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা)"
+ },
+ {
+  "t": "2026-12-29T13:26:32+00:00",
+  "run": "52530133126",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 0 recent news articles about the topic",
+  "detail": {
+   "headlines": []
+  }
+ },
+ {
+  "t": "2026-12-29T13:26:32+00:00",
+  "run": "52530133126",
+  "step": "research",
+  "level": "warn",
+  "msg": "No recent news found for \"আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা\", trying the next idea"
+ },
+ {
+  "t": "2026-12-29T13:26:32+00:00",
+  "run": "52530133126",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Yamin learning martial arts from YouTube and dreaming of the Olympics\" (score 90, trend: ইউটিউব দেখে মার্শাল আর্ট শেখা, অলিম্পিকের স্বপ্ন ইয়ামিনের - dhakapost.com)"
+ },
+ {
+  "t": "2026-12-29T13:26:32+00:00",
+  "run": "52530133126",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 0 recent news articles about the topic",
+  "detail": {
+   "headlines": []
+  }
+ },
+ {
+  "t": "2026-12-29T13:26:32+00:00",
+  "run": "52530133126",
+  "step": "research",
+  "level": "warn",
+  "msg": "No recent news found for \"ইউটিউব দেখে মার্শাল আর্ট শেখা, অলিম্পিকের স্বপ্ন ইয়ামিনের - dhakapost.com\", trying the next idea"
+ },
+ {
+  "t": "2026-12-29T13:26:32+00:00",
+  "run": "52530133126",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "No trend with verifiable facts this hour. Will try again next cycle."
+ },
+ {
+  "t": "2026-12-29T13:26:32+00:00",
+  "run": "52530133126",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
