@@ -2,55 +2,6 @@
  {
   "t": "2026-12-28T14:51:52+00:00",
   "run": "52319372671",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (2 on recent videos)"
- },
- {
-  "t": "2026-12-28T14:51:52+00:00",
-  "run": "52319372671",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-28T14:51:52+00:00",
-  "run": "52319372671",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "south africa national cricket team vs england cricket team (5,000+)",
-    "brisbane heat vs adelaide strikers standings (2,000+)",
-    "শিক্ষার্থী (200+)",
-    "মৃত্যুবার্ষিকী (200+)",
-    "জাতীয় সংসদের স্পিকার (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T14:51:52+00:00",
-  "run": "52319372671",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (1,030,518/h)",
-    "$100 Every Second You Survive 6 Stars (213,210/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (86,754/h)",
-    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (72,473/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (67,226/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T14:51:52+00:00",
-  "run": "52319372671",
   "step": "trends",
   "level": "info",
   "msg": "Bangla Wikipedia most read: 25 pages",
@@ -7958,6 +7909,34 @@
  {
   "t": "2026-12-29T17:58:02+00:00",
   "run": "52580273456",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T18:07:17+00:00",
+  "run": "52581866108",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T18:07:17+00:00",
+  "run": "52581866108",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T18:07:17+00:00",
+  "run": "52581866108",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-29T18:07:17+00:00",
+  "run": "52581866108",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
