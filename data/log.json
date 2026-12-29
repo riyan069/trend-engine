@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-28T11:54:12+00:00",
-  "run": "52288860758",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-28T11:54:32+00:00",
-  "run": "52288860758",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-28T11:55:12+00:00",
-  "run": "52288860758",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-28T11:55:20+00:00",
-  "run": "52288860758",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4328 tokens in, 1076 out"
- },
- {
-  "t": "2026-12-28T11:55:20+00:00",
-  "run": "52288860758",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "বিনোদন সাধক বামাক্ষ্যাপা ছবির সাফল্য ১২ কোটি পার করল কীভাবে!"
-  }
- },
- {
   "t": "2026-12-28T11:55:37+00:00",
   "run": "52288860758",
   "step": "voice",
@@ -8001,6 +7963,41 @@
  {
   "t": "2026-12-29T14:07:18+00:00",
   "run": "52537451240",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T14:16:18+00:00",
+  "run": "52539096055",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T14:16:18+00:00",
+  "run": "52539096055",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T14:16:18+00:00",
+  "run": "52539096055",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 15 recent videos: 2,176 views in total"
+ },
+ {
+  "t": "2026-12-29T14:16:18+00:00",
+  "run": "52539096055",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
+ },
+ {
+  "t": "2026-12-29T14:16:19+00:00",
+  "run": "52539096055",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
