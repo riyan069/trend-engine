@@ -1,42 +1,5 @@
 [
  {
-  "t": "2026-12-28T14:52:56+00:00",
-  "run": "52319372671",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T14:53:21+00:00",
-  "run": "52319372671",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7445 tokens in, 1282 out"
- },
- {
-  "t": "2026-12-28T14:53:21+00:00",
-  "run": "52319372671",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Babar Azam Century and Record Breaking Run\" (score 85, trend: বাবর আজম)"
- },
- {
-  "t": "2026-12-28T14:53:21+00:00",
-  "run": "52319372671",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "সেঞ্চুরি খরা কাটালেন বাবর - bdnews24.com",
-    "বছর শেষে এসে সেঞ্চুরির দেখা পেলেন বাবর আজম - দেশ রূপান্তর",
-    "১৩ মাসের অপেক্ষার অবসান, অবশেষে বাবরের ব্যাটে সেঞ্চুরি - Jagonews24",
-    "বাবর আজম-শাহিনদের পা‌রিশ্রমিক বাড়াতে পিএসএলে নতুন পরিকল্পনা পিসিবির - AmaderShomoy.com",
-    "শেষলগ্নে এসে বছরের প্রথম লিস্ট-এ সেঞ্চুরি, সৌরভ-জয়সূর্যকে টপকালেন বাবর - ETV Bharat"
-   ]
-  }
- },
- {
   "t": "2026-12-28T14:53:21+00:00",
   "run": "52319372671",
   "step": "analyse",
@@ -7914,6 +7877,34 @@
  {
   "t": "2026-12-29T18:16:06+00:00",
   "run": "52583559983",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T18:24:52+00:00",
+  "run": "52585157206",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T18:24:52+00:00",
+  "run": "52585157206",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T18:24:52+00:00",
+  "run": "52585157206",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-29T18:24:52+00:00",
+  "run": "52585157206",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
