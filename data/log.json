@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-28T08:53:24+00:00",
-  "run": "52260565822",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T08:53:25+00:00",
-  "run": "52260565822",
-  "step": "learn",
-  "level": "info",
-  "msg": "YouTube Analytics: 77 videos, 20704 views, 32 subscribers gained since 2026-12-13",
-  "detail": {
-   "traffic": {
-    "Shorts feed": 18818,
-    "YouTube search": 876,
-    "subscribers": 462,
-    "channel page": 378,
-    "suggested videos": 115,
-    "other YouTube pages": 40,
-    "links outside YouTube": 6,
-    "hashtag pages": 4,
-    "notifications": 3,
-    "direct or unknown": 1
-   }
-  }
- },
- {
-  "t": "2026-12-28T08:53:25+00:00",
-  "run": "52260565822",
-  "step": "plan",
-  "level": "info",
-  "msg": "A video was made in the last 35 minutes, waiting a little"
- },
- {
-  "t": "2026-12-28T08:53:25+00:00",
-  "run": "52260565822",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-28T09:02:19+00:00",
   "run": "52261912824",
   "step": "start",
@@ -8048,6 +8006,34 @@
  {
   "t": "2026-12-29T11:39:56+00:00",
   "run": "52512489321",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T11:48:45+00:00",
+  "run": "52514060844",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T11:48:45+00:00",
+  "run": "52514060844",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T11:48:45+00:00",
+  "run": "52514060844",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-29T11:48:45+00:00",
+  "run": "52514060844",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
