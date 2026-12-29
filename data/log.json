@@ -1,110 +1,5 @@
 [
  {
-  "t": "2026-12-28T04:37:04+00:00",
-  "run": "52225381943",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-28T04:37:04+00:00",
-  "run": "52225381943",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T04:51:46+00:00",
-  "run": "52226454033",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T04:51:46+00:00",
-  "run": "52226454033",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T04:51:46+00:00",
-  "run": "52226454033",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-28T04:51:47+00:00",
-  "run": "52226454033",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T05:00:57+00:00",
-  "run": "52228167811",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T05:00:57+00:00",
-  "run": "52228167811",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T05:00:57+00:00",
-  "run": "52228167811",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-28T05:00:57+00:00",
-  "run": "52228167811",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T05:09:52+00:00",
-  "run": "52229303079",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T05:09:52+00:00",
-  "run": "52229303079",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T05:09:53+00:00",
-  "run": "52229303079",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 56 views in total"
- },
- {
-  "t": "2026-12-28T05:09:53+00:00",
-  "run": "52229303079",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-28T05:09:53+00:00",
-  "run": "52229303079",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2026-12-28T05:18:37+00:00",
   "run": "52230459061",
   "step": "start",
@@ -7870,6 +7765,168 @@
  {
   "t": "2026-12-29T08:48:33+00:00",
   "run": "52484808128",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T08:57:41+00:00",
+  "run": "52486185633",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T08:57:41+00:00",
+  "run": "52486185633",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T08:57:41+00:00",
+  "run": "52486185633",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 57 views in total"
+ },
+ {
+  "t": "2026-12-29T08:57:41+00:00",
+  "run": "52486185633",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-29T08:57:41+00:00",
+  "run": "52486185633",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "bpsc (1,000+)",
+    "হুমায়ুন কবির (200+)",
+    "sta vs hur (200+)",
+    "selima rahman (200+)",
+    "তানজিম সাইয়ারা তটিনী (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T08:57:41+00:00",
+  "run": "52486185633",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (673,736/h)",
+    "$100 Every Second You Survive 6 Stars (199,199/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (82,694/h)",
+    "Minecraft But Your XP = Wealth! (78,561/h)",
+    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (67,448/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T08:57:41+00:00",
+  "run": "52486185633",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "শেখ হাসিনা (2,302)",
+    "কিউবা (989)",
+    "খালেদা জিয়া (848)",
+    "শেখ ফজলুল করিম সেলিম (821)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (765)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T08:57:42+00:00",
+  "run": "52486185633",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "bpsc": 10,
+    "হুমায়ুন কবির": 10,
+    "sta vs hur": 4,
+    "selima rahman": 7,
+    "তানজিম সাইয়ারা তটিনী": 10,
+    "ধূমপান": 10,
+    "bangladesh army": 10,
+    "বিমান": 10,
+    "xabi alonso": 10,
+    "হুমাম কাদের চৌধুরী": 3
+   }
+  }
+ },
+ {
+  "t": "2026-12-29T08:57:47+00:00",
+  "run": "52486185633",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 37 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "Bangladeshi-origin youth wins 1m dirhams at Dubai AI contest - The Financial Express",
+    "Bangladesh Breaking | আজই ফিরছেন হাসিনা! যে কোনও মুহূর্তে পেট্রাপোলে হাসিনা, বাংলাদেশের সব ছবি, সবার আগে | Zee 24 Ghanta Live  \n\nদেখুন Live | https://youtube.com/live/vbsu2puWDz8?feature=share\n\n#SheikhHasina #BangladeshBreaking #BangladeshNews #Zee24Ghanta #Zee24GhantaLive - Facebook",
+    "আরব আমিরাতে লটারি জিতলেন বাংলাদেশি - প্রথম আলো",
+    "ইউটিউবে এক ভিডিও থেকেই ৪৬ কোটি টাকা আয় মিস্টার বিস্টের - The Daily Ittefaq",
+    "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা",
+    "দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন - Ajkalerkhobor"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T08:58:47+00:00",
+  "run": "52486185633",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 3556 tokens in, 741 out"
+ },
+ {
+  "t": "2026-12-29T08:58:47+00:00",
+  "run": "52486185633",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Celebrating top regional digital creators at the Who's Next Influencer Awards\" (score 72, trend: Video | Who's Next 2026 Influencer Awards: Celebrating The Best Creators From East And Northeast India - NDTV)"
+ },
+ {
+  "t": "2026-12-29T08:58:48+00:00",
+  "run": "52486185633",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 0 recent news articles about the topic",
+  "detail": {
+   "headlines": []
+  }
+ },
+ {
+  "t": "2026-12-29T08:58:48+00:00",
+  "run": "52486185633",
+  "step": "research",
+  "level": "warn",
+  "msg": "No recent news found for \"Video | Who's Next 2026 Influencer Awards: Celebrating The Best Creators From East And Northeast India - NDTV\", trying the next idea"
+ },
+ {
+  "t": "2026-12-29T08:58:48+00:00",
+  "run": "52486185633",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "No trend with verifiable facts this hour. Will try again next cycle."
+ },
+ {
+  "t": "2026-12-29T08:58:48+00:00",
+  "run": "52486185633",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"

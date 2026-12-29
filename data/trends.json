@@ -1,25 +1,52 @@
 {
- "time": "2026-12-29T08:12:03+00:00",
- "run": "52478656180",
- "summary": "Entertainment, lifestyle curiosity, and sports queries are capturing high organic interest across Bangladesh today, steering clear of sensitive political cycles. Faceless explainers focusing on viral football intrigue, Bollywood franchise debates, and astonishing real-world oddities present the strongest engagement potential for rapid audience retention.",
+ "time": "2026-12-29T08:58:47+00:00",
+ "run": "52486185633",
+ "summary": "Curated selection of viral achievement stories centered around prominent Bangladeshi content creators, film milestones, and regional digital award winners.",
  "google_trends": [
   {
-   "title": "বিনিয়োগ",
+   "title": "bpsc",
    "searches": 1000,
    "news": [
-    "মুক্ত বাণিজ্য চুক্তি ও বিনিয়োগ বাড়াতে আগ্রহী বাংলাদেশ-ভুটান",
-    "'বাণিজ্য, বিনিয়োগ ও জ্বালানি সহযোগিতা বাড়াতে চায় বাংলাদেশ-ভুটান'"
+    "Special BCS: Govt moves to recruit officers for admin, police cadres; exam to carry 300 marks",
+    "396 recommended for 50th BCS non-cadre jobs"
    ],
-   "started": "2026-12-29T05:00:00+00:00"
+   "started": "2026-12-29T08:10:00+00:00"
   },
   {
-   "title": "sheikh hasina news",
-   "searches": 500,
+   "title": "হুমায়ুন কবির",
+   "searches": 200,
    "news": [
-    "Sheikh Hasina’s foiled homecoming tests India's gamble on Bangladesh",
-    "Hasina’s return bid ends at zero line"
+    "পত্রিকা (২৭শে ডিসেম্বর) : 'ভারতে হাসিনার কর্মকাণ্ডে আবারও বাধাগ্রস্ত হতে পারে তারেকের দিল্লি সফর'",
+    "সীমান্ত থেকে পালিয়ে গেছেন হাসিনা: পররাষ্ট্র প্রতিমন্ত্রী"
    ],
-   "started": "2026-12-29T04:50:00+00:00"
+   "started": "2026-12-29T08:40:00+00:00"
+  },
+  {
+   "title": "sta vs hur",
+   "searches": 200,
+   "news": [
+    "Hobart Hurricanes v Melbourne Stars: match preview",
+    "BBL 2026-27: Match 16, HUR vs STA Match Prediction – Who will win today’s BBL match between Hobart Hurricanes vs Melbourne Stars?"
+   ],
+   "started": "2026-12-29T08:40:00+00:00"
+  },
+  {
+   "title": "selima rahman",
+   "searches": 200,
+   "news": [
+    "BNP Standing Committee member Selima Rahman passes away",
+    "BNP Standing Committee member Selima Rahman dies at 85"
+   ],
+   "started": "2026-12-29T07:00:00+00:00"
+  },
+  {
+   "title": "তানজিম সাইয়ারা তটিনী",
+   "searches": 200,
+   "news": [
+    "ইউটিউবে ভিউয়ের শীর্ষে ১০ নাটক, দর্শকের পছন্দে প্রেম ও পারিবারিক গল্প",
+    "ইউটিউব মাতাচ্ছেন সুনেরাহ, নীহা ও কেয়া পায়েল"
+   ],
+   "started": "2026-12-29T06:10:00+00:00"
   },
   {
    "title": "ধূমপান",
@@ -31,329 +58,262 @@
    "started": "2026-12-29T05:50:00+00:00"
   },
   {
-   "title": "11",
-   "searches": 200,
+   "title": "bangladesh army",
+   "searches": 100,
    "news": [
-    "Mongolia enthrones an 11-year-old boy as its new spiritual leader",
-    "Dalai Lama-recognised 10th Jebtsundamba Khutuktu to be enthroned in Mongolia"
+    "Army officers deployed at Padma, Jamuna bridges get magistracy powers",
+    "Army steps up security at Padma and Jamuna bridges"
    ],
-   "started": "2026-12-29T05:40:00+00:00"
+   "started": "2026-12-29T08:40:00+00:00"
   },
   {
-   "title": "free fire 10th anniversary date",
-   "searches": 200,
+   "title": "বিমান",
+   "searches": 100,
    "news": [
-    "Free Fire Officially Launches Year-Long 10th Anniversary Campaign",
-    "Free Fire Marks 10th Anniversary With A Free Evo Gun For All Players From 1 January"
+    "আকাশে নিজের তৈরি বিমান ওড়ালেন নাগরপুরের রাকিবুল",
+    "নাইজেরিয়ায় বিমান বিধ্বস্তে ইউক্রেনীয় পাইলটসহ নিহত ৪"
    ],
-   "started": "2026-12-29T05:10:00+00:00"
+   "started": "2026-12-29T08:10:00+00:00"
   },
   {
    "title": "xabi alonso",
    "searches": 100,
    "news": [
     "Xabi Alonso, contundente: \"Tiene que pedir perdón\"",
-    "Chelsea buscaría una salida para Wesley Fofana este invierno"
+    "El Chelsea considera la salida de Fofana en enero"
    ],
    "started": "2026-12-29T07:50:00+00:00"
-  },
-  {
-   "title": "selima rahman",
-   "searches": 100,
-   "news": [
-    "BNP Standing Committee member Selima Rahman passes away",
-    "BNP Standing Committee member Selima Rahman dies at 85"
-   ],
-   "started": "2026-12-29T07:00:00+00:00"
-  },
-  {
-   "title": "তানজিম সাইয়ারা তটিনী",
-   "searches": 100,
-   "news": [
-    "ইউটিউবে ভিউয়ের শীর্ষে ১০ নাটক, দর্শকের পছন্দে প্রেম ও পারিবারিক গল্প",
-    "ইউটিউব মাতাচ্ছেন সুনেরাহ, নীহা ও কেয়া পায়েল"
-   ],
-   "started": "2026-12-29T06:10:00+00:00"
   },
   {
    "title": "হুমাম কাদের চৌধুরী",
    "searches": 100,
    "news": [
-    "আওয়ামী লীগ পেলে আগে হাসপাতালে, পরে কারাগারে : হুমাম কাদের চৌধুরী",
-    "আ. লীগকে শায়েস্তা করে নতুন রাজনীতি শুরু করব: হুমাম কাদের চৌধুরী"
+    "আওয়ামী লীগ নেতা-কর্মীদের নিয়ে কঠোর হুঁশিয়ারি হুমাম কাদেরের",
+    "আওয়ামী লীগ পেলে আগে হাসপাতালে, পরে কারাগারে : হুমাম কাদের চৌধুরী"
    ],
    "started": "2026-12-29T05:40:00+00:00"
-  },
-  {
-   "title": "খালেদা জিয়ার মৃত্যুবার্ষিকী",
-   "searches": 100,
-   "news": [
-    "‘অপরাজেয়’ খালেদা জিয়াকে স্মরণ: ‘যারা বিএনপি করেন, তার জীবনী পড়বেন’",
-    "প্রধানমন্ত্রীর সঙ্গে দক্ষিণ এশিয়ার ৫ দেশের মন্ত্রীর সাক্ষাৎ"
-   ],
-   "started": "2026-12-29T05:30:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
    "channel": "Dil Raju",
-   "views": 32898356,
-   "views_per_hour": 684233,
+   "views": 32930902,
+   "views_per_hour": 673736,
    "likes_per_1000_views": 9.7,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 46186322,
-   "views_per_hour": 199799,
+   "views": 46206390,
+   "views_per_hour": 199199,
    "likes_per_1000_views": 8.2,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
    "channel": "Netflix India",
-   "views": 7925251,
-   "views_per_hour": 82844,
-   "likes_per_1000_views": 5.1,
+   "views": 7976846,
+   "views_per_hour": 82694,
+   "likes_per_1000_views": 5.0,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Minecraft But Your XP = Wealth!",
    "channel": "ProBoiz 95",
-   "views": 1458865,
-   "views_per_hour": 77734,
-   "likes_per_1000_views": 27.9,
+   "views": 1537027,
+   "views_per_hour": 78561,
+   "likes_per_1000_views": 27.5,
    "comments_per_1000_views": 2.4
   },
   {
    "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
    "channel": "T-Series",
-   "views": 4826999,
-   "views_per_hour": 67317,
+   "views": 4890191,
+   "views_per_hour": 67448,
    "likes_per_1000_views": 7.7,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 16723629,
-   "views_per_hour": 63136,
+   "views": 16727413,
+   "views_per_hour": 62960,
    "likes_per_1000_views": 14.5,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 3868050,
-   "views_per_hour": 33881,
+   "views": 3885534,
+   "views_per_hour": 33798,
    "likes_per_1000_views": 5.4,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 6971878,
-   "views_per_hour": 16475,
+   "views": 7002242,
+   "views_per_hour": 16516,
    "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 2266840,
-   "views_per_hour": 16289,
+   "views": 2269462,
+   "views_per_hour": 16214,
    "likes_per_1000_views": 7.8,
    "comments_per_1000_views": 0.5
   },
   {
    "title": "Official Trailer | Pran Shokhia | Farhan Ahmed Jovan | Tasnia Farin | MM Kamal Raz |  YT Film 2027",
    "channel": "CINEMAWALA",
-   "views": 358983,
-   "views_per_hour": 15502,
-   "likes_per_1000_views": 13.5,
+   "views": 366727,
+   "views_per_hour": 15309,
+   "likes_per_1000_views": 13.3,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে কী করলো! 😂 জ্যাক তো অবাক হয়ে গেল | Indian Theft Auto Simulator Gameplay",
    "channel": "Xtreme PG",
-   "views": 1068164,
-   "views_per_hour": 14403,
+   "views": 1080855,
+   "views_per_hour": 14419,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 1416715,
-   "views_per_hour": 11393,
+   "views": 1422879,
+   "views_per_hour": 11370,
    "likes_per_1000_views": 2.8,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 2061441,
-   "views_per_hour": 10562,
+   "views": 2069915,
+   "views_per_hour": 10563,
    "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Until Love Ends - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 920004,
-   "views_per_hour": 10337,
+   "views": 936331,
+   "views_per_hour": 10427,
    "likes_per_1000_views": 3.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Nazar Lagi (Trending Version)",
    "channel": "Asees Kaur - Topic",
-   "views": 2918113,
-   "views_per_hour": 8174,
+   "views": 2933680,
+   "views_per_hour": 8199,
    "likes_per_1000_views": 5.9,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Never Trust SUZY | Suzy Says Horror Game",
    "channel": "Sokher Gamer",
-   "views": 799596,
-   "views_per_hour": 8024,
+   "views": 806623,
+   "views_per_hour": 8030,
    "likes_per_1000_views": 6.4,
    "comments_per_1000_views": 1.2
   },
   {
    "title": "DON’T SLIP, Don’t Fall - ROBLOX",
    "channel": "Sokher Gamer Pro",
-   "views": 584787,
-   "views_per_hour": 7679,
+   "views": 590019,
+   "views_per_hour": 7668,
    "likes_per_1000_views": 5.5,
    "comments_per_1000_views": 0.4
   },
   {
    "title": "সেরু ভাইয়ের ছেলেকে পুলিশ জেলখানায় ভরে দিল 🦁🚔 Sheru Bhai Life Simulator Gameplay ",
    "channel": "PRO BUBAI ",
-   "views": 2300333,
-   "views_per_hour": 7467,
+   "views": 2304894,
+   "views_per_hour": 7462,
    "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে এমন কান্ড ঘটালো 😂 জ্যাক তো অবাক! Indian Theft auto simulator gameplay",
    "channel": "BG Real Gamer ",
-   "views": 1962785,
-   "views_per_hour": 6249,
+   "views": 1968476,
+   "views_per_hour": 6251,
    "likes_per_1000_views": 3.2,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "ভাগ্য যিনি লিখিয়াছেন আজব কারিগর😭 | বিশ্ব রেকর্ড করা দুঃখের গান😭 | Joynal Zain",
    "channel": "Joynal Zain",
-   "views": 1525268,
-   "views_per_hour": 6222,
+   "views": 1528298,
+   "views_per_hour": 6214,
    "likes_per_1000_views": 4.6,
    "comments_per_1000_views": 0.1
   }
  ],
  "candidates": [
   {
-   "trend": "xabi alonso",
-   "topic": "Xabi Alonso's managerial tactical revolution and European transfer buzz",
-   "angle": "Can Xabi Alonso recreate his legendary unbeaten tactical blueprint at another elite European giant? A rapid 30-second breakdown of why top European clubs are desperate to sign him.",
+   "trend": "Salahuddin Sumon wins Channel i Best Travel Vlog Award - Daily Sun",
+   "topic": "Salahuddin Sumon winning the Channel i Best Travel Vlog Award",
+   "angle": "Explore how beloved travel vlogger Salahuddin Sumon turned raw storytelling across remote locations into mainstream critical recognition.",
+   "query": "Salahuddin Sumon Channel i Best Travel Vlog Award",
+   "kind": "achievement",
    "best_format": "short",
-   "score": 92,
-   "audience": "Bangladeshi football fans and European club followers (estimated 500k+ active viewers).",
-   "signals": "Trending in BD Google Trends with heavy local searches for his gameplay tactics and tactical formations.",
-   "why": "Football topics consistently deliver our channel's highest retention and viewer engagement.",
+   "score": 88,
+   "audience": "Travel enthusiasts, lifestyle vlog followers, and aspiring digital creators in Bangladesh",
+   "why": "Salahuddin Sumon is widely respected among Bangladeshi youth, and celebrating his mainstream media recognition offers great inspirational value.",
    "risk": "low",
+   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
-   "topic": "Golmaal franchise longevity and the modern Bollywood comedy debate",
-   "angle": "Is Golmaal Bollywood's most consistent comedy franchise, or has slapstick humor run its course? A comparison between Ajay Devgn's iconic comedy series and modern Bollywood comedy hits, ending with a poll for the audience.",
+   "trend": "Top Bangladeshi film songs of 2026 on YouTube led by ‘Bilet Raja’ - Daily Observer",
+   "topic": "Top Bangladeshi film music chart dominance on YouTube led by 'Bilet Raja'",
+   "angle": "Countdown of the most played Bangladeshi film songs on YouTube and why the catchy track 'Bilet Raja' broke viewership benchmarks.",
+   "query": "Top Bangladeshi film songs YouTube Bilet Raja",
+   "kind": "achievement",
    "best_format": "short",
-   "score": 100,
-   "audience": "Bollywood movie enthusiasts and comedy cinema lovers across Bangladesh and West Bengal.",
-   "signals": "Over 16 million views on YouTube trending with 63,000 views per hour and high engagement (14.5 likes per 1k views).",
-   "why": "Bollywood franchise debate angles drive intense comment section disputes and strong subscriber conversion.",
+   "score": 84,
+   "audience": "Music fans, cinema buffs, and youth streaming audiences",
+   "why": "Music rankings and YouTube streaming numbers always generate strong engagement and debates on favorite songs.",
    "risk": "low",
+   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "বাইক অ্যাম্বুলেন্স দাদা",
-   "topic": "The inspiring real-life story of Karimul Haque (Bike Ambulance Dada)",
-   "angle": "How a humble tea-garden worker fitted a stretcher onto a motorcycle and personally saved over 5,000 lives across remote villages when regular ambulances refused to go.",
-   "best_format": "short",
-   "score": 85,
-   "audience": "General Bangladeshi curious viewers who love inspirational human oddities and real hero stories.",
-   "signals": "Sudden organic spike on Bangla Wikipedia with hundreds of readers seeking details about this living legend.",
-   "why": "Strange-but-true human triumph stories rank among our top view-generators and have zero copyright friction.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "তানজিম সাইয়ারা তটিনী",
-   "topic": "The meteoric rise of Tanjim Saiyara Totini in Bangladeshi Natok",
-   "angle": "From student to television sensation in record time: Is Totini becoming the next Mehazabien Chowdhury of Bangladeshi OTT and TV drama? An objective look at her YouTube view records.",
-   "best_format": "short",
-   "score": 82,
-   "audience": "Bangladeshi drama lovers, youth, and digital entertainment fans.",
-   "signals": "Surging on Google Trends BD alongside top YouTube search queries for her romantic and emotional drama roles.",
-   "why": "Local entertainment debates spark lively discussions in the comments while satisfying high search volume.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "কিউবা",
-   "topic": "The strange car time-capsule of Cuba",
-   "angle": "Why are 1950s American vintage cars still the primary vehicles on Cuba's streets today? The bizarre mechanical secrets of how locals keep 70-year-old cars running with makeshift parts.",
-   "best_format": "short",
-   "score": 79,
-   "audience": "Curiosity seekers, travel lovers, and history/auto buffs in Bangladesh.",
-   "signals": "Ranked #2 on trending Bangla Wikipedia non-political reads yesterday with nearly 1,000 views.",
-   "why": "Visual oddity shorts about unusual world traditions trigger excellent 15-second completion rates.",
-   "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "ঘোড়া",
-   "topic": "Astonishing biological facts about horses",
-   "angle": "Why can horses never throw up, and how do their legs lock mechanically so they can sleep standing upright without falling? 3 shocking anatomical facts in 30 seconds.",
+   "trend": "‘Moyna’ bags award at Italian indy film fest - New Age BD",
+   "topic": "Bangladeshi film 'Moyna' winning an award at an Italian independent film festival",
+   "angle": "How an independent Bangladeshi movie captivated European audiences and took home a prestigious international award in Italy.",
+   "query": "Moyna movie award Italian indy film fest",
+   "kind": "achievement",
    "best_format": "short",
    "score": 76,
-   "audience": "General curious audience, students, and animal lovers across BD.",
-   "signals": "Surfaced among top organic Bangla Wikipedia educational topics yesterday.",
-   "why": "Bite-sized animal trivia with extreme visual hooks generates family-friendly virality on Facebook and YouTube Shorts.",
+   "audience": "Independent cinema fans, cultural enthusiasts, and aspiring filmmakers",
+   "why": "International recognition of local art creates national pride and sparks curiosity about the film's concept.",
    "risk": "low",
+   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "ধূমপান",
-   "topic": "The human body's miraculous recovery timeline after quitting smoking",
-   "angle": "What exactly happens to the lungs within 20 minutes, 48 hours, and 1 year after taking the last puff? The incredible biological reset science explained simply.",
+   "trend": "Video | Who's Next 2026 Influencer Awards: Celebrating The Best Creators From East And Northeast India - NDTV",
+   "topic": "Celebrating top regional digital creators at the Who's Next Influencer Awards",
+   "angle": "Spotlighting how regional digital creators and Bengali influencers are capturing national attention and winning big at creator summits.",
+   "query": "Whos Next Influencer Awards East India creators",
+   "kind": "achievement",
    "best_format": "short",
-   "score": 73,
-   "audience": "Young adults, health-conscious viewers, and youth in Bangladesh.",
-   "signals": "Rising in BD Google Trends and dominant YouTube queries regarding health impact and habit cessation.",
-   "why": "Positive scientific curiosity framing provides massive shareability on Facebook Reels without medical controversy.",
+   "score": 72,
+   "audience": "Social media users, digital marketing followers, and creator economy watchers",
+   "why": "Creator award ceremonies and recognitions consistently attract viewership from digital natives keen on internet culture.",
    "risk": "low",
-   "from_trends": true
-  },
-  {
-   "trend": "free fire 10th anniversary date",
-   "topic": "Free Fire's decade milestone and digital gaming phenomenon",
-   "angle": "How an ordinary mobile battle royale became a billion-dollar cultural phenomenon among South Asian youth for 10 straight years, and why 2027 anniversary events are breaking servers.",
-   "best_format": "short",
-   "score": 27,
-   "audience": "Bangladeshi mobile gamers, teenagers, and esports followers.",
-   "signals": "Featured in Google Trends BD with active YouTube search queries tracking official anniversary dates and rewards.",
-   "why": "Captures direct search intent from the massive youth demographic in Bangladesh seeking concise answers.",
-   "risk": "low",
+   "creator": true,
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "The inspiring real-life story of Karimul Haque (Bike Ambulance Dada)"
+ "chosen": null
 }
