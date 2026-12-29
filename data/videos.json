@@ -26234,15 +26234,19 @@
   },
   "posted": "2026-12-29T10:01:03+00:00",
   "stats": {
-   "yt_views": 0,
+   "yt_views": 3,
    "yt_likes": 0,
-   "yt_comments": 0,
-   "total_views": 0,
-   "checked": "2026-12-29T10:01:03+00:00",
+   "yt_comments": 1,
+   "total_views": 3,
+   "checked": "2026-12-29T13:07:36+00:00",
    "history": [
     [
      "2026-12-29T10:01:03+00:00",
      0
+    ],
+    [
+     "2026-12-29T13:07:36+00:00",
+     3
     ]
    ]
   }
@@ -26392,7 +26396,26 @@
   "asset": "20261229-1202-0b3f.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261229-1202-0b3f.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261229-1202-0b3f_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-29T13:00:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-29T13:00:00+00:00",
+  "yt_id": "SvFfpsNPqFY",
+  "related": {
+   "title": "নাহিদ রানা বোলিং গতির আসল রহস্য কী? 😱",
+   "yt_id": "15Nnpm-Hif0"
+  },
+  "posted": "2026-12-29T13:07:36+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-29T13:07:36+00:00",
+   "history": [
+    [
+     "2026-12-29T13:07:36+00:00",
+     0
+    ]
+   ]
+  }
  }
 }

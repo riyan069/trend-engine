@@ -1,82 +1,5 @@
 [
  {
-  "t": "2026-12-28T10:17:13+00:00",
-  "run": "52274069218",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 3 recent videos: 1,095 views in total"
- },
- {
-  "t": "2026-12-28T10:17:13+00:00",
-  "run": "52274069218",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-28T10:17:13+00:00",
-  "run": "52274069218",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T10:26:14+00:00",
-  "run": "52275475277",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T10:26:14+00:00",
-  "run": "52275475277",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T10:26:15+00:00",
-  "run": "52275475277",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-28T10:26:15+00:00",
-  "run": "52275475277",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "বাংলাদেশ (20,000+)",
-    "david bedingham (2,000+)",
-    "brisbane heat vs adelaide strikers (1,000+)",
-    "cuba (1,000+)",
-    "temba bavuma (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T10:26:15+00:00",
-  "run": "52275475277",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (760,279/h)",
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (450,843/h)",
-    "$100 Every Second You Survive 6 Stars (217,102/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (86,066/h)",
-    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (69,274/h)"
-   ]
-  }
- },
- {
   "t": "2026-12-28T10:26:16+00:00",
   "run": "52275475277",
   "step": "trends",
@@ -8030,6 +7953,62 @@
  {
   "t": "2026-12-29T12:58:37+00:00",
   "run": "52525537120",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T13:07:24+00:00",
+  "run": "52527064470",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T13:07:24+00:00",
+  "run": "52527064470",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T13:07:29+00:00",
+  "run": "52527064470",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/SvFfpsNPqFY (public)"
+ },
+ {
+  "t": "2026-12-29T13:07:35+00:00",
+  "run": "52527064470",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'sports'"
+ },
+ {
+  "t": "2026-12-29T13:07:36+00:00",
+  "run": "52527064470",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-29T13:07:36+00:00",
+  "run": "52527064470",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 3 views in total"
+ },
+ {
+  "t": "2026-12-29T13:07:36+00:00",
+  "run": "52527064470",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-29T13:07:36+00:00",
+  "run": "52527064470",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
