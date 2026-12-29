@@ -1,53 +1,5 @@
 [
  {
-  "t": "2026-12-28T14:56:42+00:00",
-  "run": "52319372671",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 3813 tokens in, 66 out"
- },
- {
-  "t": "2026-12-28T14:56:42+00:00",
-  "run": "52319372671",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 4 of 4 scenes have clips that really fit (64 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 213
-   },
-   "approved": {
-    "0": [
-     "pb189845"
-    ],
-    "1": [
-     "pb189845"
-    ],
-    "2": [
-     "pb8140",
-     "pb141074"
-    ],
-    "3": [
-     "pb189845"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-28T14:57:45+00:00",
-  "run": "52319372671",
-  "step": "images",
-  "level": "warn",
-  "msg": "Wikimedia is busy, skipped photo File:Asitha Fernando vs Babar Azam, Colombo 2023 (cropped).jpg"
- },
- {
-  "t": "2026-12-28T14:57:49+00:00",
-  "run": "52319372671",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 4/4 ready (20s so far, 1 video clips, 3 real photos, 0 AI pictures)"
- },
- {
   "t": "2026-12-28T14:57:55+00:00",
   "run": "52319372671",
   "step": "render",
@@ -7878,6 +7830,34 @@
  {
   "t": "2026-12-29T18:51:42+00:00",
   "run": "52589990984",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T19:01:15+00:00",
+  "run": "52591514099",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T19:01:15+00:00",
+  "run": "52591514099",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T19:01:16+00:00",
+  "run": "52591514099",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-29T19:01:16+00:00",
+  "run": "52591514099",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
