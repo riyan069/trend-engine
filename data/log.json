@@ -1,283 +1,5 @@
 [
  {
-  "t": "2026-12-28T07:15:11+00:00",
-  "run": "52246089775",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T07:15:11+00:00",
-  "run": "52246089775",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 3 recent videos: 1,092 views in total"
- },
- {
-  "t": "2026-12-28T07:15:11+00:00",
-  "run": "52246089775",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-28T07:15:11+00:00",
-  "run": "52246089775",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T07:23:56+00:00",
-  "run": "52247351939",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T07:23:56+00:00",
-  "run": "52247351939",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T07:23:56+00:00",
-  "run": "52247351939",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-28T07:23:56+00:00",
-  "run": "52247351939",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T07:32:42+00:00",
-  "run": "52248629505",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T07:32:42+00:00",
-  "run": "52248629505",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T07:32:43+00:00",
-  "run": "52248629505",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-28T07:32:43+00:00",
-  "run": "52248629505",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T07:47:14+00:00",
-  "run": "52249883646",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T07:47:14+00:00",
-  "run": "52249883646",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T07:47:15+00:00",
-  "run": "52249883646",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 167 views in total"
- },
- {
-  "t": "2026-12-28T07:47:15+00:00",
-  "run": "52249883646",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-28T07:47:15+00:00",
-  "run": "52249883646",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T07:56:42+00:00",
-  "run": "52252016167",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T07:56:42+00:00",
-  "run": "52252016167",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T07:56:42+00:00",
-  "run": "52252016167",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-28T07:56:42+00:00",
-  "run": "52252016167",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T08:05:25+00:00",
-  "run": "52253268132",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T08:05:25+00:00",
-  "run": "52253268132",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T08:11:27+00:00",
-  "run": "52253268132",
-  "step": "playbook",
-  "level": "warn",
-  "msg": "Gemini took too long (ReadTimeout), trying again"
- },
- {
-  "t": "2026-12-28T08:11:38+00:00",
-  "run": "52253268132",
-  "step": "playbook",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T08:18:18+00:00",
-  "run": "52253268132",
-  "step": "playbook",
-  "level": "warn",
-  "msg": "Gemini took too long (ReadTimeout), trying again"
- },
- {
-  "t": "2026-12-28T08:18:31+00:00",
-  "run": "52253268132",
-  "step": "playbook",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 8758 tokens in, 680 out"
- },
- {
-  "t": "2026-12-28T08:18:31+00:00",
-  "run": "52253268132",
-  "step": "learn",
-  "level": "info",
-  "msg": "Studied 75 viral videos: Viral short-form content in the region is heavily dominated by high-energy pop culture moments, relatable everyday humor, and dramatic hooks driven by curiosity or shock value. Successful faceless vid",
-  "detail": {
-   "gap": "Our videos rely on straightforward informational phrasing, whereas viral videos master high-urgency emotional packaging, dramatic hooks, and trending pop-culture angles."
-  }
- },
- {
-  "t": "2026-12-28T08:18:31+00:00",
-  "run": "52253268132",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-28T08:18:32+00:00",
-  "run": "52253268132",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "পেট্রোপোল (2,000+)",
-    "আয়কর (1,000+)",
-    "cuba (500+)",
-    "awami league (500+)",
-    "12 (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T08:18:32+00:00",
-  "run": "52253268132",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (707,879/h)",
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (453,563/h)",
-    "$100 Every Second You Survive 6 Stars (219,045/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (85,527/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (68,909/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T08:18:32+00:00",
-  "run": "52253268132",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "শেখ হাসিনা (1,098)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (796)",
-    "বুলু ফিল্ম (728)",
-    "আ. স. ম. আবদুর রব (688)",
-    "পরীমনি (645)"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T08:18:33+00:00",
-  "run": "52253268132",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "পেট্রোপোল": 6,
-    "আয়কর": 10,
-    "cuba": 10,
-    "awami league": 10,
-    "12": 10,
-    "ispr": 10,
-    "al jazeera": 10,
-    "reuters": 10,
-    "polymarket": 10,
-    "somoy tv": 10
-   }
-  }
- },
- {
   "t": "2026-12-28T08:18:35+00:00",
   "run": "52253268132",
   "step": "analyse",
@@ -8065,6 +7787,335 @@
  {
   "t": "2026-12-29T10:10:01+00:00",
   "run": "52497966014",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T10:20:17+00:00",
+  "run": "52499457386",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T10:20:17+00:00",
+  "run": "52499457386",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T10:20:18+00:00",
+  "run": "52499457386",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 955 views in total"
+ },
+ {
+  "t": "2026-12-29T10:20:18+00:00",
+  "run": "52499457386",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-29T10:20:18+00:00",
+  "run": "52499457386",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "হুমায়ুন কবির (1,000+)",
+    "bpsc (1,000+)",
+    "selima rahman (500+)",
+    "jamie smith (200+)",
+    "bangladesh army (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T10:20:18+00:00",
+  "run": "52499457386",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (656,540/h)",
+    "$100 Every Second You Survive 6 Stars (198,206/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (82,402/h)",
+    "Minecraft But Your XP = Wealth! (82,269/h)",
+    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (67,609/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T10:20:19+00:00",
+  "run": "52499457386",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "শেখ হাসিনা (2,302)",
+    "কিউবা (989)",
+    "খালেদা জিয়া (848)",
+    "শেখ ফজলুল করিম সেলিম (821)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (765)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T10:20:20+00:00",
+  "run": "52499457386",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "হুমায়ুন কবির": 10,
+    "bpsc": 10,
+    "selima rahman": 8,
+    "jamie smith": 10,
+    "bangladesh army": 10,
+    "sta vs hur": 4,
+    "বিমান": 10,
+    "xabi alonso": 10,
+    "fortune vs seven rings scorecard": 4,
+    "kagiso rabada": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-29T10:22:30+00:00",
+  "run": "52499457386",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T10:22:58+00:00",
+  "run": "52499457386",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T10:25:27+00:00",
+  "run": "52499457386",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7582 tokens in, 1858 out"
+ },
+ {
+  "t": "2026-12-29T10:25:27+00:00",
+  "run": "52499457386",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"সালমান খানের নতুন মেগা প্রজেক্ট 'Monster' এবং প্যান-ইন্ডিয়া কামব্যাক\" (score 100, trend: Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju)"
+ },
+ {
+  "t": "2026-12-29T10:25:28+00:00",
+  "run": "52499457386",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 13 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Monster title glimpse: Salman Khan is a ruthless killing machine in Vamshi Paidipally film - The Indian Express",
+    "‘Monster’: Salman Khan’s next with Vamshi Paidipally gets a title and first look; release date out - The Hindu",
+    "‘Monster’ Title Glimpse: Salman Khan Is The Punisher In Vamshi Paidipally’s Action Thriller - The Hollywood Reporter India",
+    "Salman Khan turns ruthless in Monster first look; Nayanthara, Ronit Roy join Vamshi Paidipally's directori - The Economic Times",
+    "Salman Khan Turns 61: Makers Introduces His Monster Avatar In Explosive Title Glimpse - iDiva"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T10:25:28+00:00",
+  "run": "52499457386",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"সালমান খানের নতুন মেগা প্রজেক্ট 'Monster' এবং প্যান-ইন্ডিয়া কামব্যাক\" for a short video (score 100)",
+  "detail": {
+   "why": "সালমান খানের যেকোনো নতুন প্যান-ইন্ডিয়ান অ্যাকশন সিনেমা বাংলাদেশী দর্শকদের মধ্যে তীব্র বিতর্ক ও উচ্চ কমেন্ট এনগেজমেন্ট তৈরি করে।",
+   "audience": "বলিউড ও অ্যাকশন সিনেমা প্রেমী বাংলাদেশী তরুণ দর্শক (বিশাল অডিয়েন্স)"
+  }
+ },
+ {
+  "t": "2026-12-29T10:25:28+00:00",
+  "run": "52499457386",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Monster title glimpse: Salman Khan is a ruthless killing machine in Vamshi Paidipally film - The Indian Express (The Indian Express, Sun, 27 Dec 2026)\n- ‘Monster’: Salman Khan’s next with Vamshi Paidipally gets a title and first look; release date out - The Hindu (The Hindu, Sun, 27 Dec 2026)\n- ‘Monster’ Title Glimpse: Salman Khan Is The Punisher In Vamshi Paidipally’s Action Thriller - The Hollywood Reporter India (The Hollywood Reporter India, Mon, 28 Dec 2026)\n- Salman Khan turns ruthless in Monster first look; Nayanthara, Ronit Roy join Vamshi Paidipally's directori - The Economic Times (The Economic Times, Sun, 27 Dec 2026)\n- Salman Khan Turns 61: Makers Introduces His Monster Avatar In Explosive Title Gli"
+  }
+ },
+ {
+  "t": "2026-12-29T10:25:46+00:00",
+  "run": "52499457386",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4604 tokens in, 1338 out"
+ },
+ {
+  "t": "2026-12-29T10:25:46+00:00",
+  "run": "52499457386",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Monster সিনেমায় Salman Khan: ইতিহাস নাকি ব্যর্থতা?"
+  }
+ },
+ {
+  "t": "2026-12-29T10:26:56+00:00",
+  "run": "52499457386",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-29T10:27:02+00:00",
+  "run": "52499457386",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-29T10:27:07+00:00",
+  "run": "52499457386",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T10:27:29+00:00",
+  "run": "52499457386",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T10:28:09+00:00",
+  "run": "52499457386",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T10:28:10+00:00",
+  "run": "52499457386",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4592 tokens in, 153 out"
+ },
+ {
+  "t": "2026-12-29T10:28:10+00:00",
+  "run": "52499457386",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 370
+   },
+   "approved": {
+    "0": [
+     "pb161887",
+     "pb21531",
+     "pb3742"
+    ],
+    "1": [
+     "pb2394",
+     "pb649",
+     "pb5130",
+     "pb133175"
+    ],
+    "2": [
+     "pb320",
+     "pb5129",
+     "pb1823"
+    ],
+    "3": [
+     "pb120660",
+     "pb1360",
+     "pb174003",
+     "pb134872"
+    ],
+    "4": [
+     "pb284254",
+     "pb1275",
+     "pb1630",
+     "pb11832"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-29T10:28:41+00:00",
+  "run": "52499457386",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:Arbaaz-Salman-Sohail.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-29T10:30:00+00:00",
+  "run": "52499457386",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:Arbaaz-Salman-Sohail.jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-29T10:30:30+00:00",
+  "run": "52499457386",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:Salman's Being Human show at HDIL India Couture Week 2010 (1).jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
+ },
+ {
+  "t": "2026-12-29T10:30:59+00:00",
+  "run": "52499457386",
+  "step": "images",
+  "level": "warn",
+  "msg": "Could not download File:Salman’s Ponytail Fever At 10 Ka Dum.jpg: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discus"
+ },
+ {
+  "t": "2026-12-29T10:31:02+00:00",
+  "run": "52499457386",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (33s so far, 3 video clips, 2 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-29T10:31:14+00:00",
+  "run": "52499457386",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 32.8s"
+ },
+ {
+  "t": "2026-12-29T10:31:14+00:00",
+  "run": "52499457386",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 33 seconds, 6.0 MB"
+ },
+ {
+  "t": "2026-12-29T10:31:17+00:00",
+  "run": "52499457386",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-29T11:30:00+00:00"
+ },
+ {
+  "t": "2026-12-29T10:31:17+00:00",
+  "run": "52499457386",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
