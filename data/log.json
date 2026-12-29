@@ -1,84 +1,5 @@
 [
  {
-  "t": "2026-12-28T13:23:53+00:00",
-  "run": "52304052699",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-28T13:23:53+00:00",
-  "run": "52304052699",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "শফিকুল আলম (20,000+)",
-    "কেন্দ্রীয় কার্যালয়,বাংলাদেশ আওয়ামী লীগ (5,000+)",
-    "brisbane heat vs adelaide strikers standings (2,000+)",
-    "শিক্ষাপ্রতিষ্ঠান (2,000+)",
-    "আসিফ মাহমুদ (2,000+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T13:23:53+00:00",
-  "run": "52304052699",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (977,714/h)",
-    "$100 Every Second You Survive 6 Stars (214,486/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (86,383/h)",
-    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (71,177/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (67,590/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T13:23:53+00:00",
-  "run": "52304052699",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "শেখ হাসিনা (1,098)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (796)",
-    "বুলু ফিল্ম (728)",
-    "আ. স. ম. আবদুর রব (688)",
-    "পরীমনি (645)"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T13:23:54+00:00",
-  "run": "52304052699",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "শফিকুল আলম": 10,
-    "কেন্দ্রীয় কার্যালয়,বাংলাদেশ আওয়ামী লীগ": 3,
-    "brisbane heat vs adelaide strikers standings": 2,
-    "শিক্ষাপ্রতিষ্ঠান": 8,
-    "আসিফ মাহমুদ": 10,
-    "brisbane heat vs adelaide strikers": 10,
-    "গৃহবন্দি": 10,
-    "বাংলাদেশ সিভিল সার্ভিস": 10,
-    "বিনোদন": 10,
-    "কিউবা": 10
-   }
-  }
- },
- {
   "t": "2026-12-28T13:23:56+00:00",
   "run": "52304052699",
   "step": "research",
@@ -8061,6 +7982,56 @@
  {
   "t": "2026-12-29T15:25:25+00:00",
   "run": "52551922705",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T15:34:20+00:00",
+  "run": "52553583642",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T15:34:20+00:00",
+  "run": "52553583642",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T15:34:21+00:00",
+  "run": "52553583642",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 83 videos, 22211 views, 34 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 20247,
+    "YouTube search": 934,
+    "subscribers": 464,
+    "channel page": 380,
+    "suggested videos": 116,
+    "other YouTube pages": 40,
+    "links outside YouTube": 9,
+    "hashtag pages": 5,
+    "notifications": 3,
+    "direct or unknown": 2,
+    "playlists": 2
+   }
+  }
+ },
+ {
+  "t": "2026-12-29T15:34:21+00:00",
+  "run": "52553583642",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-29T15:34:21+00:00",
+  "run": "52553583642",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
