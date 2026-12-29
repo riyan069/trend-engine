@@ -1,57 +1,5 @@
 [
  {
-  "t": "2026-12-28T14:53:21+00:00",
-  "run": "52319372671",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Babar Azam Century and Record Breaking Run\" for a short video (score 85)",
-  "detail": {
-   "why": "Star batsman records always attract massive engagement and passionate comments from cricket-loving youth.",
-   "audience": "Subcontinent cricket fans and sports statistics followers (approx. 400k-800k viewers)"
-  }
- },
- {
-  "t": "2026-12-28T14:53:21+00:00",
-  "run": "52319372671",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- সেঞ্চুরি খরা কাটালেন বাবর - bdnews24.com (bdnews24.com, Mon, 28 Dec 2026): সেঞ্চুরি খরা কাটালেন বাবর &nbsp;&nbsp; bdnews24.com\n- বছর শেষে এসে সেঞ্চুরির দেখা পেলেন বাবর আজম - দেশ রূপান্তর (দেশ রূপান্তর, Mon, 28 Dec 2026)\n- ১৩ মাসের অপেক্ষার অবসান, অবশেষে বাবরের ব্যাটে সেঞ্চুরি - Jagonews24 (Jagonews24, Mon, 28 Dec 2026)\n- বাবর আজম-শাহিনদের পা‌রিশ্রমিক বাড়াতে পিএসএলে নতুন পরিকল্পনা পিসিবির - AmaderShomoy.com (AmaderShomoy.com, Mon, 28 Dec 2026)\n- শেষলগ্নে এসে বছরের প্রথম লিস্ট-এ সেঞ্চুরি, সৌরভ-জয়সূর্যকে টপকালেন বাবর - ETV Bharat (ETV Bharat, Mon, 28 Dec 2026)\n- বাবর আজমের টি-টোয়েন্টি রেকর্ড ভাঙলেন শ্রেয়াস আইয়ার, এক বছরে সর্বোচ্চ রান - dbcnews.tv (dbcnews.tv, Sun, 27 Dec 2026)\n- Shreyas Iyer Breaks Babar Azam "
-  }
- },
- {
-  "t": "2026-12-28T14:53:21+00:00",
-  "run": "52319372671",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "বাবর আজম",
-    "বাবর আজম আজহারী",
-    "বাবর আজম ব্যাটিং",
-    "বাবর আজমের ওয়াজ",
-    "বাবর আজম ওয়াজ",
-    "বাবর আজমের গান",
-    "বাবর আজমের খেলা",
-    "বাবর আজম আজহারী ওয়াজ",
-    "বাবর আজম আজহারী চুনতি",
-    "বাবর আজম গান",
-    "babar azam century test",
-    "babar azam batting century",
-    "babar azam world record"
-   ]
-  }
- },
- {
-  "t": "2026-12-28T14:53:21+00:00",
-  "run": "52319372671",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-28T14:53:41+00:00",
   "run": "52319372671",
   "step": "script",
@@ -7905,6 +7853,34 @@
  {
   "t": "2026-12-29T18:24:52+00:00",
   "run": "52585157206",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T18:33:44+00:00",
+  "run": "52586754789",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T18:33:44+00:00",
+  "run": "52586754789",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T18:33:44+00:00",
+  "run": "52586754789",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-29T18:33:45+00:00",
+  "run": "52586754789",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
