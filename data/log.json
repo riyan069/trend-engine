@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-27T22:45:48+00:00",
-  "run": "52183195004",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T22:45:48+00:00",
-  "run": "52183195004",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T22:45:48+00:00",
-  "run": "52183195004",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-27T22:45:48+00:00",
-  "run": "52183195004",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-27T22:54:59+00:00",
-  "run": "52184200635",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-27T22:54:59+00:00",
-  "run": "52184200635",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-27T22:54:59+00:00",
-  "run": "52184200635",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
   "t": "2026-12-27T22:54:59+00:00",
   "run": "52184200635",
   "step": "end",
@@ -7744,6 +7695,70 @@
  {
   "t": "2026-12-29T02:49:35+00:00",
   "run": "52435965071",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T03:25:04+00:00",
+  "run": "52437156532",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T03:25:04+00:00",
+  "run": "52437156532",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T03:25:05+00:00",
+  "run": "52437156532",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 38 recent videos: 10,394 views in total"
+ },
+ {
+  "t": "2026-12-29T03:25:05+00:00",
+  "run": "52437156532",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 83 videos, 22211 views, 34 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 20258,
+    "YouTube search": 932,
+    "subscribers": 464,
+    "channel page": 380,
+    "suggested videos": 116,
+    "other YouTube pages": 40,
+    "links outside YouTube": 9,
+    "hashtag pages": 5,
+    "notifications": 3,
+    "direct or unknown": 2,
+    "playlists": 2
+   }
+  }
+ },
+ {
+  "t": "2026-12-29T03:25:06+00:00",
+  "run": "52437156532",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (2 on recent videos)"
+ },
+ {
+  "t": "2026-12-29T03:25:06+00:00",
+  "run": "52437156532",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-29T03:25:06+00:00",
+  "run": "52437156532",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
