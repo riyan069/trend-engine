@@ -1,47 +1,56 @@
 {
- "time": "2026-12-29T13:35:46+00:00",
- "run": "52531888355",
- "summary": "Selected top fresh viral topics covering major creator achievements, travel vlogging awards, and inspiring youth stories from the latest headlines, filtering out politics, crime, and already covered trends.",
+ "time": "2026-12-29T14:54:12+00:00",
+ "run": "52545753354",
+ "summary": "Digital interest in Bangladesh is currently concentrated on tech gadget launches, cinematic updates, and sports updates like cricket and football. Leveraging high-engagement search terms and debate formats will maximize our channel's reach among local youth.",
  "google_trends": [
   {
-   "title": "melbourne stars vs hobart hurricanes standings",
-   "searches": 5000,
-   "news": [
-    "Spoors, Wright and Rogers: Unsung Stars shoot past 'Canes",
-    "Big Bash Tips Matches 17 and 18: Don't duck Donald return to form"
-   ],
-   "started": "2026-12-29T11:50:00+00:00"
-  },
-  {
    "title": "ব্যাংক",
-   "searches": 1000,
+   "searches": 2000,
    "news": [
-    "টানা তিন দিন ব্যাংকের লেনদেন বন্ধ",
-    "বৃহস্পতিবার ব্যাংকে সব ধরনের লেনদেন বন্ধ"
+    "ব্যাংকের খেলাপি ঋণ কমাতে নিয়ম শিথিল করল কেন্দ্রীয় ব্যাংক",
+    "রমজানে বাজার নিয়ন্ত্রণে ১০ তদারকি দল"
    ],
    "started": "2026-12-29T12:40:00+00:00"
   },
   {
+   "title": "আমিনুল হক",
+   "searches": 1000,
+   "news": [
+    "মাশরাফির জন্য ‘খারাপ লাগছে’ খালেদ মাহমুদের",
+    "মাশরাফি-সাকিবকে উদারতা দেখিয়েছিলাম, তারা সে জায়গা হারিয়ে ফেলেছে: ক্রীড়া প্রতিমন্ত্রী"
+   ],
+   "started": "2026-12-29T14:30:00+00:00"
+  },
+  {
+   "title": "হাসনাত আবদুল্লাহ",
+   "searches": 1000,
+   "news": [
+    "পুলিশকে ব্যবহার করে আওয়ামী লীগ রাজনৈতিক স্বার্থ হাসিল করবে: হাসনাত",
+    "‘আপনি ছাত্রলীগের ডিসি’—পুলিশ কর্মকর্তাকে হাসনাত আবদুল্লাহ"
+   ],
+   "started": "2026-12-29T14:00:00+00:00"
+  },
+  {
+   "title": "england cricket team",
+   "searches": 1000,
+   "news": [
+    "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
+    "South Africa vs England: Kagiso Rabada and Anrich Nortje destroy tourists in second Test"
+   ],
+   "started": "2026-12-29T13:50:00+00:00"
+  },
+  {
    "title": "তারেক রহমান",
-   "searches": 500,
+   "searches": 1000,
    "news": [
     "জনগণ ফ্যাসিবাদী চক্রের ষড়যন্ত্র ঐক্যবদ্ধভাবে রুখে দিয়েছে : প্রধানমন্ত্রী | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
-    "বাংলাদেশকে কারও তাবেদার রাষ্ট্র হতে দেব না: তারেক রহমান"
+    "বীর জনগণকে প্রধানমন্ত্রীর অভিনন্দন"
    ],
    "started": "2026-12-29T12:30:00+00:00"
   },
   {
-   "title": "viral videos",
-   "searches": 500,
-   "news": [
-    "2027 viral video viral tuition teacher trending video",
-    "Viral Teacher Student Video 2027 – Hottest School Teacher Viral Footage"
-   ],
-   "started": "2026-12-29T11:40:00+00:00"
-  },
-  {
    "title": "realme 17 ultra",
-   "searches": 200,
+   "searches": 500,
    "news": [
     "Realme 17 Ultra - Full phone specifications",
     "realme, MOONTON Announce Three-Year Partnership; upcoming realme 17 Ultra Supports 185 FPS in MLBB"
@@ -49,285 +58,266 @@
    "started": "2026-12-29T13:20:00+00:00"
   },
   {
+   "title": "সজীব ওয়াজেদ",
+   "searches": 200,
+   "news": [
+    "ভারতে শেখ হাসিনার চলাচলে কোনো বিধিনিষেধ নেই: নয়াদিল্লি",
+    "জেনেশুনেই পা বাড়ান মুজিবকন্যা, কৌশলী দিল্লি"
+   ],
+   "started": "2026-12-29T14:40:00+00:00"
+  },
+  {
+   "title": "সনদ",
+   "searches": 200,
+   "news": [
+    "ডিজি প্রতিনিধির স্বাক্ষর জাল করে এমপিওর আবেদন, স্থায়ী বরখাস্তের মুখে মাদ্রাসা অধ্যক্ষ",
+    "৩৬৪ শিক্ষক-কর্মচারীর এমপিও বাতিল"
+   ],
+   "started": "2026-12-29T14:30:00+00:00"
+  },
+  {
    "title": "যশোর",
    "searches": 200,
    "news": [
     "যশোরের এসপি রফিকুল ইসলামকে প্রত্যাহার",
-    "যশোরের এসপি সৈয়দ রফিকুল ইসলামকে প্রত্যাহার"
+    "যশোরে সহিংসতার পর এসপি-ওসিকে প্রত্যাহার"
    ],
    "started": "2026-12-29T13:00:00+00:00"
   },
   {
-   "title": "travel timeline video",
-   "searches": 200,
-   "news": [
-    "Travel Wrapped 2026: How To Turn Your Google Maps Timeline Into A Viral Video",
-    "My 2026 Journey Video Not Working? How To Fix An Empty Timeline, Missing Export And File Errors"
-   ],
-   "started": "2026-12-29T11:30:00+00:00"
-  },
-  {
-   "title": "fortune vs seven rings scorecard",
-   "searches": 200,
-   "news": [
-    "Full Commentary, Fortune vs Seven Rings, 8th Match, D3 T20 Trophy, 2026",
-    "BCB D3 Trophy T20 - 2026-27"
-   ],
-   "started": "2026-12-29T10:10:00+00:00"
-  },
-  {
-   "title": "globe soccer awards",
+   "title": "messi",
    "searches": 100,
    "news": [
-    "Globe Soccer Awards round-up: Mbappe and Lamine Yamal scoop top prizes as Cristiano Ronaldo crowned 'The Greatest'",
-    "Watch LIVE: The 2026 Globe Soccer Awards in Dubai"
+    "\"Messi the saviour\": girl turns to Argentina legend to rescue her village",
+    "A message about a flooded town reached Lionel Messi: What happened next was a Christmas miracle"
    ],
-   "started": "2026-12-29T12:30:00+00:00"
-  },
-  {
-   "title": "gta v",
-   "searches": 100,
-   "news": [
-    "Assetto Corsa Gets a Free Mod That Brings Realistic Physics and Force Feedback to GTA V",
-    "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6'"
-   ],
-   "started": "2026-12-29T12:00:00+00:00"
+   "started": "2026-12-29T14:10:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
    "channel": "Dil Raju",
-   "views": 33142117,
-   "views_per_hour": 619375,
-   "likes_per_1000_views": 9.7,
+   "views": 33539443,
+   "views_per_hour": 612086,
+   "likes_per_1000_views": 9.6,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 46338788,
-   "views_per_hour": 195859,
+   "views": 46375267,
+   "views_per_hour": 194954,
    "likes_per_1000_views": 8.2,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Minecraft But Your XP = Wealth!",
    "channel": "ProBoiz 95",
-   "views": 2102366,
-   "views_per_hour": 86890,
-   "likes_per_1000_views": 23.7,
-   "comments_per_1000_views": 1.9
+   "views": 2243717,
+   "views_per_hour": 88051,
+   "likes_per_1000_views": 23.1,
+   "comments_per_1000_views": 1.8
   },
   {
    "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
    "channel": "Netflix India",
-   "views": 8284409,
-   "views_per_hour": 81948,
+   "views": 8378248,
+   "views_per_hour": 81835,
    "likes_per_1000_views": 5.0,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
    "channel": "T-Series",
-   "views": 5268282,
-   "views_per_hour": 68300,
+   "views": 5394804,
+   "views_per_hour": 68793,
    "likes_per_1000_views": 7.7,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 16752299,
-   "views_per_hour": 61974,
-   "likes_per_1000_views": 14.5,
+   "views": 16761374,
+   "views_per_hour": 61714,
+   "likes_per_1000_views": 14.4,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 3972137,
-   "views_per_hour": 33214,
+   "views": 4003019,
+   "views_per_hour": 33116,
    "likes_per_1000_views": 5.4,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 7148179,
-   "views_per_hour": 16678,
+   "views": 7194836,
+   "views_per_hour": 16737,
    "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 2285572,
-   "views_per_hour": 15807,
+   "views": 2291021,
+   "views_per_hour": 15705,
    "likes_per_1000_views": 7.8,
    "comments_per_1000_views": 0.5
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে কী করলো! 😂 জ্যাক তো অবাক হয়ে গেল | Indian Theft Auto Simulator Gameplay",
    "channel": "Xtreme PG",
-   "views": 1134804,
-   "views_per_hour": 14258,
+   "views": 1143955,
+   "views_per_hour": 14144,
    "likes_per_1000_views": 2.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Official Trailer | Pran Shokhia | Farhan Ahmed Jovan | Tasnia Farin | MM Kamal Raz |  YT Film 2027",
    "channel": "CINEMAWALA",
-   "views": 397532,
-   "views_per_hour": 13906,
-   "likes_per_1000_views": 12.7,
+   "views": 403459,
+   "views_per_hour": 13506,
+   "likes_per_1000_views": 12.6,
    "comments_per_1000_views": 0.8
   },
   {
    "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 1455182,
-   "views_per_hour": 11213,
+   "views": 1464561,
+   "views_per_hour": 11175,
    "likes_per_1000_views": 2.8,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Until Love Ends - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 1009293,
-   "views_per_hour": 10689,
+   "views": 1028942,
+   "views_per_hour": 10750,
    "likes_per_1000_views": 2.9,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 Sheru Bhai’s Son Kidnapped! 🥶🔥 | Sheru Bhai Game  🎮 💀 | Abir The Only One 👑⚡",
    "channel": "Abir The Only One",
-   "views": 2107833,
-   "views_per_hour": 10508,
+   "views": 2117851,
+   "views_per_hour": 10490,
    "likes_per_1000_views": 6.2,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Nazar Lagi (Trending Version)",
    "channel": "Asees Kaur - Topic",
-   "views": 3014379,
-   "views_per_hour": 8317,
-   "likes_per_1000_views": 5.9,
+   "views": 3039821,
+   "views_per_hour": 8358,
+   "likes_per_1000_views": 5.8,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Never Trust SUZY | Suzy Says Horror Game",
    "channel": "Sokher Gamer",
-   "views": 841422,
-   "views_per_hour": 8007,
+   "views": 848659,
+   "views_per_hour": 7979,
    "likes_per_1000_views": 6.3,
-   "comments_per_1000_views": 1.2
+   "comments_per_1000_views": 1.1
   },
   {
    "title": "DON’T SLIP, Don’t Fall - ROBLOX",
    "channel": "Sokher Gamer Pro",
-   "views": 618640,
-   "views_per_hour": 7583,
+   "views": 626994,
+   "views_per_hour": 7566,
    "likes_per_1000_views": 5.3,
    "comments_per_1000_views": 0.4
   },
   {
    "title": "সেরু ভাইয়ের ছেলেকে পুলিশ জেলখানায় ভরে দিল 🦁🚔 Sheru Bhai Life Simulator Gameplay ",
    "channel": "PRO BUBAI ",
-   "views": 2338086,
-   "views_per_hour": 7458,
+   "views": 2347474,
+   "views_per_hour": 7457,
    "likes_per_1000_views": 0.0,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Alfaaz (Lyrics) | Emotional Song | Arafat Sany 99",
    "channel": "Arafat Sany ",
-   "views": 1372372,
-   "views_per_hour": 6442,
+   "views": 1407721,
+   "views_per_hour": 6568,
    "likes_per_1000_views": 2.1,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে এমন কান্ড ঘটালো 😂 জ্যাক তো অবাক! Indian Theft auto simulator gameplay",
    "channel": "BG Real Gamer ",
-   "views": 2000633,
-   "views_per_hour": 6261,
+   "views": 2006631,
+   "views_per_hour": 6254,
    "likes_per_1000_views": 3.1,
    "comments_per_1000_views": 0.0
   }
  ],
  "candidates": [
   {
-   "trend": "Salahuddin Sumon wins Channel i Best Travel Vlog Award - Daily Sun",
-   "topic": "Salahuddin Sumon wins Channel i Best Travel Vlog Award",
-   "angle": "YouTube travel vlogging in Bangladesh reaches a new high: How Salahuddin Sumon turned passion into national recognition and set a benchmark for future travel creators.",
-   "query": "Salahuddin Sumon Best Travel Vlog Channel i",
-   "kind": "achievement",
+   "trend": "realme 17 ultra",
+   "topic": "realme 17 ultra camera zoom test and specs",
+   "angle": "Realme 17 Ultra-এর ১৮৫ এফপিএস এবং ক্যামেরা জুম টেস্ট আসলেই কি গেমিং ও ফটোগ্রাফির দুনিয়া বদলে দেবে? এক নজরে দেখে নিন এর ফিচার।",
    "best_format": "short",
-   "score": 86,
-   "audience": "Travel enthusiasts, aspiring YouTubers, and Bangladeshi youth interested in travel vlogging.",
-   "why": "Salahuddin Sumon is a household name in Bangladesh's travel creator space, making his prestigious win highly celebrated and shareable.",
+   "score": 35,
+   "audience": "Tech enthusiasts, mobile gamers, and youth in Bangladesh (approx. 200,000 potential viewers)",
+   "signals": "Google Trends searches and YouTube suggestions for realme 17 ultra",
+   "why": "High search volume with clear technical curiosity gap that a short explainer can easily satisfy.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "ইউটিউব দেখে মার্শাল আর্ট শেখা, অলিম্পিকের স্বপ্ন ইয়ামিনের - dhakapost.com",
-   "topic": "Learning martial arts via YouTube with Olympic dreams",
-   "angle": "Can you reach the Olympics by just watching YouTube? Meet Yamin, the Bangladeshi youth proving the power of digital self-learning.",
-   "query": "ইউটিউব দেখে মার্শাল আর্ট শেখা ইয়ামিন",
-   "kind": "achievement",
+   "trend": "england cricket team",
+   "topic": "England cricket team test match performance",
+   "angle": "ইংল্যান্ড ক্রিকেট দলের সাম্প্রতিক টেস্ট পারফরম্যান্স কি তাদের বিখ্যাত আক্রমণাত্মক কৌশলের পতন নির্দেশ করছে?",
    "best_format": "short",
-   "score": 83,
-   "audience": "Youth, martial arts enthusiasts, sports fans, and self-learners.",
-   "why": "An inspiring, relatable grass-roots story showing the transformative impact of YouTube on sports and skill acquisition.",
+   "score": 82,
+   "audience": "Cricket fans in Bangladesh who follow international Test matches",
+   "signals": "Google Trends rising searches and live match news regarding South Africa vs England",
+   "why": "Cricket has proven high engagement on our channel, and a tactical performance analysis appeals directly to local fans.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "Top Bangladeshi film songs of 2026 on YouTube led by ‘Bilet Raja’ - Daily Observer",
-   "topic": "Bilet Raja leads top Bangladeshi film songs on YouTube in 2026",
-   "angle": "Which Bangladeshi movie track dominated YouTube streams this year? The unstoppable rise of 'Bilet Raja' and its viral music video.",
-   "query": "Top Bangladeshi film songs YouTube Bilet Raja",
-   "kind": "achievement",
+   "trend": "messi",
+   "topic": "Lionel Messi impact beyond football",
+   "angle": "লিওনেল মেসির একটি বার্তা কীভাবে একটি সম্পূর্ণ প্লাবিত গ্রামকে অলৌকিক উপায়ে বাঁচাল? জেনে নিন অজানা গল্প।",
    "best_format": "short",
-   "score": 79,
-   "audience": "Music lovers, cinema fans, and mainstream pop culture followers in Bangladesh.",
-   "why": "Viral soundtrack rankings spark massive debate and engagement among music lovers and moviegoers in comments.",
+   "score": 90,
+   "audience": "Football fans and general viewers interested in inspiring real-life stories",
+   "signals": "Google Trends searches and global news about Messi helping a flooded village",
+   "why": "Football and emotional human-interest stories perform exceptionally well in our previous short-form uploads.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "এটিএন নিউজের ‘বেস্ট কনটেন্ট ক্রিয়েটর ২০২৬’-এর গ্র্যান্ড ফিনালে অনুষ্ঠিত :: এটিএন নিউজ - ATN News",
-   "topic": "ATN News Best Content Creator 2026 Grand Finale",
-   "angle": "Mainstream television media in Bangladesh officially honors digital creators: Who dominated the ATN News Best Content Creator awards this season?",
-   "query": "এটিএন নিউজ বেস্ট কনটেন্ট ক্রিয়েটর গ্র্যান্ড ফিনালে",
-   "kind": "achievement",
-   "best_format": "short",
-   "score": 74,
-   "audience": "Content creators, digital media followers, and youth pursuing digital careers.",
-   "why": "Highlights the growing mainstream institutional recognition of digital content creation as a respected career in Bangladesh.",
-   "risk": "low",
-   "creator": true,
-   "from_trends": true
-  },
-  {
-   "trend": "‘Moyna’ bags award at Italian indy film fest - New Age BD",
-   "topic": "Bangladeshi film Moyna wins international award at Italian indy film festival",
-   "angle": "Another global milestone for Bangladeshi storytelling: Independent film 'Moyna' wins hearts and accolades at an Italian international festival.",
-   "query": "Moyna film bags award Italian indy festival",
-   "kind": "achievement",
+   "trend": "বাংলা ভাষা",
+   "topic": "History and evolution of Bangla language Wikipedia curiosity",
+   "angle": "বাংলা ভাষার এমন কিছু অবাক করা শব্দ ও ব্যাকরণ যা প্রতিদিন ব্যবহার করলেও এর পেছনের ইতিহাস আমরা অনেকেই জানি না।",
    "best_format": "short",
    "score": 70,
-   "audience": "Film enthusiasts, indie cinema supporters, and creative youth.",
-   "why": "Global achievements of Bangladeshi cinema create pride and strong engagement across entertainment social media feeds.",
+   "audience": "Students, language learners, and curious readers in Bangladesh",
+   "signals": "Wikipedia daily reading trends showing strong interest in Bangla language topics",
+   "why": "Educational and linguistic curiosity facts attract steady and loyal viewership.",
    "risk": "low",
-   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "ব্যাংক",
+   "topic": "Central bank rules and financial literacy",
+   "angle": "বাংলাদেশ ব্যাংকের নতুন নিয়মে খেলাপি ঋণ কমানোর ঘোষণা: সাধারণ গ্রাহকের ওপর এর প্রভাব কী হতে পারে?",
+   "best_format": "short",
+   "score": 65,
+   "audience": "Finance-minded youth, job seekers, and economy followers in Bangladesh",
+   "signals": "Google Trends top searches with 2000 searches and related financial news",
+   "why": "Financial updates are heavily searched, providing a solid informational gap for a short explainer.",
+   "risk": "low",
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Learning martial arts via YouTube with Olympic dreams"
+ "chosen": "Lionel Messi impact beyond football"
 }

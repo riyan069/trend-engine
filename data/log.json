@@ -1,255 +1,5 @@
 [
  {
-  "t": "2026-12-28T12:06:18+00:00",
-  "run": "52291270925",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T12:15:15+00:00",
-  "run": "52292711948",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T12:15:15+00:00",
-  "run": "52292711948",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T12:15:15+00:00",
-  "run": "52292711948",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 25 recent videos: 9,431 views in total"
- },
- {
-  "t": "2026-12-28T12:15:15+00:00",
-  "run": "52292711948",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-28T12:15:15+00:00",
-  "run": "52292711948",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T12:24:08+00:00",
-  "run": "52294198735",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T12:24:08+00:00",
-  "run": "52294198735",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T12:24:08+00:00",
-  "run": "52294198735",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-28T12:24:08+00:00",
-  "run": "52294198735",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T12:33:06+00:00",
-  "run": "52295670203",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T12:33:06+00:00",
-  "run": "52295670203",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T12:33:07+00:00",
-  "run": "52295670203",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-28T12:33:07+00:00",
-  "run": "52295670203",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T12:41:48+00:00",
-  "run": "52297114387",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T12:41:48+00:00",
-  "run": "52297114387",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T12:41:48+00:00",
-  "run": "52297114387",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-28T12:41:48+00:00",
-  "run": "52297114387",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T12:50:33+00:00",
-  "run": "52298513523",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T12:50:33+00:00",
-  "run": "52298513523",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T12:50:33+00:00",
-  "run": "52298513523",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 952 views in total"
- },
- {
-  "t": "2026-12-28T12:50:37+00:00",
-  "run": "52298513523",
-  "step": "comments",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T12:56:57+00:00",
-  "run": "52298513523",
-  "step": "comments",
-  "level": "warn",
-  "msg": "Gemini took too long (ReadTimeout), trying again"
- },
- {
-  "t": "2026-12-28T12:57:13+00:00",
-  "run": "52298513523",
-  "step": "comments",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-28T12:57:16+00:00",
-  "run": "52298513523",
-  "step": "comments",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 493 tokens in, 158 out"
- },
- {
-  "t": "2026-12-28T12:57:16+00:00",
-  "run": "52298513523",
-  "step": "comments",
-  "level": "info",
-  "msg": "Read 2 new viewer comments",
-  "detail": {
-   "summary": "Viewers are showing strong support for Shah Rukh Khan in response to the video discussing his upcoming film 'King'. They express absolute agreement that he is the ultimate king of cinema.",
-   "requests": []
-  }
- },
- {
-  "t": "2026-12-28T12:57:17+00:00",
-  "run": "52298513523",
-  "step": "comments",
-  "level": "info",
-  "msg": "Replied to @mugicx9",
-  "detail": {
-   "comment": "Shahrukh all time king",
-   "reply": "Absolutely! King Khan rules forever. 👑"
-  }
- },
- {
-  "t": "2026-12-28T12:57:17+00:00",
-  "run": "52298513523",
-  "step": "comments",
-  "level": "info",
-  "msg": "Replied to @mugicx9",
-  "detail": {
-   "comment": "Yes",
-   "reply": "Thanks! Do you think King will break Jawan's record? 😊"
-  }
- },
- {
-  "t": "2026-12-28T12:57:17+00:00",
-  "run": "52298513523",
-  "step": "comments",
-  "level": "info",
-  "msg": "Replied to 2 viewers (2/15 today)"
- },
- {
-  "t": "2026-12-28T12:57:17+00:00",
-  "run": "52298513523",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-28T12:57:17+00:00",
-  "run": "52298513523",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-28T13:06:05+00:00",
-  "run": "52301033727",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-28T13:06:05+00:00",
-  "run": "52301033727",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-28T13:06:09+00:00",
-  "run": "52301033727",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/Yg4hn_QqE-k (public)"
- },
- {
   "t": "2026-12-28T13:06:14+00:00",
   "run": "52301033727",
   "step": "upload",
@@ -7962,6 +7712,355 @@
  {
   "t": "2026-12-29T14:43:46+00:00",
   "run": "52544047786",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-29T14:52:43+00:00",
+  "run": "52545753354",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-29T14:52:43+00:00",
+  "run": "52545753354",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-29T14:52:43+00:00",
+  "run": "52545753354",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-29T14:52:43+00:00",
+  "run": "52545753354",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "ব্যাংক (2,000+)",
+    "আমিনুল হক (1,000+)",
+    "হাসনাত আবদুল্লাহ (1,000+)",
+    "england cricket team (1,000+)",
+    "তারেক রহমান (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T14:52:43+00:00",
+  "run": "52545753354",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (612,086/h)",
+    "$100 Every Second You Survive 6 Stars (194,954/h)",
+    "Minecraft But Your XP = Wealth! (88,051/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (81,835/h)",
+    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (68,793/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T14:52:43+00:00",
+  "run": "52545753354",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "শেখ হাসিনা (2,302)",
+    "কিউবা (989)",
+    "খালেদা জিয়া (848)",
+    "শেখ ফজলুল করিম সেলিম (821)",
+    "এক্স এক্স এক্স এক্স (অ্যালবাম) (765)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T14:52:44+00:00",
+  "run": "52545753354",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "ব্যাংক": 10,
+    "আমিনুল হক": 10,
+    "হাসনাত আবদুল্লাহ": 10,
+    "england cricket team": 10,
+    "তারেক রহমান": 10,
+    "realme 17 ultra": 10,
+    "সজীব ওয়াজেদ": 10,
+    "সনদ": 10,
+    "যশোর": 10,
+    "messi": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-29T14:52:44+00:00",
+  "run": "52545753354",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T14:53:04+00:00",
+  "run": "52545753354",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T14:53:44+00:00",
+  "run": "52545753354",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T14:53:47+00:00",
+  "run": "52545753354",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T14:54:12+00:00",
+  "run": "52545753354",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7676 tokens in, 830 out"
+ },
+ {
+  "t": "2026-12-29T14:54:12+00:00",
+  "run": "52545753354",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Lionel Messi impact beyond football\" (score 90, trend: messi)"
+ },
+ {
+  "t": "2026-12-29T14:54:13+00:00",
+  "run": "52545753354",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 20 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Cristiano Ronaldo Says He and Lionel Messi Will 'Retire Soon,' Backs New Stars - FOX Sports",
+    "Tevez Reveals What Ronaldo Said About Playing With Messi - The Hype Magazine",
+    "A message about a flooded town reached Lionel Messi: What happened next was a Christmas miracle - Diario AS",
+    "Lionel Messi Delivers Touching Response to Fan Plea Amid Natural Disaster in Argentina - Sports Illustrated",
+    "Lionel Messi named finalist for prestigious South American award that has eluded him - USA Today"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T14:54:13+00:00",
+  "run": "52545753354",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Lionel Messi impact beyond football\" for a short video (score 90)",
+  "detail": {
+   "why": "Football and emotional human-interest stories perform exceptionally well in our previous short-form uploads.",
+   "audience": "Football fans and general viewers interested in inspiring real-life stories"
+  }
+ },
+ {
+  "t": "2026-12-29T14:54:13+00:00",
+  "run": "52545753354",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Cristiano Ronaldo Says He and Lionel Messi Will 'Retire Soon,' Backs New Stars - FOX Sports (FOX Sports, Mon, 28 Dec 2026)\n- Tevez Reveals What Ronaldo Said About Playing With Messi - The Hype Magazine (The Hype Magazine, Tue, 29 Dec 2026)\n- A message about a flooded town reached Lionel Messi: What happened next was a Christmas miracle - Diario AS (Diario AS, Tue, 29 Dec 2026)\n- Lionel Messi Delivers Touching Response to Fan Plea Amid Natural Disaster in Argentina - Sports Illustrated (Sports Illustrated, Mon, 28 Dec 2026)\n- Lionel Messi named finalist for prestigious South American award that has eluded him - USA Today (USA Today, Sun, 27 Dec 2026)\n- Lionel Messi acquires Spanish futsal club CD Nueva Elda - Az"
+  }
+ },
+ {
+  "t": "2026-12-29T14:54:13+00:00",
+  "run": "52545753354",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "messi",
+    "messi song",
+    "messi last match",
+    "messi goal today",
+    "messi messi",
+    "messi gaan",
+    "messi skills",
+    "messi tiktok",
+    "messi khela",
+    "messi football khela",
+    "lionel messi sign",
+    "lionel messi mls",
+    "lionel messi new team"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-29T14:54:14+00:00",
+  "run": "52545753354",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T14:54:34+00:00",
+  "run": "52545753354",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T14:55:14+00:00",
+  "run": "52545753354",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T14:55:22+00:00",
+  "run": "52545753354",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4906 tokens in, 1160 out"
+ },
+ {
+  "t": "2026-12-29T14:55:22+00:00",
+  "run": "52545753354",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "Messi - ১১ বছরের মেয়ের চিঠিতে যা করলেন মেসি! 😱"
+  }
+ },
+ {
+  "t": "2026-12-29T14:56:48+00:00",
+  "run": "52545753354",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-29T14:56:50+00:00",
+  "run": "52545753354",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-29T14:56:54+00:00",
+  "run": "52545753354",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T14:57:14+00:00",
+  "run": "52545753354",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T14:57:54+00:00",
+  "run": "52545753354",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-29T14:57:55+00:00",
+  "run": "52545753354",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4684 tokens in, 146 out"
+ },
+ {
+  "t": "2026-12-29T14:57:55+00:00",
+  "run": "52545753354",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 386
+   },
+   "approved": {
+    "0": [
+     "pb43459",
+     "pb4952",
+     "pb86242",
+     "pb8256"
+    ],
+    "1": [
+     "pb330150",
+     "pb330151"
+    ],
+    "2": [
+     "pb9490",
+     "pb203934",
+     "pb203937"
+    ],
+    "3": [
+     "pb359322",
+     "pb201013"
+    ],
+    "4": [
+     "pb203937",
+     "pb201018",
+     "pb201013"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-29T14:58:33+00:00",
+  "run": "52545753354",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (35s so far, 2 video clips, 3 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-29T14:58:48+00:00",
+  "run": "52545753354",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 34.8s"
+ },
+ {
+  "t": "2026-12-29T14:58:49+00:00",
+  "run": "52545753354",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 35 seconds, 9.9 MB"
+ },
+ {
+  "t": "2026-12-29T14:58:55+00:00",
+  "run": "52545753354",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-29T16:00:00+00:00"
+ },
+ {
+  "t": "2026-12-29T14:58:55+00:00",
+  "run": "52545753354",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
