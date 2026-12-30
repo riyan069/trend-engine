@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-29T14:52:43+00:00",
-  "run": "52545753354",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "শেখ হাসিনা (2,302)",
-    "কিউবা (989)",
-    "খালেদা জিয়া (848)",
-    "শেখ ফজলুল করিম সেলিম (821)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (765)"
-   ]
-  }
- },
- {
-  "t": "2026-12-29T14:52:44+00:00",
-  "run": "52545753354",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "ব্যাংক": 10,
-    "আমিনুল হক": 10,
-    "হাসনাত আবদুল্লাহ": 10,
-    "england cricket team": 10,
-    "তারেক রহমান": 10,
-    "realme 17 ultra": 10,
-    "সজীব ওয়াজেদ": 10,
-    "সনদ": 10,
-    "যশোর": 10,
-    "messi": 10
-   }
-  }
- },
- {
-  "t": "2026-12-29T14:52:44+00:00",
-  "run": "52545753354",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-29T14:53:04+00:00",
-  "run": "52545753354",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-29T14:53:44+00:00",
-  "run": "52545753354",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-29T14:53:47+00:00",
   "run": "52545753354",
   "step": "analyse",
@@ -7982,6 +7924,41 @@
  {
   "t": "2026-12-30T17:06:51+00:00",
   "run": "52798542841",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T17:15:36+00:00",
+  "run": "52800234007",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T17:15:36+00:00",
+  "run": "52800234007",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T17:15:37+00:00",
+  "run": "52800234007",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 955 views in total"
+ },
+ {
+  "t": "2026-12-30T17:15:37+00:00",
+  "run": "52800234007",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-30T17:15:37+00:00",
+  "run": "52800234007",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
