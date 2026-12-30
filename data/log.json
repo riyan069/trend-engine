@@ -1,46 +1,5 @@
 [
  {
-  "t": "2026-12-29T10:25:27+00:00",
-  "run": "52499457386",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7582 tokens in, 1858 out"
- },
- {
-  "t": "2026-12-29T10:25:27+00:00",
-  "run": "52499457386",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"সালমান খানের নতুন মেগা প্রজেক্ট 'Monster' এবং প্যান-ইন্ডিয়া কামব্যাক\" (score 100, trend: Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju)"
- },
- {
-  "t": "2026-12-29T10:25:28+00:00",
-  "run": "52499457386",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 13 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Monster title glimpse: Salman Khan is a ruthless killing machine in Vamshi Paidipally film - The Indian Express",
-    "‘Monster’: Salman Khan’s next with Vamshi Paidipally gets a title and first look; release date out - The Hindu",
-    "‘Monster’ Title Glimpse: Salman Khan Is The Punisher In Vamshi Paidipally’s Action Thriller - The Hollywood Reporter India",
-    "Salman Khan turns ruthless in Monster first look; Nayanthara, Ronit Roy join Vamshi Paidipally's directori - The Economic Times",
-    "Salman Khan Turns 61: Makers Introduces His Monster Avatar In Explosive Title Glimpse - iDiva"
-   ]
-  }
- },
- {
-  "t": "2026-12-29T10:25:28+00:00",
-  "run": "52499457386",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"সালমান খানের নতুন মেগা প্রজেক্ট 'Monster' এবং প্যান-ইন্ডিয়া কামব্যাক\" for a short video (score 100)",
-  "detail": {
-   "why": "সালমান খানের যেকোনো নতুন প্যান-ইন্ডিয়ান অ্যাকশন সিনেমা বাংলাদেশী দর্শকদের মধ্যে তীব্র বিতর্ক ও উচ্চ কমেন্ট এনগেজমেন্ট তৈরি করে।",
-   "audience": "বলিউড ও অ্যাকশন সিনেমা প্রেমী বাংলাদেশী তরুণ দর্শক (বিশাল অডিয়েন্স)"
-  }
- },
- {
   "t": "2026-12-29T10:25:28+00:00",
   "run": "52499457386",
   "step": "research",
@@ -8024,6 +7983,34 @@
  {
   "t": "2026-12-30T12:16:35+00:00",
   "run": "52747983476",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T12:25:28+00:00",
+  "run": "52749425244",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T12:25:28+00:00",
+  "run": "52749425244",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T12:25:29+00:00",
+  "run": "52749425244",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-30T12:25:29+00:00",
+  "run": "52749425244",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
