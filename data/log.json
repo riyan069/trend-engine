@@ -1,39 +1,5 @@
 [
  {
-  "t": "2026-12-29T10:25:28+00:00",
-  "run": "52499457386",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Monster title glimpse: Salman Khan is a ruthless killing machine in Vamshi Paidipally film - The Indian Express (The Indian Express, Sun, 27 Dec 2026)\n- ‘Monster’: Salman Khan’s next with Vamshi Paidipally gets a title and first look; release date out - The Hindu (The Hindu, Sun, 27 Dec 2026)\n- ‘Monster’ Title Glimpse: Salman Khan Is The Punisher In Vamshi Paidipally’s Action Thriller - The Hollywood Reporter India (The Hollywood Reporter India, Mon, 28 Dec 2026)\n- Salman Khan turns ruthless in Monster first look; Nayanthara, Ronit Roy join Vamshi Paidipally's directori - The Economic Times (The Economic Times, Sun, 27 Dec 2026)\n- Salman Khan Turns 61: Makers Introduces His Monster Avatar In Explosive Title Gli"
-  }
- },
- {
-  "t": "2026-12-29T10:25:46+00:00",
-  "run": "52499457386",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4604 tokens in, 1338 out"
- },
- {
-  "t": "2026-12-29T10:25:46+00:00",
-  "run": "52499457386",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Monster সিনেমায় Salman Khan: ইতিহাস নাকি ব্যর্থতা?"
-  }
- },
- {
-  "t": "2026-12-29T10:26:56+00:00",
-  "run": "52499457386",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
   "t": "2026-12-29T10:27:02+00:00",
   "run": "52499457386",
   "step": "footage",
@@ -8011,6 +7977,34 @@
  {
   "t": "2026-12-30T12:25:29+00:00",
   "run": "52749425244",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T12:34:11+00:00",
+  "run": "52750858005",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T12:34:11+00:00",
+  "run": "52750858005",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T12:34:11+00:00",
+  "run": "52750858005",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-30T12:34:11+00:00",
+  "run": "52750858005",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
