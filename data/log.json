@@ -1,60 +1,5 @@
 [
  {
-  "t": "2026-12-29T13:39:57+00:00",
-  "run": "52531888355",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-29T13:39:58+00:00",
-  "run": "52531888355",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 2815 tokens in, 70 out"
- },
- {
-  "t": "2026-12-29T13:39:58+00:00",
-  "run": "52531888355",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 3 of 3 scenes have clips that really fit (48 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 170,
-    "Wikimedia Commons": 11
-   },
-   "approved": {
-    "0": [
-     "pb12332",
-     "pb231703"
-    ],
-    "1": [
-     "pb150570",
-     "pb38084"
-    ],
-    "2": [
-     "pb241405",
-     "pb236320"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-29T13:40:12+00:00",
-  "run": "52531888355",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 3/3 ready (15s so far, 3 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-29T13:40:18+00:00",
-  "run": "52531888355",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 15.5s"
- },
- {
   "t": "2026-12-29T13:40:19+00:00",
   "run": "52531888355",
   "step": "render",
@@ -8008,6 +7953,41 @@
  {
   "t": "2026-12-30T15:49:53+00:00",
   "run": "52784672593",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T15:58:40+00:00",
+  "run": "52786241610",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T15:58:40+00:00",
+  "run": "52786241610",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T15:58:41+00:00",
+  "run": "52786241610",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 9 recent videos: 710 views in total"
+ },
+ {
+  "t": "2026-12-30T15:58:41+00:00",
+  "run": "52786241610",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-30T15:58:41+00:00",
+  "run": "52786241610",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
