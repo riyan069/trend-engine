@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-29T13:40:19+00:00",
-  "run": "52531888355",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 15 seconds, 2.5 MB"
- },
- {
-  "t": "2026-12-29T13:40:22+00:00",
-  "run": "52531888355",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-29T14:30:00+00:00"
- },
- {
-  "t": "2026-12-29T13:40:22+00:00",
-  "run": "52531888355",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T13:49:15+00:00",
-  "run": "52534294083",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T13:49:15+00:00",
-  "run": "52534294083",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T13:49:15+00:00",
-  "run": "52534294083",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 22:00. The short video for it will be made from 20:50, so its topic is fresh (1 still to make today)"
- },
- {
-  "t": "2026-12-29T13:49:15+00:00",
-  "run": "52534294083",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T13:58:15+00:00",
-  "run": "52535826464",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-29T13:58:15+00:00",
   "run": "52535826464",
   "step": "setup",
@@ -7988,6 +7932,77 @@
  {
   "t": "2026-12-30T15:58:41+00:00",
   "run": "52786241610",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T16:07:44+00:00",
+  "run": "52787852339",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T16:07:44+00:00",
+  "run": "52787852339",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T16:07:49+00:00",
+  "run": "52787852339",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/_CgL5_0LnZI (public)"
+ },
+ {
+  "t": "2026-12-30T16:07:55+00:00",
+  "run": "52787852339",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-30T16:07:55+00:00",
+  "run": "52787852339",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-30T16:07:56+00:00",
+  "run": "52787852339",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 89 videos, 23054 views, 36 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 21029,
+    "YouTube search": 978,
+    "subscribers": 467,
+    "channel page": 390,
+    "suggested videos": 119,
+    "other YouTube pages": 41,
+    "hashtag pages": 10,
+    "links outside YouTube": 9,
+    "notifications": 3,
+    "direct or unknown": 2,
+    "playlists": 2
+   }
+  }
+ },
+ {
+  "t": "2026-12-30T16:07:56+00:00",
+  "run": "52787852339",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-30T16:07:56+00:00",
+  "run": "52787852339",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
