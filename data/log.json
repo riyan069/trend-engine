@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-29T13:37:57+00:00",
-  "run": "52531888355",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-29T13:38:00+00:00",
-  "run": "52531888355",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-29T13:38:28+00:00",
-  "run": "52531888355",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4182 tokens in, 980 out"
- },
- {
-  "t": "2026-12-29T13:38:28+00:00",
-  "run": "52531888355",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Learning Karate at Home ঘরের বসে ইউটিউব দেখে অলিম্পিকের স্বপ্ন ইয়ামিনের! 😱"
-  }
- },
- {
   "t": "2026-12-29T13:38:51+00:00",
   "run": "52531888355",
   "step": "voice",
@@ -8011,6 +7980,34 @@
  {
   "t": "2026-12-30T15:32:13+00:00",
   "run": "52781449305",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T15:41:04+00:00",
+  "run": "52783090873",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T15:41:04+00:00",
+  "run": "52783090873",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T15:41:04+00:00",
+  "run": "52783090873",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-30T15:41:04+00:00",
+  "run": "52783090873",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
