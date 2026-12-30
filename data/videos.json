@@ -27946,7 +27946,26 @@
   "asset": "20261230-0938-cccc.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261230-0938-cccc.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261230-0938-cccc_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-30T10:00:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-30T10:00:00+00:00",
+  "yt_id": "XFAwVr10uXY",
+  "related": {
+   "title": "রশ্মিকা মন্দানা কি ক্যারিয়ার বাঁচাতে পারছেন না? 😱",
+   "yt_id": "T9xgjnTF060"
+  },
+  "posted": "2026-12-30T10:08:46+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-30T10:08:46+00:00",
+   "history": [
+    [
+     "2026-12-30T10:08:46+00:00",
+     0
+    ]
+   ]
+  }
  }
 }

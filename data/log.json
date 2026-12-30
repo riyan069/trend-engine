@@ -1,94 +1,5 @@
 [
  {
-  "t": "2026-12-29T08:12:04+00:00",
-  "run": "52478656180",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.\", trying the next idea"
- },
- {
-  "t": "2026-12-29T08:12:04+00:00",
-  "run": "52478656180",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"The inspiring real-life story of Karimul Haque (Bike Ambulance Dada)\" (score 85, trend: বাইক অ্যাম্বুলেন্স দাদা)"
- },
- {
-  "t": "2026-12-29T08:12:04+00:00",
-  "run": "52478656180",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 11 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Bike Ambulance Dada Box Office: Dev-Starrer Sees Weekend Growth Amid Competitive Landscape - Zoom TV",
-    "এক মায়ের মৃত্যু, হাজার মানুষের পাশে দাঁড়ানোর শপথ! ‘বাইক অ্যাম্বুল্যান্স দাদা’র আবেগের অন্য নাম দেব - Aajkaal",
-    "Dev Viral Video: সলমনের 'ও ওহ জানে জানা' গানে সেকি নাচ দেবের, VIRAL VIDEO - AajTak Bangla",
-    "২০২০ সালে বিক্রি হয়ে যায় স্বত্ব, শেষমেষ কীভাবে দেব হয়ে উঠলেন পর্দার করিমুল হক? | Hindustan Times Bangla - Hindustan Times",
-    "Dadagiri: রাজনীতিতে সব পাল্টে গেল? দেবের প্রশ্নে অকপট জুন মালিয়া, কী জানালেন অভিনেত্রী-সাংসদ? - Indian Express Bengali"
-   ]
-  }
- },
- {
-  "t": "2026-12-29T08:12:04+00:00",
-  "run": "52478656180",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"The inspiring real-life story of Karimul Haque (Bike Ambulance Dada)\" for a short video (score 85)",
-  "detail": {
-   "why": "Strange-but-true human triumph stories rank among our top view-generators and have zero copyright friction.",
-   "audience": "General Bangladeshi curious viewers who love inspirational human oddities and real hero stories."
-  }
- },
- {
-  "t": "2026-12-29T08:12:04+00:00",
-  "run": "52478656180",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Bike Ambulance Dada Box Office: Dev-Starrer Sees Weekend Growth Amid Competitive Landscape - Zoom TV (Zoom TV, Mon, 28 Dec 2026)\n- এক মায়ের মৃত্যু, হাজার মানুষের পাশে দাঁড়ানোর শপথ! ‘বাইক অ্যাম্বুল্যান্স দাদা’র আবেগের অন্য নাম দেব - Aajkaal (Aajkaal, Sun, 27 Dec 2026)\n- Dev Viral Video: সলমনের 'ও ওহ জানে জানা' গানে সেকি নাচ দেবের, VIRAL VIDEO - AajTak Bangla (AajTak Bangla, Mon, 28 Dec 2026)\n- ২০২০ সালে বিক্রি হয়ে যায় স্বত্ব, শেষমেষ কীভাবে দেব হয়ে উঠলেন পর্দার করিমুল হক? | Hindustan Times Bangla - Hindustan Times (Hindustan Times, Sat, 26 Dec 2026)\n- Dadagiri: রাজনীতিতে সব পাল্টে গেল? দেবের প্রশ্নে অকপট জুন মালিয়া, কী জানালেন অভিনেত্রী-সাংসদ? - Indian Express Bengali (Indian Express Bengali, Sun, 27 Dec 2026)"
-  }
- },
- {
-  "t": "2026-12-29T08:12:04+00:00",
-  "run": "52478656180",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "বাইক অ্যাম্বুলেন্স দাদা",
-    "বাইক অ্যাম্বুলেন্স দাদা মুভি",
-    "বাইক অ্যাম্বুলেন্স দাদা গান",
-    "bike ambulance dada",
-    "bike ambulance dada trailer",
-    "bike ambulance dada teaser",
-    "bike ambulance dada song",
-    "bike ambulance dada teaser review",
-    "bike ambulance dada bangla movie",
-    "bike ambulance dada movie",
-    "biography of success people",
-    "biography of abdul kalam",
-    "life story of famous businessman"
-   ]
-  }
- },
- {
-  "t": "2026-12-29T08:12:06+00:00",
-  "run": "52478656180",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-29T08:12:28+00:00",
-  "run": "52478656180",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-29T08:14:41+00:00",
   "run": "52478656180",
   "step": "script",
@@ -8116,6 +8027,62 @@
  {
   "t": "2026-12-30T09:59:50+00:00",
   "run": "52726149799",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T10:08:37+00:00",
+  "run": "52727660019",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T10:08:37+00:00",
+  "run": "52727660019",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T10:08:42+00:00",
+  "run": "52727660019",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/XFAwVr10uXY (public)"
+ },
+ {
+  "t": "2026-12-30T10:08:45+00:00",
+  "run": "52727660019",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'entertainment'"
+ },
+ {
+  "t": "2026-12-30T10:08:46+00:00",
+  "run": "52727660019",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-30T10:08:46+00:00",
+  "run": "52727660019",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-30T10:08:46+00:00",
+  "run": "52727660019",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-30T10:08:46+00:00",
+  "run": "52727660019",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
