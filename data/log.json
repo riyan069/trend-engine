@@ -1,45 +1,5 @@
 [
  {
-  "t": "2026-12-29T13:35:30+00:00",
-  "run": "52531888355",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T13:35:32+00:00",
-  "run": "52531888355",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-29T13:35:32+00:00",
-  "run": "52531888355",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-29T13:35:32+00:00",
-  "run": "52531888355",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "melbourne stars vs hobart hurricanes standings (5,000+)",
-    "ব্যাংক (1,000+)",
-    "তারেক রহমান (500+)",
-    "viral videos (500+)",
-    "realme 17 ultra (200+)"
-   ]
-  }
- },
- {
   "t": "2026-12-29T13:35:33+00:00",
   "run": "52531888355",
   "step": "trends",
@@ -8087,6 +8047,34 @@
  {
   "t": "2026-12-30T14:55:51+00:00",
   "run": "52773823602",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T15:04:44+00:00",
+  "run": "52776452081",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T15:04:44+00:00",
+  "run": "52776452081",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T15:04:45+00:00",
+  "run": "52776452081",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-30T15:04:45+00:00",
+  "run": "52776452081",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
