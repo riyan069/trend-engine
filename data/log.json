@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-29T13:35:46+00:00",
-  "run": "52531888355",
-  "step": "creators",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 3782 tokens in, 972 out"
- },
- {
-  "t": "2026-12-29T13:35:46+00:00",
-  "run": "52531888355",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Learning martial arts via YouTube with Olympic dreams\" (score 83, trend: ইউটিউব দেখে মার্শাল আর্ট শেখা, অলিম্পিকের স্বপ্ন ইয়ামিনের - dhakapost.com)"
- },
- {
-  "t": "2026-12-29T13:35:47+00:00",
-  "run": "52531888355",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 2 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "ইউটিউব দেখে মার্শাল আর্ট শেখা, অলিম্পিকের স্বপ্ন ইয়ামিনের - dhakapost.com",
-    "আন্তর্জাতিক কর্মক্ষেত্রে ক্যাডেটদের সুযোগ বাড়াতে উদ্যোগ নেবে সরকার - dhakapost.com"
-   ]
-  }
- },
- {
-  "t": "2026-12-29T13:35:47+00:00",
-  "run": "52531888355",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Learning martial arts via YouTube with Olympic dreams\" for a short video (score 83)",
-  "detail": {
-   "why": "An inspiring, relatable grass-roots story showing the transformative impact of YouTube on sports and skill acquisition.",
-   "audience": "Youth, martial arts enthusiasts, sports fans, and self-learners."
-  }
- },
- {
   "t": "2026-12-29T13:35:47+00:00",
   "run": "52531888355",
   "step": "research",
@@ -8033,6 +7995,34 @@
  {
   "t": "2026-12-30T15:13:40+00:00",
   "run": "52778085376",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T15:23:07+00:00",
+  "run": "52779729397",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T15:23:07+00:00",
+  "run": "52779729397",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T15:23:07+00:00",
+  "run": "52779729397",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-30T15:23:07+00:00",
+  "run": "52779729397",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
