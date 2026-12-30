@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-29T10:20:19+00:00",
-  "run": "52499457386",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "শেখ হাসিনা (2,302)",
-    "কিউবা (989)",
-    "খালেদা জিয়া (848)",
-    "শেখ ফজলুল করিম সেলিম (821)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (765)"
-   ]
-  }
- },
- {
-  "t": "2026-12-29T10:20:20+00:00",
-  "run": "52499457386",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "হুমায়ুন কবির": 10,
-    "bpsc": 10,
-    "selima rahman": 8,
-    "jamie smith": 10,
-    "bangladesh army": 10,
-    "sta vs hur": 4,
-    "বিমান": 10,
-    "xabi alonso": 10,
-    "fortune vs seven rings scorecard": 4,
-    "kagiso rabada": 10
-   }
-  }
- },
- {
-  "t": "2026-12-29T10:22:30+00:00",
-  "run": "52499457386",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-29T10:22:58+00:00",
-  "run": "52499457386",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-29T10:25:27+00:00",
   "run": "52499457386",
   "step": "analyse",
@@ -8047,6 +7996,34 @@
  {
   "t": "2026-12-30T12:07:37+00:00",
   "run": "52746578232",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T12:16:35+00:00",
+  "run": "52747983476",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T12:16:35+00:00",
+  "run": "52747983476",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T12:16:35+00:00",
+  "run": "52747983476",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-30T12:16:35+00:00",
+  "run": "52747983476",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
