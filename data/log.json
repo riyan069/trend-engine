@@ -1,215 +1,5 @@
 [
  {
-  "t": "2026-12-29T07:14:20+00:00",
-  "run": "52470931653",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T07:14:21+00:00",
-  "run": "52470931653",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 955 views in total"
- },
- {
-  "t": "2026-12-29T07:14:21+00:00",
-  "run": "52470931653",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T07:14:21+00:00",
-  "run": "52470931653",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T07:23:41+00:00",
-  "run": "52472221308",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T07:23:41+00:00",
-  "run": "52472221308",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T07:23:41+00:00",
-  "run": "52472221308",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T07:23:41+00:00",
-  "run": "52472221308",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T07:32:31+00:00",
-  "run": "52473553971",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T07:32:31+00:00",
-  "run": "52473553971",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T07:32:33+00:00",
-  "run": "52473553971",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (2 on recent videos)"
- },
- {
-  "t": "2026-12-29T07:32:33+00:00",
-  "run": "52473553971",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T07:32:33+00:00",
-  "run": "52473553971",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T07:41:36+00:00",
-  "run": "52474808277",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T07:41:36+00:00",
-  "run": "52474808277",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T07:41:36+00:00",
-  "run": "52474808277",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T07:41:36+00:00",
-  "run": "52474808277",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T07:50:25+00:00",
-  "run": "52476090744",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T07:50:25+00:00",
-  "run": "52476090744",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T07:50:25+00:00",
-  "run": "52476090744",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T07:50:25+00:00",
-  "run": "52476090744",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T07:59:20+00:00",
-  "run": "52477335450",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T07:59:20+00:00",
-  "run": "52477335450",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T07:59:20+00:00",
-  "run": "52477335450",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T07:59:20+00:00",
-  "run": "52477335450",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T08:08:39+00:00",
-  "run": "52478656180",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T08:08:39+00:00",
-  "run": "52478656180",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T08:08:39+00:00",
-  "run": "52478656180",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 15 recent videos: 2,148 views in total"
- },
- {
-  "t": "2026-12-29T08:08:43+00:00",
-  "run": "52478656180",
-  "step": "playbook",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-29T08:09:50+00:00",
-  "run": "52478656180",
-  "step": "playbook",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 9108 tokens in, 1048 out"
- },
- {
   "t": "2026-12-29T08:09:50+00:00",
   "run": "52478656180",
   "step": "learn",
@@ -8039,6 +7829,328 @@
  {
   "t": "2026-12-30T09:08:52+00:00",
   "run": "52717992308",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T09:17:45+00:00",
+  "run": "52719498848",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T09:17:45+00:00",
+  "run": "52719498848",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T09:17:45+00:00",
+  "run": "52719498848",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-30T09:17:45+00:00",
+  "run": "52719498848",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "australia cricket team (2,000+)",
+    "স্বর্ণের দাম ভরি (500+)",
+    "গোপালগঞ্জ জেলা (500+)",
+    "যুবরাজ সিং (200+)",
+    "hsc result 2026 (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T09:17:45+00:00",
+  "run": "52719498848",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (466,572/h)",
+    "$100 Every Second You Survive 6 Stars (183,315/h)",
+    "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron (100,526/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (76,306/h)",
+    "Minecraft But Your XP = Wealth! (66,765/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T09:17:45+00:00",
+  "run": "52719498848",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "সেলিমা রহমান (4,697)",
+    ".এক্সওয়াইজেড (2,130)",
+    "রাশেদ খান মেনন (1,748)",
+    "খালেদা জিয়া (1,401)",
+    "আবু জাফর ওবায়দুল্লাহ (1,300)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T09:17:46+00:00",
+  "run": "52719498848",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "australia cricket team": 10,
+    "স্বর্ণের দাম ভরি": 10,
+    "গোপালগঞ্জ জেলা": 10,
+    "যুবরাজ সিং": 10,
+    "hsc result 2026": 10,
+    "nbr tax return submission deadline": 3,
+    "মুশফিকুর রহিম": 10,
+    "বাংলাদেশ সশস্ত্র বাহিনী": 9,
+    "উপবৃত্তি": 10,
+    "ছুটির দিন": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-30T09:17:49+00:00",
+  "run": "52719498848",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 43 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "Bangladeshi-origin youth wins 1m dirhams at Dubai AI contest - The Financial Express",
+    "Bangladesh Breaking | আজই ফিরছেন হাসিনা! যে কোনও মুহূর্তে পেট্রাপোলে হাসিনা, বাংলাদেশের সব ছবি, সবার আগে | Zee 24 Ghanta Live  \n\nদেখুন Live | https://youtube.com/live/vbsu2puWDz8?feature=share\n\n#SheikhHasina #BangladeshBreaking #BangladeshNews #Zee24Ghanta #Zee24GhantaLive - Facebook",
+    "ইউটিউবে এক ভিডিও থেকেই ৪৬ কোটি টাকা আয় মিস্টার বিস্টের - The Daily Ittefaq",
+    "দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন - Ajkalerkhobor",
+    "২০২৬ সালে সবচেয়ে বেশি ভিউ হওয়া ১০ গান - প্রথম আলো",
+    "আমিরাতে লটারিতে ৮ লাখ টাকা জিতলেন বাংলাদেশি গাড়িচালক - Dhaka Mail"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T09:23:49+00:00",
+  "run": "52719498848",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-30T09:26:11+00:00",
+  "run": "52719498848",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T09:26:53+00:00",
+  "run": "52719498848",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T09:26:56+00:00",
+  "run": "52719498848",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 3879 tokens in, 383 out"
+ },
+ {
+  "t": "2026-12-30T09:26:56+00:00",
+  "run": "52719498848",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Top YouTube film songs of 2026 led by 'Bilet Raja'\" (score 92, trend: Top Bangladeshi film songs of 2026 on YouTube led by ‘Bilet Raja’ - Daily Observer)"
+ },
+ {
+  "t": "2026-12-30T09:26:57+00:00",
+  "run": "52719498848",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 1 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "Beyond the viral hits: The music that defined Bangladesh in 2026 - The Daily Star"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T09:26:57+00:00",
+  "run": "52719498848",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Top YouTube film songs of 2026 led by 'Bilet Raja'\" for a short video (score 92)",
+  "detail": {
+   "why": "Music trends drive massive engagement and friendly debates among Bangladeshi youth.",
+   "audience": "Bangladeshi music lovers and youth pop-culture fans"
+  }
+ },
+ {
+  "t": "2026-12-30T09:26:57+00:00",
+  "run": "52719498848",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Beyond the viral hits: The music that defined Bangladesh in 2026 - The Daily Star (The Daily Star, Wed, 30 Dec 2026)"
+  }
+ },
+ {
+  "t": "2026-12-30T09:26:57+00:00",
+  "run": "52719498848",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "to day release song",
+    "top singapore songs"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T09:32:57+00:00",
+  "run": "52719498848",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-30T09:33:07+00:00",
+  "run": "52719498848",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T09:38:20+00:00",
+  "run": "52719498848",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 3968 tokens in, 1297 out"
+ },
+ {
+  "t": "2026-12-30T09:38:20+00:00",
+  "run": "52719498848",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "To Day Release Song তালিকায় সেরা 'বিলেত রাজা'! 😱"
+  }
+ },
+ {
+  "t": "2026-12-30T09:38:56+00:00",
+  "run": "52719498848",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-30T09:38:58+00:00",
+  "run": "52719498848",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-30T09:40:20+00:00",
+  "run": "52719498848",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4578 tokens in, 248 out"
+ },
+ {
+  "t": "2026-12-30T09:40:20+00:00",
+  "run": "52719498848",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 332
+   },
+   "approved": {
+    "0": [
+     "pb28976",
+     "pb1630",
+     "pb11832",
+     "pb11720"
+    ],
+    "1": [
+     "pb129289",
+     "pb5095",
+     "pb2294",
+     "pb10847"
+    ],
+    "2": [
+     "pb132123",
+     "pb122737",
+     "pb128386",
+     "pb163056"
+    ],
+    "3": [
+     "pb218905",
+     "pb202856",
+     "pb176781",
+     "pb129289"
+    ],
+    "4": [
+     "pb202987",
+     "pb218142",
+     "pb214736",
+     "pb134872"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-30T09:40:50+00:00",
+  "run": "52719498848",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (30s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-30T09:41:05+00:00",
+  "run": "52719498848",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 30.1s"
+ },
+ {
+  "t": "2026-12-30T09:41:06+00:00",
+  "run": "52719498848",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 30 seconds, 10.9 MB"
+ },
+ {
+  "t": "2026-12-30T09:41:22+00:00",
+  "run": "52719498848",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-30T10:00:00+00:00"
+ },
+ {
+  "t": "2026-12-30T09:41:22+00:00",
+  "run": "52719498848",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
