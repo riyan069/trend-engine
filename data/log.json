@@ -1,64 +1,5 @@
 [
  {
-  "t": "2026-12-29T14:54:13+00:00",
-  "run": "52545753354",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Lionel Messi impact beyond football\" for a short video (score 90)",
-  "detail": {
-   "why": "Football and emotional human-interest stories perform exceptionally well in our previous short-form uploads.",
-   "audience": "Football fans and general viewers interested in inspiring real-life stories"
-  }
- },
- {
-  "t": "2026-12-29T14:54:13+00:00",
-  "run": "52545753354",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Cristiano Ronaldo Says He and Lionel Messi Will 'Retire Soon,' Backs New Stars - FOX Sports (FOX Sports, Mon, 28 Dec 2026)\n- Tevez Reveals What Ronaldo Said About Playing With Messi - The Hype Magazine (The Hype Magazine, Tue, 29 Dec 2026)\n- A message about a flooded town reached Lionel Messi: What happened next was a Christmas miracle - Diario AS (Diario AS, Tue, 29 Dec 2026)\n- Lionel Messi Delivers Touching Response to Fan Plea Amid Natural Disaster in Argentina - Sports Illustrated (Sports Illustrated, Mon, 28 Dec 2026)\n- Lionel Messi named finalist for prestigious South American award that has eluded him - USA Today (USA Today, Sun, 27 Dec 2026)\n- Lionel Messi acquires Spanish futsal club CD Nueva Elda - Az"
-  }
- },
- {
-  "t": "2026-12-29T14:54:13+00:00",
-  "run": "52545753354",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "messi",
-    "messi song",
-    "messi last match",
-    "messi goal today",
-    "messi messi",
-    "messi gaan",
-    "messi skills",
-    "messi tiktok",
-    "messi khela",
-    "messi football khela",
-    "lionel messi sign",
-    "lionel messi mls",
-    "lionel messi new team"
-   ]
-  }
- },
- {
-  "t": "2026-12-29T14:54:14+00:00",
-  "run": "52545753354",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-29T14:54:34+00:00",
-  "run": "52545753354",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-29T14:55:14+00:00",
   "run": "52545753354",
   "step": "script",
@@ -7950,6 +7891,41 @@
  {
   "t": "2026-12-30T17:24:29+00:00",
   "run": "52801809020",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T17:33:23+00:00",
+  "run": "52803356749",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T17:33:23+00:00",
+  "run": "52803356749",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T17:33:24+00:00",
+  "run": "52803356749",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-30T17:33:24+00:00",
+  "run": "52803356749",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-30T17:33:24+00:00",
+  "run": "52803356749",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
