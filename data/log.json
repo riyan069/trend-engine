@@ -1,71 +1,5 @@
 [
  {
-  "t": "2026-12-29T14:56:54+00:00",
-  "run": "52545753354",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-29T14:57:14+00:00",
-  "run": "52545753354",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-29T14:57:54+00:00",
-  "run": "52545753354",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-29T14:57:55+00:00",
-  "run": "52545753354",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4684 tokens in, 146 out"
- },
- {
-  "t": "2026-12-29T14:57:55+00:00",
-  "run": "52545753354",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 386
-   },
-   "approved": {
-    "0": [
-     "pb43459",
-     "pb4952",
-     "pb86242",
-     "pb8256"
-    ],
-    "1": [
-     "pb330150",
-     "pb330151"
-    ],
-    "2": [
-     "pb9490",
-     "pb203934",
-     "pb203937"
-    ],
-    "3": [
-     "pb359322",
-     "pb201013"
-    ],
-    "4": [
-     "pb203937",
-     "pb201018",
-     "pb201013"
-    ]
-   }
-  }
- },
- {
   "t": "2026-12-29T14:58:33+00:00",
   "run": "52545753354",
   "step": "render",
@@ -7923,6 +7857,41 @@
  {
   "t": "2026-12-30T17:42:21+00:00",
   "run": "52804935372",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T17:51:23+00:00",
+  "run": "52806520672",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T17:51:23+00:00",
+  "run": "52806520672",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T17:51:24+00:00",
+  "run": "52806520672",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 16 recent videos: 2,255 views in total"
+ },
+ {
+  "t": "2026-12-30T17:51:24+00:00",
+  "run": "52806520672",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-30T17:51:24+00:00",
+  "run": "52806520672",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
