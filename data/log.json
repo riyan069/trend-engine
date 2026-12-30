@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-29T14:55:14+00:00",
-  "run": "52545753354",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-29T14:55:22+00:00",
-  "run": "52545753354",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4906 tokens in, 1160 out"
- },
- {
-  "t": "2026-12-29T14:55:22+00:00",
-  "run": "52545753354",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Messi - ১১ বছরের মেয়ের চিঠিতে যা করলেন মেসি! 😱"
-  }
- },
- {
-  "t": "2026-12-29T14:56:48+00:00",
-  "run": "52545753354",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-29T14:56:50+00:00",
-  "run": "52545753354",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
   "t": "2026-12-29T14:56:54+00:00",
   "run": "52545753354",
   "step": "footage",
@@ -7926,6 +7888,41 @@
  {
   "t": "2026-12-30T17:33:24+00:00",
   "run": "52803356749",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T17:42:21+00:00",
+  "run": "52804935372",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T17:42:21+00:00",
+  "run": "52804935372",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T17:42:21+00:00",
+  "run": "52804935372",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 1 views in total"
+ },
+ {
+  "t": "2026-12-30T17:42:21+00:00",
+  "run": "52804935372",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-30T17:42:21+00:00",
+  "run": "52804935372",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
