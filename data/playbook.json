@@ -1,175 +1,173 @@
 {
- "checked": "2026-12-29T08:08:39+00:00",
+ "checked": "2026-12-30T08:01:06+00:00",
  "playbook": {
-  "summary": "The top-performing videos in Bangladesh currently rely heavily on extreme hypothetical survival scenarios, high-stakes curiosity mysteries, and relatable family drama or seasonal holiday hooks. Viral Shorts succeed by building immediate visual tension or posing life-or-death dilemmas within the first three seconds rather than relying on standard reportage. In contrast, small channels fail by treating Shorts as generic, dry news bulletins with forced shock emojis instead of engaging storytelling.",
+  "summary": "Currently in Bangladesh, viral short-form videos are dominated by high-curiosity emotional hooks, pop-culture icons, and bizarre problem-solving narratives that trigger instant shock and FOMO. Top-performing content uses rapid visual storytelling with face-paced pacing, highly dramatic or relatable everyday setups, and cliffhangers that force viewers to watch until the absolute end. Faceless channels can easily replicate these results by combining striking visual imagery, aggressive text captions, and voice-overs that instantly frame a local or global mystery.",
   "title_formulas": [
-   "[বিপদ/পরিস্থিতি] হলে কীভাবে বাঁচবেন? #shorts",
-   "একটা সাধারণ [জিনিস] যেভাবে হয়ে গেল [বিশাল/অবিশ্বাস্য কিছু]! #shorts",
-   "[চরিত্র/ব্যক্তি] [স্থান/অবস্থায়]... তাহলে [রহস্যজনক প্রশ্ন]? #shorts",
-   "[বিপদজনক কাজ] করতে গিয়ে এ কী হলো! #shorts",
-   "[অবিশ্বাস্য বস্তু/প্রাণী] দিয়ে তৈরি হলো [আশ্চর্য জিনিস]! 😱 #shorts",
-   "ভুল করেও এই [জিনিস/কাজ]টি করবেন না! ❌ #shorts"
+   "[বিষয় বা ব্যক্তি] যেভাবে [অবিশ্বাস্য ফলাফল] করল! 😱",
+   "[ব্যক্তি/পণ্য] নিয়ে এল [অবাক করা তথ্য], যা কেউ জানত না!",
+   "কেন হঠাৎ [সাধারণ ঘটনা] এত ভয়ংকর হয়ে উঠছে? 😱",
+   "[তারকা বা চরিত্র]-এর এই কাণ্ড দেখে সবাই অবাক! 🤯",
+   "[সমস্যা] থেকে বাঁচতে মানুষ যা করল, দেখলে মাথা ঘুরে যাবে!",
+   "[সংখ্যা] দিনে [অসম্ভব কাজ] যেভাবে সম্ভব হলো!"
   ],
   "hook_patterns": [
-   "তীব্র সংকট দিয়ে শুরু: 'রাস্তায় হাজারটা জম্বি আর আপনার হাতে সময় মাত্র ৩ দিন—কোথায় লুকাবেন?'",
-   "চরম দ্বিধা বা রহস্য: 'ফোন বাজছে বাবার নম্বর থেকে, কিন্তু দরজায় দাঁড়িয়ে কে?'",
-   "বাস্তব জীবনের চরম ঝুঁকি: 'কারেন্ট লেগে ছটফট করছে হাত, টেনে সরাবেন নাকি অপেক্ষা করবেন?'",
-   "বিশাল বৈপরীত্যের বিস্ময়: 'একটা ভাঙা টিনের ঘর কীভাবে পরিণত হলো ১০০ তলা আকাশছোঁয়া ভবনে?'",
-   "ভুল ভাঙানোর চ্যালেঞ্জ: 'আপনি কি ভাবেন লিফটের তার ছিঁড়ে গেলে নিচে পড়ে মরে যাবেন? আসল সত্য উল্টো!'",
-   "তাৎক্ষণিক দৃষ্টি আকর্ষণ: '৯৯% মানুষ এই সাধারণ জিনিসটার আসল ব্যবহার জানে না!'"
+   "Shocking statement + Emoji hook: রাস্তার মাঝখানে এমন কিছু ঘটল যা কেউ কল্পনাও করেনি! (Example: রাস্তার মাঝে হঠাৎ ৩টি বাইক ঘিরে ধরলে কী করবে বাবা?)",
+   "Direct question addressing the viewer: আপনি কি জানেন আপনার টয়লেটের জল কোথায় যায়?",
+   "Impossible situation setup: মাত্র ৩ দিন সময়, হাতেচ্ছু কনটেইনার আর হাজার হাজার জম্বি!",
+   "Extreme contrast statement: টিনের একটা ঘর কীভাবে রাতারাতি আকাশছোঁয়া ভবন হয়ে গেল?",
+   "Emotional or relational tension: কলেজের সবাই যখন বুলিং করছিল, তখন বাবা যা শেখাল..."
   ],
   "hot_topic_types": [
-   "৩ডি বা অ্যানিমেটেড স্টাইলে হাইপোথিটিক্যাল সার্ভাইভাল গাইড (যেমন জম্বি বা প্রাকৃতিক দুর্যোগ)",
-   "দৈনন্দিন বিজ্ঞান ও ইঞ্জিনিয়ারিংয়ের লুকানো রহস্য ও বিস্ময়কর রূপান্তর",
-   "সাইবার ও টেক প্রতারণার রুদ্ধশ্বাস ক্রাইম বা সাসপেন্স কেস স্টাডি",
-   "জরুরি অবস্থা ও ফার্স্ট এইডের করণীয় বনাম প্রচলিত ভুল ধারণা",
-   "ভাইরাল অ্যানিমেশন বা অদ্ভুত মেকিং ও ক্রাফটিং এক্সপেরিমেন্ট",
-   "জনপ্রিয় পপ কালচার বা সিনেমার কৌতূহলোদ্দীপক গোপন তথ্য বিশ্লেষণ",
-   "অদ্ভুত ও বিস্ময়কর গ্যাজেটের অজানা ব্যবহার ও ফিচার টেস্ট"
+   "Bollywood & South Indian movie updates and celebrity comebacks",
+   "Bizarre survival hacks and 3D architectural transformations",
+   "Relatable family comedy and sibling dynamics",
+   "Mind-blowing science and engineering facts explained simply",
+   "Mysterious highway and urban suspense stories",
+   "Unique pet and animal friendship moments",
+   "Unusual unboxing and bizarre DIY stationery/products",
+   "Pop culture trends mapped into gaming worlds like GTA or Minecraft"
   ],
-  "best_short_seconds": 60,
+  "best_short_seconds": 65,
   "comment_triggers": [
-   "দর্শকের কাছে সরাসরি ভোটিং চাওয়া (যেমন: এর পরবর্তী পর্ব বা বিকল্প পছন্দ নিয়ে মন্তব্য)",
-   "বিতর্কিত ভুল বনাম সঠিক জীবনরক্ষাকারী সিদ্ধান্ত জানতে চেয়ে প্রশ্ন করা",
-   "বাস্তবে ঘটা কোনো চরম ভয়ের অনুভূতি বা ব্যক্তিগত অভিজ্ঞতার সাথে মিলিয়ে নেওয়ার আহ্বান",
-   "ভিডিওর শেষে এমন একটি উন্মুক্ত রহস্য রেখে দেওয়া যার উত্তর খুঁজতে দর্শকরা মন্তব্য বাক্সে জড়ো হয়"
+   "Deliberate logical flaws or physical impossibilities that force viewers to argue in the comments",
+   "Asking a direct question at the end of the description or video (e.g., 'আপনের বাসায় এমন আপা কে?')",
+   "Nostalgic or emotional character comebacks that spark intense fan debates"
   ],
   "do": [
-   "প্রথম ৩ সেকেন্ডে স্ক্রল থামানোর মতো চরম সংকট বা জীবন-মৃত্যুর প্রশ্ন দিয়ে ভয়েস-ওভার শুরু করুন।",
-   "ভিডিওর দৈর্ঘ্য ৬০ থেকে ৭০ সেকেন্ডের মধ্যে রেখে দ্রুত গতির তথ্য বা থ্রিলিং ন্যারেশন বজায় রাখুন।",
-   "বিষয়বস্তুতে রুদ্ধশ্বাস কৌতূহল ও সাসপেন্স যোগ করুন যা শেষ সেকেন্ড পর্যন্ত ধরে রাখে।",
-   "ভয়েস-ওভারের সাথে দ্রুত পরিবর্তনশীল প্রাসঙ্গিক ছবি, মোশন গ্রাফিক্স ও বড় বড় টেক্সট ক্যাপশন ব্যবহার করুন।",
-   "শিরোনামে ক্লিকবেইট ইমোজি বাদ দিয়ে নির্দিষ্ট ড্রামাটিক সিচুয়েশন বা রহস্য হাইলাইট করুন।",
-   "দর্শকদের এমন একটি সহজ অথচ বিতর্কিত প্রশ্ন করুন যা নিয়ে মন্তব্যে আলোচনা তৈরি হয়।"
+   "Keep short videos strictly between 50 to 70 seconds to maintain high audience retention",
+   "Use high-contrast thumbnails and shocking emojis (😱, 🤯) in titles",
+   "Start the first 3 seconds with a high-stakes conflict or visual impossibility",
+   "Focus on universally understood emotions like surprise, relatable family humor, or awe",
+   "Incorporate strong narrative loops where the beginning connects to a massive twist at the end",
+   "Keep voice-overs punchy, energetic, and fast-paced without dead air"
   ],
   "avoid": [
-   "সাধারণ খেলার স্কোরলাইন বা একঘেয়ে ম্যাচ রিপোর্টের মতো তথ্যহীন ভিডিও তৈরি করা।",
-   "শিরোনামে বারবার জোর করে '😱' ইমোজি বসিয়ে ভুয়া হাইপ তোলার চেষ্টা করা।",
-   "দর্শকের আবেগে কোনো আলোড়ন না তুলে সরাসরি উইকিপিডিয়া ধাঁচের তথ্য পাঠ করা।",
-   "ধীরগতির বা কোনো নাটকীয়তা ছাড়া ভূমিকা দিয়ে প্রথম কয়েক সেকেন্ড নষ্ট করা।"
+   "Dry, informative, or textbook delivery without emotional framing",
+   "Slow intros that take more than 5 seconds to get to the core point",
+   "Niche topics that lack broad mass appeal or emotional triggers"
   ],
-  "our_gap": "আমাদের ভিডিওগুলো উত্তেজনা ও ড্রামাহীন সাধারণ সংবাদ বুলেটিনের মতো তৈরি, যেখানে ভাইরাল ভিডিওগুলো প্রথম সেকেন্ড থেকেই জীবন-মৃত্যুর টানটান রহস্য ও কৌতূহলোদ্দীপক গল্প দিয়ে দর্শককে আটকে রাখে।"
+  "our_gap": "Our videos rely heavily on straightforward news delivery and standard reporting of facts, whereas viral videos focus purely on high-drama storytelling, shock value, and extreme curiosity gaps."
  },
  "top": [
-  {
-   "title": "This is what happens when you steal Christmas #Grinch #Christmas #Shorts",
-   "channel": "WrongTimelineTV",
-   "format": "short",
-   "seconds": 52,
-   "views": 96633164,
-   "views_per_hour": 1084029
-  },
   {
    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
    "channel": "Dil Raju",
    "format": "short",
    "seconds": 141,
-   "views": 32895317,
-   "views_per_hour": 684450
+   "views": 34115699,
+   "views_per_hour": 474257
   },
   {
    "title": "जेठ जी दोबारा नहीं आएंगे 😜🤪 Comedy Shorts #comedy #funny #shorts #viral #trending",
    "channel": "Keshav Shashi Vlogs",
    "format": "short",
    "seconds": 68,
-   "views": 27101109,
-   "views_per_hour": 383061
+   "views": 30435658,
+   "views_per_hour": 321652
+  },
+  {
+   "title": "They Laughed at His House on 100 Drums... Until the Flood Came 🌊 #shorts",
+   "channel": "Sticky dude ",
+   "format": "short",
+   "seconds": 80,
+   "views": 16311198,
+   "views_per_hour": 226919
+  },
+  {
+   "title": "3 Unbelievable Pen Stationery for Artist 😱 #shorts",
+   "channel": "Paintellectual PriyA",
+   "format": "short",
+   "seconds": 36,
+   "views": 20766194,
+   "views_per_hour": 218440
+  },
+  {
+   "title": "Yes, You Can Open the Door in Salah✅ ☝️☪️ #shorts #islam #muslim #salah #foryou",
+   "channel": "DeenMizaan",
+   "format": "short",
+   "seconds": 10,
+   "views": 9190476,
+   "views_per_hour": 218161
   },
   {
    "title": "আমার বিয়ে আর আমি খাবো না 😉 #shorts @ripaanddiparaw",
    "channel": "Ripa and Dipa",
    "format": "short",
    "seconds": 94,
-   "views": 7241519,
-   "views_per_hour": 278745
+   "views": 10065191,
+   "views_per_hour": 201897
   },
   {
-   "title": "Who Gets The PS5? Santa Hat Challenge😜 #shorts",
-   "channel": "TeAm STARS",
+   "title": "Boom Clap Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral",
+   "channel": "vikas magic",
+   "format": "short",
+   "seconds": 10,
+   "views": 14037361,
+   "views_per_hour": 192268
+  },
+  {
+   "title": "Mi familia en año nuevo 🎊 #shorts #humor #tiktokvideo #comedia #funny #fyp",
+   "channel": "Gabriela Flores Villar",
    "format": "short",
    "seconds": 61,
-   "views": 19674900,
-   "views_per_hour": 264681
+   "views": 5467487,
+   "views_per_hour": 187564
   },
   {
    "title": "TOOTHPASTE BALL 🦷🧴⚾ #shorts #youtubeshorts #cricket #unboxing #ball #funny",
    "channel": "Box Of Vengeance",
    "format": "short",
    "seconds": 60,
-   "views": 12558548,
-   "views_per_hour": 243183
+   "views": 13676349,
+   "views_per_hour": 181104
   },
   {
-   "title": "জম্বি এলে বাঁচার বাড়ি বানাবেন কীভাবে? #shorts",
-   "channel": "৩ডি-তে দেখুন | Dekhun 3D",
+   "title": "Kamu Buat Rumah Pohon? #shorts",
+   "channel": "KUPI Animasi",
    "format": "short",
-   "seconds": 89,
-   "views": 6174108,
-   "views_per_hour": 229641
+   "seconds": 146,
+   "views": 11419649,
+   "views_per_hour": 168938
   },
   {
-   "title": "Papa Phone Pe Hain... Toh Darwaze Pe Kaun Hai? #shorts",
-   "channel": "BigLabs",
-   "format": "short",
-   "seconds": 72,
-   "views": 20910466,
-   "views_per_hour": 220956
-  },
-  {
-   "title": "Tom 🍓Jerry (Rithvi&Kavi)Real End Twist😂🎈 #shorts",
-   "channel": "KL BRO Biju Rithvik",
-   "format": "short",
-   "seconds": 60,
-   "views": 20210424,
-   "views_per_hour": 211806
-  },
-  {
-   "title": "Merry Christmas everyone🎅🎄😂#funny #comedy #christmas #shorts #viral",
-   "channel": "PR PRESENTS",
-   "format": "short",
-   "seconds": 47,
-   "views": 18925838,
-   "views_per_hour": 211083
-  },
-  {
-   "title": "Rumah 3 lantai di tanah jemuran!? #shorts",
-   "channel": "Wait, Really!?",
-   "format": "short",
-   "seconds": 85,
-   "views": 11240668,
-   "views_per_hour": 207620
-  },
-  {
-   "title": "Mummy Ko Current Laga Hai: Kheenchoge? #shorts",
-   "channel": "Kaagaz Lab",
+   "title": "Mi familia en Año nuevo 🎊 Parte 2 #shorts #humor #tiktokvideo #comedia #funny #fyp",
+   "channel": "Gabriela Flores Villar",
    "format": "short",
    "seconds": 64,
-   "views": 4853096,
-   "views_per_hour": 175555
+   "views": 4537347,
+   "views_per_hour": 164756
   },
   {
-   "title": "একটা টিনের ঘর যেভাবে হয়ে গেল আস্ত আকাশছোঁয়া ভবন! #science #engineering #shorts",
-   "channel": "Jana-Ojana | জানা-অজানা",
+   "title": "আজকের ঠান্ডায় কফি খেলাম 😱 | Bengali Mini Vlog | #shorts #minivlog #bangla #vlogger",
+   "channel": "SM Rakib ",
    "format": "short",
-   "seconds": 78,
-   "views": 7123908,
-   "views_per_hour": 170827
+   "seconds": 33,
+   "views": 4785923,
+   "views_per_hour": 162137
   },
   {
-   "title": "We made a big Christmas tree! 😱🎄❤ || Jaanvi Patel #shorts #christmas #tree #fun",
-   "channel": "jaanvi patel",
+   "title": "Could You Land a Plane With Zero Training? #shorts #3danimation #comedy",
+   "channel": "Arkavon",
    "format": "short",
-   "seconds": 60,
-   "views": 14836866,
-   "views_per_hour": 161343
+   "seconds": 59,
+   "views": 8468524,
+   "views_per_hour": 158257
   },
   {
-   "title": "Tom&jerry ❤️X’mas 🧑‍🎄vibes #shorts #shorts videos",
-   "channel": "𝐊𝐫𝐢𝐬𝐡𝐧𝐚𝐀𝐯𝐲𝐮 𝐄𝐧𝐭𝐞𝐫𝐭𝐚𝐢𝐧𝐦𝐞𝐧𝐭",
+   "title": "Modifiqué mi sombrilla para ya no mojarme 🤣 #shorts",
+   "channel": "Jexs",
    "format": "short",
-   "seconds": 12,
-   "views": 14797184,
-   "views_per_hour": 160638
+   "seconds": 80,
+   "views": 12248184,
+   "views_per_hour": 148750
+  },
+  {
+   "title": "Raat Ko 3 Bike Ne Gaadi Gher Li... Aur Papa Ne Engine Hi Band Kar Diya #shorts",
+   "channel": "BigLabs",
+   "format": "short",
+   "seconds": 81,
+   "views": 8014841,
+   "views_per_hour": 147743
   }
  ]
 }

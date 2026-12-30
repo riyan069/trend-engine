@@ -1,285 +1,5 @@
 [
  {
-  "t": "2026-12-29T03:34:00+00:00",
-  "run": "52441862657",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T03:34:00+00:00",
-  "run": "52441862657",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T03:34:00+00:00",
-  "run": "52441862657",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T03:37:59+00:00",
-  "run": "52442294856",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T03:37:59+00:00",
-  "run": "52442294856",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T03:37:59+00:00",
-  "run": "52442294856",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T03:37:59+00:00",
-  "run": "52442294856",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T03:46:53+00:00",
-  "run": "52443519943",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T03:46:53+00:00",
-  "run": "52443519943",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T03:46:53+00:00",
-  "run": "52443519943",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 26 recent videos: 9,848 views in total"
- },
- {
-  "t": "2026-12-29T03:46:53+00:00",
-  "run": "52443519943",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T03:46:54+00:00",
-  "run": "52443519943",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T03:55:38+00:00",
-  "run": "52444650348",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T03:55:38+00:00",
-  "run": "52444650348",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T03:55:38+00:00",
-  "run": "52444650348",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T03:55:38+00:00",
-  "run": "52444650348",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T04:04:51+00:00",
-  "run": "52445788069",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T04:04:51+00:00",
-  "run": "52445788069",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T04:04:52+00:00",
-  "run": "52445788069",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T04:04:52+00:00",
-  "run": "52445788069",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T04:14:01+00:00",
-  "run": "52446979234",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T04:14:01+00:00",
-  "run": "52446979234",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T04:14:01+00:00",
-  "run": "52446979234",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 955 views in total"
- },
- {
-  "t": "2026-12-29T04:14:02+00:00",
-  "run": "52446979234",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T04:14:02+00:00",
-  "run": "52446979234",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T05:00:57+00:00",
-  "run": "52448153709",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T05:00:57+00:00",
-  "run": "52448153709",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T05:00:58+00:00",
-  "run": "52448153709",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 15 recent videos: 2,132 views in total"
- },
- {
-  "t": "2026-12-29T05:00:58+00:00",
-  "run": "52448153709",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T05:00:58+00:00",
-  "run": "52448153709",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T05:09:48+00:00",
-  "run": "52454171072",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T05:09:48+00:00",
-  "run": "52454171072",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T05:09:49+00:00",
-  "run": "52454171072",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 192 views in total"
- },
- {
-  "t": "2026-12-29T05:09:49+00:00",
-  "run": "52454171072",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T05:09:49+00:00",
-  "run": "52454171072",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T05:18:41+00:00",
-  "run": "52455330317",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T05:18:41+00:00",
-  "run": "52455330317",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T05:18:41+00:00",
-  "run": "52455330317",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-29T05:18:41+00:00",
-  "run": "52455330317",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T05:27:33+00:00",
-  "run": "52456478388",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-29T05:27:33+00:00",
   "run": "52456478388",
   "step": "setup",
@@ -7844,6 +7564,370 @@
  {
   "t": "2026-12-30T07:52:16+00:00",
   "run": "52706474827",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T08:01:05+00:00",
+  "run": "52707751736",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T08:01:05+00:00",
+  "run": "52707751736",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T08:01:06+00:00",
+  "run": "52707751736",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 955 views in total"
+ },
+ {
+  "t": "2026-12-30T08:07:09+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini took too long (ReadTimeout), trying again"
+ },
+ {
+  "t": "2026-12-30T08:07:22+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:12:36+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:12:38+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:12:58+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:13:39+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:13:39+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:13:59+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:14:40+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:14:40+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "All Gemini models are busy, waiting 90 seconds and trying again"
+ },
+ {
+  "t": "2026-12-30T08:16:11+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:16:34+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:17:18+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:17:19+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:17:46+00:00",
+  "run": "52707751736",
+  "step": "playbook",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 9870 tokens in, 816 out"
+ },
+ {
+  "t": "2026-12-30T08:17:46+00:00",
+  "run": "52707751736",
+  "step": "learn",
+  "level": "info",
+  "msg": "Studied 75 viral videos: Currently in Bangladesh, viral short-form videos are dominated by high-curiosity emotional hooks, pop-culture icons, and bizarre problem-solving narratives that trigger instant shock and FOMO. Top-per",
+  "detail": {
+   "gap": "Our videos rely heavily on straightforward news delivery and standard reporting of facts, whereas viral videos focus purely on high-drama storytelling, shock value, and extreme curiosity gaps."
+  }
+ },
+ {
+  "t": "2026-12-30T08:17:46+00:00",
+  "run": "52707751736",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-30T08:17:46+00:00",
+  "run": "52707751736",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "বাংলাদেশের স্বরাষ্ট্রমন্ত্রী (1,000+)",
+    "গোপালগঞ্জ জেলা (200+)",
+    "nbr tax return submission deadline (200+)",
+    "বাংলাদেশ জাতীয়তাবাদী যুবদল (200+)",
+    "আজকের স্বর্ণের দাম (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T08:17:46+00:00",
+  "run": "52707751736",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (472,559/h)",
+    "$100 Every Second You Survive 6 Stars (183,905/h)",
+    "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron (99,259/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (76,525/h)",
+    "Minecraft But Your XP = Wealth! (66,916/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T08:17:46+00:00",
+  "run": "52707751736",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "সেলিমা রহমান (4,697)",
+    ".এক্সওয়াইজেড (2,130)",
+    "রাশেদ খান মেনন (1,748)",
+    "খালেদা জিয়া (1,401)",
+    "আবু জাফর ওবায়দুল্লাহ (1,300)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T08:17:47+00:00",
+  "run": "52707751736",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "বাংলাদেশের স্বরাষ্ট্রমন্ত্রী": 10,
+    "গোপালগঞ্জ জেলা": 10,
+    "nbr tax return submission deadline": 3,
+    "বাংলাদেশ জাতীয়তাবাদী যুবদল": 6,
+    "আজকের স্বর্ণের দাম": 10,
+    "বাংলাদেশ সশস্ত্র বাহিনী": 9,
+    "যুবরাজ সিং": 10,
+    "ছুটির দিন": 10,
+    "hsc result 2026": 10,
+    "australia cricket team": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-30T08:17:52+00:00",
+  "run": "52707751736",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:18:18+00:00",
+  "run": "52707751736",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:19:29+00:00",
+  "run": "52707751736",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:19:31+00:00",
+  "run": "52707751736",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:20:05+00:00",
+  "run": "52707751736",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7758 tokens in, 1353 out"
+ },
+ {
+  "t": "2026-12-30T08:20:05+00:00",
+  "run": "52707751736",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Yuvraj Singh's Iconic Cricket Career Milestones\" (score 90, trend: যুবরাজ সিং)"
+ },
+ {
+  "t": "2026-12-30T08:20:05+00:00",
+  "run": "52707751736",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "মৃত্যুর দুয়ার থেকে ফেরা দুই ক্রিকেটার, এবার দিল্লিতে নতুন জুটি - প্রথম আলো",
+    "Yuvraj Singh: গভীর শোকে ভেঙে পড়লেন যুবরাজ সিং! বললেন, 'গোটা জীবন বাকি ছিল....' - Indian Express Bengali",
+    "মৃত্যুর মুখ থেকে ফিরেছেন দু’জনই! সেই অভিজ্ঞতা কাছে এনেছে যুবরাজ ও পন্থকে - TheWall",
+    "আদেশ অমান্য করে রাতে বাড়ির বাইরে! শিষ্য অভিষেককে ভয়াবহ শাস্তি যুবরাজের, তারপর… - Sangbad Pratidin",
+    "যুবরাজ সিংহ অভিষেককে দৌড় করিয়েছিলেন ৯০ রান: রাতে পার্টির শাস্তি, সে দিন ব্যাটও জোটেনি এক নম্বর ব্যাটারের - Aaj Bikel"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T08:20:05+00:00",
+  "run": "52707751736",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Yuvraj Singh's Iconic Cricket Career Milestones\" for a short video (score 90)",
+  "detail": {
+   "why": "Cricket nostalgia performs exceptionally well with Bangladeshi viewers who love fast-paced sports trivia.",
+   "audience": "Cricket fans, sports history enthusiasts, and youth in Bangladesh"
+  }
+ },
+ {
+  "t": "2026-12-30T08:20:05+00:00",
+  "run": "52707751736",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- মৃত্যুর দুয়ার থেকে ফেরা দুই ক্রিকেটার, এবার দিল্লিতে নতুন জুটি - প্রথম আলো (প্রথম আলো, Wed, 30 Dec 2026)\n- Yuvraj Singh: গভীর শোকে ভেঙে পড়লেন যুবরাজ সিং! বললেন, 'গোটা জীবন বাকি ছিল....' - Indian Express Bengali (Indian Express Bengali, Tue, 29 Dec 2026)\n- মৃত্যুর মুখ থেকে ফিরেছেন দু’জনই! সেই অভিজ্ঞতা কাছে এনেছে যুবরাজ ও পন্থকে - TheWall (TheWall, Wed, 30 Dec 2026)\n- আদেশ অমান্য করে রাতে বাড়ির বাইরে! শিষ্য অভিষেককে ভয়াবহ শাস্তি যুবরাজের, তারপর… - Sangbad Pratidin (Sangbad Pratidin, Wed, 30 Dec 2026)\n- যুবরাজ সিংহ অভিষেককে দৌড় করিয়েছিলেন ৯০ রান: রাতে পার্টির শাস্তি, সে দিন ব্যাটও জোটেনি এক নম্বর ব্যাটারের - Aaj Bikel (Aaj Bikel, Tue, 29 Dec 2026)\n- ভারতের সর্বকালের সেরা একাদশ থেকে বাদ রোহিত-বিরাট, জায়গা হলো"
+  }
+ },
+ {
+  "t": "2026-12-30T08:20:05+00:00",
+  "run": "52707751736",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "যুবরাজ সিং",
+    "যুবরাজ সিংয়ের ছয় বলে ছয় ছক্কা",
+    "যুবরাজ সিং ছয় বলে ছয়টি ছয়",
+    "যুবরাজ সিং ব্যাটিং",
+    "যুবরাজ সিং ১২ বলে ফিফটি",
+    "যুবরাজ সিংয়ের ছয় বলে ছটা ছয়",
+    "যুবরাজ সিংয়ের ছটা ছয়",
+    "যুবরাজ সিং এর খেলা",
+    "yuvraj singh",
+    "kapil sharma show on yuvraj singh",
+    "yuvraj singh cricket career",
+    "yuvraj singh cricket player",
+    "yuvraj singh indian cricketer",
+    "yuvraj singh cricket record"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T08:20:21+00:00",
+  "run": "52707751736",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:20:46+00:00",
+  "run": "52707751736",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:21:30+00:00",
+  "run": "52707751736",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T08:21:33+00:00",
+  "run": "52707751736",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4454 tokens in, 1128 out"
+ },
+ {
+  "t": "2026-12-30T08:21:33+00:00",
+  "run": "52707751736",
+  "step": "error",
+  "level": "error",
+  "msg": "JSONDecodeError: Expecting property name enclosed in double quotes: line 80 column 7 (char 3300)",
+  "detail": {
+   "trace": " kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 698, in generate\n    script = ai.write_script(ctl, pick, kind, facts, learn_notes(videos, yp, feedback), searches)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 419, in write_script\n    script = gemini(prompt, ctl.get(\"gemini_model\"), step=\"script\")\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 70, in gemini\n    return parse_json(text)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 81, in parse_json\n    return json.loads(m.group(0))\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py\", line 338, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py\", line 354, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 80 column 7 (char 3300)\n"
+  }
+ },
+ {
+  "t": "2026-12-30T08:21:33+00:00",
+  "run": "52707751736",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
