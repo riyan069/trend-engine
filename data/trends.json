@@ -1,43 +1,79 @@
 {
- "time": "2026-12-30T09:26:56+00:00",
- "run": "52719498848",
- "summary": "Selected viral video concepts focusing on creator achievements and cultural milestones in Bangladesh, excluding politics and restricted topics.",
+ "time": "2026-12-30T10:27:44+00:00",
+ "run": "52730539195",
+ "summary": "Sports comebacks, nostalgic cricket legends, and year-end Bollywood comedy franchise trailers are driving peak digital engagement in Bangladesh today. Meanwhile, Bangladeshi drama trailers and curious tech inquiries on Wikipedia provide ideal territory for high-retention, family-friendly faceless explainers.",
  "google_trends": [
   {
-   "title": "australia cricket team",
-   "searches": 2000,
+   "title": "জন্ম সনদ",
+   "searches": 1000,
    "news": [
-    "Rain denies thrilling finish to MCG Test after Nathan Smith takes six",
-    "Nathan Smith takes six, but rain has final say in MCG draw"
+    "সরকার বাতিল করল জন্ম-মৃত্যু নিবন্ধনের লক্ষ্যমাত্রা",
+    "জন্ম নিবন্ধনে এক বছর পর্যন্ত ফি মওকুফ হচ্ছে, বাড়বে ফি"
    ],
-   "started": "2026-12-30T06:40:00+00:00"
+   "started": "2026-12-30T09:50:00+00:00"
+  },
+  {
+   "title": "matthew gilkes",
+   "searches": 500,
+   "news": [
+    "Match Predictions: Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder - December 30th",
+    "BBL 2026-27: Match 17, SCO vs THU Match Prediction – Who will win today’s BBL match between Perth Scorchers vs Sydney Thunder?"
+   ],
+   "started": "2026-12-30T09:00:00+00:00"
   },
   {
    "title": "স্বর্ণের দাম ভরি",
    "searches": 500,
    "news": [
-    "টানা তিন দফায় কমলো স্বর্ণের দাম, ভরিতে ১ হাজার ৪৯ টাকা",
-    "বিশ্ববাজারে পতনের পর আরও বাড়ল স্বর্ণের দাম"
+    "আবারও কমল স্বর্ণের দাম",
+    "চার দিনে তিন দফায় সোনার দাম কমল ৩,৬৭৪ টাকা"
    ],
    "started": "2026-12-30T08:30:00+00:00"
   },
   {
-   "title": "গোপালগঞ্জ জেলা",
+   "title": "যুবরাজ সিং",
    "searches": 500,
    "news": [
-    "বেনাপোল ও গোপালগঞ্জের পরিস্থিতি এখন কেমন?",
-    "গোপালগঞ্জে মাঠে নেমেছে সেনাবাহিনী, সাঁজোয়া যান নিয়ে টহল"
+    "মৃত্যুর মুখ থেকে ফিরেছেন দু’জনই! সেই অভিজ্ঞতা কাছে এনেছে যুবরাজ ও পন্থকে",
+    "ক্যানসার আর গাড়ি দুর্ঘটনা, মৃত্যুর মুখ থেকে ফিরেছেন দু’জন! সেই অভিজ্ঞতাই কাছে এনেছে যুবরাজ ও পন্থকে"
    ],
    "started": "2026-12-30T07:40:00+00:00"
   },
   {
-   "title": "যুবরাজ সিং",
+   "title": "income tax return submission deadline",
    "searches": 200,
    "news": [
-    "মৃত্যুর মুখ থেকে ফিরেছেন দু’জনই! সেই অভিজ্ঞতা কাছে এনেছে যুবরাজ ও পন্থকে",
-    "Kurnool Crash: ট্রফি জিতে ফেরার পথেই সব শেষ, পথ দুর্ঘটনায় প্রাণ হারালেন ছয় জন ক্রিকেটার"
+    "NBR mulls one-month extension of tax return submission deadline amid server glitches",
+    "Taxpayers face return filing hassles over server, banking glitches"
+   ],
+   "started": "2026-12-30T09:50:00+00:00"
+  },
+  {
+   "title": "মুশফিকুর রহিম",
+   "searches": 200,
+   "news": [
+    "মুগ্ধ ও তার পরিবারের কাছে ক্ষমা চাইলেন মাহমুদউল্লাহ",
+    "অর্পিতা পালের ৬ গোল, নারী হকি ডেভেলপমেন্ট কাপে জোন-২ ও বিকেএসপির বড় জয়"
+   ],
+   "started": "2026-12-30T08:50:00+00:00"
+  },
+  {
+   "title": "গোপালগঞ্জ জেলা",
+   "searches": 200,
+   "news": [
+    "বেনাপোল ও গোপালগঞ্জের পরিস্থিতি এখন কেমন?",
+    "গোপালগঞ্জে আবার সড়ক–মহাসড়ক অবরোধ করল কার্যক্রম নিষিদ্ধ আওয়ামী লীগ"
    ],
    "started": "2026-12-30T07:40:00+00:00"
+  },
+  {
+   "title": "উপবৃত্তি",
+   "searches": 200,
+   "news": [
+    "শিক্ষার্থীরা উপবৃত্তির টাকা পেয়েছেন কিনা জানতে চাইলেন প্রধানমন্ত্রী",
+    "এক কোটির বেশি শিক্ষার্থী পাচ্ছেন উপবৃত্তি, কার্যক্রম উদ্বোধন করলেন প্রধানমন্ত্রী"
+   ],
+   "started": "2026-12-30T07:20:00+00:00"
   },
   {
    "title": "hsc result 2026",
@@ -49,24 +85,6 @@
    "started": "2026-12-30T07:10:00+00:00"
   },
   {
-   "title": "nbr tax return submission deadline",
-   "searches": 200,
-   "news": [
-    "NBR mulls one-month extension of tax return submission deadline amid server glitches",
-    "Taxpayers face return filing hassles over server, banking glitches"
-   ],
-   "started": "2026-12-30T07:00:00+00:00"
-  },
-  {
-   "title": "মুশফিকুর রহিম",
-   "searches": 100,
-   "news": [
-    "একই দিনে দুই ম্যাচের ঘটনায় মুশফিক ও মাহমুদউল্লাহর শাস্তি",
-    "আচরণবিধি ভেঙে শাস্তি পেলেন মাহমুদউল্লাহ ও মুশফিক"
-   ],
-   "started": "2026-12-30T08:50:00+00:00"
-  },
-  {
    "title": "বাংলাদেশ সশস্ত্র বাহিনী",
    "searches": 100,
    "news": [
@@ -74,218 +92,269 @@
     "নিজ দেশের নাগরিকদের মার্কিন দূতাবাসের সতর্কবার্তা"
    ],
    "started": "2026-12-30T08:00:00+00:00"
-  },
-  {
-   "title": "উপবৃত্তি",
-   "searches": 100,
-   "news": [
-    "‘নতুন পাঠ্যবইয়ে কোনো নেতার কৃতিত্ব বাদ যায়নি’",
-    "উপবৃত্তি প্রদান কার্যক্রমের উদ্বোধন করলেন প্রধানমন্ত্রী"
-   ],
-   "started": "2026-12-30T07:20:00+00:00"
-  },
-  {
-   "title": "ছুটির দিন",
-   "searches": 100,
-   "news": [
-    "বছরে মোট ৭০ দিন ছুটি, গরমের ছুটি কতদিন...? ২০২৭ সালের প্রাথমিক স্কুলের ছুটির তালিকা প্রকাশ করল প্রাথমিক শিক্ষা পর্ষদ",
-    "প্রাথমিকে পুজোর ছুটি টানা ২৩ দিন, গরমে ১২ দিন ছুটির সিদ্ধান্ত DPSC-কে ছাড়ল পর্ষদ"
-   ],
-   "started": "2026-12-30T07:10:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
    "channel": "Dil Raju",
-   "views": 34158890,
-   "views_per_hour": 466572,
+   "views": 34200030,
+   "views_per_hour": 459949,
    "likes_per_1000_views": 9.7,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "$100 Every Second You Survive 6 Stars",
    "channel": "MrBeast Gaming",
-   "views": 46982897,
-   "views_per_hour": 183315,
+   "views": 47019947,
+   "views_per_hour": 182645,
    "likes_per_1000_views": 8.1,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron man vs venom funny Game GTA 5 superhero",
    "channel": "GTA HYPE",
-   "views": 2341612,
-   "views_per_hour": 100526,
-   "likes_per_1000_views": 41.4,
-   "comments_per_1000_views": 2.3
+   "views": 2469977,
+   "views_per_hour": 101074,
+   "likes_per_1000_views": 39.3,
+   "comments_per_1000_views": 2.2
   },
   {
    "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
    "channel": "Netflix India",
-   "views": 9217577,
-   "views_per_hour": 76306,
+   "views": 9289677,
+   "views_per_hour": 76182,
    "likes_per_1000_views": 4.9,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Minecraft But Your XP = Wealth!",
    "channel": "ProBoiz 95",
-   "views": 2930930,
-   "views_per_hour": 66765,
-   "likes_per_1000_views": 20.6,
-   "comments_per_1000_views": 1.6
+   "views": 3004604,
+   "views_per_hour": 66705,
+   "likes_per_1000_views": 20.4,
+   "comments_per_1000_views": 1.5
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 16853572,
-   "views_per_hour": 58113,
+   "views": 16860587,
+   "views_per_hour": 57908,
    "likes_per_1000_views": 14.4,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar",
    "channel": "T-Series",
-   "views": 4506056,
-   "views_per_hour": 48750,
-   "likes_per_1000_views": 7.4,
+   "views": 4575340,
+   "views_per_hour": 48895,
+   "likes_per_1000_views": 7.3,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 4437774,
-   "views_per_hour": 31858,
+   "views": 4461272,
+   "views_per_hour": 31766,
    "likes_per_1000_views": 5.2,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "😱 Sheru Bhai Kidnapped! 🦁🚨 | Sheru Bhai Life Simulator 🫡🔥 | Abir The Only One 👑",
    "channel": "Abir The Only One",
-   "views": 622584,
-   "views_per_hour": 22007,
-   "likes_per_1000_views": 5.5,
+   "views": 655734,
+   "views_per_hour": 22278,
+   "likes_per_1000_views": 5.4,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 7565455,
-   "views_per_hour": 16876,
+   "views": 7598110,
+   "views_per_hour": 16905,
    "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 7881382,
-   "views_per_hour": 15800,
+   "views": 7915438,
+   "views_per_hour": 15832,
    "likes_per_1000_views": 3.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 2359617,
-   "views_per_hour": 14362,
+   "views": 2362750,
+   "views_per_hour": 14281,
    "likes_per_1000_views": 7.7,
    "comments_per_1000_views": 0.5
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে কী করলো! 😂 জ্যাক তো অবাক হয়ে গেল | Indian Theft Auto Simulator Gameplay",
    "channel": "Xtreme PG",
-   "views": 1244963,
-   "views_per_hour": 12538,
+   "views": 1256741,
+   "views_per_hour": 12512,
    "likes_per_1000_views": 2.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 1519835,
-   "views_per_hour": 10167,
+   "views": 1524811,
+   "views_per_hour": 10123,
    "likes_per_1000_views": 2.8,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Official Trailer | Pran Shokhia | Farhan Ahmed Jovan | Tasnia Farin | MM Kamal Raz |  YT Film 2027",
    "channel": "CINEMAWALA",
-   "views": 434462,
-   "views_per_hour": 8997,
-   "likes_per_1000_views": 12.2,
+   "views": 436116,
+   "views_per_hour": 8822,
+   "likes_per_1000_views": 12.1,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "Nazar Lagi (Trending Version)",
    "channel": "Asees Kaur - Topic",
-   "views": 3284497,
-   "views_per_hour": 8595,
+   "views": 3308098,
+   "views_per_hour": 8631,
    "likes_per_1000_views": 5.7,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "তুমি আমার খুব প্রিয় - Trailer | Tumi Amar Khub Priyo | Yash Rohan & Totini |New Year | Capital Drama",
    "channel": "Capital Drama",
-   "views": 166558,
-   "views_per_hour": 8206,
-   "likes_per_1000_views": 16.2,
+   "views": 175533,
+   "views_per_hour": 8187,
+   "likes_per_1000_views": 15.7,
    "comments_per_1000_views": 0.5
   },
   {
    "title": "Alfaaz (Lyrics) | Emotional Song | Arafat Sany 99",
    "channel": "Arafat Sany ",
-   "views": 1695993,
-   "views_per_hour": 7287,
+   "views": 1721931,
+   "views_per_hour": 7362,
    "likes_per_1000_views": 2.0,
+   "comments_per_1000_views": 0.0
+  },
+  {
+   "title": "Don Omar - Danza Kuduro Remix",
+   "channel": "Mohib Beats",
+   "views": 4125679,
+   "views_per_hour": 7219,
+   "likes_per_1000_views": 4.8,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Never Trust SUZY | Suzy Says Horror Game",
    "channel": "Sokher Gamer",
-   "views": 899465,
-   "views_per_hour": 7208,
+   "views": 906768,
+   "views_per_hour": 7201,
    "likes_per_1000_views": 6.1,
-   "comments_per_1000_views": 1.2
-  },
-  {
-   "title": "Don Omar - Danza Kuduro Remix",
-   "channel": "Mohib Beats",
-   "views": 4069872,
-   "views_per_hour": 7136,
-   "likes_per_1000_views": 4.8,
-   "comments_per_1000_views": 0.0
+   "comments_per_1000_views": 1.1
   }
  ],
  "candidates": [
   {
-   "trend": "Top Bangladeshi film songs of 2026 on YouTube led by ‘Bilet Raja’ - Daily Observer",
-   "topic": "Top YouTube film songs of 2026 led by 'Bilet Raja'",
-   "angle": "Can you guess which Bangla film song ruled YouTube views in 2026? Let's look at the chart-toppers!",
-   "query": "Top Bangladeshi film songs of 2026 YouTube Bilet Raja",
-   "kind": "achievement",
+   "trend": "যুবরাজ সিং",
+   "topic": "Yuvraj Singh and Rishabh Pant's miraculous survival stories and comeback bond",
+   "angle": "How battling terminal cancer and surviving a near-fatal highway crash forged an unbreakable brotherhood between Yuvraj Singh and Rishabh Pant—focusing on the athletic mindset and relentless rehabilitation behind their miraculous comebacks.",
    "best_format": "short",
    "score": 92,
-   "audience": "Bangladeshi music lovers and youth pop-culture fans",
-   "why": "Music trends drive massive engagement and friendly debates among Bangladeshi youth.",
+   "audience": "Cricket fans and youth in Bangladesh who love emotional, inspiring sports triumph stories (approx. 2.5M+ potential reach)",
+   "signals": "Google Trends breakout with news on Yuvraj and Pant's shared near-death experiences; high YouTube search intent for Yuvraj's iconic batting and milestones.",
+   "why": "Bangladesh cricket audiences engage deeply with emotional sports resilience, and our best-performing videos have been cricket stories with strong personal hooks.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "Salahuddin Sumon wins Channel i Best Travel Vlog Award - Daily Sun",
-   "topic": "Salahuddin Sumon winning the Channel i Best Travel Vlog Award",
-   "angle": "From camera lens to national recognition: How travel vlogger Salahuddin Sumon claimed the top award!",
-   "query": "Salahuddin Sumon Channel i Best Travel Vlog Award",
-   "kind": "achievement",
+   "trend": "মুশফিকুর রহিম",
+   "topic": "Mushfiqur Rahim's clutch career longevity and historic record as Bangladesh's dependable finisher",
+   "angle": "Examining Mushfiqur Rahim's most intense match-winning moments and rigorous training discipline: Is he Bangladesh's most committed batsman of the modern era? Who has contributed more in crunch chases?",
    "best_format": "short",
-   "score": 88,
-   "audience": "Travel enthusiasts, aspiring vloggers, and young creators",
-   "why": "Celebrating local creator milestones inspires the vibrant community of emerging Bangladeshi content makers.",
+   "score": 100,
+   "audience": "Passionate Bangladeshi cricket followers and general sports audiences (approx. 3M+ reach)",
+   "signals": "Top search trend in Google Trends BD; heavy YouTube query volume for Mushfiqur's batting, historic knocks, and highlights.",
+   "why": "Local Bangladeshi sports icons consistently draw the highest watch time and comment engagement on our channel.",
    "risk": "low",
-   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
+   "topic": "Golmaal franchise legacy and the debate over Bollywood slapstick vs modern comedy",
+   "angle": "Can Rohit Shetty and Ajay Devgn recreate the vintage magic of classic Golmaal with Golmaal 5, or has Bollywood comedy evolved past over-the-top slapstick? End with: Which Golmaal movie was truly the best?",
+   "best_format": "short",
+   "score": 98,
+   "audience": "Bollywood entertainment buffs and comedy fans across Bangladesh and South Asia (approx. 2M+ reach)",
+   "signals": "YouTube trending with 57k views per hour and 16M+ total views; strong engagement numbers.",
+   "why": "Our audience showed overwhelming appreciation for Bollywood discussions, and franchise debate hooks generate high comment velocity.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "পরীমনি",
+   "topic": "Porimoni's evolution from commercial mainstream heroine to critically acclaimed OTT performer",
+   "angle": "Breaking down Porimoni's dramatic transition: Was she underrated during her commercial blockbuster days, or is her raw character work in contemporary web productions her actual peak?",
+   "best_format": "short",
+   "score": 79,
+   "audience": "Dhallywood cinema and Bangladeshi pop-culture enthusiasts (approx. 1.2M+ reach)",
+   "signals": "Consistently featured among top 15 most-read non-political topics on Bangla Wikipedia.",
+   "why": "Celebrity career debate videos spark spontaneous viewer discussion without risking political or sensitive policy issues.",
+   "risk": "high",
+   "from_trends": true,
+   "skipped": "political"
+  },
+  {
+   "trend": ".এক্সওয়াইজেড",
+   "topic": "The bizarre rise of the .xyz domain and how it took over the internet",
+   "angle": "The fascinating true story of how a tiny domain ending (.xyz) challenged .com's monopoly, became Google's parent company domain (abc.xyz), and turned into the biggest tech naming sensation.",
+   "best_format": "short",
+   "score": 76,
+   "audience": "Tech enthusiasts, curious students, and digital creators in BD (approx. 800K reach)",
+   "signals": "Surged to #2 most-read page on Bangla Wikipedia with over 2,130 organic reads.",
+   "why": "Unusual tech oddities satisfy intense viewer curiosity in a 30-second faceless format where zero Bangla video competition exists.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
+   "topic": "Pritom Hasan's production style reshaping modern Bangladeshi urban pop music",
+   "angle": "Analyzing Pritom Hasan's audio-visual aesthetic in his brand-new track '35': Is he currently Bangladesh's most innovative music producer, or does traditional melody still rule listener playlists?",
+   "best_format": "short",
+   "score": 74,
+   "audience": "Young urban Bangladeshi music and entertainment consumers (approx. 1M+ reach)",
+   "signals": "Trending on YouTube music charts with over 31k views per hour and 4.4M+ views.",
+   "why": "Pritom Hasan's releases always generate strong generational debate on modern sound design versus classic melody.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "Pran Shokhia | Farhan Ahmed Jovan | Tasnia Farin | MM Kamal Raz |  YT Film 2027",
+   "topic": "The rise of YouTube web-films in Bangladesh and the Farhan Jovan-Tasnia Farin on-screen chemistry",
+   "angle": "How Bangladeshi television dramas transformed into cinema-scale YouTube films, and whether Jovan and Tasnia Farin have become the definitive romantic pair of contemporary digital fiction.",
+   "best_format": "short",
+   "score": 71,
+   "audience": "Bangladeshi drama fans and streaming content viewers (approx. 1.5M+ reach)",
+   "signals": "Trending in BD entertainment videos with high like-to-view ratios (12.1 likes per 1000 views).",
+   "why": "Bangla fiction content holds massive local viewership, and dissecting popular screen pairs attracts dedicated drama lovers.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "Dakatiya Bashi | Official Trailer | Chorki Original Series | Tasnia Farin | Partho Sheikh | I Rafat",
+   "topic": "The surge of gritty rural heist thrillers in Bangladeshi OTT platforms",
+   "angle": "Why Bangladeshi audiences are shifting away from urban rom-coms toward intense rural crime thrillers like 'Dakatiya Bashi': Will raw local heist stories define the future of Bengali OTT?",
+   "best_format": "short",
+   "score": 67,
+   "audience": "Bengali OTT series fans, thriller enthusiasts, and web series watchers (approx. 700K reach)",
+   "signals": "Trending on YouTube with over 1M views in rapid succession; growing buzz around local noir series.",
+   "why": "Genre analysis on trending mystery thrillers taps into cinematic curiosity while steering completely clear of real-world crime or controversies.",
+   "risk": "low",
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Top YouTube film songs of 2026 led by 'Bilet Raja'"
+ "chosen": "Mushfiqur Rahim's clutch career longevity and historic record as Bangladesh's dependable finisher"
 }

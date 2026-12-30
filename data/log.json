@@ -1,240 +1,5 @@
 [
  {
-  "t": "2026-12-29T08:16:03+00:00",
-  "run": "52478656180",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-29T08:16:23+00:00",
-  "run": "52478656180",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-29T08:20:22+00:00",
-  "run": "52478656180",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5697 tokens in, 239 out"
- },
- {
-  "t": "2026-12-29T08:20:22+00:00",
-  "run": "52478656180",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 399
-   },
-   "approved": {
-    "0": [
-     "pb74578",
-     "pb200298",
-     "pb209274",
-     "pb54321"
-    ],
-    "1": [
-     "pb136050"
-    ],
-    "2": [
-     "pb569",
-     "pb822",
-     "pb83178"
-    ],
-    "3": [
-     "pb7012",
-     "pb78",
-     "pb305",
-     "pb161060"
-    ],
-    "4": [
-     "pb197970",
-     "pb80685",
-     "pb649",
-     "pb320"
-    ],
-    "5": [
-     "pb236740",
-     "pb384171",
-     "pb213884",
-     "pb42915"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-29T08:20:49+00:00",
-  "run": "52478656180",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (36s so far, 5 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-29T08:20:55+00:00",
-  "run": "52478656180",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (42s so far, 6 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-29T08:21:08+00:00",
-  "run": "52478656180",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 42.4s"
- },
- {
-  "t": "2026-12-29T08:21:09+00:00",
-  "run": "52478656180",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 42 seconds, 13.1 MB"
- },
- {
-  "t": "2026-12-29T08:21:20+00:00",
-  "run": "52478656180",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-29T08:30:00+00:00"
- },
- {
-  "t": "2026-12-29T08:21:20+00:00",
-  "run": "52478656180",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T08:30:39+00:00",
-  "run": "52481983688",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T08:30:39+00:00",
-  "run": "52481983688",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T08:30:44+00:00",
-  "run": "52481983688",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/yyjLnEW7k88 (public)"
- },
- {
-  "t": "2026-12-29T08:30:47+00:00",
-  "run": "52481983688",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'entertainment'"
- },
- {
-  "t": "2026-12-29T08:30:47+00:00",
-  "run": "52481983688",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-29T08:30:47+00:00",
-  "run": "52481983688",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 192 views in total"
- },
- {
-  "t": "2026-12-29T08:30:47+00:00",
-  "run": "52481983688",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-29T08:30:47+00:00",
-  "run": "52481983688",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T08:39:32+00:00",
-  "run": "52483455622",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T08:39:32+00:00",
-  "run": "52483455622",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T08:39:32+00:00",
-  "run": "52483455622",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-29T08:39:32+00:00",
-  "run": "52483455622",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T08:48:33+00:00",
-  "run": "52484808128",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T08:48:33+00:00",
-  "run": "52484808128",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T08:48:33+00:00",
-  "run": "52484808128",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-29T08:48:33+00:00",
-  "run": "52484808128",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-29T08:57:41+00:00",
-  "run": "52486185633",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T08:57:41+00:00",
-  "run": "52486185633",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2026-12-29T08:57:41+00:00",
   "run": "52486185633",
   "step": "learn",
@@ -8080,6 +7845,311 @@
  {
   "t": "2026-12-30T10:17:38+00:00",
   "run": "52729119410",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T10:26:21+00:00",
+  "run": "52730539195",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T10:26:21+00:00",
+  "run": "52730539195",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T10:26:22+00:00",
+  "run": "52730539195",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 35 recent videos: 9,530 views in total"
+ },
+ {
+  "t": "2026-12-30T10:26:22+00:00",
+  "run": "52730539195",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-30T10:26:22+00:00",
+  "run": "52730539195",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "জন্ম সনদ (1,000+)",
+    "matthew gilkes (500+)",
+    "স্বর্ণের দাম ভরি (500+)",
+    "যুবরাজ সিং (500+)",
+    "income tax return submission deadline (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T10:26:23+00:00",
+  "run": "52730539195",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (459,949/h)",
+    "$100 Every Second You Survive 6 Stars (182,645/h)",
+    "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron (101,074/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (76,182/h)",
+    "Minecraft But Your XP = Wealth! (66,705/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T10:26:23+00:00",
+  "run": "52730539195",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "সেলিমা রহমান (4,697)",
+    ".এক্সওয়াইজেড (2,130)",
+    "রাশেদ খান মেনন (1,748)",
+    "খালেদা জিয়া (1,401)",
+    "আবু জাফর ওবায়দুল্লাহ (1,300)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T10:26:23+00:00",
+  "run": "52730539195",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "জন্ম সনদ": 10,
+    "matthew gilkes": 2,
+    "স্বর্ণের দাম ভরি": 10,
+    "যুবরাজ সিং": 10,
+    "income tax return submission deadline": 2,
+    "মুশফিকুর রহিম": 10,
+    "গোপালগঞ্জ জেলা": 10,
+    "উপবৃত্তি": 10,
+    "hsc result 2026": 10,
+    "বাংলাদেশ সশস্ত্র বাহিনী": 9
+   }
+  }
+ },
+ {
+  "t": "2026-12-30T10:27:44+00:00",
+  "run": "52730539195",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 7673 tokens in, 1722 out"
+ },
+ {
+  "t": "2026-12-30T10:27:44+00:00",
+  "run": "52730539195",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Mushfiqur Rahim's clutch career longevity and historic record as Bangladesh's dependable finisher\" (score 100, trend: মুশফিকুর রহিম)"
+ },
+ {
+  "t": "2026-12-30T10:27:44+00:00",
+  "run": "52730539195",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "আচরণবিধি ভেঙে শাস্তি পেলেন মাহমুদউল্লাহ ও মুশফিক - দ্য ডেইলি স্টার বাংলা",
+    "মুশফিক-মাহমুদউল্লাহর একই শাস্তি - বাংলা টেলিগ্রাফ",
+    "আচরণবিধি ভাঙায় মাহমুদউল্লাহ-মুশফিকের শাস্তি - Bangla Tribune",
+    "মুশফিক-মাহমুদউল্লাহর জরিমানা - Sarabangla",
+    "মুশফিক-মাহমুদউল্লাহর শাস্তি - Jugantor"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T10:27:44+00:00",
+  "run": "52730539195",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Mushfiqur Rahim's clutch career longevity and historic record as Bangladesh's dependable finisher\" for a short video (score 100)",
+  "detail": {
+   "why": "Local Bangladeshi sports icons consistently draw the highest watch time and comment engagement on our channel.",
+   "audience": "Passionate Bangladeshi cricket followers and general sports audiences (approx. 3M+ reach)"
+  }
+ },
+ {
+  "t": "2026-12-30T10:27:44+00:00",
+  "run": "52730539195",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- আচরণবিধি ভেঙে শাস্তি পেলেন মাহমুদউল্লাহ ও মুশফিক - দ্য ডেইলি স্টার বাংলা (দ্য ডেইলি স্টার বাংলা, Tue, 29 Dec 2026)\n- মুশফিক-মাহমুদউল্লাহর একই শাস্তি - বাংলা টেলিগ্রাফ (বাংলা টেলিগ্রাফ, Wed, 30 Dec 2026)\n- আচরণবিধি ভাঙায় মাহমুদউল্লাহ-মুশফিকের শাস্তি - Bangla Tribune (Bangla Tribune, Tue, 29 Dec 2026)\n- মুশফিক-মাহমুদউল্লাহর জরিমানা - Sarabangla (Sarabangla, Tue, 29 Dec 2026): মুশফিক-মাহমুদউল্লাহর জরিমানা &nbsp;&nbsp; Sarabangla\n- মুশফিক-মাহমুদউল্লাহর শাস্তি - Jugantor (Jugantor, Tue, 29 Dec 2026): মুশফিক-মাহমুদউল্লাহর শাস্তি &nbsp;&nbsp; Jugantor\n- আচরণবিধি ভেঙে শাস্তি পেলেন মাহমুদউল্লাহ ও মুশফিকুর - Channel 24 (Channel 24, Tue, 29 Dec 2026)\n- মুশফিক-মাহমুদউল্লাহকে বিসিবির শাস্তি - Tsports (Tsports, Tue, 29 Dec 2"
+  }
+ },
+ {
+  "t": "2026-12-30T10:27:44+00:00",
+  "run": "52730539195",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "মুশফিকুর রহিম",
+    "মুশফিকুর রহিমের নাটক",
+    "মুশফিকুর রহিমের ব্যাটিং",
+    "মুশফিকুর রহিমের নাগিন ডান্স",
+    "মুশফিকুর রহিম ব্যাটিং",
+    "মুশফিকুর রহিমের বাংলা নাটক",
+    "মুশফিকুর রহিম নাটক",
+    "মুশফিকুর রহিম ফারহান",
+    "মুশফিকুর রহিম ফারহানের নতুন নাটক",
+    "মুশফিকুর রহিম বিদায়"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-30T10:28:03+00:00",
+  "run": "52730539195",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4370 tokens in, 1307 out"
+ },
+ {
+  "t": "2026-12-30T10:28:03+00:00",
+  "run": "52730539195",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "মুশফিকুর রহিমের ব্যাটিং কি বাংলাদেশের সেরা? 😱"
+  }
+ },
+ {
+  "t": "2026-12-30T10:28:30+00:00",
+  "run": "52730539195",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-30T10:28:32+00:00",
+  "run": "52730539195",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-30T10:28:35+00:00",
+  "run": "52730539195",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T10:28:55+00:00",
+  "run": "52730539195",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T10:29:35+00:00",
+  "run": "52730539195",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-30T10:29:36+00:00",
+  "run": "52730539195",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4701 tokens in, 157 out"
+ },
+ {
+  "t": "2026-12-30T10:29:36+00:00",
+  "run": "52730539195",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 284
+   },
+   "approved": {
+    "0": [
+     "pb110945",
+     "pb189845",
+     "pb239973"
+    ],
+    "1": [
+     "pb45358",
+     "pb181916",
+     "pb45704"
+    ],
+    "2": [
+     "pb148204",
+     "pb135156",
+     "pb143431",
+     "pb200657"
+    ],
+    "3": [
+     "pb8140",
+     "pb120682",
+     "pb1630"
+    ],
+    "4": [
+     "pb189845",
+     "pb367164"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-30T10:30:05+00:00",
+  "run": "52730539195",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (34s so far, 0 video clips, 5 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-30T10:30:14+00:00",
+  "run": "52730539195",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 34.5s"
+ },
+ {
+  "t": "2026-12-30T10:30:14+00:00",
+  "run": "52730539195",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 34 seconds, 4.8 MB"
+ },
+ {
+  "t": "2026-12-30T10:30:17+00:00",
+  "run": "52730539195",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-30T11:30:00+00:00"
+ },
+ {
+  "t": "2026-12-30T10:30:17+00:00",
+  "run": "52730539195",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
