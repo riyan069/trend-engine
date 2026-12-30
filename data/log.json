@@ -2,62 +2,6 @@
  {
   "t": "2026-12-29T14:52:43+00:00",
   "run": "52545753354",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-29T14:52:43+00:00",
-  "run": "52545753354",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-29T14:52:43+00:00",
-  "run": "52545753354",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-29T14:52:43+00:00",
-  "run": "52545753354",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "ব্যাংক (2,000+)",
-    "আমিনুল হক (1,000+)",
-    "হাসনাত আবদুল্লাহ (1,000+)",
-    "england cricket team (1,000+)",
-    "তারেক রহমান (1,000+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-29T14:52:43+00:00",
-  "run": "52545753354",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (612,086/h)",
-    "$100 Every Second You Survive 6 Stars (194,954/h)",
-    "Minecraft But Your XP = Wealth! (88,051/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (81,835/h)",
-    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (68,793/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-29T14:52:43+00:00",
-  "run": "52545753354",
   "step": "trends",
   "level": "info",
   "msg": "Bangla Wikipedia most read: 25 pages",
@@ -8003,6 +7947,41 @@
  {
   "t": "2026-12-30T16:57:33+00:00",
   "run": "52796914977",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T17:06:50+00:00",
+  "run": "52798542841",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T17:06:50+00:00",
+  "run": "52798542841",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T17:06:51+00:00",
+  "run": "52798542841",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 95 views in total"
+ },
+ {
+  "t": "2026-12-30T17:06:51+00:00",
+  "run": "52798542841",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-30T17:06:51+00:00",
+  "run": "52798542841",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
