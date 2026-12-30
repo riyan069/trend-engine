@@ -1,42 +1,5 @@
 [
  {
-  "t": "2026-12-29T14:53:47+00:00",
-  "run": "52545753354",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-29T14:54:12+00:00",
-  "run": "52545753354",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7676 tokens in, 830 out"
- },
- {
-  "t": "2026-12-29T14:54:12+00:00",
-  "run": "52545753354",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Lionel Messi impact beyond football\" (score 90, trend: messi)"
- },
- {
-  "t": "2026-12-29T14:54:13+00:00",
-  "run": "52545753354",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Cristiano Ronaldo Says He and Lionel Messi Will 'Retire Soon,' Backs New Stars - FOX Sports",
-    "Tevez Reveals What Ronaldo Said About Playing With Messi - The Hype Magazine",
-    "A message about a flooded town reached Lionel Messi: What happened next was a Christmas miracle - Diario AS",
-    "Lionel Messi Delivers Touching Response to Fan Plea Amid Natural Disaster in Argentina - Sports Illustrated",
-    "Lionel Messi named finalist for prestigious South American award that has eluded him - USA Today"
-   ]
-  }
- },
- {
   "t": "2026-12-29T14:54:13+00:00",
   "run": "52545753354",
   "step": "analyse",
@@ -7959,6 +7922,34 @@
  {
   "t": "2026-12-30T17:15:37+00:00",
   "run": "52800234007",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T17:24:29+00:00",
+  "run": "52801809020",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T17:24:29+00:00",
+  "run": "52801809020",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T17:24:29+00:00",
+  "run": "52801809020",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-30T17:24:29+00:00",
+  "run": "52801809020",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
