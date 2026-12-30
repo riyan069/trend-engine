@@ -1,75 +1,5 @@
 [
  {
-  "t": "2026-12-29T13:35:33+00:00",
-  "run": "52531888355",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (619,375/h)",
-    "$100 Every Second You Survive 6 Stars (195,859/h)",
-    "Minecraft But Your XP = Wealth! (86,890/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (81,948/h)",
-    "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-J (68,300/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-29T13:35:33+00:00",
-  "run": "52531888355",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "শেখ হাসিনা (2,302)",
-    "কিউবা (989)",
-    "খালেদা জিয়া (848)",
-    "শেখ ফজলুল করিম সেলিম (821)",
-    "এক্স এক্স এক্স এক্স (অ্যালবাম) (765)"
-   ]
-  }
- },
- {
-  "t": "2026-12-29T13:35:34+00:00",
-  "run": "52531888355",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "melbourne stars vs hobart hurricanes standings": 2,
-    "ব্যাংক": 10,
-    "তারেক রহমান": 10,
-    "viral videos": 10,
-    "realme 17 ultra": 10,
-    "যশোর": 10,
-    "travel timeline video": 5,
-    "fortune vs seven rings scorecard": 4,
-    "globe soccer awards": 10,
-    "gta v": 10
-   }
-  }
- },
- {
-  "t": "2026-12-29T13:35:39+00:00",
-  "run": "52531888355",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Creator slot: 41 recent headlines about Bangladeshi creators",
-  "detail": {
-   "headlines": [
-    "Bangladeshi-origin youth wins 1m dirhams at Dubai AI contest - The Financial Express",
-    "Bangladesh Breaking | আজই ফিরছেন হাসিনা! যে কোনও মুহূর্তে পেট্রাপোলে হাসিনা, বাংলাদেশের সব ছবি, সবার আগে | Zee 24 Ghanta Live  \n\nদেখুন Live | https://youtube.com/live/vbsu2puWDz8?feature=share\n\n#SheikhHasina #BangladeshBreaking #BangladeshNews #Zee24Ghanta #Zee24GhantaLive - Facebook",
-    "আন্তর্জাতিক চলচ্চিত্র উৎসবে স্বীকৃত ‘মাহফিল’ এখন ইউটিউবে - কালবেলা",
-    "দুবাইয়ে এআই প্রতিযোগিতায় বিশ্বসেরা বাংলাদেশি তরুণ সামিন - Ajkalerkhobor",
-    "ইউটিউবে এক ভিডিও থেকেই ৪৬ কোটি টাকা আয় মিস্টার বিস্টের - The Daily Ittefaq",
-    "আমিরাতে লটারিতে ৮ লাখ টাকা জিতলেন বাংলাদেশি গাড়িচালক - Dhaka Mail"
-   ]
-  }
- },
- {
   "t": "2026-12-29T13:35:46+00:00",
   "run": "52531888355",
   "step": "creators",
@@ -8075,6 +8005,34 @@
  {
   "t": "2026-12-30T15:04:45+00:00",
   "run": "52776452081",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-30T15:13:39+00:00",
+  "run": "52778085376",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-30T15:13:39+00:00",
+  "run": "52778085376",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-30T15:13:40+00:00",
+  "run": "52778085376",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-30T15:13:40+00:00",
+  "run": "52778085376",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
