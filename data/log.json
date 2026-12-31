@@ -1,250 +1,5 @@
 [
  {
-  "t": "2026-12-30T12:07:37+00:00",
-  "run": "52746578232",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T12:07:37+00:00",
-  "run": "52746578232",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T12:07:37+00:00",
-  "run": "52746578232",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-30T12:07:37+00:00",
-  "run": "52746578232",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T12:16:35+00:00",
-  "run": "52747983476",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T12:16:35+00:00",
-  "run": "52747983476",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T12:16:35+00:00",
-  "run": "52747983476",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-30T12:16:35+00:00",
-  "run": "52747983476",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T12:25:28+00:00",
-  "run": "52749425244",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T12:25:28+00:00",
-  "run": "52749425244",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T12:25:29+00:00",
-  "run": "52749425244",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-30T12:25:29+00:00",
-  "run": "52749425244",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T12:34:11+00:00",
-  "run": "52750858005",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T12:34:11+00:00",
-  "run": "52750858005",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T12:34:11+00:00",
-  "run": "52750858005",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-30T12:34:11+00:00",
-  "run": "52750858005",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T12:43:35+00:00",
-  "run": "52752270964",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T12:43:35+00:00",
-  "run": "52752270964",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T12:43:36+00:00",
-  "run": "52752270964",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-30T12:43:36+00:00",
-  "run": "52752270964",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-30T12:43:36+00:00",
-  "run": "52752270964",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T12:52:36+00:00",
-  "run": "52753797418",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T12:52:36+00:00",
-  "run": "52753797418",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T12:52:37+00:00",
-  "run": "52753797418",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 9 recent videos: 708 views in total"
- },
- {
-  "t": "2026-12-30T12:52:37+00:00",
-  "run": "52753797418",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-30T12:52:37+00:00",
-  "run": "52753797418",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T13:01:20+00:00",
-  "run": "52755229781",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T13:01:20+00:00",
-  "run": "52755229781",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T13:01:25+00:00",
-  "run": "52755229781",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/tESxM2w4oJE (public)"
- },
- {
-  "t": "2026-12-30T13:01:32+00:00",
-  "run": "52755229781",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'entertainment'"
- },
- {
-  "t": "2026-12-30T13:01:32+00:00",
-  "run": "52755229781",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-30T13:01:32+00:00",
-  "run": "52755229781",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2026-12-30T13:01:32+00:00",
-  "run": "52755229781",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2026-12-30T13:01:32+00:00",
-  "run": "52755229781",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T13:10:21+00:00",
-  "run": "52756719298",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-30T13:10:21+00:00",
   "run": "52756719298",
   "step": "setup",
@@ -7882,6 +7637,363 @@
  {
   "t": "2026-12-31T13:31:03+00:00",
   "run": "52972971319",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T13:39:51+00:00",
+  "run": "52974695151",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T13:39:51+00:00",
+  "run": "52974695151",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T13:39:51+00:00",
+  "run": "52974695151",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 9 recent videos: 713 views in total"
+ },
+ {
+  "t": "2026-12-31T13:39:51+00:00",
+  "run": "52974695151",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-31T13:39:52+00:00",
+  "run": "52974695151",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "প্রাথমিক বিদ্যালয় (1,000+)",
+    "শফিকুল আলম (1,000+)",
+    "adelaide strikers vs melbourne stars standings (1,000+)",
+    "ginny weasley (500+)",
+    "al-ettifaq vs al-fayha (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-31T13:39:52+00:00",
+  "run": "52974695151",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (364,796/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (343,824/h)",
+    "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron (77,087/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (67,865/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (53,403/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-31T13:39:52+00:00",
+  "run": "52974695151",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "খালেদা জিয়া (2,091)",
+    "সেলিমা রহমান (958)",
+    "বুলু ফিল্ম (891)",
+    ".এক্সওয়াইজেড (812)",
+    "পরীমনি (696)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-31T13:39:53+00:00",
+  "run": "52974695151",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "প্রাথমিক বিদ্যালয়": 10,
+    "শফিকুল আলম": 10,
+    "adelaide strikers vs melbourne stars standings": 3,
+    "ginny weasley": 10,
+    "al-ettifaq vs al-fayha": 2,
+    "উপাচার্য": 7,
+    "google gemini": 10,
+    "মোহাম্মদ আশরাফুজ্জামান সিদ্দিকী": 3,
+    "nbr tax return last date": 3,
+    "হ্যাপি নিউ ইয়ার": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-31T13:39:57+00:00",
+  "run": "52974695151",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 40 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "Bangladeshi-origin youth wins 1m dirhams at Dubai AI contest - The Financial Express",
+    "Bangladesh Breaking | আজই ফিরছেন হাসিনা! যে কোনও মুহূর্তে পেট্রাপোলে হাসিনা, বাংলাদেশের সব ছবি, সবার আগে | Zee 24 Ghanta Live  \n\nদেখুন Live | https://youtube.com/live/vbsu2puWDz8?feature=share\n\n#SheikhHasina #BangladeshBreaking #BangladeshNews #Zee24Ghanta #Zee24GhantaLive - Facebook",
+    "ডিসেম্বরে ইউটিউবে ভিউয়ের ঝড়, এগিয়ে যেসব বাংলা নাটক - Jagonews24",
+    "২০২৬ সালে সবচেয়ে বেশি ভিউ হওয়া ১০ গান - প্রথম আলো",
+    "বদলাচ্ছে দর্শকের রুচি, ৪৮ ঘণ্টায় ইউটিউবে ১ কোটি ৬০ লাখ ভিউ! - Jugantor",
+    "দুর্গাপুজোর দৃশ্য ঘিরে বিতর্কের আঁচ! ইউটিউব-সোশ্যাল মিডিয়া থেকে সরল শাহরুখের ‘কিং’-এর ট্রেলার - KOLKATA TV"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-31T13:39:57+00:00",
+  "run": "52974695151",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T13:40:18+00:00",
+  "run": "52974695151",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T13:40:58+00:00",
+  "run": "52974695151",
+  "step": "creators",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T13:41:01+00:00",
+  "run": "52974695151",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 3615 tokens in, 1218 out"
+ },
+ {
+  "t": "2026-12-31T13:41:01+00:00",
+  "run": "52974695151",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"YouTube view surge for Bangla dramas in December\" (score 88, trend: ডিসেম্বরে ইউটিউবে ভিউয়ের ঝড়, এগিয়ে যেসব বাংলা নাটক - Jagonews24)"
+ },
+ {
+  "t": "2026-12-31T13:41:02+00:00",
+  "run": "52974695151",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "ডিসেম্বরে ইউটিউবে ভিউয়ের ঝড়, এগিয়ে যেসব বাংলা নাটক - Jagonews24",
+    "আশায় বুক বেঁধেছেন পূর্ণিমা - Jagonews24",
+    "২০২৬ সালের বিনোদন অঙ্গনের আলোচিত যত ঘটনা - Jagonews24",
+    "চলচ্চিত্র পরিচালক সাঈদুর রহমান মানিক আর নেই - Jagonews24",
+    "নতুন বছরের প্রথম দিনেই ‘ইত্যাদি’, দেখা যাবে সেই আলোচিত পর্ব - Jagonews24"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-31T13:41:02+00:00",
+  "run": "52974695151",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"YouTube view surge for Bangla dramas in December\" for a short video (score 88)",
+  "detail": {
+   "why": "High public interest in streaming trends and view counts for local entertainment.",
+   "audience": "Bangladeshi drama fans and entertainment enthusiasts"
+  }
+ },
+ {
+  "t": "2026-12-31T13:41:02+00:00",
+  "run": "52974695151",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ডিসেম্বরে ইউটিউবে ভিউয়ের ঝড়, এগিয়ে যেসব বাংলা নাটক - Jagonews24 (Jagonews24, Thu, 31 Dec 2026)\n- আশায় বুক বেঁধেছেন পূর্ণিমা - Jagonews24 (Jagonews24, Thu, 31 Dec 2026): আশায় বুক বেঁধেছেন পূর্ণিমা &nbsp;&nbsp; Jagonews24\n- ২০২৬ সালের বিনোদন অঙ্গনের আলোচিত যত ঘটনা - Jagonews24 (Jagonews24, Thu, 31 Dec 2026)\n- চলচ্চিত্র পরিচালক সাঈদুর রহমান মানিক আর নেই - Jagonews24 (Jagonews24, Wed, 30 Dec 2026)\n- নতুন বছরের প্রথম দিনেই ‘ইত্যাদি’, দেখা যাবে সেই আলোচিত পর্ব - Jagonews24 (Jagonews24, Wed, 30 Dec 2026)\n- ‘একজন মায়ের সঙ্গে এমন আচরণ কাম্য নয়’, মাহিকে নিয়ে পরীমনি - Jagonews24 (Jagonews24, Wed, 30 Dec 2026)\n- বরিশালে এনসিপির স্বেচ্ছাসেবক শক্তির মুখ্য সংগঠক রনির বাড়িতে হামলা - Jagonews24 (Jagonews24, Wed, 30 Dec"
+  }
+ },
+ {
+  "t": "2026-12-31T13:41:02+00:00",
+  "run": "52974695151",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "the serial channel v",
+    "view subscriber",
+    "view time",
+    "youtube channel views count"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-31T13:41:06+00:00",
+  "run": "52974695151",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T13:41:26+00:00",
+  "run": "52974695151",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T13:42:06+00:00",
+  "run": "52974695151",
+  "step": "script",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T13:42:08+00:00",
+  "run": "52974695151",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4330 tokens in, 967 out"
+ },
+ {
+  "t": "2026-12-31T13:42:08+00:00",
+  "run": "52974695151",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 4 scenes",
+  "detail": {
+   "title": "View Subscriber নাটক নিয়ে ডিসেম্বরে ভিউয়ের ঝড়!"
+  }
+ },
+ {
+  "t": "2026-12-31T13:42:22+00:00",
+  "run": "52974695151",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-31T13:42:24+00:00",
+  "run": "52974695151",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-31T13:42:27+00:00",
+  "run": "52974695151",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T13:42:47+00:00",
+  "run": "52974695151",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T13:43:27+00:00",
+  "run": "52974695151",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T13:43:28+00:00",
+  "run": "52974695151",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 3694 tokens in, 142 out"
+ },
+ {
+  "t": "2026-12-31T13:43:28+00:00",
+  "run": "52974695151",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 4 of 4 scenes have clips that really fit (64 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 268
+   },
+   "approved": {
+    "0": [
+     "pb3172",
+     "pb736",
+     "pb1110",
+     "pb134872"
+    ],
+    "1": [
+     "pb124358",
+     "pb126730",
+     "pb51843",
+     "pb25104"
+    ],
+    "2": [
+     "pb197970",
+     "pb1823",
+     "pb35175",
+     "pb61699"
+    ],
+    "3": [
+     "pb253998",
+     "pb253997",
+     "pb42695",
+     "pb142035"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-31T13:43:41+00:00",
+  "run": "52974695151",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 4/4 ready (15s so far, 4 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-31T13:43:49+00:00",
+  "run": "52974695151",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 15.1s"
+ },
+ {
+  "t": "2026-12-31T13:43:49+00:00",
+  "run": "52974695151",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 15 seconds, 2.8 MB"
+ },
+ {
+  "t": "2026-12-31T13:43:57+00:00",
+  "run": "52974695151",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-31T14:30:00+00:00"
+ },
+ {
+  "t": "2026-12-31T13:43:57+00:00",
+  "run": "52974695151",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"

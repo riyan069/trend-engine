@@ -1,17 +1,8 @@
 {
- "time": "2026-12-31T13:31:02+00:00",
- "run": "52972971319",
- "summary": "This selection focuses on high-impact creator economy shifts, esports tournaments, audience view records, and ethical media debates across Bangladesh, filtering out political conflicts and sensitive personal matters.",
+ "time": "2026-12-31T13:41:01+00:00",
+ "run": "52974695151",
+ "summary": "Selected top viral content candidates focusing on content creator milestones, industry updates, and entertainment achievements from recent headlines, strictly avoiding politics and sensitive topics.",
  "google_trends": [
-  {
-   "title": "হ্যাপি নিউ ইয়ার",
-   "searches": 2000,
-   "news": [
-    "প্রিয়জনের জন্য নিউ ইয়ারের সেরা শুভেচ্ছা বার্তা ও ক্যাপশন",
-    "২০২৭ সালের সঙ্গে সংলাপ"
-   ],
-   "started": "2026-12-31T12:00:00+00:00"
-  },
   {
    "title": "প্রাথমিক বিদ্যালয়",
    "searches": 1000,
@@ -52,7 +43,7 @@
    "title": "al-ettifaq vs al-fayha",
    "searches": 500,
    "news": [
-    "Al-Ettifaq lose Duda for clash against Al-Fayha in… | Yalla Shoot",
+    "[LIVE/FREE]Al Ettifaq vs Al Fayha Live Stream Saudi Pro League on 31 December 2026",
     "New Year's Eve Package: Accumulator Tips for December 31st, 2026"
    ],
    "started": "2026-12-31T12:40:00+00:00"
@@ -92,256 +83,265 @@
     "Income tax return deadline extended to January 31"
    ],
    "started": "2026-12-31T12:10:00+00:00"
+  },
+  {
+   "title": "হ্যাপি নিউ ইয়ার",
+   "searches": 200,
+   "news": [
+    "প্রিয়জনের জন্য নিউ ইয়ারের সেরা শুভেচ্ছা বার্তা ও ক্যাপশন",
+    "২০২৭ সালের সঙ্গে সংলাপ"
+   ],
+   "started": "2026-12-31T12:00:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 142598231,
-   "views_per_hour": 364973,
+   "views": 142602757,
+   "views_per_hour": 364796,
    "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
    "channel": "Dil Raju",
-   "views": 34921230,
-   "views_per_hour": 344460,
+   "views": 34925958,
+   "views_per_hour": 343824,
    "likes_per_1000_views": 9.7,
    "comments_per_1000_views": 1.0
   },
   {
    "title": "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron man vs venom funny Game GTA 5 superhero",
    "channel": "GTA HYPE",
-   "views": 3980369,
-   "views_per_hour": 77347,
-   "likes_per_1000_views": 24.4,
+   "views": 3982512,
+   "views_per_hour": 77087,
+   "likes_per_1000_views": 24.3,
    "comments_per_1000_views": 1.4
   },
   {
    "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
    "channel": "Netflix India",
-   "views": 10118243,
-   "views_per_hour": 67924,
+   "views": 10123107,
+   "views_per_hour": 67865,
    "likes_per_1000_views": 4.8,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 17001446,
-   "views_per_hour": 53433,
+   "views": 17002599,
+   "views_per_hour": 53403,
    "likes_per_1000_views": 14.3,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "Minecraft But Your XP = Wealth!",
    "channel": "ProBoiz 95",
-   "views": 3814482,
-   "views_per_hour": 52930,
+   "views": 3821351,
+   "views_per_hour": 52877,
    "likes_per_1000_views": 18.5,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar",
    "channel": "T-Series",
-   "views": 6014625,
-   "views_per_hour": 49873,
+   "views": 6026147,
+   "views_per_hour": 49885,
    "likes_per_1000_views": 6.7,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 5137904,
-   "views_per_hour": 30681,
+   "views": 5145003,
+   "views_per_hour": 30686,
    "likes_per_1000_views": 5.0,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 8147399,
-   "views_per_hour": 17099,
+   "views": 8151834,
+   "views_per_hour": 17102,
    "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "লুকোচুরি খেলায় Sapua চোর হলো তারপর Sheru ভাইরা খুব মজা করলো | sheru bhai life simulator gameplay",
    "channel": "Lunatic Bong",
-   "views": 108649,
-   "views_per_hour": 16838,
+   "views": 112371,
+   "views_per_hour": 16887,
    "likes_per_1000_views": 5.8,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "😱 Sheru Bhai Kidnapped! 🦁🚨 | Sheru Bhai Life Simulator 🫡🔥 | Abir The Only One 👑",
    "channel": "Abir The Only One",
-   "views": 924243,
-   "views_per_hour": 16370,
+   "views": 925931,
+   "views_per_hour": 16342,
    "likes_per_1000_views": 4.8,
    "comments_per_1000_views": 0.3
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 8511943,
-   "views_per_hour": 16152,
+   "views": 8518449,
+   "views_per_hour": 16159,
    "likes_per_1000_views": 3.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 2430211,
-   "views_per_hour": 12626,
+   "views": 2430519,
+   "views_per_hour": 12615,
    "likes_per_1000_views": 7.6,
    "comments_per_1000_views": 0.5
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে কী করলো! 😂 জ্যাক তো অবাক হয়ে গেল | Indian Theft Auto Simulator Gameplay",
    "channel": "Xtreme PG",
-   "views": 1472463,
-   "views_per_hour": 11552,
+   "views": 1475190,
+   "views_per_hour": 11555,
    "likes_per_1000_views": 2.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Ranjha (Lyric Video) Noor Chahal | Ranjha Ranjha Kardi",
    "channel": "Universal Music India",
-   "views": 1989025,
-   "views_per_hour": 10307,
+   "views": 1992225,
+   "views_per_hour": 10313,
    "likes_per_1000_views": 10.8,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Don Omar - Danza Kuduro Remix",
    "channel": "Mohib Beats",
-   "views": 5452562,
-   "views_per_hour": 9111,
+   "views": 5471761,
+   "views_per_hour": 9140,
    "likes_per_1000_views": 4.6,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Nazar Lagi (Trending Version)",
    "channel": "Asees Kaur - Topic",
-   "views": 3724099,
-   "views_per_hour": 9077,
+   "views": 3727489,
+   "views_per_hour": 9080,
    "likes_per_1000_views": 5.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "শেরু ভাইয়ের ছেলের ভয়ঙ্কর Accident হলো 😱🚨 | Sheru Bhai Life Simulator Game",
    "channel": "SHUDU HASI FS ",
-   "views": 1588225,
-   "views_per_hour": 8940,
+   "views": 1588642,
+   "views_per_hour": 8932,
    "likes_per_1000_views": 2.7,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Alfaaz (Lyrics) | Emotional Song | Arafat Sany 99",
    "channel": "Arafat Sany ",
-   "views": 2206144,
-   "views_per_hour": 8455,
+   "views": 2210491,
+   "views_per_hour": 8465,
    "likes_per_1000_views": 2.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Bhalobashia Gelam Fasia | 4K Ultra HD | ভালোবাসিয়া গেলাম ফাঁসিয়া | Salman Shah & Moushumi | Anupam",
    "channel": "Anupam Movie Songs",
-   "views": 508789,
-   "views_per_hour": 6654,
+   "views": 509879,
+   "views_per_hour": 6651,
    "likes_per_1000_views": 5.6,
    "comments_per_1000_views": 0.6
   }
  ],
  "candidates": [
   {
-   "trend": "এআই দিয়ে তৈরি ভিডিওতে ইউটিউবের আয় বন্ধ, বিপাকে নির্মাতারা - https://www.newsbangladesh.com/",
-   "topic": "YouTube's monetization restrictions on repetitive AI-generated video channels",
-   "angle": "ইউটিউবের নতুন নিয়মে বন্ধ হয়ে যাচ্ছে এআই কনটেন্টের আয়? নতুন নির্দেশনায় বাংলাদেশি ফেসলেস ক্রিয়েটররা কেন দিশেহারা?",
-   "query": "YouTube AI content monetization policy update Bangladesh creators",
-   "kind": "controversy",
+   "trend": "এটিএন নিউজের ‘বেস্ট কনটেন্ট ক্রিয়েটর ২০২৬’-এর গ্র্যান্ড ফিনালে অনুষ্ঠিত :: এটিএন নিউজ - ATN News",
+   "topic": "ATN News Best Content Creator 2026 Grand Finale",
+   "angle": "বাংলাদেশের কন্টেন্ট ক্রিয়েটরদের জন্য বড় স্বীকৃতি! কে জিতল এটিএন নিউজের সেরা ক্রিয়েটরের খেতাব? আপনার পছন্দের ক্রিয়েটর কি আছে তালিকায়? হুক: '২০২৬ সালের সেরা ক্রিয়েটর কে?'",
+   "query": "এটিএন নিউজ বেস্ট কনটেন্ট ক্রিয়েটর ২০২৬",
+   "kind": "achievement",
    "best_format": "short",
    "score": 92,
-   "audience": "Bangladeshi youth, aspiring YouTubers, tech and digital media creators",
-   "why": "Thousands of Bangladeshi teenagers and young creators attempting faceless AI channels are directly alarmed by monetization crackdowns.",
+   "audience": "Bangladeshi youth, aspiring YouTubers, and fans of local digital creators",
+   "why": "It celebrates a major national awards event for digital content creators which directly resonates with YouTube Shorts viewers.",
+   "risk": "low",
+   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "ডিসেম্বরে ইউটিউবে ভিউয়ের ঝড়, এগিয়ে যেসব বাংলা নাটক - Jagonews24",
+   "topic": "YouTube view surge for Bangla dramas in December",
+   "angle": "ডিসেম্বর মাসে ইউটিউবে ভিউয়ের একেবারে ঝড় বয়ে গেছে! কোন বাংলা নাটকগুলো সব রেকর্ড ভেঙে শীর্ষে পৌঁছেছে? হুক: 'আপনার দেখা নাটকটি কি এই তালিকায় আছে?'",
+   "query": "ডিসেম্বরে ইউটিউবে ভিউ বাংলা নাটক Jagonews24",
+   "kind": "achievement",
+   "best_format": "short",
+   "score": 88,
+   "audience": "Bangladeshi drama fans and entertainment enthusiasts",
+   "why": "High public interest in streaming trends and view counts for local entertainment.",
    "risk": "low",
    "creator": true,
    "from_trends": true
   },
   {
    "trend": "Six Teams Set to Battle for Supremacy in Free Fire Bangladesh Super League - The Daily Inqilab",
-   "topic": "Grand finals of the Free Fire Bangladesh Super League esports tournament",
-   "angle": "বাংলাদেশের সেরা ৬টি ফ্রি ফায়ার টিমের মহারণ! কে জিতবে এই বছরের সুপার লিগ চ্যাম্পিয়ন ট্রফি?",
-   "query": "Free Fire Bangladesh Super League tournament finals",
+   "topic": "Free Fire Bangladesh Super League",
+   "angle": "ফ্রি ফায়ার বাংলাদেশ সুপার লিগে লড়বে দেশের সেরা ছয়টি দল! কোন টিম নেবে ট্রফি? হুক: 'আপনার ফেভারিট স্কোয়াড কোনটা?'",
+   "query": "Free Fire Bangladesh Super League Daily Inqilab",
    "kind": "achievement",
    "best_format": "short",
-   "score": 35,
-   "audience": "Bangladeshi mobile gamers, Free Fire community, and esports fans",
-   "why": "Mobile esports tournaments command immense passionate youth viewership and strong competitive faction loyalty.",
+   "score": 34,
+   "audience": "Mobile gamers, esports fans, and Free Fire players in Bangladesh",
+   "why": "Free Fire is immensely popular among Bangladeshi youth, making esports tournament news a high-engagement topic.",
    "risk": "low",
    "creator": true,
    "from_trends": true
   },
   {
-   "trend": "বদলাচ্ছে দর্শকের রুচি, ৪৮ ঘণ্টায় ইউটিউবে ১ কোটি ৬০ লাখ ভিউ! - Jugantor",
-   "topic": "Rapid viewership shift and viral records in Bangladeshi digital content",
-   "angle": "মাত্র ৪৮ ঘণ্টায় ১ কোটি ৬০ লাখ ভিউ! ইউটিউবে দর্শকদের রুচিতে কি রাতারাতি বড়সড় পরিবর্তন এসে গেল?",
-   "query": "Bangla natok YouTube record 16 million views 48 hours",
-   "kind": "achievement",
-   "best_format": "short",
-   "score": 84,
-   "audience": "Bangla drama and entertainment lovers, pop-culture followers",
-   "why": "Massive milestone records spark immediate curiosity over which content trend is conquering the algorithm.",
-   "risk": "low",
-   "creator": true,
-   "from_trends": true
-  },
-  {
-   "trend": "এটিএন নিউজের ‘বেস্ট কনটেন্ট ক্রিয়েটর ২০২৬’-এর গ্র্যান্ড ফিনালে অনুষ্ঠিত :: এটিএন নিউজ - ATN News",
-   "topic": "Grand Finale of ATN News Best Content Creator 2026 recognition",
-   "angle": "মূলধারার টিভিতে ইউটিউবারদের জয়জয়কার! কার হাতে উঠল ‘বেস্ট কনটেন্ট ক্রিয়েটর ২০২৬’-এর সেরা সম্মাননা?",
-   "query": "ATN News Best Content Creator Grand Finale",
+   "trend": "মিজানুর রহমান সোহেলের ‘কনটেন্ট ক্রিয়েটর’ বইয়ের প্রি-অর্ডার শুরু - স্টার নিউজ",
+   "topic": "Mizanur Rahman Sohel's book 'Content Creator' pre-order",
+   "angle": "কনটেন্ট ক্রিয়েটর হওয়ার পেছনের গল্প এবার বইয়ে! মিজানুর রহমান সোহেলের নতুন বই নিয়ে তরুণদের মাঝে তুমুল উন্মাদনা। হুক: 'আপনি কি ক্রিয়েটর হতে চান?'",
+   "query": "মিজানুর রহমান সোহেল কনটেন্ট ক্রিয়েটর বই",
    "kind": "achievement",
    "best_format": "short",
    "score": 79,
-   "audience": "Online content creators, influencers, media students",
-   "why": "Mainstream television recognizing social media creators validates the legitimacy of the digital creator career path.",
+   "audience": "Aspiring creators and readers interested in digital media entrepreneurship",
+   "why": "Directly appeals to the booming creator economy in Bangladesh.",
    "risk": "low",
+   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "এআই দিয়ে তৈরি ভিডিওতে ইউটিউবের আয় বন্ধ, বিপাকে নির্মাতারা - https://www.newsbangladesh.com/",
+   "topic": "YouTube monetization policy update on AI-generated videos",
+   "angle": "ইউটিউবে কি এআই ভিডিও থেকে আয় বন্ধ হয়ে যাচ্ছে? বিপাকে পড়েছেন নির্মাতারা। জানুন নতুন নিয়ম কী বলছে। হুক: 'আপনার এআই ভিডিওর আয় কি ঝুঁকিতে?'",
+   "query": "এআই দিয়ে তৈরি ভিডিওতে ইউটিউবের আয় বন্ধ",
+   "kind": "controversy",
+   "best_format": "short",
+   "score": 76,
+   "audience": "Digital creators, video editors, and tech-savvy YouTubers",
+   "why": "Addresses a critical policy change affecting many faceless and automated channels.",
+   "risk": "medium",
    "creator": true,
    "from_trends": true
   },
   {
    "trend": "বইমেলায় আসছে মানিক মিয়ার সাংবাদিক বনাম কন্টেন্ট ক্রিয়েটর - Bangla TV",
-   "topic": "The professional and ethical clash between traditional journalism and viral content creators",
-   "angle": "সাংবাদিক বনাম কনটেন্ট ক্রিয়েটর—আসল তথ্য আর ভিউয়ের লড়াইয়ে এগিয়ে কে? অমর একুশে বইমেলার নতুন বই নিয়ে শুরু বিতর্ক!",
-   "query": "journalist vs content creator debate Bangladesh",
-   "kind": "controversy",
-   "best_format": "short",
-   "score": 75,
-   "audience": "Youth interested in media literacy, journalism students, digital creators",
-   "why": "The ongoing tension between traditional investigative newsmen and fast-moving viral vloggers is a hot talking point.",
-   "risk": "low",
-   "creator": true,
-   "from_trends": true
-  },
-  {
-   "trend": "Sahil Rony wins best cinematographer award at 4th BIFA Awards - New Age BD",
-   "topic": "Cinematographer Sahil Rony awarded Best Cinematographer at the 4th BIFA Awards",
-   "angle": "ক্যামেরার পেছনে আলো-ছায়ার জাদুকর সাহিল রনি! বিআইএফএ অ্যাওয়ার্ডসে সেরা সিনেমাটোগ্রাফার হয়ে কীভাবে গড়লেন ইতিহাস?",
-   "query": "Sahil Rony cinematographer 4th BIFA Awards",
+   "topic": "Journalist vs Content Creator book arriving at Amar Ekushey Book Fair",
+   "angle": "সাংবাদিক বনাম কন্টেন্ট ক্রিয়েটর—বইমেলায় আসছে দারুণ এক উন্মাদনার বই! কার পাল্লা ভারী? হুক: 'আপনার মতে সেরা কে?'",
+   "query": "মানিক মিয়ার সাংবাদিক বনাম কন্টেন্ট ক্রিয়েটর বইমেলা",
    "kind": "achievement",
    "best_format": "short",
-   "score": 70,
-   "audience": "Filmmakers, visual storytellers, visual effects and camera enthusiasts",
-   "why": "Behind-the-camera recognition provides aspirational stories for aspiring video editors and videographers in Bangladesh.",
+   "score": 74,
+   "audience": "Book lovers, media students, and digital creators",
+   "why": "Engages viewers with a fun comparison relevant to modern media culture.",
    "risk": "low",
    "creator": true,
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": null
+ "chosen": "YouTube view surge for Bangla dramas in December"
 }
