@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-30T08:21:33+00:00",
-  "run": "52707751736",
-  "step": "error",
-  "level": "error",
-  "msg": "JSONDecodeError: Expecting property name enclosed in double quotes: line 80 column 7 (char 3300)",
-  "detail": {
-   "trace": " kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 698, in generate\n    script = ai.write_script(ctl, pick, kind, facts, learn_notes(videos, yp, feedback), searches)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 419, in write_script\n    script = gemini(prompt, ctl.get(\"gemini_model\"), step=\"script\")\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 70, in gemini\n    return parse_json(text)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 81, in parse_json\n    return json.loads(m.group(0))\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py\", line 338, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py\", line 354, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 80 column 7 (char 3300)\n"
-  }
- },
- {
-  "t": "2026-12-30T08:21:33+00:00",
-  "run": "52707751736",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T08:30:26+00:00",
-  "run": "52712142342",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T08:30:26+00:00",
-  "run": "52712142342",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2026-12-30T08:30:27+00:00",
   "run": "52712142342",
   "step": "comments",
@@ -8037,6 +8006,34 @@
  {
   "t": "2026-12-31T09:35:18+00:00",
   "run": "52940594855",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T09:44:04+00:00",
+  "run": "52941859693",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T09:44:04+00:00",
+  "run": "52941859693",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T09:44:04+00:00",
+  "run": "52941859693",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-31T09:44:04+00:00",
+  "run": "52941859693",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
