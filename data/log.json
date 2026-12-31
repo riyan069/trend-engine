@@ -1,40 +1,5 @@
 [
  {
-  "t": "2026-12-30T14:51:53+00:00",
-  "run": "52773823602",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "brazil national team 2026",
-    "brazil national team channel",
-    "brazil national football team players"
-   ]
-  }
- },
- {
-  "t": "2026-12-30T14:51:53+00:00",
-  "run": "52773823602",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-30T14:52:13+00:00",
-  "run": "52773823602",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-30T14:52:53+00:00",
-  "run": "52773823602",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-30T14:52:55+00:00",
   "run": "52773823602",
   "step": "script",
@@ -7869,6 +7834,34 @@
  {
   "t": "2026-12-31T16:21:06+00:00",
   "run": "52998457059",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T16:29:54+00:00",
+  "run": "52999779024",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T16:29:54+00:00",
+  "run": "52999779024",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T16:29:54+00:00",
+  "run": "52999779024",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-31T16:29:55+00:00",
+  "run": "52999779024",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
