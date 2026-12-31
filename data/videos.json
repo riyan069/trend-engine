@@ -29732,7 +29732,26 @@
   "asset": "20261231-0807-7bc4.mp4",
   "url": "https://github.com/riyan069/trend-engine/releases/download/videos/20261231-0807-7bc4.mp4",
   "thumb": "https://github.com/riyan069/trend-engine/releases/download/videos/20261231-0807-7bc4_thumb.jpg",
-  "status": "ready",
-  "post_at": "2026-12-31T08:30:00+00:00"
+  "status": "posted",
+  "post_at": "2026-12-31T08:30:00+00:00",
+  "yt_id": "M1c4zENd3dY",
+  "related": {
+   "title": "হাঁসের পেটে মিলল খাঁটি সোনা! আসল রহস্য কী? 😱",
+   "yt_id": "dqmXKinI0nY"
+  },
+  "posted": "2026-12-31T08:32:11+00:00",
+  "stats": {
+   "yt_views": 0,
+   "yt_likes": 0,
+   "yt_comments": 0,
+   "total_views": 0,
+   "checked": "2026-12-31T08:32:11+00:00",
+   "history": [
+    [
+     "2026-12-31T08:32:11+00:00",
+     0
+    ]
+   ]
+  }
  }
 }
