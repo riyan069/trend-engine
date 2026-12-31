@@ -1,36 +1,5 @@
 [
  {
-  "t": "2026-12-30T14:52:55+00:00",
-  "run": "52773823602",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-30T14:53:18+00:00",
-  "run": "52773823602",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4251 tokens in, 950 out"
- },
- {
-  "t": "2026-12-30T14:53:18+00:00",
-  "run": "52773823602",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Brazil National Team নিয়ে ইউরোপে ফেরার বড় চ্যালেঞ্জ! 😱"
-  }
- },
- {
-  "t": "2026-12-30T14:54:20+00:00",
-  "run": "52773823602",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
   "t": "2026-12-30T14:54:22+00:00",
   "run": "52773823602",
   "step": "footage",
@@ -7862,6 +7831,34 @@
  {
   "t": "2026-12-31T16:29:55+00:00",
   "run": "52999779024",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T16:38:48+00:00",
+  "run": "53001125204",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T16:38:48+00:00",
+  "run": "53001125204",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T16:38:48+00:00",
+  "run": "53001125204",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-31T16:38:48+00:00",
+  "run": "53001125204",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
