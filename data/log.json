@@ -1,84 +1,5 @@
 [
  {
-  "t": "2026-12-30T14:50:09+00:00",
-  "run": "52773823602",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T14:50:09+00:00",
-  "run": "52773823602",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 16 recent videos: 2,238 views in total"
- },
- {
-  "t": "2026-12-30T14:50:11+00:00",
-  "run": "52773823602",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2026-12-30T14:50:11+00:00",
-  "run": "52773823602",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-30T14:50:11+00:00",
-  "run": "52773823602",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "my travel timeline 2026 google maps (2,000+)",
-    "বর্ডার সিকিউরিটি ফোর্স (2,000+)",
-    "sydney thunder vs perth scorchers standings (2,000+)",
-    "মাছ (1,000+)",
-    "ব্রাজিল জাতীয় ফুটবল দল (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-30T14:50:11+00:00",
-  "run": "52773823602",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (436,400/h)",
-    "$100 Every Second You Survive 6 Stars (180,098/h)",
-    "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron (103,945/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (75,273/h)",
-    "Minecraft But Your XP = Wealth! (65,953/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-30T14:50:11+00:00",
-  "run": "52773823602",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "সেলিমা রহমান (4,697)",
-    ".এক্সওয়াইজেড (2,130)",
-    "রাশেদ খান মেনন (1,748)",
-    "খালেদা জিয়া (1,401)",
-    "আবু জাফর ওবায়দুল্লাহ (1,300)"
-   ]
-  }
- },
- {
   "t": "2026-12-30T14:50:13+00:00",
   "run": "52773823602",
   "step": "trends",
@@ -7914,6 +7835,55 @@
  {
   "t": "2026-12-31T15:54:22+00:00",
   "run": "52994472254",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T16:03:19+00:00",
+  "run": "52995769817",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T16:03:19+00:00",
+  "run": "52995769817",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T16:03:23+00:00",
+  "run": "52995769817",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/UEd4LXYyhII (public)"
+ },
+ {
+  "t": "2026-12-31T16:03:26+00:00",
+  "run": "52995769817",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2026-12-31T16:03:26+00:00",
+  "run": "52995769817",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-31T16:03:26+00:00",
+  "run": "52995769817",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-31T16:03:26+00:00",
+  "run": "52995769817",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
