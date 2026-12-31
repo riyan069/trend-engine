@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-30T08:17:47+00:00",
-  "run": "52707751736",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "বাংলাদেশের স্বরাষ্ট্রমন্ত্রী": 10,
-    "গোপালগঞ্জ জেলা": 10,
-    "nbr tax return submission deadline": 3,
-    "বাংলাদেশ জাতীয়তাবাদী যুবদল": 6,
-    "আজকের স্বর্ণের দাম": 10,
-    "বাংলাদেশ সশস্ত্র বাহিনী": 9,
-    "যুবরাজ সিং": 10,
-    "ছুটির দিন": 10,
-    "hsc result 2026": 10,
-    "australia cricket team": 10
-   }
-  }
- },
- {
-  "t": "2026-12-30T08:17:52+00:00",
-  "run": "52707751736",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-30T08:18:18+00:00",
-  "run": "52707751736",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-30T08:19:29+00:00",
-  "run": "52707751736",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-30T08:19:31+00:00",
-  "run": "52707751736",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-30T08:20:05+00:00",
   "run": "52707751736",
   "step": "analyse",
@@ -8085,6 +8036,41 @@
  {
   "t": "2026-12-31T09:08:27+00:00",
   "run": "52935210343",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T09:17:12+00:00",
+  "run": "52938097252",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T09:17:12+00:00",
+  "run": "52938097252",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T09:17:12+00:00",
+  "run": "52938097252",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 4 views in total"
+ },
+ {
+  "t": "2026-12-31T09:17:12+00:00",
+  "run": "52938097252",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-31T09:17:12+00:00",
+  "run": "52938097252",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
