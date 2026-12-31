@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-30T15:58:41+00:00",
-  "run": "52786241610",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 9 recent videos: 710 views in total"
- },
- {
-  "t": "2026-12-30T15:58:41+00:00",
-  "run": "52786241610",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2026-12-30T15:58:41+00:00",
-  "run": "52786241610",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T16:07:44+00:00",
-  "run": "52787852339",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T16:07:44+00:00",
-  "run": "52787852339",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T16:07:49+00:00",
-  "run": "52787852339",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/_CgL5_0LnZI (public)"
- },
- {
   "t": "2026-12-30T16:07:55+00:00",
   "run": "52787852339",
   "step": "upload",
@@ -7822,6 +7780,48 @@
  {
   "t": "2026-12-31T17:49:32+00:00",
   "run": "53011435777",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T17:58:16+00:00",
+  "run": "53012660613",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T17:58:16+00:00",
+  "run": "53012660613",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T17:58:16+00:00",
+  "run": "53012660613",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 4 recent videos: 1,053 views in total"
+ },
+ {
+  "t": "2026-12-31T17:58:18+00:00",
+  "run": "53012660613",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-31T17:58:18+00:00",
+  "run": "53012660613",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-31T17:58:18+00:00",
+  "run": "53012660613",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
