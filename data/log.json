@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-30T08:34:40+00:00",
-  "run": "52712142342",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-30T08:35:03+00:00",
-  "run": "52712142342",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-30T08:35:44+00:00",
-  "run": "52712142342",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-30T08:35:47+00:00",
-  "run": "52712142342",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4633 tokens in, 1033 out"
- },
- {
-  "t": "2026-12-30T08:35:47+00:00",
-  "run": "52712142342",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 4 scenes",
-  "detail": {
-   "title": "Hsc Result 2026 সাপ্লিমেন্টারি পরীক্ষার ফল যেভাবে দেখবেন"
-  }
- },
- {
   "t": "2026-12-30T08:36:51+00:00",
   "run": "52712142342",
   "step": "voice",
@@ -7955,6 +7917,56 @@
  {
   "t": "2026-12-31T10:10:40+00:00",
   "run": "52945552488",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T10:19:30+00:00",
+  "run": "52946800734",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T10:19:30+00:00",
+  "run": "52946800734",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T10:19:31+00:00",
+  "run": "52946800734",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 95 videos, 23806 views, 36 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 21725,
+    "YouTube search": 1026,
+    "subscribers": 467,
+    "channel page": 390,
+    "suggested videos": 120,
+    "other YouTube pages": 42,
+    "hashtag pages": 16,
+    "links outside YouTube": 9,
+    "notifications": 4,
+    "direct or unknown": 2,
+    "playlists": 2
+   }
+  }
+ },
+ {
+  "t": "2026-12-31T10:19:31+00:00",
+  "run": "52946800734",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-31T10:19:31+00:00",
+  "run": "52946800734",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
