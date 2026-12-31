@@ -1,63 +1,5 @@
 [
  {
-  "t": "2026-12-30T08:34:05+00:00",
-  "run": "52712142342",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 17 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "HSC supplementary results Thursday: How to check online, via SMS - Dhaka Tribune",
-    "HSC supplementary exam results on Thursday: How candidates can check their results - Prothom Alo English",
-    "HSC supplementary exam results to be published Thursday - Daily Observer",
-    "HSC supplementary exam results to be published on Thursday - Daily Sun",
-    "Band 6 breakthrough: Josh Gardiner leads Hay War Memorial High School's standout HSC results - The Riverine Grazier"
-   ]
-  }
- },
- {
-  "t": "2026-12-30T08:34:05+00:00",
-  "run": "52712142342",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"HSC supplementary exam results and grading systems\" for a short video (score 75)",
-  "detail": {
-   "why": "Directly answers a high-intent search query for students looking for quick instructions.",
-   "audience": "HSC students and parents across Bangladesh, around 1.5 million viewers"
-  }
- },
- {
-  "t": "2026-12-30T08:34:05+00:00",
-  "run": "52712142342",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- HSC supplementary results Thursday: How to check online, via SMS - Dhaka Tribune (Dhaka Tribune, Wed, 30 Dec 2026)\n- HSC supplementary exam results on Thursday: How candidates can check their results - Prothom Alo English (Prothom Alo English, Wed, 30 Dec 2026)\n- HSC supplementary exam results to be published Thursday - Daily Observer (Daily Observer, Tue, 29 Dec 2026)\n- HSC supplementary exam results to be published on Thursday - Daily Sun (Daily Sun, Sun, 27 Dec 2026)\n- Band 6 breakthrough: Josh Gardiner leads Hay War Memorial High School's standout HSC results - The Riverine Grazier (The Riverine Grazier, Sun, 27 Dec 2026)\n- SSC Selection Post Phase 14 Result 2026 Soon, Level-wise Merit List PDF at ssc.gov.i"
-  }
- },
- {
-  "t": "2026-12-30T08:34:05+00:00",
-  "run": "52712142342",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "hsc result 2026",
-    "hsc result 2026 update news",
-    "hsc result 2026 kivabe dekhbo",
-    "hsc result 2026 live",
-    "hsc result 2026 kobe dibe",
-    "hsc result 2026 news",
-    "hsc result 2026 live news",
-    "hsc result 2026 কিভাবে দেখবো",
-    "hsc result 2026 marksheet",
-    "hsc result 2026 pass rate"
-   ]
-  }
- },
- {
   "t": "2026-12-30T08:34:40+00:00",
   "run": "52712142342",
   "step": "script",
@@ -7985,6 +7927,34 @@
  {
   "t": "2026-12-31T10:01:49+00:00",
   "run": "52944280026",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T10:10:39+00:00",
+  "run": "52945552488",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T10:10:39+00:00",
+  "run": "52945552488",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T10:10:40+00:00",
+  "run": "52945552488",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-31T10:10:40+00:00",
+  "run": "52945552488",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
