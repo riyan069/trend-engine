@@ -1,47 +1,5 @@
 [
  {
-  "t": "2026-12-30T10:08:37+00:00",
-  "run": "52727660019",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T10:08:42+00:00",
-  "run": "52727660019",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/XFAwVr10uXY (public)"
- },
- {
-  "t": "2026-12-30T10:08:45+00:00",
-  "run": "52727660019",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'entertainment'"
- },
- {
-  "t": "2026-12-30T10:08:46+00:00",
-  "run": "52727660019",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-30T10:08:46+00:00",
-  "run": "52727660019",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2026-12-30T10:08:46+00:00",
-  "run": "52727660019",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
   "t": "2026-12-30T10:08:46+00:00",
   "run": "52727660019",
   "step": "end",
@@ -7929,6 +7887,48 @@
  {
   "t": "2026-12-31T11:31:46+00:00",
   "run": "52956779098",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T11:41:10+00:00",
+  "run": "52957994445",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T11:41:10+00:00",
+  "run": "52957994445",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T11:41:10+00:00",
+  "run": "52957994445",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 3 views in total"
+ },
+ {
+  "t": "2026-12-31T11:41:11+00:00",
+  "run": "52957994445",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2026-12-31T11:41:11+00:00",
+  "run": "52957994445",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-31T11:41:12+00:00",
+  "run": "52957994445",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
