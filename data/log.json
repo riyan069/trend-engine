@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-30T14:51:52+00:00",
-  "run": "52773823602",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7640 tokens in, 1594 out"
- },
- {
-  "t": "2026-12-30T14:51:52+00:00",
-  "run": "52773823602",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Brazil national football team upcoming European friendlies\" (score 90, trend: ব্রাজিল জাতীয় ফুটবল দল)"
- },
- {
-  "t": "2026-12-30T14:51:53+00:00",
-  "run": "52773823602",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "ইউরোপে চূড়ান্ত হলো ব্রাজিলের দুই প্রতিপক্ষ - Ntvbd",
-    "ইউরোপের দুই দলের বিপক্ষে ব্রাজিলের ম্যাচ চূড়ান্ত - Jugantor",
-    "ইউরোপে ব্রাজিলের দুই প্রতিপক্ষ চূড়ান্ত - Tsports",
-    "নতুন বছরে ইউরোপের দুই দলের বিপক্ষে খেলবে ব্রাজিল - Bangla Tribune",
-    "ইউরোপ পরীক্ষা দিয়ে ২০২৭ শুরু ব্রাজিলের, চূড়ান্ত সূচি প্রকাশ - Dhaka Mail"
-   ]
-  }
- },
- {
-  "t": "2026-12-30T14:51:53+00:00",
-  "run": "52773823602",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Brazil national football team upcoming European friendlies\" for a short video (score 90)",
-  "detail": {
-   "why": "Football star and national team content consistently attracts loyal sports viewers.",
-   "audience": "Massive fan base of the Brazil national football team in Bangladesh (approx. 450k+ potential viewers)"
-  }
- },
- {
-  "t": "2026-12-30T14:51:53+00:00",
-  "run": "52773823602",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ইউরোপে চূড়ান্ত হলো ব্রাজিলের দুই প্রতিপক্ষ - Ntvbd (Ntvbd, Wed, 30 Dec 2026)\n- ইউরোপের দুই দলের বিপক্ষে ব্রাজিলের ম্যাচ চূড়ান্ত - Jugantor (Jugantor, Wed, 30 Dec 2026)\n- ইউরোপে ব্রাজিলের দুই প্রতিপক্ষ চূড়ান্ত - Tsports (Tsports, Wed, 30 Dec 2026)\n- নতুন বছরে ইউরোপের দুই দলের বিপক্ষে খেলবে ব্রাজিল - Bangla Tribune (Bangla Tribune, Wed, 30 Dec 2026)\n- ইউরোপ পরীক্ষা দিয়ে ২০২৭ শুরু ব্রাজিলের, চূড়ান্ত সূচি প্রকাশ - Dhaka Mail (Dhaka Mail, Wed, 30 Dec 2026)\n- মার্চে নতুন বছরের প্রথম ম্যাচ খেলবে ব্রাজিল, প্রতিপক্ষ কারা :: এটিএন নিউজ - ATN News (ATN News, Wed, 30 Dec 2026)\n- নতুন বছরের শুরুতে দুই ইউরোপীয় শক্তির মুখোমুখি ব্রাজিল - কালের কণ্ঠ (কালের কণ্ঠ, Wed, 30 Dec 2026)\n- Brazil Announce European Friendlies: নতু"
-  }
- },
- {
   "t": "2026-12-30T14:51:53+00:00",
   "run": "52773823602",
   "step": "research",
@@ -7870,6 +7819,56 @@
  {
   "t": "2026-12-31T16:12:11+00:00",
   "run": "52997135667",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T16:21:05+00:00",
+  "run": "52998457059",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T16:21:05+00:00",
+  "run": "52998457059",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T16:21:06+00:00",
+  "run": "52998457059",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 95 videos, 23806 views, 36 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 21725,
+    "YouTube search": 1026,
+    "subscribers": 467,
+    "channel page": 390,
+    "suggested videos": 120,
+    "other YouTube pages": 42,
+    "hashtag pages": 16,
+    "links outside YouTube": 9,
+    "notifications": 4,
+    "direct or unknown": 2,
+    "playlists": 2
+   }
+  }
+ },
+ {
+  "t": "2026-12-31T16:21:06+00:00",
+  "run": "52998457059",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-31T16:21:06+00:00",
+  "run": "52998457059",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
