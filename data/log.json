@@ -1,309 +1,5 @@
 [
  {
-  "t": "2026-12-30T08:36:51+00:00",
-  "run": "52712142342",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-30T08:36:53+00:00",
-  "run": "52712142342",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-30T08:40:18+00:00",
-  "run": "52712142342",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 3639 tokens in, 173 out"
- },
- {
-  "t": "2026-12-30T08:40:18+00:00",
-  "run": "52712142342",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 4 of 4 scenes have clips that really fit (64 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 194
-   },
-   "approved": {
-    "0": [
-     "pb73007",
-     "pb202987",
-     "pb47743",
-     "pb134872"
-    ],
-    "1": [
-     "pb202987",
-     "pb3145",
-     "pb1046",
-     "pb43559"
-    ],
-    "2": [
-     "pb4952",
-     "pb198916"
-    ],
-    "3": [
-     "pb73007",
-     "pb1028",
-     "pb215472",
-     "pb124252"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-30T08:40:43+00:00",
-  "run": "52712142342",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 4/4 ready (28s so far, 4 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-30T08:40:54+00:00",
-  "run": "52712142342",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 27.5s"
- },
- {
-  "t": "2026-12-30T08:40:54+00:00",
-  "run": "52712142342",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 28 seconds, 4.2 MB"
- },
- {
-  "t": "2026-12-30T08:40:57+00:00",
-  "run": "52712142342",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-30T08:30:00+00:00"
- },
- {
-  "t": "2026-12-30T08:41:00+00:00",
-  "run": "52712142342",
-  "step": "upload",
-  "level": "info",
-  "msg": "YouTube upload done: https://youtu.be/8vOeb1kqLx0 (public)"
- },
- {
-  "t": "2026-12-30T08:41:03+00:00",
-  "run": "52712142342",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'news'"
- },
- {
-  "t": "2026-12-30T08:41:03+00:00",
-  "run": "52712142342",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2026-12-30T08:41:03+00:00",
-  "run": "52712142342",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T08:41:48+00:00",
-  "run": "52712569094",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T08:41:48+00:00",
-  "run": "52712569094",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T08:41:49+00:00",
-  "run": "52712569094",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 16 recent videos: 2,223 views in total"
- },
- {
-  "t": "2026-12-30T08:41:49+00:00",
-  "run": "52712569094",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2026-12-30T08:41:49+00:00",
-  "run": "52712569094",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T08:50:42+00:00",
-  "run": "52715260455",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T08:50:42+00:00",
-  "run": "52715260455",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T08:50:42+00:00",
-  "run": "52715260455",
-  "step": "plan",
-  "level": "info",
-  "msg": "A video was made in the last 35 minutes, waiting a little"
- },
- {
-  "t": "2026-12-30T08:50:42+00:00",
-  "run": "52715260455",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T08:59:31+00:00",
-  "run": "52716579385",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T08:59:31+00:00",
-  "run": "52716579385",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T08:59:32+00:00",
-  "run": "52716579385",
-  "step": "plan",
-  "level": "info",
-  "msg": "A video was made in the last 35 minutes, waiting a little"
- },
- {
-  "t": "2026-12-30T08:59:32+00:00",
-  "run": "52716579385",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T09:08:51+00:00",
-  "run": "52717992308",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T09:08:51+00:00",
-  "run": "52717992308",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T09:08:52+00:00",
-  "run": "52717992308",
-  "step": "plan",
-  "level": "info",
-  "msg": "A video was made in the last 35 minutes, waiting a little"
- },
- {
-  "t": "2026-12-30T09:08:52+00:00",
-  "run": "52717992308",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-30T09:17:45+00:00",
-  "run": "52719498848",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T09:17:45+00:00",
-  "run": "52719498848",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T09:17:45+00:00",
-  "run": "52719498848",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-30T09:17:45+00:00",
-  "run": "52719498848",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "australia cricket team (2,000+)",
-    "স্বর্ণের দাম ভরি (500+)",
-    "গোপালগঞ্জ জেলা (500+)",
-    "যুবরাজ সিং (200+)",
-    "hsc result 2026 (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-30T09:17:45+00:00",
-  "run": "52719498848",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (466,572/h)",
-    "$100 Every Second You Survive 6 Stars (183,315/h)",
-    "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron (100,526/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (76,306/h)",
-    "Minecraft But Your XP = Wealth! (66,765/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-30T09:17:45+00:00",
-  "run": "52719498848",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "সেলিমা রহমান (4,697)",
-    ".এক্সওয়াইজেড (2,130)",
-    "রাশেদ খান মেনন (1,748)",
-    "খালেদা জিয়া (1,401)",
-    "আবু জাফর ওবায়দুল্লাহ (1,300)"
-   ]
-  }
- },
- {
   "t": "2026-12-30T09:17:46+00:00",
   "run": "52719498848",
   "step": "trends",
@@ -7967,6 +7663,369 @@
  {
   "t": "2026-12-31T10:19:31+00:00",
   "run": "52946800734",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T10:28:18+00:00",
+  "run": "52948036996",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T10:28:18+00:00",
+  "run": "52948036996",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T10:28:19+00:00",
+  "run": "52948036996",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2026-12-31T10:28:19+00:00",
+  "run": "52948036996",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "দুর্নীতি দমন কমিশন (500+)",
+    "কনস্টেবল (200+)",
+    "janus (200+)",
+    "sharon ai (200+)",
+    "education (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-31T10:28:19+00:00",
+  "run": "52948036996",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (367,592/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (354,304/h)",
+    "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron (81,311/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (68,789/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (53,887/h)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-31T10:28:19+00:00",
+  "run": "52948036996",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "খালেদা জিয়া (2,091)",
+    "সেলিমা রহমান (958)",
+    "বুলু ফিল্ম (891)",
+    ".এক্সওয়াইজেড (812)",
+    "পরীমনি (696)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-31T10:28:20+00:00",
+  "run": "52948036996",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "দুর্নীতি দমন কমিশন": 10,
+    "কনস্টেবল": 10,
+    "janus": 10,
+    "sharon ai": 10,
+    "education": 10,
+    "diego simeone": 10,
+    "2027": 10,
+    "bank": 10,
+    "web": 10,
+    "update": 10
+   }
+  }
+ },
+ {
+  "t": "2026-12-31T10:28:21+00:00",
+  "run": "52948036996",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T10:28:43+00:00",
+  "run": "52948036996",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T10:29:34+00:00",
+  "run": "52948036996",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T10:29:38+00:00",
+  "run": "52948036996",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 7497 tokens in, 1489 out"
+ },
+ {
+  "t": "2026-12-31T10:29:38+00:00",
+  "run": "52948036996",
+  "step": "analyse",
+  "level": "warn",
+  "msg": "Dropped 1 ideas that were not in the trend data",
+  "detail": {
+   "ideas": [
+    "perry (Not explicitly listed in top, using mapped Wikipedia alternative: পরীমনি)"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-31T10:29:38+00:00",
+  "run": "52948036996",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Golmaal 5 comedy franchise return and slapstick evolution\" (score 90, trend: Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.)"
+ },
+ {
+  "t": "2026-12-31T10:29:39+00:00",
+  "run": "52948036996",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 0 recent news articles about the topic",
+  "detail": {
+   "headlines": []
+  }
+ },
+ {
+  "t": "2026-12-31T10:29:39+00:00",
+  "run": "52948036996",
+  "step": "research",
+  "level": "warn",
+  "msg": "No recent news found for \"Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.\", trying the next idea"
+ },
+ {
+  "t": "2026-12-31T10:29:39+00:00",
+  "run": "52948036996",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"দুর্নীতি দমন কমিশন নতুন নিয়োগ বিজ্ঞপ্তি এবং আবেদনের সুযোগ\" (score 85, trend: দুর্নীতি দমন কমিশন)"
+ },
+ {
+  "t": "2026-12-31T10:29:39+00:00",
+  "run": "52948036996",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 10 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "১৫৯ জনকে নিয়োগ দেবে দুদক, এইচএসসি পাসেও আবেদন - Jagonews24",
+    "পাচার করা অর্থ ফেরাতে টাস্কফোর্স গঠন করতে চায় দুদক - প্রথম আলো",
+    "দুদকে ফিরেছে কার্যক্রমের গতি; প্রশ্নে দুর্নীতিবিরোধী সাফল্য ও নিরপেক্ষতা - এখন টিভি",
+    "সালতামামি ২০২৬ / নেতৃত্বহীনতা ও মন্থর গতি সত্ত্বেও সম্পদ ক্রোকে রেকর্ড দুদকের - Sarabangla",
+    "দুদক এআই ব্যবহার করবে পাচার করা সম্পদ উদ্ধারে - channeleurope.tv"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-31T10:29:39+00:00",
+  "run": "52948036996",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"দুর্নীতি দমন কমিশন নতুন নিয়োগ বিজ্ঞপ্তি এবং আবেদনের সুযোগ\" for a short video (score 85)",
+  "detail": {
+   "why": "Job circulars in major commission bodies spark immediate, high-intent search traffic and engagement from students.",
+   "audience": "Job seekers and young graduates across Bangladesh looking for government and autonomous body career opportunities."
+  }
+ },
+ {
+  "t": "2026-12-31T10:29:39+00:00",
+  "run": "52948036996",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ১৫৯ জনকে নিয়োগ দেবে দুদক, এইচএসসি পাসেও আবেদন - Jagonews24 (Jagonews24, Tue, 29 Dec 2026)\n- পাচার করা অর্থ ফেরাতে টাস্কফোর্স গঠন করতে চায় দুদক - প্রথম আলো (প্রথম আলো, Wed, 30 Dec 2026)\n- দুদকে ফিরেছে কার্যক্রমের গতি; প্রশ্নে দুর্নীতিবিরোধী সাফল্য ও নিরপেক্ষতা - এখন টিভি (এখন টিভি, Thu, 31 Dec 2026)\n- সালতামামি ২০২৬ / নেতৃত্বহীনতা ও মন্থর গতি সত্ত্বেও সম্পদ ক্রোকে রেকর্ড দুদকের - Sarabangla (Sarabangla, Thu, 31 Dec 2026)\n- দুদক এআই ব্যবহার করবে পাচার করা সম্পদ উদ্ধারে - channeleurope.tv (channeleurope.tv, Thu, 31 Dec 2026)\n- পাচার অর্থ উদ্ধারে ২৭ দেশে দুদকের ১৩৮ অনুরোধ, সাড়া কম - দৈনিক আগামীর সময় (দৈনিক আগামীর সময়, Wed, 30 Dec 2026)\n- দুর্নীতি দমন কমিশনের নতুন মহাপরিচালক কাজী শহিদুল ইসলাম - বিজনেস জার্নাল (ব"
+  }
+ },
+ {
+  "t": "2026-12-31T10:29:40+00:00",
+  "run": "52948036996",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "দুর্নীতি দমন কমিশন",
+    "দুর্নীতি দমন কমিশন নিয়োগ 2026",
+    "দুর্নীতি দমন কমিশন কনস্টেবল প্রশ্ন",
+    "দুর্নীতি দমন কমিশন নিয়োগ",
+    "দুর্নীতি দমন কমিশন নিয়োগ 2025",
+    "দুর্নীতি দমন কমিশনে অভিযোগ করার নিয়ম",
+    "দুর্নীতি দমন কমিশন কনস্টেবল",
+    "দুর্নীতি দমন কমিশন নাম্বার",
+    "দুর্নীতি দমন কমিশন এর কাজ কি",
+    "দুর্নীতি_দমন_কমিশন_নিয়োগ_বিজ্ঞপ্তি_২০২৬"
+   ]
+  }
+ },
+ {
+  "t": "2026-12-31T10:30:15+00:00",
+  "run": "52948036996",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4350 tokens in, 1343 out"
+ },
+ {
+  "t": "2026-12-31T10:30:15+00:00",
+  "run": "52948036996",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 5 scenes",
+  "detail": {
+   "title": "দুর্নীতি দমন কমিশন নিয়োগ 2026: এইচএসসি পাশেই ১৫৯ পদে চাকরি! 😱"
+  }
+ },
+ {
+  "t": "2026-12-31T10:30:41+00:00",
+  "run": "52948036996",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2026-12-31T10:30:46+00:00",
+  "run": "52948036996",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2026-12-31T10:30:49+00:00",
+  "run": "52948036996",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T10:31:09+00:00",
+  "run": "52948036996",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T10:31:49+00:00",
+  "run": "52948036996",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (429), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T10:31:50+00:00",
+  "run": "52948036996",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Gemini busy (503), waiting before retry"
+ },
+ {
+  "t": "2026-12-31T10:32:11+00:00",
+  "run": "52948036996",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-lite-latest: 4689 tokens in, 141 out"
+ },
+ {
+  "t": "2026-12-31T10:32:11+00:00",
+  "run": "52948036996",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 349,
+    "Wikimedia Commons": 3
+   },
+   "approved": {
+    "0": [
+     "pb139800",
+     "pb347309",
+     "pb159029"
+    ],
+    "1": [
+     "pb9772",
+     "pb212509",
+     "pb349087"
+    ],
+    "2": [
+     "pb10822",
+     "pb232538",
+     "pb1046"
+    ],
+    "3": [
+     "pb158618",
+     "pb8256",
+     "pb131990"
+    ],
+    "4": [
+     "pb44639",
+     "pb358504",
+     "pb30637"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2026-12-31T10:32:34+00:00",
+  "run": "52948036996",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/5 ready (30s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2026-12-31T10:32:44+00:00",
+  "run": "52948036996",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 30.4s"
+ },
+ {
+  "t": "2026-12-31T10:32:45+00:00",
+  "run": "52948036996",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 30 seconds, 5.9 MB"
+ },
+ {
+  "t": "2026-12-31T10:32:48+00:00",
+  "run": "52948036996",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2026-12-31T11:30:00+00:00"
+ },
+ {
+  "t": "2026-12-31T10:32:48+00:00",
+  "run": "52948036996",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
