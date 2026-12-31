@@ -1,56 +1,5 @@
 [
  {
-  "t": "2026-12-30T11:51:06+00:00",
-  "run": "52743980211",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "সেলিমা রহমান (4,697)",
-    ".এক্সওয়াইজেড (2,130)",
-    "রাশেদ খান মেনন (1,748)",
-    "খালেদা জিয়া (1,401)",
-    "আবু জাফর ওবায়দুল্লাহ (1,300)"
-   ]
-  }
- },
- {
-  "t": "2026-12-30T11:51:07+00:00",
-  "run": "52743980211",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "south africa cricket team": 10,
-    "ঢাকা বিশ্ববিদ্যালয়": 10,
-    "জন্ম সনদ": 10,
-    "স্বর্ণের দাম ভরি": 10,
-    "matthew gilkes": 2,
-    "রিকশা": 10,
-    "গোপালগঞ্জ": 10,
-    "income tax return submission deadline": 2,
-    "মুশফিকুর রহিম": 10,
-    "বাংলাদেশ সশস্ত্র বাহিনী": 9
-   }
-  }
- },
- {
-  "t": "2026-12-30T11:54:31+00:00",
-  "run": "52743980211",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7605 tokens in, 1677 out"
- },
- {
-  "t": "2026-12-30T11:54:31+00:00",
-  "run": "52743980211",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Bangladeshi YouTube creators making the jump to mainstream cinema\" (score 88, trend: TRAILER - Bondhu Amar (বন্ধু আমার) | Nirjon | Prottoy | Arohi | Shanti | Jim | BiggB | Khan’s)"
- },
- {
   "t": "2026-12-30T11:54:31+00:00",
   "run": "52743980211",
   "step": "research",
@@ -7911,6 +7860,34 @@
  {
   "t": "2026-12-31T13:09:59+00:00",
   "run": "52970416294",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T13:18:52+00:00",
+  "run": "52971677696",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T13:18:52+00:00",
+  "run": "52971677696",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T13:18:52+00:00",
+  "run": "52971677696",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-31T13:18:52+00:00",
+  "run": "52971677696",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
