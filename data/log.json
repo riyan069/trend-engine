@@ -1,80 +1,5 @@
 [
  {
-  "t": "2026-12-30T09:38:20+00:00",
-  "run": "52719498848",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "To Day Release Song তালিকায় সেরা 'বিলেত রাজা'! 😱"
-  }
- },
- {
-  "t": "2026-12-30T09:38:56+00:00",
-  "run": "52719498848",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-30T09:38:58+00:00",
-  "run": "52719498848",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-30T09:40:20+00:00",
-  "run": "52719498848",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4578 tokens in, 248 out"
- },
- {
-  "t": "2026-12-30T09:40:20+00:00",
-  "run": "52719498848",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 332
-   },
-   "approved": {
-    "0": [
-     "pb28976",
-     "pb1630",
-     "pb11832",
-     "pb11720"
-    ],
-    "1": [
-     "pb129289",
-     "pb5095",
-     "pb2294",
-     "pb10847"
-    ],
-    "2": [
-     "pb132123",
-     "pb122737",
-     "pb128386",
-     "pb163056"
-    ],
-    "3": [
-     "pb218905",
-     "pb202856",
-     "pb176781",
-     "pb129289"
-    ],
-    "4": [
-     "pb202987",
-     "pb218142",
-     "pb214736",
-     "pb134872"
-    ]
-   }
-  }
- },
- {
   "t": "2026-12-30T09:40:50+00:00",
   "run": "52719498848",
   "step": "render",
@@ -7984,6 +7909,41 @@
  {
   "t": "2026-12-31T10:55:47+00:00",
   "run": "52951738789",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T11:04:38+00:00",
+  "run": "52953018027",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T11:04:38+00:00",
+  "run": "52953018027",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T11:04:38+00:00",
+  "run": "52953018027",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 29 recent videos: 7,118 views in total"
+ },
+ {
+  "t": "2026-12-31T11:04:38+00:00",
+  "run": "52953018027",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2026-12-31T11:04:38+00:00",
+  "run": "52953018027",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
