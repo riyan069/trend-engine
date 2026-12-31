@@ -1,61 +1,5 @@
 [
  {
-  "t": "2026-12-30T11:51:05+00:00",
-  "run": "52743980211",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-30T11:51:05+00:00",
-  "run": "52743980211",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-30T11:51:06+00:00",
-  "run": "52743980211",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-30T11:51:06+00:00",
-  "run": "52743980211",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "south africa cricket team (10,000+)",
-    "ঢাকা বিশ্ববিদ্যালয় (1,000+)",
-    "জন্ম সনদ (1,000+)",
-    "স্বর্ণের দাম ভরি (1,000+)",
-    "matthew gilkes (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-30T11:51:06+00:00",
-  "run": "52743980211",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (452,109/h)",
-    "$100 Every Second You Survive 6 Stars (181,826/h)",
-    "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron (102,287/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (76,018/h)",
-    "Minecraft But Your XP = Wealth! (66,798/h)"
-   ]
-  }
- },
- {
   "t": "2026-12-30T11:51:06+00:00",
   "run": "52743980211",
   "step": "trends",
@@ -7932,6 +7876,41 @@
  {
   "t": "2026-12-31T13:01:13+00:00",
   "run": "52969005914",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T13:09:59+00:00",
+  "run": "52970416294",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T13:09:59+00:00",
+  "run": "52970416294",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T13:09:59+00:00",
+  "run": "52970416294",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-31T13:09:59+00:00",
+  "run": "52970416294",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
+ },
+ {
+  "t": "2026-12-31T13:09:59+00:00",
+  "run": "52970416294",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
