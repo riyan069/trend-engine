@@ -1,89 +1,5 @@
 [
  {
-  "t": "2026-12-30T08:30:28+00:00",
-  "run": "52712142342",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "সেলিমা রহমান (4,697)",
-    ".এক্সওয়াইজেড (2,130)",
-    "রাশেদ খান মেনন (1,748)",
-    "খালেদা জিয়া (1,401)",
-    "আবু জাফর ওবায়দুল্লাহ (1,300)"
-   ]
-  }
- },
- {
-  "t": "2026-12-30T08:30:28+00:00",
-  "run": "52712142342",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "বাংলাদেশের স্বরাষ্ট্রমন্ত্রী": 10,
-    "গোপালগঞ্জ জেলা": 10,
-    "hsc result 2026": 10,
-    "nbr tax return submission deadline": 3,
-    "বাংলাদেশ জাতীয়তাবাদী যুবদল": 6,
-    "আজকের স্বর্ণের দাম": 10,
-    "বাংলাদেশ সশস্ত্র বাহিনী": 9,
-    "যুবরাজ সিং": 10,
-    "উপবৃত্তি": 10,
-    "ছুটির দিন": 10
-   }
-  }
- },
- {
-  "t": "2026-12-30T08:32:05+00:00",
-  "run": "52712142342",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-30T08:32:33+00:00",
-  "run": "52712142342",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-30T08:33:52+00:00",
-  "run": "52712142342",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-30T08:34:04+00:00",
-  "run": "52712142342",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7793 tokens in, 1244 out"
- },
- {
-  "t": "2026-12-30T08:34:04+00:00",
-  "run": "52712142342",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Dropped 1 ideas that were not in the trend data",
-  "detail": {
-   "ideas": [
-    "Yuvraj Singh's legendary six sixes and intense training discipline"
-   ]
-  }
- },
- {
-  "t": "2026-12-30T08:34:04+00:00",
-  "run": "52712142342",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"HSC supplementary exam results and grading systems\" (score 75, trend: hsc result 2026)"
- },
- {
   "t": "2026-12-30T08:34:05+00:00",
   "run": "52712142342",
   "step": "research",
@@ -8013,6 +7929,62 @@
  {
   "t": "2026-12-31T09:52:54+00:00",
   "run": "52943075290",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T10:01:40+00:00",
+  "run": "52944280026",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T10:01:40+00:00",
+  "run": "52944280026",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T10:01:45+00:00",
+  "run": "52944280026",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/qQd87_41axY (public)"
+ },
+ {
+  "t": "2026-12-31T10:01:48+00:00",
+  "run": "52944280026",
+  "step": "upload",
+  "level": "info",
+  "msg": "Added to playlist 'news'"
+ },
+ {
+  "t": "2026-12-31T10:01:49+00:00",
+  "run": "52944280026",
+  "step": "upload",
+  "level": "info",
+  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
+ },
+ {
+  "t": "2026-12-31T10:01:49+00:00",
+  "run": "52944280026",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 0 views in total"
+ },
+ {
+  "t": "2026-12-31T10:01:49+00:00",
+  "run": "52944280026",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2026-12-31T10:01:49+00:00",
+  "run": "52944280026",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
