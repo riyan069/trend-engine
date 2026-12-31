@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-30T14:50:13+00:00",
-  "run": "52773823602",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "my travel timeline 2026 google maps": 4,
-    "বর্ডার সিকিউরিটি ফোর্স": 10,
-    "sydney thunder vs perth scorchers standings": 4,
-    "মাছ": 10,
-    "ব্রাজিল জাতীয় ফুটবল দল": 10,
-    "বাংলাদেশ সিভিল সার্ভিস": 10,
-    "exo cbx": 10,
-    "17": 10,
-    "imdb": 10,
-    "bangladesh bank": 10
-   }
-  }
- },
- {
-  "t": "2026-12-30T14:50:13+00:00",
-  "run": "52773823602",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-30T14:50:33+00:00",
-  "run": "52773823602",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-30T14:51:14+00:00",
-  "run": "52773823602",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-30T14:51:19+00:00",
-  "run": "52773823602",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-30T14:51:52+00:00",
   "run": "52773823602",
   "step": "analyse",
@@ -7884,6 +7835,41 @@
  {
   "t": "2026-12-31T16:03:26+00:00",
   "run": "52995769817",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2026-12-31T16:12:11+00:00",
+  "run": "52997135667",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2026-12-31T16:12:11+00:00",
+  "run": "52997135667",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2026-12-31T16:12:11+00:00",
+  "run": "52997135667",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 1 views in total"
+ },
+ {
+  "t": "2026-12-31T16:12:11+00:00",
+  "run": "52997135667",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2026-12-31T16:12:11+00:00",
+  "run": "52997135667",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
