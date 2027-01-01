@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-31T13:39:57+00:00",
-  "run": "52974695151",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Creator slot: 40 recent headlines about Bangladeshi creators",
-  "detail": {
-   "headlines": [
-    "Bangladeshi-origin youth wins 1m dirhams at Dubai AI contest - The Financial Express",
-    "Bangladesh Breaking | আজই ফিরছেন হাসিনা! যে কোনও মুহূর্তে পেট্রাপোলে হাসিনা, বাংলাদেশের সব ছবি, সবার আগে | Zee 24 Ghanta Live  \n\nদেখুন Live | https://youtube.com/live/vbsu2puWDz8?feature=share\n\n#SheikhHasina #BangladeshBreaking #BangladeshNews #Zee24Ghanta #Zee24GhantaLive - Facebook",
-    "ডিসেম্বরে ইউটিউবে ভিউয়ের ঝড়, এগিয়ে যেসব বাংলা নাটক - Jagonews24",
-    "২০২৬ সালে সবচেয়ে বেশি ভিউ হওয়া ১০ গান - প্রথম আলো",
-    "বদলাচ্ছে দর্শকের রুচি, ৪৮ ঘণ্টায় ইউটিউবে ১ কোটি ৬০ লাখ ভিউ! - Jugantor",
-    "দুর্গাপুজোর দৃশ্য ঘিরে বিতর্কের আঁচ! ইউটিউব-সোশ্যাল মিডিয়া থেকে সরল শাহরুখের ‘কিং’-এর ট্রেলার - KOLKATA TV"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T13:39:57+00:00",
-  "run": "52974695151",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-31T13:40:18+00:00",
-  "run": "52974695151",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-31T13:40:58+00:00",
-  "run": "52974695151",
-  "step": "creators",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-31T13:41:01+00:00",
   "run": "52974695151",
   "step": "creators",
@@ -7993,6 +7955,34 @@
  {
   "t": "2027-01-01T15:21:44+00:00",
   "run": "53157961076",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-01T15:23:28+00:00",
+  "run": "53158094773",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-01T15:23:28+00:00",
+  "run": "53158094773",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-01T15:23:29+00:00",
+  "run": "53158094773",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2027-01-01T15:23:29+00:00",
+  "run": "53158094773",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
