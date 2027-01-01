@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-31T09:17:12+00:00",
-  "run": "52938097252",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-31T09:26:11+00:00",
-  "run": "52939337697",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-31T09:26:11+00:00",
-  "run": "52939337697",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-31T09:26:11+00:00",
-  "run": "52939337697",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 16 recent videos: 2,355 views in total"
- },
- {
-  "t": "2026-12-31T09:26:11+00:00",
-  "run": "52939337697",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
- },
- {
-  "t": "2026-12-31T09:26:11+00:00",
-  "run": "52939337697",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-31T09:35:17+00:00",
-  "run": "52940594855",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
   "t": "2026-12-31T09:35:17+00:00",
   "run": "52940594855",
   "step": "setup",
@@ -7987,6 +7938,70 @@
  {
   "t": "2027-01-01T10:30:59+00:00",
   "run": "53125349115",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-01T10:39:46+00:00",
+  "run": "53126824066",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-01T10:39:46+00:00",
+  "run": "53126824066",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-01T10:39:46+00:00",
+  "run": "53126824066",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 20 recent videos: 2,500 views in total"
+ },
+ {
+  "t": "2027-01-01T10:39:47+00:00",
+  "run": "53126824066",
+  "step": "learn",
+  "level": "info",
+  "msg": "YouTube Analytics: 101 videos, 24852 views, 37 subscribers gained since 2026-12-13",
+  "detail": {
+   "traffic": {
+    "Shorts feed": 22655,
+    "YouTube search": 1092,
+    "subscribers": 474,
+    "channel page": 431,
+    "suggested videos": 122,
+    "other YouTube pages": 42,
+    "hashtag pages": 17,
+    "links outside YouTube": 9,
+    "notifications": 4,
+    "direct or unknown": 2,
+    "playlists": 2
+   }
+  }
+ },
+ {
+  "t": "2027-01-01T10:39:48+00:00",
+  "run": "53126824066",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2027-01-01T10:39:48+00:00",
+  "run": "53126824066",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
+ },
+ {
+  "t": "2027-01-01T10:39:48+00:00",
+  "run": "53126824066",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
