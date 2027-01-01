@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-31T13:43:41+00:00",
-  "run": "52974695151",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 4/4 ready (15s so far, 4 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-31T13:43:49+00:00",
-  "run": "52974695151",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 15.1s"
- },
- {
-  "t": "2026-12-31T13:43:49+00:00",
-  "run": "52974695151",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 15 seconds, 2.8 MB"
- },
- {
-  "t": "2026-12-31T13:43:57+00:00",
-  "run": "52974695151",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2026-12-31T14:30:00+00:00"
- },
- {
-  "t": "2026-12-31T13:43:57+00:00",
-  "run": "52974695151",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-31T13:52:44+00:00",
-  "run": "52976542367",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-31T13:52:44+00:00",
-  "run": "52976542367",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2026-12-31T13:52:44+00:00",
   "run": "52976542367",
   "step": "learn",
@@ -7925,6 +7876,55 @@
  {
   "t": "2027-01-01T15:58:28+00:00",
   "run": "53162298829",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-01T16:07:09+00:00",
+  "run": "53163363721",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-01T16:07:09+00:00",
+  "run": "53163363721",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-01T16:07:13+00:00",
+  "run": "53163363721",
+  "step": "upload",
+  "level": "info",
+  "msg": "YouTube upload done: https://youtu.be/LUJb_h0XVbA (public)"
+ },
+ {
+  "t": "2027-01-01T16:07:16+00:00",
+  "run": "53163363721",
+  "step": "upload",
+  "level": "info",
+  "msg": "Skipped playlist and first comment to keep YouTube units for the next uploads"
+ },
+ {
+  "t": "2027-01-01T16:07:16+00:00",
+  "run": "53163363721",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 2 recent videos: 0 views in total"
+ },
+ {
+  "t": "2027-01-01T16:07:16+00:00",
+  "run": "53163363721",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2027-01-01T16:07:16+00:00",
+  "run": "53163363721",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
