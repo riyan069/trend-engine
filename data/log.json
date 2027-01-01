@@ -1,44 +1,5 @@
 [
  {
-  "t": "2026-12-31T14:57:25+00:00",
-  "run": "52985670343",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Golmaal 5 Gets U/A Certificate With No Cuts, Runs 2 Hours 40 Minutes - Sacnilk (Sacnilk, Thu, 31 Dec 2026)\n- ‘Who Is He to Cut My Lines?’: Kangana Ranaut Hits Back at Karan Johar Over 2017 Nepotism Episode - Baap of Movies (Baap of Movies, Thu, 31 Dec 2026)\n- From Galwan Chill to SRK Thrill: Indian and Chinese Soldiers Appear to Sing “Tujh Mein Rab Dikhta Hai - Baap of Movies (Baap of Movies, Thu, 31 Dec 2026)"
-  }
- },
- {
-  "t": "2026-12-31T14:57:25+00:00",
-  "run": "52985670343",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "golmaal 5 announcement",
-    "golmaal 5 release date",
-    "golmaal 5 comedy",
-    "golmaal 5 comedy scene"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T14:57:25+00:00",
-  "run": "52985670343",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-31T14:57:45+00:00",
-  "run": "52985670343",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-31T14:58:26+00:00",
   "run": "52985670343",
   "step": "script",
@@ -7885,6 +7846,34 @@
  {
   "t": "2027-01-01T17:49:31+00:00",
   "run": "53175823607",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-01T17:58:37+00:00",
+  "run": "53176841727",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-01T17:58:37+00:00",
+  "run": "53176841727",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-01T17:58:37+00:00",
+  "run": "53176841727",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2027-01-01T17:58:37+00:00",
+  "run": "53176841727",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
