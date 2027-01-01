@@ -1,16 +1,34 @@
 {
- "time": "2027-01-01T09:11:34+00:00",
- "run": "53116165321",
- "summary": "Curated viral Shorts ideas focusing on Bangladeshi esports tournaments, breakout global music trends, and creative media milestones among youth and digital creators.",
+ "time": "2027-01-01T09:22:40+00:00",
+ "run": "53118676483",
+ "summary": "Selection of viral, non-political stories focusing on pop culture milestones, cross-border drama streaming phenomenons, and international film and music achievements for Bangladeshi audiences.",
  "google_trends": [
   {
    "title": "sydney sixers vs melbourne renegades standings",
    "searches": 5000,
    "news": [
-    "Sixers star retires hurt after 'nasty blow' before Renegades duo go OFF to start 2027",
-    "Melbourne Renegades v Sydney Sixers: match preview"
+    "Melbourne Renegades v Sydney Sixers: match preview",
+    "'Disgraceful!': Renegades CAPITULATE with all-time shocker as Sixers steal final-ball thriller"
    ],
    "started": "2027-01-01T08:50:00+00:00"
+  },
+  {
+   "title": "বাংলাদেশ",
+   "searches": 1000,
+   "news": [
+    "জাতীয় সংসদ ভবন এলাকায় ছাত্রশিবিরের সদস্য সম্মেলন শুরু",
+    "হাদি হত্যাকাণ্ডের বিচার নিয়ে সাগর-রুনির মতো কোনো টালবাহানা মেনে নেওয়া হবে না: শিবির সভাপতি"
+   ],
+   "started": "2027-01-01T09:10:00+00:00"
+  },
+  {
+   "title": "hur vs hea",
+   "searches": 200,
+   "news": [
+    "Brisbane Heat v Hobart Hurricanes: match preview",
+    "New Year’s Day squads, Lynn out, Khawaja returns, AT backs Donald"
+   ],
+   "started": "2027-01-01T09:10:00+00:00"
   },
   {
    "title": "হেফাজতে ইসলাম বাংলাদেশ",
@@ -26,7 +44,7 @@
    "searches": 200,
    "news": [
     "Israeli strikes kill nine in Gaza, Palestinian health officials say",
-    "Israeli Occupation’s Attack Injures 4 Palestinians in Gaza"
+    "Israeli strikes kill 10 in Gaza including 2 children"
    ],
    "started": "2027-01-01T08:20:00+00:00"
   },
@@ -38,15 +56,6 @@
     "Google adds remote forking and plugin sync to Antigravity"
    ],
    "started": "2027-01-01T08:20:00+00:00"
-  },
-  {
-   "title": "আজকের স্বর্ণের দাম",
-   "searches": 200,
-   "news": [
-    "স্বর্ণের দামে বড় পতন, যে দামে মিলছে ভরি",
-    "২০২৭ সালের প্রথম দিনে যে দামে বিক্রি হচ্ছে স্বর্ণ"
-   ],
-   "started": "2027-01-01T08:00:00+00:00"
   },
   {
    "title": "মো. কামরুজ্জামান রতন",
@@ -80,110 +89,101 @@
     "Kerala Lottery results Dhanalekshmi DL-84 weekly lottery Wednesday (December 30, 2026) winner list and how to claim prizes"
    ],
    "started": "2027-01-01T08:10:00+00:00"
-  },
-  {
-   "title": "কর",
-   "searches": 100,
-   "news": [
-    "জরিমানা ছাড়াই আয়কর রিটার্ন জমার সময় এক মাস বাড়াল এনবিআর",
-    "প্রধান শিক্ষকের শূন্য পদে বড় নিয়োগ, এপ্রিলের মধ্যে বিজ্ঞপ্তি"
-   ],
-   "started": "2027-01-01T08:00:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 143016968,
-   "views_per_hour": 348478,
+   "views": 143022485,
+   "views_per_hour": 348310,
    "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
    "channel": "Dil Raju",
-   "views": 35323133,
-   "views_per_hour": 291746,
+   "views": 35326944,
+   "views_per_hour": 291263,
    "likes_per_1000_views": 9.7,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
    "channel": "Netflix India",
-   "views": 10556732,
-   "views_per_hour": 62592,
+   "views": 10562454,
+   "views_per_hour": 62547,
    "likes_per_1000_views": 4.8,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar",
    "channel": "T-Series",
-   "views": 7308911,
-   "views_per_hour": 52097,
+   "views": 7327002,
+   "views_per_hour": 52147,
    "likes_per_1000_views": 6.1,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 17110907,
-   "views_per_hour": 50642,
+   "views": 17112630,
+   "views_per_hour": 50615,
    "likes_per_1000_views": 14.2,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "Minecraft But Your XP = Wealth!",
    "channel": "ProBoiz 95",
-   "views": 4194608,
-   "views_per_hour": 45712,
+   "views": 4199232,
+   "views_per_hour": 45656,
    "likes_per_1000_views": 17.7,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Group Stage Day 1 | FFBPL S5 | Free Fire Esports Bangladesh |  🔥 ২০২৬ সালের শেষ লাইভ স্ট্রিম! ❤️",
    "channel": "RAADVAI YT",
-   "views": 605160,
-   "views_per_hour": 32684,
+   "views": 605359,
+   "views_per_hour": 32321,
    "likes_per_1000_views": 83.2,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 5643746,
-   "views_per_hour": 30155,
+   "views": 5644412,
+   "views_per_hour": 30124,
    "likes_per_1000_views": 4.7,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Group Stage Day 1 | FFBPL S5 | Free Fire Esports Bangladesh",
    "channel": "Free Fire Esports Bangladesh",
-   "views": 549372,
-   "views_per_hour": 28688,
+   "views": 549577,
+   "views_per_hour": 28381,
    "likes_per_1000_views": 13.5,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 8529527,
-   "views_per_hour": 17191,
+   "views": 8535669,
+   "views_per_hour": 17196,
    "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 Sheru Bhai And Sheruni Kidnapped! 🦁🚨 | Sheru Bhai Life Simulator 🫡🔥 | Abir The Only One 👑",
    "channel": "Abir The Only One",
-   "views": 886340,
-   "views_per_hour": 16995,
+   "views": 889292,
+   "views_per_hour": 16981,
    "likes_per_1000_views": 5.0,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 8856100,
+   "views": 8859482,
    "views_per_hour": 16200,
    "likes_per_1000_views": 3.5,
    "comments_per_1000_views": 0.0
@@ -191,154 +191,140 @@
   {
    "title": "Group Stage Day 1 | FFBPL S5 🔴LIVE",
    "channel": "JB FREAK 22",
-   "views": 297356,
-   "views_per_hour": 15324,
-   "likes_per_1000_views": 47.9,
+   "views": 297483,
+   "views_per_hour": 15164,
+   "likes_per_1000_views": 48.0,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 2456314,
-   "views_per_hour": 11577,
+   "views": 2456549,
+   "views_per_hour": 11567,
    "likes_per_1000_views": 7.5,
    "comments_per_1000_views": 0.5
   },
   {
    "title": "লুকোচুরি খেলায় Sapua চোর হলো তারপর Sheru ভাইরা খুব মজা করলো | sheru bhai life simulator gameplay",
    "channel": "Lunatic Bong",
-   "views": 297440,
-   "views_per_hour": 11375,
+   "views": 304066,
+   "views_per_hour": 11534,
    "likes_per_1000_views": 4.5,
-   "comments_per_1000_views": 0.2
+   "comments_per_1000_views": 0.1
   },
   {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে কী করলো! 😂 জ্যাক তো অবাক হয়ে গেল | Indian Theft Auto Simulator Gameplay",
    "channel": "Xtreme PG",
-   "views": 1639916,
-   "views_per_hour": 11144,
+   "views": 1643152,
+   "views_per_hour": 11149,
    "likes_per_1000_views": 2.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Don Omar - Danza Kuduro Remix",
    "channel": "Mohib Beats",
-   "views": 6862257,
-   "views_per_hour": 11101,
+   "views": 6869010,
+   "views_per_hour": 11108,
    "likes_per_1000_views": 4.2,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Ranjha (Lyric Video) Noor Chahal | Ranjha Ranjha Kardi",
    "channel": "Universal Music India",
-   "views": 2303106,
-   "views_per_hour": 10830,
+   "views": 2309174,
+   "views_per_hour": 10847,
    "likes_per_1000_views": 10.3,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "$১ VENOM থেকে $১,০০০,০০০ GOD VENOM RANK আপগ্রেড ! GTA 5",
    "channel": "Gamer Bhai",
-   "views": 270078,
-   "views_per_hour": 10527,
+   "views": 273200,
+   "views_per_hour": 10561,
    "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Nazar Lagi (Trending Version)",
    "channel": "Asees Kaur - Topic",
-   "views": 3995231,
-   "views_per_hour": 9291,
-   "likes_per_1000_views": 5.4,
+   "views": 4000358,
+   "views_per_hour": 9299,
+   "likes_per_1000_views": 5.3,
    "comments_per_1000_views": 0.0
   }
  ],
  "candidates": [
   {
    "trend": "৪৯ সেকেন্ডের ‘বাংলাদেশ’ গানেই বিশ্বজুড়ে ভাইরাল, বছরজুড়ে আলোচনায় - https://bhorerdarpan.com/",
-   "topic": "49-second viral musical anthem about Bangladesh gaining global momentum across digital platforms",
-   "angle": "মাত্র ৪৯ সেকেন্ডের একটি ট্র্যাক কীভাবে ইন্টারনেট কাঁপিয়ে দিল? শুনুন কীভাবে এই শর্ট মিউজিকটি বিশ্বজুড়ে কোটি মানুষের কাছে পৌঁছে গেছে!",
-   "query": "49 seconds Bangladesh song viral social media",
+   "topic": "Global virality and streaming success of the 49-second track 'Bangladesh'",
+   "angle": "কীভাবে মাত্র ৪৯ সেকেন্ডের একটি গান সোশ্যাল মিডিয়ায় ঝড় তুলে বিশ্বজুড়ে কোটি মানুষের টাইমলাইনে ভাইরাল হলো?",
+   "query": "49 second Bangladesh song viral",
    "kind": "achievement",
    "best_format": "short",
-   "score": 93,
-   "audience": "Young music lovers, reels & shorts enthusiasts, general Bangladeshi youth",
-   "why": "Micro-content music tracks going viral globally evoke intense national pride and curiosity among young viewers.",
+   "score": 92,
+   "audience": "Bangladeshi youth, music enthusiasts, TikTok & Reels creators",
+   "why": "Micro-content and viral short music pieces resonate strongly with Gen-Z viewers looking for cultural milestones.",
    "risk": "low",
    "creator": true,
    "from_trends": true
   },
   {
-   "trend": "Six Teams Set to Battle for Supremacy in Free Fire Bangladesh Super League - The Daily Inqilab",
-   "topic": "The fierce esports battle between the top six squads in the Free Fire Bangladesh Super League",
-   "angle": "বাংলাদেশের সেরা ৬টি ফ্রি ফায়ার স্কোয়াডের মধ্যে সবচেয়ে বড় লড়াই! চ্যাম্পিয়ন ট্রফি আর বিপুল প্রাইজপুল কার হাতে উঠছে?",
-   "query": "Free Fire Bangladesh Super League finals",
-   "kind": "achievement",
+   "trend": "পাকিস্তানে ইউটিউবে আসছে না শেষ পর্ব, আর বাংলাদেশে? - দৈনিক এদিন",
+   "topic": "Popular drama finale blocked on Pakistani YouTube while trending in Bangladesh",
+   "angle": "ইউটিউবে একটি জনপ্রিয় ড্রামার শেষ পর্ব দেশে নিষিদ্ধ হলেও বাংলাদেশে কীভাবে উন্মুক্ত হলো এবং দর্শকদের মাঝে কী প্রতিক্রিয়া তৈরি করল?",
+   "query": "Pakistani drama finale YouTube Bangladesh streaming",
+   "kind": "controversy",
    "best_format": "short",
-   "score": 36,
-   "audience": "Bangladeshi gamers, mobile esports fans, teenagers and college students",
-   "why": "Free Fire has one of the largest, most active mobile gaming communities in Bangladesh that drives massive engagement.",
+   "score": 88,
+   "audience": "Pakistani and South Asian drama watchers in Bangladesh",
+   "why": "Drama viewers actively follow YouTube streaming policies and regional broadcast discrepancies.",
    "risk": "low",
    "creator": true,
    "from_trends": true
   },
   {
    "trend": "Dar-e-Nijaat writer Umera Ahmed dedicates finale episode to Indians, Bangladeshis: ‘Mil kay jeetay hain’ - The Indian Express",
-   "topic": "Acclaimed writer Umera Ahmed dedicating the drama finale episode to cross-border fans across Bangladesh and India",
-   "angle": "ইউটিউবে কোটি দর্শকের পছন্দের ড্রামা! শেষ পর্বটি কেন বাংলাদেশি ভক্তদের উৎসর্গ করলেন লেখিকা উমেরা আহমেদ?",
+   "topic": "Writer Umera Ahmed's special cross-border dedication to Bangladeshi drama viewers",
+   "angle": "জনপ্রিয় পাকিস্তানি ড্রামা সিরিজের লেখক উমেরা আহমেদ কেন তাঁর সমাপনী পর্বটি সরাসরি বাংলাদেশের দর্শকদের উৎসর্গ করলেন?",
    "query": "Umera Ahmed Dar e Nijaat finale Bangladesh dedication",
    "kind": "achievement",
    "best_format": "short",
-   "score": 85,
-   "audience": "Drama lovers, YouTube series bingers, young family audiences",
-   "why": "Cross-border YouTube dramas have a dedicated viewing fanbase in Bangladesh who love heartfelt creator recognition.",
-   "risk": "low",
-   "creator": true,
-   "from_trends": true
-  },
-  {
-   "trend": "কনটেন্ট ক্রিয়েটর পদে চাকরি দেবে দৈনিক নয়া দিগন্ত - Dhaka Mail",
-   "topic": "Traditional national media houses creating official full-time jobs for digital content creators",
-   "angle": "এখন আর শুধু শখ নয়, জাতীয় পত্রিকায় কনটেন্ট ক্রিয়েটর পদে চাকরির বড় সুযোগ! কী যোগ্যতা চাইছে প্রতিষ্ঠানগুলো?",
-   "query": "content creator job circular newspaper Bangladesh",
-   "kind": "achievement",
-   "best_format": "short",
-   "score": 82,
-   "audience": "Aspiring creators, university students, job seekers, freelance video editors",
-   "why": "Youth are eager to turn digital content creation into stable careers, making professional job trends highly shareable.",
+   "score": 84,
+   "audience": "Bangladeshi entertainment followers and drama enthusiasts",
+   "why": "Direct recognition of Bangladeshi audiences by internationally renowned drama writers sparks immense national pride and sharing.",
    "risk": "low",
    "creator": true,
    "from_trends": true
   },
   {
    "trend": "‘Moyna’ bags award at Italian indy film fest - New Age BD",
-   "topic": "Bangladeshi indie film 'Moyna' winning international recognition at an Italian film festival",
-   "angle": "বিদেশের মাটিতে লাল-সবুজের বিজয়! ইতালির আন্তর্জাতিক চলচ্চিত্র উৎসবে সেরা পুরস্কার ছিনিয়ে আনল বাংলাদেশের ছবি ‘ময়না’!",
-   "query": "Moyna Bangladeshi movie Italian film festival award",
+   "topic": "Bangladeshi indie film 'Moyna' wins international award at Italian film festival",
+   "angle": "ইতালির আন্তর্জাতিক স্বাধীন চলচ্চিত্র উৎসবে লাল-সবুজের পতাকা ওড়ালো বাংলাদেশি সিনেমা 'ময়না'!",
+   "query": "Bangladeshi film Moyna Italian indie film festival award",
    "kind": "achievement",
    "best_format": "short",
-   "score": 78,
-   "audience": "Cinema fans, film buffs, cultural community, creative youth",
-   "why": "Independent Bangladeshi filmmakers winning international festivals generates strong positive sentiment and interest.",
+   "score": 79,
+   "audience": "Film buffs, cultural enthusiasts, youth inspired by creative media",
+   "why": "Global festival wins by independent Bangladeshi media consistently generate positive community pride and viewership.",
    "risk": "low",
    "creator": true,
    "from_trends": true
   },
   {
    "trend": "Sahil Rony wins best cinematographer award at 4th BIFA Awards - New Age BD",
-   "topic": "Visual storyteller and cinematographer Sahil Rony clinching top honors at the 4th BIFA Awards",
-   "angle": "ক্যামেরার পেছনের মানুষটি এবার স্পটলাইটে! বিফা অ্যাওয়ার্ডে সেরা চিত্রগ্রাহকের সম্মাননা জিতে নিলেন সাহিল রনি!",
-   "query": "Sahil Rony BIFA cinematographer award",
+   "topic": "Cinematographer Sahil Rony wins Best Cinematographer award at 4th BIFA Awards",
+   "angle": "ক্যামেরার পেছনের জাদুকর সাহিল রনির ঝুলিতে উঠলো সেরা চিত্রগ্রাহকের সম্মাননা!",
+   "query": "Sahil Rony best cinematographer BIFA awards",
    "kind": "achievement",
    "best_format": "short",
-   "score": 74,
-   "audience": "Filmmaking enthusiasts, video editors, visual arts students",
-   "why": "Spotlighting behind-the-scenes visual artists inspires a growing generation of young digital videographers.",
+   "score": 73,
+   "audience": "Aspiring filmmakers, visual content creators, digital artists",
+   "why": "Recognition of behind-the-scenes visual artists appeals to the growing demographic of aspiring video creators in Bangladesh.",
    "risk": "low",
    "creator": true,
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "49-second viral musical anthem about Bangladesh gaining global momentum across digital platforms"
+ "chosen": "Global virality and streaming success of the 49-second track 'Bangladesh'"
 }

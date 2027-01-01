@@ -1,285 +1,5 @@
 [
  {
-  "t": "2026-12-31T07:54:34+00:00",
-  "run": "52926908614",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2026-12-31T08:03:27+00:00",
-  "run": "52928024552",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2026-12-31T08:03:27+00:00",
-  "run": "52928024552",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2026-12-31T08:03:27+00:00",
-  "run": "52928024552",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 31 recent videos: 7,198 views in total"
- },
- {
-  "t": "2026-12-31T08:03:35+00:00",
-  "run": "52928024552",
-  "step": "playbook",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T08:04:00+00:00",
-  "run": "52928024552",
-  "step": "playbook",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T08:04:43+00:00",
-  "run": "52928024552",
-  "step": "playbook",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T08:04:49+00:00",
-  "run": "52928024552",
-  "step": "playbook",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 9371 tokens in, 766 out"
- },
- {
-  "t": "2026-12-31T08:04:49+00:00",
-  "run": "52928024552",
-  "step": "learn",
-  "level": "info",
-  "msg": "Studied 75 viral videos: Viral short-form content in Bangladesh thrives on high-energy emotional triggers, cultural curiosity, and relatable humor using dynamic visual pacing. Successful videos rely on extreme curiosity gaps,",
-  "detail": {
-   "gap": "Our channel relies on niche, academic, or overly formal framing without strong emotional hooks, whereas viral videos instantly grab attention through sensationalized curiosity and fast-paced pop culture relevance."
-  }
- },
- {
-  "t": "2026-12-31T08:04:49+00:00",
-  "run": "52928024552",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-31T08:04:50+00:00",
-  "run": "52928024552",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "পদোন্নতি (2,000+)",
-    "hsc result 2026 supplementary (2,000+)",
-    "আজকের স্বর্ণের দাম (500+)",
-    "special bcs (200+)",
-    "happy new year 2027 wishes (200+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T08:04:50+00:00",
-  "run": "52928024552",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (369,734/h)",
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (362,680/h)",
-    "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron (84,917/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (69,550/h)",
-    "Minecraft But Your XP = Wealth! (54,430/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T08:04:50+00:00",
-  "run": "52928024552",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "খালেদা জিয়া (2,091)",
-    "সেলিমা রহমান (958)",
-    "বুলু ফিল্ম (891)",
-    ".এক্সওয়াইজেড (812)",
-    "পরীমনি (696)"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T08:04:51+00:00",
-  "run": "52928024552",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "পদোন্নতি": 10,
-    "hsc result 2026 supplementary": 4,
-    "আজকের স্বর্ণের দাম": 10,
-    "special bcs": 10,
-    "happy new year 2027 wishes": 6,
-    "bsf": 10,
-    "বাংলাদেশের স্বরাষ্ট্রমন্ত্রী": 10,
-    "windroid": 10,
-    "apple iphone 18": 10,
-    "jnu": 10
-   }
-  }
- },
- {
-  "t": "2026-12-31T08:04:52+00:00",
-  "run": "52928024552",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T08:05:13+00:00",
-  "run": "52928024552",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T08:05:55+00:00",
-  "run": "52928024552",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T08:06:01+00:00",
-  "run": "52928024552",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7641 tokens in, 1010 out"
- },
- {
-  "t": "2026-12-31T08:06:01+00:00",
-  "run": "52928024552",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Gold price fluctuations in local markets\" (score 78, trend: আজকের স্বর্ণের দাম)"
- },
- {
-  "t": "2026-12-31T08:06:02+00:00",
-  "run": "52928024552",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 11 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Gold Rate Today in Cooch Behar, 31 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-    "আজকের স্বর্ণের বাজারদর: ৩১ ডিসেম্বর ২০২৬ - CZN24",
-    "আজকের স্বর্ণের দাম: ২৯ ডিসেম্বর ২০২৬ - Jugantor",
-    "টানা তিন দফা কমল স্বর্ণের দাম, আজকের দর কত? - Bangla Affairs",
-    "বাজারে আরও কমলো স্বর্ণের দাম, আজ ২২ ক্যারেট ভরিতে কত? - এখন টিভি"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T08:06:02+00:00",
-  "run": "52928024552",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Gold price fluctuations in local markets\" for a short video (score 78)",
-  "detail": {
-   "why": "High search intent as people regularly look up current gold rates.",
-   "audience": "General public, shoppers, and finance-curious viewers across Bangladesh."
-  }
- },
- {
-  "t": "2026-12-31T08:06:02+00:00",
-  "run": "52928024552",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Gold Rate Today in Cooch Behar, 31 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo (Kotak Neo, Thu, 31 Dec 2026)\n- আজকের স্বর্ণের বাজারদর: ৩১ ডিসেম্বর ২০২৬ - CZN24 (CZN24, Thu, 31 Dec 2026)\n- আজকের স্বর্ণের দাম: ২৯ ডিসেম্বর ২০২৬ - Jugantor (Jugantor, Mon, 28 Dec 2026)\n- টানা তিন দফা কমল স্বর্ণের দাম, আজকের দর কত? - Bangla Affairs (Bangla Affairs, Thu, 31 Dec 2026)\n- বাজারে আরও কমলো স্বর্ণের দাম, আজ ২২ ক্যারেট ভরিতে কত? - এখন টিভি (এখন টিভি, Wed, 30 Dec 2026)\n- ৩১ ডিসেম্বর স্বর্ণের নতুন দাম কত? - Swadesh Pratidin (Swadesh Pratidin, Thu, 31 Dec 2026)\n- আজ কত দামে বিক্রি হচ্ছে স্বর্ণ - Eimattro (Eimattro, Thu, 31 Dec 2026)\n- বছরের শেষ দিনে সোনা-রুপার বাজারদর: কোন ক্যারেটের দাম কত? - Gulf Bangla (Gulf Bangla"
-  }
- },
- {
-  "t": "2026-12-31T08:06:02+00:00",
-  "run": "52928024552",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "আজকের স্বর্ণের দাম কত",
-    "আজকের স্বর্ণের দাম",
-    "আজকের স্বর্ণের দাম কত বাংলাদেশে",
-    "আজকের স্বর্ণের দাম কত ভরি",
-    "আজকের স্বর্ণের দাম কত 22 ক্যারেট",
-    "আজকের স্বর্ণের দাম কত টাকা",
-    "আজকের স্বর্ণের দাম কত আছে",
-    "আজকের স্বর্ণের দাম কত টাকা ভরি",
-    "আজকের স্বর্ণের দাম কত করে",
-    "আজকের স্বর্ণের দাম কেমন",
-    "gold price in market",
-    "gold price international market today",
-    "gold price now a days",
-    "gold price by 2030"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T08:06:08+00:00",
-  "run": "52928024552",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T08:06:33+00:00",
-  "run": "52928024552",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T08:07:15+00:00",
-  "run": "52928024552",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T08:07:20+00:00",
-  "run": "52928024552",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4382 tokens in, 1188 out"
- },
- {
-  "t": "2026-12-31T08:07:20+00:00",
-  "run": "52928024552",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "আজকের স্বর্ণের দাম কত? কেন বাড়ছে বা কমছে স্বর্ণের দর?"
-  }
- },
- {
   "t": "2026-12-31T08:08:06+00:00",
   "run": "52928024552",
   "step": "voice",
@@ -7995,6 +7715,321 @@
  {
   "t": "2027-01-01T09:13:28+00:00",
   "run": "53116165321",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-01T09:22:18+00:00",
+  "run": "53118676483",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-01T09:22:18+00:00",
+  "run": "53118676483",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-01T09:22:19+00:00",
+  "run": "53118676483",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 5 recent videos: 1,057 views in total"
+ },
+ {
+  "t": "2027-01-01T09:22:19+00:00",
+  "run": "53118676483",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-01T09:22:19+00:00",
+  "run": "53118676483",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "sydney sixers vs melbourne renegades standings (5,000+)",
+    "বাংলাদেশ (1,000+)",
+    "hur vs hea (200+)",
+    "হেফাজতে ইসলাম বাংলাদেশ (200+)",
+    "14 (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-01T09:22:19+00:00",
+  "run": "53118676483",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (348,310/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (291,263/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (62,547/h)",
+    "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|S (52,147/h)",
+    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (50,615/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-01T09:22:20+00:00",
+  "run": "53118676483",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষের প্রাক্কাল (গ্রেগরীয় বর্ষপঞ্জি) (1,627)",
+    "ফ্যামিলি কার্ড (790)",
+    "পরীমনি (723)",
+    "সনিক এক্স (697)",
+    "বাংলা ভাষা (557)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-01T09:22:20+00:00",
+  "run": "53118676483",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "sydney sixers vs melbourne renegades standings": 4,
+    "বাংলাদেশ": 10,
+    "hur vs hea": 10,
+    "হেফাজতে ইসলাম বাংলাদেশ": 10,
+    "14": 10,
+    "play store": 10,
+    "মো. কামরুজ্জামান রতন": 0,
+    "jonny bairstow": 10,
+    "natok": 10,
+    "lottery sambad": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-01T09:22:21+00:00",
+  "run": "53118676483",
+  "step": "research",
+  "level": "warn",
+  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
+ },
+ {
+  "t": "2027-01-01T09:22:24+00:00",
+  "run": "53118676483",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 39 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "Bangladesh Breaking | আজই ফিরছেন হাসিনা! যে কোনও মুহূর্তে পেট্রাপোলে হাসিনা, বাংলাদেশের সব ছবি, সবার আগে | Zee 24 Ghanta Live  \n\nদেখুন Live | https://youtube.com/live/vbsu2puWDz8?feature=share\n\n#SheikhHasina #BangladeshBreaking #BangladeshNews #Zee24Ghanta #Zee24GhantaLive - Facebook",
+    "ডিসেম্বরে ইউটিউবে ভিউয়ের ঝড়, এগিয়ে যেসব বাংলা নাটক - Jagonews24",
+    "পাকিস্তানে ইউটিউবে আসছে না শেষ পর্ব, আর বাংলাদেশে? - দৈনিক এদিন",
+    "২০২৬ : বাংলাদেশের সংস্কৃতি ও শিল্পভুবনের সালতামামি | বিনোদন | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+    "২০২৬ সালে সবচেয়ে বেশি ভিউ হওয়া ১০ গান - প্রথম আলো",
+    "দুর্গাপুজোর দৃশ্য ঘিরে বিতর্কের আঁচ! ইউটিউব-সোশ্যাল মিডিয়া থেকে সরল শাহরুখের ‘কিং’-এর ট্রেলার - KOLKATA TV"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-01T09:22:40+00:00",
+  "run": "53118676483",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 3560 tokens in, 951 out"
+ },
+ {
+  "t": "2027-01-01T09:22:40+00:00",
+  "run": "53118676483",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"Global virality and streaming success of the 49-second track 'Bangladesh'\" (score 92, trend: ৪৯ সেকেন্ডের ‘বাংলাদেশ’ গানেই বিশ্বজুড়ে ভাইরাল, বছরজুড়ে আলোচনায় - https://bhorerdarpan.com/)"
+ },
+ {
+  "t": "2027-01-01T09:22:40+00:00",
+  "run": "53118676483",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 1 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "৪৯ সেকেন্ডের ‘বাংলাদেশ’ গানেই বিশ্বজুড়ে ভাইরাল, বছরজুড়ে আলোচনায় - https://bhorerdarpan.com/"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-01T09:22:40+00:00",
+  "run": "53118676483",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"Global virality and streaming success of the 49-second track 'Bangladesh'\" for a short video (score 92)",
+  "detail": {
+   "why": "Micro-content and viral short music pieces resonate strongly with Gen-Z viewers looking for cultural milestones.",
+   "audience": "Bangladeshi youth, music enthusiasts, TikTok & Reels creators"
+  }
+ },
+ {
+  "t": "2027-01-01T09:22:40+00:00",
+  "run": "53118676483",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ৪৯ সেকেন্ডের ‘বাংলাদেশ’ গানেই বিশ্বজুড়ে ভাইরাল, বছরজুড়ে আলোচনায় - https://bhorerdarpan.com/ (https://bhorerdarpan.com/, Thu, 31 Dec 2026)"
+  }
+ },
+ {
+  "t": "2027-01-01T09:22:40+00:00",
+  "run": "53118676483",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "global influencers",
+    "global stats",
+    "global economy stock footage"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-01T09:23:02+00:00",
+  "run": "53118676483",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4154 tokens in, 1375 out"
+ },
+ {
+  "t": "2027-01-01T09:23:02+00:00",
+  "run": "53118676483",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "Global Stats কাঁপিয়ে ৪৯ সেকেন্ডের বাংলাদেশ গান ভাইরাল! 😱"
+  }
+ },
+ {
+  "t": "2027-01-01T09:23:18+00:00",
+  "run": "53118676483",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2027-01-01T09:23:20+00:00",
+  "run": "53118676483",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2027-01-01T09:23:33+00:00",
+  "run": "53118676483",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 5430 tokens in, 232 out"
+ },
+ {
+  "t": "2027-01-01T09:23:33+00:00",
+  "run": "53118676483",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 338
+   },
+   "approved": {
+    "0": [
+     "pb163058",
+     "pb156078",
+     "pb218905",
+     "pb1360"
+    ],
+    "1": [
+     "pb122737",
+     "pb120954",
+     "pb239456",
+     "pb121121"
+    ],
+    "2": [
+     "pb145608",
+     "pb1360",
+     "pb134872",
+     "pb26774"
+    ],
+    "3": [
+     "pb11832",
+     "pb41823",
+     "pb1630",
+     "pb28976"
+    ],
+    "4": [
+     "pb65390",
+     "pb38388",
+     "pb57307",
+     "pb8437"
+    ],
+    "5": [
+     "pb202987",
+     "pb3176",
+     "pb204527",
+     "pb148493"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2027-01-01T09:23:55+00:00",
+  "run": "53118676483",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (28s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2027-01-01T09:24:01+00:00",
+  "run": "53118676483",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (35s so far, 6 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2027-01-01T09:24:15+00:00",
+  "run": "53118676483",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 35.4s"
+ },
+ {
+  "t": "2027-01-01T09:24:16+00:00",
+  "run": "53118676483",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 35 seconds, 14.4 MB"
+ },
+ {
+  "t": "2027-01-01T09:24:18+00:00",
+  "run": "53118676483",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2027-01-01T10:00:00+00:00"
+ },
+ {
+  "t": "2027-01-01T09:24:18+00:00",
+  "run": "53118676483",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
