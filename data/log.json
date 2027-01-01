@@ -1,70 +1,5 @@
 [
  {
-  "t": "2026-12-31T14:55:14+00:00",
-  "run": "52985670343",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 4 recent videos: 1,050 views in total"
- },
- {
-  "t": "2026-12-31T14:55:14+00:00",
-  "run": "52985670343",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2026-12-31T14:55:14+00:00",
-  "run": "52985670343",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "ব্যাংক (2,000+)",
-    "প্রাথমিক বিদ্যালয় (1,000+)",
-    "happy new year 2027 countdown (500+)",
-    "al-ettifaq vs al-fayha (500+)",
-    "google gemini (500+)"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T14:55:14+00:00",
-  "run": "52985670343",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (363,686/h)",
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (339,825/h)",
-    "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron (75,444/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (67,448/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (53,209/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T14:55:14+00:00",
-  "run": "52985670343",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "খালেদা জিয়া (2,091)",
-    "সেলিমা রহমান (958)",
-    "বুলু ফিল্ম (891)",
-    ".এক্সওয়াইজেড (812)",
-    "পরীমনি (696)"
-   ]
-  }
- },
- {
   "t": "2026-12-31T14:55:15+00:00",
   "run": "52985670343",
   "step": "trends",
@@ -7940,6 +7875,41 @@
  {
   "t": "2027-01-01T17:18:29+00:00",
   "run": "53172004644",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-01T17:27:11+00:00",
+  "run": "53173108490",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-01T17:27:11+00:00",
+  "run": "53173108490",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-01T17:27:11+00:00",
+  "run": "53173108490",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 9 recent videos: 717 views in total"
+ },
+ {
+  "t": "2027-01-01T17:27:11+00:00",
+  "run": "53173108490",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2027-01-01T17:27:11+00:00",
+  "run": "53173108490",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
