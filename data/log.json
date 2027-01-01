@@ -1,43 +1,5 @@
 [
  {
-  "t": "2026-12-31T13:42:08+00:00",
-  "run": "52974695151",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4330 tokens in, 967 out"
- },
- {
-  "t": "2026-12-31T13:42:08+00:00",
-  "run": "52974695151",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 4 scenes",
-  "detail": {
-   "title": "View Subscriber নাটক নিয়ে ডিসেম্বরে ভিউয়ের ঝড়!"
-  }
- },
- {
-  "t": "2026-12-31T13:42:22+00:00",
-  "run": "52974695151",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-31T13:42:24+00:00",
-  "run": "52974695151",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-31T13:42:27+00:00",
-  "run": "52974695151",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
   "t": "2026-12-31T13:42:47+00:00",
   "run": "52974695151",
   "step": "footage",
@@ -7959,6 +7921,41 @@
  {
   "t": "2027-01-01T15:40:59+00:00",
   "run": "53160240107",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-01T15:49:42+00:00",
+  "run": "53161282475",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-01T15:49:42+00:00",
+  "run": "53161282475",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-01T15:49:42+00:00",
+  "run": "53161282475",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 2 views in total"
+ },
+ {
+  "t": "2027-01-01T15:49:42+00:00",
+  "run": "53161282475",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2027-01-01T15:49:42+00:00",
+  "run": "53161282475",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
