@@ -1,54 +1,5 @@
 [
  {
-  "t": "2026-12-31T14:55:15+00:00",
-  "run": "52985670343",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "ব্যাংক": 10,
-    "প্রাথমিক বিদ্যালয়": 10,
-    "happy new year 2027 countdown": 10,
-    "al-ettifaq vs al-fayha": 2,
-    "google gemini": 10,
-    "মোহাম্মদ আশরাফুজ্জামান সিদ্দিকী": 3,
-    "nbr tax return last date": 3,
-    "সচিব": 10,
-    "neetu kapoor": 10,
-    "ginny weasley": 10
-   }
-  }
- },
- {
-  "t": "2026-12-31T14:55:16+00:00",
-  "run": "52985670343",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-31T14:55:38+00:00",
-  "run": "52985670343",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T14:56:18+00:00",
-  "run": "52985670343",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-31T14:56:19+00:00",
-  "run": "52985670343",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
   "t": "2026-12-31T14:56:40+00:00",
   "run": "52985670343",
   "step": "analyse",
@@ -7910,6 +7861,41 @@
  {
   "t": "2027-01-01T17:27:11+00:00",
   "run": "53173108490",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-01T17:40:47+00:00",
+  "run": "53174181115",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-01T17:40:47+00:00",
+  "run": "53174181115",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-01T17:40:48+00:00",
+  "run": "53174181115",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 6 recent videos: 19 views in total"
+ },
+ {
+  "t": "2027-01-01T17:40:48+00:00",
+  "run": "53174181115",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2027-01-01T17:40:48+00:00",
+  "run": "53174181115",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
