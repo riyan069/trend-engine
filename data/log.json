@@ -1,51 +1,5 @@
 [
  {
-  "t": "2026-12-31T14:56:40+00:00",
-  "run": "52985670343",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T14:57:24+00:00",
-  "run": "52985670343",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 7558 tokens in, 1297 out"
- },
- {
-  "t": "2026-12-31T14:57:24+00:00",
-  "run": "52985670343",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Golmaal 5 comedy franchise release and expectations\" (score 85, trend: Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.)"
- },
- {
-  "t": "2026-12-31T14:57:25+00:00",
-  "run": "52985670343",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 3 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Golmaal 5 Gets U/A Certificate With No Cuts, Runs 2 Hours 40 Minutes - Sacnilk",
-    "‘Who Is He to Cut My Lines?’: Kangana Ranaut Hits Back at Karan Johar Over 2017 Nepotism Episode - Baap of Movies",
-    "From Galwan Chill to SRK Thrill: Indian and Chinese Soldiers Appear to Sing “Tujh Mein Rab Dikhta Hai - Baap of Movies"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T14:57:25+00:00",
-  "run": "52985670343",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Golmaal 5 comedy franchise release and expectations\" for a short video (score 85)",
-  "detail": {
-   "why": "Nostalgic comedy franchises reliably pull broad viewership and high retention.",
-   "audience": "Comedy movie lovers and franchise fans across all age groups."
-  }
- },
- {
   "t": "2026-12-31T14:57:25+00:00",
   "run": "52985670343",
   "step": "research",
@@ -7896,6 +7850,41 @@
  {
   "t": "2027-01-01T17:40:48+00:00",
   "run": "53174181115",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-01T17:49:31+00:00",
+  "run": "53175823607",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-01T17:49:31+00:00",
+  "run": "53175823607",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-01T17:49:31+00:00",
+  "run": "53175823607",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 22 recent videos: 3,983 views in total"
+ },
+ {
+  "t": "2027-01-01T17:49:31+00:00",
+  "run": "53175823607",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2027-01-01T17:49:31+00:00",
+  "run": "53175823607",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
