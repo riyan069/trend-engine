@@ -1,64 +1,5 @@
 [
  {
-  "t": "2026-12-31T13:42:47+00:00",
-  "run": "52974695151",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-31T13:43:27+00:00",
-  "run": "52974695151",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-31T13:43:28+00:00",
-  "run": "52974695151",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 3694 tokens in, 142 out"
- },
- {
-  "t": "2026-12-31T13:43:28+00:00",
-  "run": "52974695151",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 4 of 4 scenes have clips that really fit (64 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 268
-   },
-   "approved": {
-    "0": [
-     "pb3172",
-     "pb736",
-     "pb1110",
-     "pb134872"
-    ],
-    "1": [
-     "pb124358",
-     "pb126730",
-     "pb51843",
-     "pb25104"
-    ],
-    "2": [
-     "pb197970",
-     "pb1823",
-     "pb35175",
-     "pb61699"
-    ],
-    "3": [
-     "pb253998",
-     "pb253997",
-     "pb42695",
-     "pb142035"
-    ]
-   }
-  }
- },
- {
   "t": "2026-12-31T13:43:41+00:00",
   "run": "52974695151",
   "step": "render",
@@ -7956,6 +7897,34 @@
  {
   "t": "2027-01-01T15:49:42+00:00",
   "run": "53161282475",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-01T15:58:28+00:00",
+  "run": "53162298829",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-01T15:58:28+00:00",
+  "run": "53162298829",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-01T15:58:28+00:00",
+  "run": "53162298829",
+  "step": "plan",
+  "level": "info",
+  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
+ },
+ {
+  "t": "2027-01-01T15:58:28+00:00",
+  "run": "53162298829",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
