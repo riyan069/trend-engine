@@ -1,287 +1,5 @@
 [
  {
-  "t": "2026-12-31T11:50:05+00:00",
-  "run": "52959266628",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (366,397/h)",
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (349,764/h)",
-    "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron (79,430/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (68,405/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (53,680/h)"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T11:50:05+00:00",
-  "run": "52959266628",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "খালেদা জিয়া (2,091)",
-    "সেলিমা রহমান (958)",
-    "বুলু ফিল্ম (891)",
-    ".এক্সওয়াইজেড (812)",
-    "পরীমনি (696)"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T11:50:06+00:00",
-  "run": "52959266628",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "শিক্ষাবৃত্তি": 10,
-    "কনস্টেবল": 10,
-    "adelaide strikers vs melbourne stars standings": 3,
-    "শীত": 10,
-    "2027": 10,
-    "bank": 10,
-    "উপাচার্য": 7,
-    "matthew spoors": 5,
-    "jamie overton": 10,
-    "গোপালগঞ্জ": 10
-   }
-  }
- },
- {
-  "t": "2026-12-31T11:50:21+00:00",
-  "run": "52959266628",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T11:50:44+00:00",
-  "run": "52959266628",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2026-12-31T11:53:17+00:00",
-  "run": "52959266628",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7538 tokens in, 1536 out"
- },
- {
-  "t": "2026-12-31T11:53:17+00:00",
-  "run": "52959266628",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"The enduring stardom of Salman Shah and 90s Dhallywood classics\" (score 94, trend: Bhalobashia Gelam Fasia | 4K Ultra HD | ভালোবাসিয়া গেলাম ফাঁসিয়া | Salman Shah & Moushumi | Anupam)"
- },
- {
-  "t": "2026-12-31T11:53:18+00:00",
-  "run": "52959266628",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2026-12-31T11:53:18+00:00",
-  "run": "52959266628",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"Bhalobashia Gelam Fasia | 4K Ultra HD | ভালোবাসিয়া গেলাম ফাঁসিয়া | Salman Shah & Moushumi | Anupam\", trying the next idea"
- },
- {
-  "t": "2026-12-31T11:53:18+00:00",
-  "run": "52959266628",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Pori Moni's unmatched public curiosity and cinematic standing\" (score 78, trend: পরীমনি)"
- },
- {
-  "t": "2026-12-31T11:53:18+00:00",
-  "run": "52959266628",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "মাহিয়া মাহির রিমান্ড নিয়ে যা বললেন পরীমনি - Jugantor",
-    "মাহির রিমান্ড নিয়ে মানবিকতার আহ্বান জানালেন পরীমনি - AwaazBD",
-    "একজন মায়ের সঙ্গে এমন আচরণ কাম্য নয়: পরীমনি - বাংলা টেলিগ্রাফ",
-    "মাহির রিমান্ডে ক্ষুব্ধ পরীমনি, মানবিকতার আহ্বান - Bangla TV",
-    "জাম্পস্যুটে পরীমনির অনন্য সাজ, মুগ্ধ ভক্তরা - Jagonews24"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T11:53:18+00:00",
-  "run": "52959266628",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Pori Moni's unmatched public curiosity and cinematic standing\" for a short video (score 78)",
-  "detail": {
-   "why": "Pori Moni sparks massive curiosity in Bangladesh, and a respectful career-debate format will drive huge opinion-based comments.",
-   "audience": "Bangladeshi pop culture and entertainment followers, 600k+ viewers"
-  }
- },
- {
-  "t": "2026-12-31T11:53:18+00:00",
-  "run": "52959266628",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- মাহিয়া মাহির রিমান্ড নিয়ে যা বললেন পরীমনি - Jugantor (Jugantor, Thu, 31 Dec 2026)\n- মাহির রিমান্ড নিয়ে মানবিকতার আহ্বান জানালেন পরীমনি - AwaazBD (AwaazBD, Thu, 31 Dec 2026)\n- একজন মায়ের সঙ্গে এমন আচরণ কাম্য নয়: পরীমনি - বাংলা টেলিগ্রাফ (বাংলা টেলিগ্রাফ, Thu, 31 Dec 2026)\n- মাহির রিমান্ডে ক্ষুব্ধ পরীমনি, মানবিকতার আহ্বান - Bangla TV (Bangla TV, Thu, 31 Dec 2026)\n- জাম্পস্যুটে পরীমনির অনন্য সাজ, মুগ্ধ ভক্তরা - Jagonews24 (Jagonews24, Thu, 31 Dec 2026)\n- মাহিয়া মাহির সঙ্গে যা হচ্ছে সেটা অমানবিক: পরীমনি - The Daily Ittefaq (The Daily Ittefaq, Wed, 30 Dec 2026)\n- মাহির সঙ্গে যা হচ্ছে সেটা অমানবিক: পরীমনি - Janobani (Janobani, Thu, 31 Dec 2026)\n- মাহির বারবার রিমান্ডে উদ্বেগ, ‘আইন মানবিকতার ঊর্ধ্বে নয়’: পরীমনি"
-  }
- },
- {
-  "t": "2026-12-31T11:53:19+00:00",
-  "run": "52959266628",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "পরীমনি",
-    "পরীমনি ছবি",
-    "পরিমনির গান",
-    "পরীমনি তোমাকে",
-    "পরিমনির ছবি",
-    "পরীমনি মুভি",
-    "পরীমনি আর বাপ্পির ছবি",
-    "পরীমনির নতুন ছবি",
-    "পরীমনি পরীমনি",
-    "পরিমনির নাটক",
-    "pori moni interview with joy"
-   ]
-  }
- },
- {
-  "t": "2026-12-31T11:55:21+00:00",
-  "run": "52959266628",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4296 tokens in, 1454 out"
- },
- {
-  "t": "2026-12-31T11:55:21+00:00",
-  "run": "52959266628",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "পরীমনি কেন সবসময় চর্চায়? অভিনয় নাকি স্টার পাওয়ার! 😱"
-  }
- },
- {
-  "t": "2026-12-31T11:55:43+00:00",
-  "run": "52959266628",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2026-12-31T11:55:45+00:00",
-  "run": "52959266628",
-  "step": "footage",
-  "level": "info",
-  "msg": "Found 1 free-licensed clips of Pori Moni on Wikimedia Commons"
- },
- {
-  "t": "2026-12-31T11:55:50+00:00",
-  "run": "52959266628",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2026-12-31T11:55:52+00:00",
-  "run": "52959266628",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-31T11:56:13+00:00",
-  "run": "52959266628",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-31T11:56:53+00:00",
-  "run": "52959266628",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Gemini busy (429), waiting before retry"
- },
- {
-  "t": "2026-12-31T11:56:53+00:00",
-  "run": "52959266628",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 5539 tokens in, 186 out"
- },
- {
-  "t": "2026-12-31T11:56:53+00:00",
-  "run": "52959266628",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 377
-   },
-   "approved": {
-    "0": [
-     "wc154584252",
-     "pb161887"
-    ],
-    "1": [
-     "pb1630",
-     "pb190117"
-    ],
-    "2": [
-     "wc154584252",
-     "pb64118"
-    ],
-    "3": [
-     "pb649",
-     "pb5130"
-    ],
-    "4": [
-     "wc154584252",
-     "pb5398"
-    ],
-    "5": [
-     "pb197970",
-     "pb1823"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-31T11:56:54+00:00",
-  "run": "52959266628",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
-  "t": "2026-12-31T11:57:05+00:00",
-  "run": "52959266628",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Clip download failed (Wikimedia Commons): 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common"
- },
- {
   "t": "2026-12-31T11:57:15+00:00",
   "run": "52959266628",
   "step": "footage",
@@ -7970,6 +7688,305 @@
  {
   "t": "2027-01-01T13:15:38+00:00",
   "run": "53143591971",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-01T13:24:26+00:00",
+  "run": "53144604744",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-01T13:24:26+00:00",
+  "run": "53144604744",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-01T13:24:26+00:00",
+  "run": "53144604744",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-01T13:24:26+00:00",
+  "run": "53144604744",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "hobart hurricanes vs brisbane heat standings (2,000+)",
+    "শিক্ষাপ্রতিষ্ঠান (1,000+)",
+    "অপু বিশ্বাস (500+)",
+    "millwall vs wolves (500+)",
+    "সাবিলা নূর (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-01T13:24:26+00:00",
+  "run": "53144604744",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "$10,000 Every Bank You Rob (546,043/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (345,150/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (282,476/h)",
+    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (61,642/h)",
+    "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|S (52,461/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-01T13:24:26+00:00",
+  "run": "53144604744",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষের প্রাক্কাল (গ্রেগরীয় বর্ষপঞ্জি) (1,627)",
+    "ফ্যামিলি কার্ড (790)",
+    "পরীমনি (723)",
+    "সনিক এক্স (697)",
+    "বাংলা ভাষা (557)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-01T13:24:27+00:00",
+  "run": "53144604744",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "hobart hurricanes vs brisbane heat standings": 1,
+    "শিক্ষাপ্রতিষ্ঠান": 9,
+    "অপু বিশ্বাস": 10,
+    "millwall vs wolves": 5,
+    "সাবিলা নূর": 10,
+    "abha vs al fateh": 2,
+    "viral video tuition teacher": 0,
+    "বিদ্যুৎ সরবরাহ": 3,
+    "ট্রেন টিকিট": 10,
+    "জ্বালানি": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-01T13:24:32+00:00",
+  "run": "53144604744",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Creator slot: 39 recent headlines about Bangladeshi creators",
+  "detail": {
+   "headlines": [
+    "Bangladeshi-origin youth wins 1m dirhams at Dubai AI contest - The Financial Express",
+    "Bangladesh Breaking | আজই ফিরছেন হাসিনা! যে কোনও মুহূর্তে পেট্রাপোলে হাসিনা, বাংলাদেশের সব ছবি, সবার আগে | Zee 24 Ghanta Live  \n\nদেখুন Live | https://youtube.com/live/vbsu2puWDz8?feature=share\n\n#SheikhHasina #BangladeshBreaking #BangladeshNews #Zee24Ghanta #Zee24GhantaLive - Facebook",
+    "ডিসেম্বরে ইউটিউবে ভিউয়ের ঝড়, এগিয়ে যেসব বাংলা নাটক - Jagonews24",
+    "পাকিস্তানে ইউটিউবে আসছে না শেষ পর্ব, আর বাংলাদেশে? - দৈনিক এদিন",
+    "২০২৬ : বাংলাদেশের সংস্কৃতি ও শিল্পভুবনের সালতামামি | বিনোদন | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+    "২০২৬ সালে সবচেয়ে বেশি ভিউ হওয়া ১০ গান - প্রথম আলো"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-01T13:25:07+00:00",
+  "run": "53144604744",
+  "step": "creators",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 3574 tokens in, 1180 out"
+ },
+ {
+  "t": "2027-01-01T13:25:07+00:00",
+  "run": "53144604744",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Checking \"YouTube's new monetization policy changes impacting content creators\" (score 92, trend: ইউটিউবে আয়ের নতুন নীতিতে বিপাকে কনটেন্ট ক্রিয়েটররা - Channel 24)"
+ },
+ {
+  "t": "2027-01-01T13:25:07+00:00",
+  "run": "53144604744",
+  "step": "research",
+  "level": "info",
+  "msg": "Found 1 recent news articles about the topic",
+  "detail": {
+   "headlines": [
+    "YouTube Monetisation Rules 2027: 8,000 Hours Or 20 Million Views Required - https://ascendants.in/"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-01T13:25:07+00:00",
+  "run": "53144604744",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Chose \"YouTube's new monetization policy changes impacting content creators\" for a short video (score 92)",
+  "detail": {
+   "why": "Monetization policy updates directly affect thousands of aspiring and active video creators across Bangladesh.",
+   "audience": "YouTubers, digital content creators, online earners, and tech enthusiasts"
+  }
+ },
+ {
+  "t": "2027-01-01T13:25:07+00:00",
+  "run": "53144604744",
+  "step": "research",
+  "level": "info",
+  "msg": "Fact sheet ready for the script",
+  "detail": {
+   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- YouTube Monetisation Rules 2027: 8,000 Hours Or 20 Million Views Required - https://ascendants.in/ (https://ascendants.in/, Fri, 01 Jan 2027)"
+  }
+ },
+ {
+  "t": "2027-01-01T13:25:08+00:00",
+  "run": "53144604744",
+  "step": "research",
+  "level": "info",
+  "msg": "What people search on YouTube about it",
+  "detail": {
+   "searches": [
+    "youtube new monetize policy",
+    "youtube monetization policy change"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-01T13:26:10+00:00",
+  "run": "53144604744",
+  "step": "script",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 4164 tokens in, 1424 out"
+ },
+ {
+  "t": "2027-01-01T13:26:10+00:00",
+  "run": "53144604744",
+  "step": "script",
+  "level": "info",
+  "msg": "Script ready: 6 scenes",
+  "detail": {
+   "title": "YouTube New Monetize Policy: আয় কি বন্ধ হতে চলেছে? 😱"
+  }
+ },
+ {
+  "t": "2027-01-01T13:26:25+00:00",
+  "run": "53144604744",
+  "step": "voice",
+  "level": "info",
+  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
+ },
+ {
+  "t": "2027-01-01T13:26:28+00:00",
+  "run": "53144604744",
+  "step": "footage",
+  "level": "warn",
+  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
+ },
+ {
+  "t": "2027-01-01T13:27:23+00:00",
+  "run": "53144604744",
+  "step": "footage",
+  "level": "info",
+  "msg": "Gemini gemini-flash-latest: 5364 tokens in, 279 out"
+ },
+ {
+  "t": "2027-01-01T13:27:23+00:00",
+  "run": "53144604744",
+  "step": "footage",
+  "level": "info",
+  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
+  "detail": {
+   "sources": {
+    "Pixabay": 400
+   },
+   "approved": {
+    "0": [
+     "pb26537",
+     "pb26533",
+     "pb39930",
+     "pb92480"
+    ],
+    "1": [
+     "pb3188",
+     "pb10822",
+     "pb1655",
+     "pb215751"
+    ],
+    "2": [
+     "pb205519",
+     "pb26537",
+     "pb136256"
+    ],
+    "3": [
+     "pb1360",
+     "pb132630",
+     "pb174003",
+     "pb103"
+    ],
+    "4": [
+     "pb164381",
+     "pb212632",
+     "pb126730",
+     "pb130646"
+    ],
+    "5": [
+     "pb736",
+     "pb47743",
+     "pb204527",
+     "pb202987"
+    ]
+   }
+  }
+ },
+ {
+  "t": "2027-01-01T13:27:48+00:00",
+  "run": "53144604744",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 5/6 ready (27s so far, 5 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2027-01-01T13:27:52+00:00",
+  "run": "53144604744",
+  "step": "render",
+  "level": "info",
+  "msg": "Scene 6/6 ready (32s so far, 6 video clips, 0 real photos, 0 AI pictures)"
+ },
+ {
+  "t": "2027-01-01T13:28:04+00:00",
+  "run": "53144604744",
+  "step": "render",
+  "level": "info",
+  "msg": "Checked the file: picture and sound both 32.2s"
+ },
+ {
+  "t": "2027-01-01T13:28:05+00:00",
+  "run": "53144604744",
+  "step": "render",
+  "level": "info",
+  "msg": "Video rendered: 32 seconds, 6.6 MB"
+ },
+ {
+  "t": "2027-01-01T13:28:09+00:00",
+  "run": "53144604744",
+  "step": "plan",
+  "level": "info",
+  "msg": "Auto mode: will post at 2027-01-01T14:30:00+00:00"
+ },
+ {
+  "t": "2027-01-01T13:28:09+00:00",
+  "run": "53144604744",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
