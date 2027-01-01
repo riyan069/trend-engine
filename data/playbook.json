@@ -1,171 +1,175 @@
 {
- "checked": "2026-12-31T08:03:27+00:00",
+ "checked": "2027-01-01T08:07:38+00:00",
  "playbook": {
-  "summary": "Viral short-form content in Bangladesh thrives on high-energy emotional triggers, cultural curiosity, and relatable humor using dynamic visual pacing. Successful videos rely on extreme curiosity gaps, pop culture phenomena, and dramatic framing in both titles and hook openings. Faceless channels can easily emulate this by focusing on rapid storytelling, emotional hooks, and popular trending subjects without needing on-camera presence.",
+  "summary": "Viral videos in the region are dominated by high-stakes suspense dilemmas, visceral everyday fears, and relatable comedic panic that force immediate emotional investment. The fastest-growing shorts rely on tense micro-narratives (60 to 90 seconds) framed around urgent questions ('Would you stop or run?') rather than passive information. In contrast, informational updates and generic celebrity news completely fail to retain viewer attention in the Shorts feed.",
   "title_formulas": [
-   "[বিষয়] নিয়ে ইউরোপে ফেরার বড় চ্যালেঞ্জ! 😱",
-   "[ব্যক্তি/বিষয়] গান যেভাবে বদলে দিল বাংলা পপ! 😱",
-   "[ব্যক্তি]-র [অর্জন/ঘটনা]: ইতিহাস নাকি ব্যর্থতা?",
-   "[বিষয়] খেলায় [ঘটনা]-র রহস্য কেন? 😱",
-   "[বিষয়] ঘরের বসে শেখার অবিশ্বাস্য গল্প! 😱",
-   "[ঘটনা] দেখে চমকে গেলেন সবাই! 💀"
+   "[ভয়ানক পরিস্থিতি]! আপনি হলে কি [কাজটি] করতেন, নাকি [বিকল্প]? 😱",
+   "রাত [নির্দিষ্ট সময়]-এ [বিপদজনক ঘটনা]: শেষ পর্যন্ত যা ঘটলো! 😨",
+   "কেন [বিখ্যাত জিনিস/বিল্ডিং]-কে ইচ্ছা করে [বিচিত্র বা বাঁকা] তৈরি করা হয়েছিল? 🤯",
+   "[পরিচিত বস্তু]-র ভেতর [ভয়ংকর কিছু]! ভুলেও এই ভুলটি করবেন না ⚠️",
+   "[বাড়িওয়ালা/অভিভাবক] আসছে, তাড়াতাড়ি [লুকানোর জিনিস] লুকাও! 😂",
+   "রাতের নির্জন রাস্তায় [সন্দেহজনক ব্যক্তি/ঘটনা]: ভুলেও থামবেন না! 🚨"
   ],
   "hook_patterns": [
-   "Shocking statement: [বিষয়] নিয়ে এমন কিছু যা কেউ জানে না! (Example: মেসিকে নিয়ে ১১ বছরের মেয়ের চিঠিতে যা করলেন মেসি!)",
-   "Direct question: জানেন কি [বিষয়] কীভাবে সম্ভব হলো? (Example: জম্বি এলে বাঁচার বাড়ি বানাবেন কীভাবে?)",
-   "Urgent revelation: এইমাত্র পাওয়া সবচেয়ে বড় খবর! (Example: বাড়িওয়ালা আসতেছে, ফ্রিজ লুকাও!)",
-   "Curiosity gap: এমন ঘটনা আগে কখনো দেখেননি! (Example: Eagle Ka Game Over)",
-   "Emotional appeal: [ব্যক্তি]-র জীবনের এই সত্যিটা আপনাকে কাঁদাবে। (Example: বাইক অ্যাম্বুলেন্স দাদা: ৫০০০ প্রাণ বাঁচানোর গল্প!)"
+   "High-stakes dilemma: 'ধরুন আপনার হেলমেটের ভেতরে জ্যান্ত সাপ, এখন কি বাইক থামিয়ে খুলবেন নাকি চালাতেই থাকবেন?'",
+   "Late-night suspense scenario: 'রাত ১২টা, শুনশান রাস্তায় বাইক চালাচ্ছেন আর হঠাৎ কেউ বলল চাকা পাংচার—ভুলেও কি থামবেন?'",
+   "Counter-intuitive anomaly: 'সবাই বিল্ডিং সোজা বানায়, কিন্তু মুকেশ আম্বানির অ্যান্টিলিয়া কেন ইচ্ছাকৃতভাবে বাঁকা করে তৈরি করা হয়েছিল?'",
+   "Hyper-relatable panic: 'বাড়িওয়ালা সিঁড়ি দিয়ে উঠছে আর ভাড়া বাড়ার ভয়ে আপনারা ঘরের দামি জিনিস লুকানো শুরু করলেন!'",
+   "New fear unlocked: 'জুতো বা হেলমেট পরার আগে ভুলেও এই কাজটি করতে ভুলবেন না, নইলে ঘটে যেতে পারে চরম বিপদ!'",
+   "Shocking mystery hook: 'বাইরে বাবা গাড়িতে বসা, তাহলে রাতের বেলা ঘরের বিছানায় কে ঘুমিয়ে ছিল?'"
   ],
   "hot_topic_types": [
-   "Trending entertainment and movie trailers (e.g., Salman Khan, Shah Rukh Khan)",
-   "Viral emotional or inspiring human interest stories",
-   "Quirky comedy, relatable daily life skits, and parodies",
-   "Fascinating 3D animations and visual demonstrations (e.g., survival guides, hidden mechanisms)",
-   "Pop culture icons, cricket highlights, and sports milestones",
-   "Quick life hacks and internet culture trends"
+   "Nighttime highway traps, suspicious scam scenarios, and urban survival dilemmas",
+   "Everyday visceral fears (snakes or insects in helmets, beds, shoes, or vehicles)",
+   "Counter-intuitive engineering, architecture, and structural mysteries explained",
+   "Relatable middle-class survival humor (landlord visits, strict parents, hidden expenses)",
+   "Electricity-free ancient mechanisms and clever physics/DIY hacks",
+   "3D visual breakdowns of heavy machinery and how complex things work",
+   "Touching human-interest micro-stories with unexpected twists"
   ],
-  "best_short_seconds": 45,
+  "best_short_seconds": 60,
   "comment_triggers": [
-   "Asking a polarizing question or creating an open-ended scenario that viewers want to debate",
-   "Easter eggs or subtle details hidden in the final seconds of the video",
-   "Relatable emotional or humorous moments that prompt viewers to tag friends or share personal anecdotes"
+   "Ending with an unresolved moral or survival dilemma ('What would you do in this situation?')",
+   "Triggering relatable anxiety ('New fear unlocked—now checking my shoes/helmet every time')",
+   "Delivering a sharp comedic punchline in the final second that viewers quote verbatim in the comments",
+   "Explaining a counter-intuitive fact that sparks natural debate over whether it is real or fake"
   ],
   "do": [
-   "Keep short videos strictly under 50 seconds to maximize audience retention",
-   "Use high-contrast, curiosity-inducing emojis and exclamation marks in titles",
-   "Focus heavily on trending pop culture, movies, and viral internet personalities",
-   "Start the video with an immediate visual or auditory hook within the first 3 seconds",
-   "Blend strong narration with dynamic visual captions and engaging background images",
-   "Target universally understood emotions like surprise, humor, and awe"
+   "Hook viewers within the first 1.5 seconds using a life-or-death, high-panic, or bizarre visual scenario.",
+   "Structure every short as a 3-act micro-story: urgent hook, rising stakes/tension, and a punchy climax.",
+   "Frame titles as active dilemmas asking the viewer to make an immediate choice.",
+   "Use dynamic zoom-ins, fast image transitions (every 1.5-2 seconds), and synced voice-over pauses for suspense.",
+   "Incorporate sound effects (heartbeats, screeching tires, subtle horror drones) to maintain physical tension.",
+   "Add bold, readable on-screen subtitles in Bangla highlighting punchy trigger words."
   ],
   "avoid": [
-   "Do not touch political topics or controversial figures that risk limited distribution",
-   "Avoid long, slow-paced introductions that cause immediate viewer drop-off",
-   "Never use generic, dry titles without emotional hooks or curiosity gaps"
+   "Publishing dry job notices, result announcements, or commodity price updates as Shorts.",
+   "Using generic, passive celebrity questions ('পরীমনি কেন চর্চায়?') without a specific narrative conflict.",
+   "Wasting the opening 3 seconds with channel introductions, greetings, or logos.",
+   "Relying solely on an empty shock emoji in titles without an underlying emotional story hook."
   ],
-  "our_gap": "Our channel relies on niche, academic, or overly formal framing without strong emotional hooks, whereas viral videos instantly grab attention through sensationalized curiosity and fast-paced pop culture relevance."
+  "our_gap": "Our channel posts dry informational notices and passive celebrity questions instead of high-stakes story dilemmas that trigger primal emotions like fear, curiosity, and relatable panic."
  },
  "top": [
+  {
+   "title": "Someone Warned Them About a Puncture at Night: Would You Stop? #shorts",
+   "channel": "Lalten Box",
+   "format": "short",
+   "seconds": 111,
+   "views": 29445803,
+   "views_per_hour": 467296
+  },
+  {
+   "title": "Papa Ke Helmet Mein SAANP! 🐍😱 Utaaroge Ya Rukoge? #shorts",
+   "channel": "Hum Aur Musibat",
+   "format": "short",
+   "seconds": 87,
+   "views": 16693693,
+   "views_per_hour": 385579
+  },
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
    "format": "long",
    "seconds": 225,
-   "views": 142468512,
-   "views_per_hour": 369756
+   "views": 142997803,
+   "views_per_hour": 349308
+  },
+  {
+   "title": "Wait for last 😂#shorts",
+   "channel": "Aditya reacting boy",
+   "format": "short",
+   "seconds": 48,
+   "views": 21057778,
+   "views_per_hour": 314479
   },
   {
    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
    "channel": "Dil Raju",
    "format": "short",
    "seconds": 141,
-   "views": 34816291,
-   "views_per_hour": 362767
+   "views": 35307429,
+   "views_per_hour": 294120
+  },
+  {
+   "title": "Papa Gaadi Mein The, Toh Ghar Pe Kaun So Raha Tha? #shorts",
+   "channel": "zoocootv",
+   "format": "short",
+   "seconds": 109,
+   "views": 11857025,
+   "views_per_hour": 278006
   },
   {
    "title": "Mi outfit de la suerte 🤣🎊 Año nuevo 🎉 #shorts #humor #tiktokvideo #comedia #funny #fyp",
    "channel": "Gabriela Flores Villar",
    "format": "short",
    "seconds": 43,
-   "views": 9753115,
-   "views_per_hour": 332092
+   "views": 12250476,
+   "views_per_hour": 229244
   },
   {
-   "title": "Sare Bachee Hato Yahn Se🤣🎂!! #shorts #viralvideo #funnyvideo #relatable",
-   "channel": "Aryan S07",
+   "title": "হেলমেটের ভেতর সাপ! খুলবেন, নাকি স্থির থাকবেন? 🐍 #shorts",
+   "channel": "Moner Khota",
    "format": "short",
-   "seconds": 57,
-   "views": 28008975,
-   "views_per_hour": 311477
-  },
-  {
-   "title": "Tom 🍓 Jerry(Soumya&Ammu)Real End Twist😍🎈 #shorts #viral #v5familyshow",
-   "channel": "V5 Family Show",
-   "format": "short",
-   "seconds": 51,
-   "views": 25026107,
-   "views_per_hour": 277208
+   "seconds": 98,
+   "views": 6438831,
+   "views_per_hour": 221085
   },
   {
    "title": "THAT FRESH BIKER PHASE #shorts #friends #bike #funny #comedy #fun #explore #biker #relatable #new",
    "channel": "Baccha Mat Bolna",
    "format": "short",
    "seconds": 104,
-   "views": 19764380,
-   "views_per_hour": 275093
-  },
-  {
-   "title": "Eagle Ka Game Over 💀🦅 | Mini Vlog #shorts #minivlog #ashortaday #vlog #tranding #cats #cat",
-   "channel": "Sirf Shreyansh",
-   "format": "short",
-   "seconds": 60,
-   "views": 17378315,
-   "views_per_hour": 262504
-  },
-  {
-   "title": "Advance Happy New Year 🎉🤩 #shorts #ytshorts #happynewyear #2027 #trending #enjoy #newyear",
-   "channel": "Baccha Party School ",
-   "format": "short",
-   "seconds": 43,
-   "views": 6965556,
-   "views_per_hour": 232764
+   "views": 21144586,
+   "views_per_hour": 220449
   },
   {
    "title": "World's Hardest Hide & Seek With Soldiers 😱 #viral #shorts",
    "channel": "Maya Knowledge ",
    "format": "short",
    "seconds": 95,
-   "views": 14857959,
-   "views_per_hour": 224646
+   "views": 19068959,
+   "views_per_hour": 211386
+  },
+  {
+   "title": "Tom 🍓Jerry(Rithvi&Kavi)Real End Twist😂🎈 #shorts",
+   "channel": "KL BRO Biju Rithvik",
+   "format": "short",
+   "seconds": 60,
+   "views": 14470259,
+   "views_per_hour": 202652
+  },
+  {
+   "title": "Eagle Ka Game Over 💀🦅 | Mini Vlog #shorts #minivlog #ashortaday #vlog #tranding #cats #cat",
+   "channel": "Sirf Shreyansh",
+   "format": "short",
+   "seconds": 60,
+   "views": 17731294,
+   "views_per_hour": 196421
+  },
+  {
+   "title": "Behen के सामने खुल गई पोल! 😱 Worst Gadget Purchase Ever 🤦‍♂️#shorts",
+   "channel": "Tech Master",
+   "format": "short",
+   "seconds": 56,
+   "views": 12612065,
+   "views_per_hour": 190937
   },
   {
    "title": "Golu Ka Chrismas Tree 🤣🎄 #shorts #funny #comedy #christmas",
    "channel": "LOL Raunak",
    "format": "short",
    "seconds": 34,
-   "views": 13081139,
-   "views_per_hour": 196566
+   "views": 15452646,
+   "views_per_hour": 170525
   },
   {
-   "title": "Papa Ke Helmet Mein Saanp! 🐍 Raat 11:52 #shorts",
-   "channel": "zoocootv",
+   "title": "When School Teacher is Your Crush 😍 #shorts #ytshorts #teratrigun",
+   "channel": "Tera Trigun",
    "format": "short",
-   "seconds": 116,
-   "views": 11943996,
-   "views_per_hour": 179136
-  },
-  {
-   "title": "mokshu ko first time brush karai #minivlog #shorts #dailyvlog #familyvlog",
-   "channel": "Life with Priya Rao",
-   "format": "short",
-   "seconds": 50,
-   "views": 12411417,
-   "views_per_hour": 167857
-  },
-  {
-   "title": "বাড়িওয়ালা আসতেছে, ফ্রিজ লুকাও! 😂 #shorts",
-   "channel": "Golper Haat",
-   "format": "short",
-   "seconds": 61,
-   "views": 7026253,
-   "views_per_hour": 165104
-  },
-  {
-   "title": "iMac Dropped In Public? Reaction🤯 #shorts",
-   "channel": "Tech Master",
-   "format": "short",
-   "seconds": 42,
-   "views": 14541285,
-   "views_per_hour": 161927
-  },
-  {
-   "title": "Could You Land a Plane With Zero Training? #shorts #3danimation #comedy",
-   "channel": "Arkavon",
-   "format": "short",
-   "seconds": 59,
-   "views": 12227239,
-   "views_per_hour": 157668
+   "seconds": 118,
+   "views": 12191547,
+   "views_per_hour": 170169
   }
  ]
 }
