@@ -1,79 +1,5 @@
 [
  {
-  "t": "2026-12-31T08:13:30+00:00",
-  "run": "52928024552",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5515 tokens in, 250 out"
- },
- {
-  "t": "2026-12-31T08:13:30+00:00",
-  "run": "52928024552",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 378
-   },
-   "approved": {
-    "0": [
-     "pb165407",
-     "pb43632",
-     "pb171177"
-    ],
-    "1": [
-     "pb172892",
-     "pb174007",
-     "pb50622",
-     "pb172894"
-    ],
-    "2": [
-     "pb171177",
-     "pb12564",
-     "pb26368"
-    ],
-    "3": [
-     "pb5372",
-     "pb204306",
-     "pb31251",
-     "pb88697"
-    ],
-    "4": [
-     "pb1643",
-     "pb44860",
-     "pb6387",
-     "pb3614"
-    ],
-    "5": [
-     "pb165407",
-     "pb175735"
-    ]
-   }
-  }
- },
- {
-  "t": "2026-12-31T08:13:48+00:00",
-  "run": "52928024552",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (29s so far, 5 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-31T08:13:52+00:00",
-  "run": "52928024552",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (32s so far, 6 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2026-12-31T08:14:01+00:00",
-  "run": "52928024552",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 31.6s"
- },
- {
   "t": "2026-12-31T08:14:02+00:00",
   "run": "52928024552",
   "step": "render",
@@ -8030,6 +7956,41 @@
  {
   "t": "2027-01-01T09:33:06+00:00",
   "run": "53119808564",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-01T09:41:52+00:00",
+  "run": "53120738872",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-01T09:41:52+00:00",
+  "run": "53120738872",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-01T09:41:52+00:00",
+  "run": "53120738872",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 1 recent videos: 2 views in total"
+ },
+ {
+  "t": "2027-01-01T09:41:52+00:00",
+  "run": "53120738872",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 17:30. The short video for it will be made from 16:20, so its topic is fresh (4 still to make today)"
+ },
+ {
+  "t": "2027-01-01T09:41:52+00:00",
+  "run": "53120738872",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
