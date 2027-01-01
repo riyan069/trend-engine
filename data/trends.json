@@ -1,25 +1,43 @@
 {
- "time": "2027-01-01T09:22:40+00:00",
- "run": "53118676483",
- "summary": "Selection of viral, non-political stories focusing on pop culture milestones, cross-border drama streaming phenomenons, and international film and music achievements for Bangladeshi audiences.",
+ "time": "2027-01-01T10:26:54+00:00",
+ "run": "53125349115",
+ "summary": "Entertainment trends in Bangladesh are currently driven by nostalgic cinematic restorations, music remakes, and independent hip-hop culture, alongside genuine curiosity for intriguing nature facts and historical oddities. To capitalize on high-engagement categories while strictly avoiding sensitive political and religious debates, content should lean into cultural nostalgia, celebrity debates, and fascinating educational trivia.",
  "google_trends": [
   {
    "title": "sydney sixers vs melbourne renegades standings",
    "searches": 5000,
    "news": [
-    "Melbourne Renegades v Sydney Sixers: match preview",
-    "'Disgraceful!': Renegades CAPITULATE with all-time shocker as Sixers steal final-ball thriller"
+    "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+    "Match Predictions: Big Bash League 2026-27 - Melbourne Renegades vs Sydney Sixers - Brisbane Heat vs Hobart Hurricanes - January 1st"
    ],
    "started": "2027-01-01T08:50:00+00:00"
   },
   {
    "title": "বাংলাদেশ",
-   "searches": 1000,
+   "searches": 2000,
    "news": [
-    "জাতীয় সংসদ ভবন এলাকায় ছাত্রশিবিরের সদস্য সম্মেলন শুরু",
-    "হাদি হত্যাকাণ্ডের বিচার নিয়ে সাগর-রুনির মতো কোনো টালবাহানা মেনে নেওয়া হবে না: শিবির সভাপতি"
+    "ঢাকায় শিবিরের সম্মেলনে পাকিস্তান জিন্দাবাদ স্লোগান",
+    "ছাত্রশিবিরের নতুন কেন্দ্রীয় সভাপতি সিবগাতুল্লাহ সিবগা"
    ],
    "started": "2027-01-01T09:10:00+00:00"
+  },
+  {
+   "title": "হেফাজতে ইসলাম বাংলাদেশ",
+   "searches": 500,
+   "news": [
+    "ধর্মমন্ত্রীর উপস্থিতিতে হেফাজত আমিরের কাছে ক্ষমা চাইলেন সংসদ সদস্য সরোয়ার আলমগীর",
+    "ফটিকছড়িতে সংঘর্ষ: হেফাজতের আল্টিমেটামের পর ধর্মমন্ত্রীর মধ্যস্থতায় সমাধান"
+   ],
+   "started": "2027-01-01T08:40:00+00:00"
+  },
+  {
+   "title": "15",
+   "searches": 200,
+   "news": [
+    "Why has the US banned Chinese cars?",
+    "China vows countermeasures over US law banning Chinese cars"
+   ],
+   "started": "2027-01-01T09:30:00+00:00"
   },
   {
    "title": "hur vs hea",
@@ -31,22 +49,13 @@
    "started": "2027-01-01T09:10:00+00:00"
   },
   {
-   "title": "হেফাজতে ইসলাম বাংলাদেশ",
+   "title": "মো. কামরুজ্জামান রতন",
    "searches": 200,
    "news": [
-    "ধর্মমন্ত্রীর উপস্থিতিতে হেফাজত আমিরের কাছে ক্ষমা চাইলেন সংসদ সদস্য সরোয়ার আলমগীর",
-    "ফটিকছড়িতে সংঘর্ষ: হেফাজতের আল্টিমেটামের পর ধর্মমন্ত্রীর মধ্যস্থতায় সমাধান"
+    "৩৯ বছর পর ঢাবির শ্রেণিকক্ষে ছাত্র হয়ে ফিরছেন এমপি রতন",
+    "শিক্ষকদের প্রথমবারের মতো পে স্কেলে অন্তর্ভুক্ত করা হয়েছে"
    ],
-   "started": "2027-01-01T08:40:00+00:00"
-  },
-  {
-   "title": "14",
-   "searches": 200,
-   "news": [
-    "Israeli strikes kill nine in Gaza, Palestinian health officials say",
-    "Israeli strikes kill 10 in Gaza including 2 children"
-   ],
-   "started": "2027-01-01T08:20:00+00:00"
+   "started": "2027-01-01T08:50:00+00:00"
   },
   {
    "title": "play store",
@@ -58,13 +67,13 @@
    "started": "2027-01-01T08:20:00+00:00"
   },
   {
-   "title": "মো. কামরুজ্জামান রতন",
-   "searches": 100,
+   "title": "14",
+   "searches": 200,
    "news": [
-    "৩৯ বছর পর ঢাবির শ্রেণিকক্ষে ছাত্র হয়ে ফিরছেন এমপি রতন",
-    "শিক্ষকদের প্রথমবারের মতো পে স্কেলে অন্তর্ভুক্ত করা হয়েছে"
+    "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi",
+    "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing"
    ],
-   "started": "2027-01-01T08:50:00+00:00"
+   "started": "2027-01-01T08:20:00+00:00"
   },
   {
    "title": "jonny bairstow",
@@ -80,251 +89,269 @@
    "searches": 100,
    "news": [],
    "started": "2027-01-01T08:10:00+00:00"
-  },
-  {
-   "title": "lottery sambad",
-   "searches": 100,
-   "news": [
-    "Kerala lottery Karunya Plus KN-656 result today 31/12/2026: ₹1 cr first prize for PW 305120 | Check complete list",
-    "Kerala Lottery results Dhanalekshmi DL-84 weekly lottery Wednesday (December 30, 2026) winner list and how to claim prizes"
-   ],
-   "started": "2027-01-01T08:10:00+00:00"
   }
  ],
  "youtube_trending": [
   {
    "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
    "channel": "Red Chillies Entertainment",
-   "views": 143022485,
-   "views_per_hour": 348310,
+   "views": 143048393,
+   "views_per_hour": 347479,
    "likes_per_1000_views": 6.3,
    "comments_per_1000_views": 0.7
   },
   {
    "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
    "channel": "Dil Raju",
-   "views": 35326944,
-   "views_per_hour": 291263,
+   "views": 35346809,
+   "views_per_hour": 288910,
    "likes_per_1000_views": 9.7,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
    "channel": "Netflix India",
-   "views": 10562454,
-   "views_per_hour": 62547,
+   "views": 10589903,
+   "views_per_hour": 62319,
    "likes_per_1000_views": 4.8,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar",
    "channel": "T-Series",
-   "views": 7327002,
-   "views_per_hour": 52147,
+   "views": 7390913,
+   "views_per_hour": 52209,
    "likes_per_1000_views": 6.1,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
    "channel": "PVR",
-   "views": 17112630,
-   "views_per_hour": 50615,
+   "views": 17119475,
+   "views_per_hour": 50478,
    "likes_per_1000_views": 14.2,
    "comments_per_1000_views": 0.9
   },
   {
    "title": "Minecraft But Your XP = Wealth!",
    "channel": "ProBoiz 95",
-   "views": 4199232,
-   "views_per_hour": 45656,
-   "likes_per_1000_views": 17.7,
+   "views": 4233556,
+   "views_per_hour": 45506,
+   "likes_per_1000_views": 17.6,
    "comments_per_1000_views": 1.3
   },
   {
    "title": "Group Stage Day 1 | FFBPL S5 | Free Fire Esports Bangladesh |  🔥 ২০২৬ সালের শেষ লাইভ স্ট্রিম! ❤️",
    "channel": "RAADVAI YT",
-   "views": 605359,
-   "views_per_hour": 32321,
-   "likes_per_1000_views": 83.2,
-   "comments_per_1000_views": 0.1
+   "views": 608439,
+   "views_per_hour": 30751,
+   "likes_per_1000_views": 82.9,
+   "comments_per_1000_views": 0.2
   },
   {
    "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
    "channel": "Qinetic Music",
-   "views": 5644412,
-   "views_per_hour": 30124,
+   "views": 5650971,
+   "views_per_hour": 29990,
    "likes_per_1000_views": 4.7,
-   "comments_per_1000_views": 0.1
-  },
-  {
-   "title": "Group Stage Day 1 | FFBPL S5 | Free Fire Esports Bangladesh",
-   "channel": "Free Fire Esports Bangladesh",
-   "views": 549577,
-   "views_per_hour": 28381,
-   "likes_per_1000_views": 13.5,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
    "channel": "Chillout Official ",
-   "views": 8535669,
-   "views_per_hour": 17196,
+   "views": 8558151,
+   "views_per_hour": 17205,
    "likes_per_1000_views": 1.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "😱 Sheru Bhai And Sheruni Kidnapped! 🦁🚨 | Sheru Bhai Life Simulator 🫡🔥 | Abir The Only One 👑",
    "channel": "Abir The Only One",
-   "views": 889292,
-   "views_per_hour": 16981,
-   "likes_per_1000_views": 5.0,
+   "views": 901724,
+   "views_per_hour": 16878,
+   "likes_per_1000_views": 4.9,
    "comments_per_1000_views": 0.2
   },
   {
    "title": "Without You - Mashup | Arijit Singh | Lo-fi 2307 | Latest 4K Trending Mashup",
    "channel": "Lo-fi 2307",
-   "views": 8859482,
-   "views_per_hour": 16200,
+   "views": 8879864,
+   "views_per_hour": 16206,
    "likes_per_1000_views": 3.5,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Group Stage Day 1 | FFBPL S5 🔴LIVE",
    "channel": "JB FREAK 22",
-   "views": 297483,
-   "views_per_hour": 15164,
-   "likes_per_1000_views": 48.0,
+   "views": 299099,
+   "views_per_hour": 14467,
+   "likes_per_1000_views": 47.8,
+   "comments_per_1000_views": 0.1
+  },
+  {
+   "title": "শেরু ভাই ছোট্ট শেরুকে বাড়ি থেকে বের করে দিল 😭 | Sheru Bhai Life Simulator",
+   "channel": "SHUDU HASI FS ",
+   "views": 432628,
+   "views_per_hour": 14109,
+   "likes_per_1000_views": 3.7,
+   "comments_per_1000_views": 0.1
+  },
+  {
+   "title": "লুকোচুরি খেলায় Sapua চোর হলো তারপর Sheru ভাইরা খুব মজা করলো | sheru bhai life simulator gameplay",
+   "channel": "Lunatic Bong",
+   "views": 334142,
+   "views_per_hour": 12186,
+   "likes_per_1000_views": 4.3,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
    "channel": "HUM TV",
-   "views": 2456549,
-   "views_per_hour": 11567,
+   "views": 2457664,
+   "views_per_hour": 11515,
    "likes_per_1000_views": 7.5,
    "comments_per_1000_views": 0.5
   },
   {
-   "title": "লুকোচুরি খেলায় Sapua চোর হলো তারপর Sheru ভাইরা খুব মজা করলো | sheru bhai life simulator gameplay",
-   "channel": "Lunatic Bong",
-   "views": 304066,
-   "views_per_hour": 11534,
-   "likes_per_1000_views": 4.5,
-   "comments_per_1000_views": 0.1
-  },
-  {
    "title": "😱 শেরু ভাই প্রিয়ার বাড়িতে কী করলো! 😂 জ্যাক তো অবাক হয়ে গেল | Indian Theft Auto Simulator Gameplay",
    "channel": "Xtreme PG",
-   "views": 1643152,
-   "views_per_hour": 11149,
+   "views": 1660844,
+   "views_per_hour": 11189,
    "likes_per_1000_views": 2.0,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Don Omar - Danza Kuduro Remix",
    "channel": "Mohib Beats",
-   "views": 6869010,
-   "views_per_hour": 11108,
+   "views": 6920018,
+   "views_per_hour": 11171,
    "likes_per_1000_views": 4.2,
    "comments_per_1000_views": 0.0
   },
   {
    "title": "Ranjha (Lyric Video) Noor Chahal | Ranjha Ranjha Kardi",
    "channel": "Universal Music India",
-   "views": 2309174,
-   "views_per_hour": 10847,
+   "views": 2329827,
+   "views_per_hour": 10890,
    "likes_per_1000_views": 10.3,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "$১ VENOM থেকে $১,০০০,০০০ GOD VENOM RANK আপগ্রেড ! GTA 5",
    "channel": "Gamer Bhai",
-   "views": 273200,
-   "views_per_hour": 10561,
-   "likes_per_1000_views": 6.3,
+   "views": 289974,
+   "views_per_hour": 10769,
+   "likes_per_1000_views": 6.1,
    "comments_per_1000_views": 0.1
   },
   {
    "title": "Nazar Lagi (Trending Version)",
    "channel": "Asees Kaur - Topic",
-   "views": 4000358,
-   "views_per_hour": 9299,
+   "views": 4016404,
+   "views_per_hour": 9313,
    "likes_per_1000_views": 5.3,
    "comments_per_1000_views": 0.0
   }
  ],
  "candidates": [
   {
-   "trend": "৪৯ সেকেন্ডের ‘বাংলাদেশ’ গানেই বিশ্বজুড়ে ভাইরাল, বছরজুড়ে আলোচনায় - https://bhorerdarpan.com/",
-   "topic": "Global virality and streaming success of the 49-second track 'Bangladesh'",
-   "angle": "কীভাবে মাত্র ৪৯ সেকেন্ডের একটি গান সোশ্যাল মিডিয়ায় ঝড় তুলে বিশ্বজুড়ে কোটি মানুষের টাইমলাইনে ভাইরাল হলো?",
-   "query": "49 second Bangladesh song viral",
-   "kind": "achievement",
+   "trend": "Bhalobashia Gelam Fasia | 4K Ultra HD | ভালোবাসিয়া গেলাম ফাঁসিয়া | Salman Shah & Moushumi | Anupam",
+   "topic": "The unmatchable legacy and timeless stardom of Salman Shah",
+   "angle": "Why does a 30-year-old song trend instantly whenever remastered in 4K? A fast-paced breakdown of Salman Shah's revolutionary style and the debate: will Dhallywood ever produce another romantic icon of his stature?",
    "best_format": "short",
-   "score": 92,
-   "audience": "Bangladeshi youth, music enthusiasts, TikTok & Reels creators",
-   "why": "Micro-content and viral short music pieces resonate strongly with Gen-Z viewers looking for cultural milestones.",
+   "score": 100,
+   "audience": "Broad Bangladeshi youth and cinema lovers (est. 10,000-50,000 views)",
+   "signals": "YouTube trending video with over 614k views, nostalgic resurgence, high organic sharing on Facebook and YouTube",
+   "why": "Salman Shah remains the undisputed cultural icon in Bangladesh whose legacy consistently drives massive emotional engagement and comments across generations.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "পাকিস্তানে ইউটিউবে আসছে না শেষ পর্ব, আর বাংলাদেশে? - দৈনিক এদিন",
-   "topic": "Popular drama finale blocked on Pakistani YouTube while trending in Bangladesh",
-   "angle": "ইউটিউবে একটি জনপ্রিয় ড্রামার শেষ পর্ব দেশে নিষিদ্ধ হলেও বাংলাদেশে কীভাবে উন্মুক্ত হলো এবং দর্শকদের মাঝে কী প্রতিক্রিয়া তৈরি করল?",
-   "query": "Pakistani drama finale YouTube Bangladesh streaming",
-   "kind": "controversy",
+   "trend": "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar",
+   "topic": "Remake vs Original: Modern Bollywood adaptation of Boney M's 1976 classic",
+   "angle": "Is Bollywood running out of fresh tunes or is modern retro revival the ultimate hit formula? Comparing the iconic 1976 Boney M hit with the new SRK-Arijit rendition, ending with a question for viewers on which version wins.",
    "best_format": "short",
-   "score": 88,
-   "audience": "Pakistani and South Asian drama watchers in Bangladesh",
-   "why": "Drama viewers actively follow YouTube streaming policies and regional broadcast discrepancies.",
+   "score": 98,
+   "audience": "Music lovers, Bollywood fans, and SRK enthusiasts (est. 8,000-30,000 views)",
+   "signals": "Over 7.3M views and 52k views/hour on YouTube; comments show passionate audience loyalty towards classic pop vs new tracks",
+   "why": "Celebrity and music debate formats provoke strong opinions and trigger high comment volume, which powers algorithm distribution.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "Dar-e-Nijaat writer Umera Ahmed dedicates finale episode to Indians, Bangladeshis: ‘Mil kay jeetay hain’ - The Indian Express",
-   "topic": "Writer Umera Ahmed's special cross-border dedication to Bangladeshi drama viewers",
-   "angle": "জনপ্রিয় পাকিস্তানি ড্রামা সিরিজের লেখক উমেরা আহমেদ কেন তাঁর সমাপনী পর্বটি সরাসরি বাংলাদেশের দর্শকদের উৎসর্গ করলেন?",
-   "query": "Umera Ahmed Dar e Nijaat finale Bangladesh dedication",
-   "kind": "achievement",
+   "trend": "SHEZAN - STILL RAW (ft. Uchchash Raw) | OUTLAWZ BLOODLINES",
+   "topic": "The explosive rise of independent Bangladeshi street hip-hop",
+   "angle": "How underground hip-hop artists like Shezan are racking up millions of views and beating mainstream record labels without big budgets or TV support. Can raw street rap become Bangladesh's dominant music genre?",
    "best_format": "short",
-   "score": 84,
-   "audience": "Bangladeshi entertainment followers and drama enthusiasts",
-   "why": "Direct recognition of Bangladeshi audiences by internationally renowned drama writers sparks immense national pride and sharing.",
+   "score": 82,
+   "audience": "Bangladeshi Gen-Z, urban youth, and hip-hop listeners (est. 5,000-25,000 views)",
+   "signals": "Exceptional engagement ratio on YouTube trending: 67.5 likes and 8.3 comments per 1,000 views",
+   "why": "Ultra-high community engagement ratios indicate a passionate, viral-ready audience eager for analytical coverage of local rap culture.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "‘Moyna’ bags award at Italian indy film fest - New Age BD",
-   "topic": "Bangladeshi indie film 'Moyna' wins international award at Italian film festival",
-   "angle": "ইতালির আন্তর্জাতিক স্বাধীন চলচ্চিত্র উৎসবে লাল-সবুজের পতাকা ওড়ালো বাংলাদেশি সিনেমা 'ময়না'!",
-   "query": "Bangladeshi film Moyna Italian indie film festival award",
-   "kind": "achievement",
+   "trend": "ঘোড়া",
+   "topic": "Mind-blowing biological oddities and survival mechanisms of horses",
+   "angle": "Did you know horses physically cannot vomit, can sleep standing up due to a unique locking joint mechanism, and their hooves function like auxiliary hearts? 3 bizarre facts about horses explained in 45 seconds.",
    "best_format": "short",
-   "score": 79,
-   "audience": "Film buffs, cultural enthusiasts, youth inspired by creative media",
-   "why": "Global festival wins by independent Bangladeshi media consistently generate positive community pride and viewership.",
+   "score": 80,
+   "audience": "Curiosity and general knowledge seekers, students, family audiences (est. 5,000-20,000 views)",
+   "signals": "High organic search on Bangla Wikipedia yesterday (313 views), fits our proven channel niche of strange-but-true oddity explainers",
+   "why": "Visceral, counter-intuitive nature facts consistently deliver strong retention and high watch time on Shorts and Reels.",
    "risk": "low",
-   "creator": true,
    "from_trends": true
   },
   {
-   "trend": "Sahil Rony wins best cinematographer award at 4th BIFA Awards - New Age BD",
-   "topic": "Cinematographer Sahil Rony wins Best Cinematographer award at 4th BIFA Awards",
-   "angle": "ক্যামেরার পেছনের জাদুকর সাহিল রনির ঝুলিতে উঠলো সেরা চিত্রগ্রাহকের সম্মাননা!",
-   "query": "Sahil Rony best cinematographer BIFA awards",
-   "kind": "achievement",
+   "trend": "Cafe Firaaq | Official Trailer | Ahad Raza Mir & Yumna Zaidi | Coming soon on HUM TV",
+   "topic": "The booming craze for Pakistani romantic dramas among Bangladeshi viewers",
+   "angle": "Why do millions of Bangladeshi viewers prefer Pakistani romantic drama series over traditional mega-serials? Breaking down the storytelling formula and acting dynamics of stars like Yumna Zaidi and Ahad Raza Mir.",
+   "best_format": "short",
+   "score": 78,
+   "audience": "Drama enthusiasts, female viewers, and social media soap-opera fans (est. 5,000-18,000 views)",
+   "signals": "Trending trailer crossing 2.4M views with 11k views/hour; continuous high YouTube searches for 'natok' in BD",
+   "why": "Taps into the proven local appetite for relationship storytelling while offering a comparative explainer on drama production standards.",
+   "risk": "low",
+   "from_trends": true
+  },
+  {
+   "trend": "কিউবা",
+   "topic": "The living museum: How 1950s American cars still dominate Cuba's streets",
+   "angle": "Why is Cuba the only country where 70-year-old vintage American cars still run as everyday taxis? The incredible DIY engineering hacks and boat engine adaptations Cuban mechanics invented to survive.",
+   "best_format": "short",
+   "score": 75,
+   "audience": "Auto lovers, travel enthusiasts, and curious facts consumers (est. 4,000-15,000 views)",
+   "signals": "Consistently read on Bangla Wikipedia yesterday (379 views); aligns with channel's high-performing unusual engineering/history trivia niche",
+   "why": "Fascinating real-world survival engineering stories hook viewers with unexpected visuals and zero political controversy.",
+   "risk": "high",
+   "from_trends": true,
+   "skipped": "political"
+  },
+  {
+   "trend": "বাংলা বাগধারার তালিকা",
+   "topic": "Unusual historical origins behind everyday Bangla proverbs",
+   "angle": "Where do everyday Bangla phrases like 'ডুমুরের ফুল' or 'বকধার্মিক' actually originate? Revealing the shocking ancient stories behind common proverbs everyone speaks without knowing their roots.",
    "best_format": "short",
    "score": 73,
-   "audience": "Aspiring filmmakers, visual content creators, digital artists",
-   "why": "Recognition of behind-the-scenes visual artists appeals to the growing demographic of aspiring video creators in Bangladesh.",
+   "audience": "School/college students, Bangla literature buffs, and general trivia fans (est. 3,000-12,000 views)",
+   "signals": "Top trending educational page on Bangla Wikipedia yesterday (400 views)",
+   "why": "Answers an immediate curiosity gap with educational trivia that is highly shareable by students and teachers on Facebook.",
    "risk": "low",
-   "creator": true,
+   "from_trends": true
+  },
+  {
+   "trend": "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
+   "topic": "Dulquer Salmaan's cross-industry Pan-India stardom",
+   "angle": "Can heartfelt, performance-oriented romantic films win the Pan-India box office in an era dominated by loud mass-action spectacles? A look at Dulquer Salmaan's unique career choices across Malayalam, Telugu, and Hindi cinema.",
+   "best_format": "short",
+   "score": 42,
+   "audience": "South Indian cinema followers, OTT drama fans in BD (est. 3,000-10,000 views)",
+   "signals": "Over 10.5M views and 62k views/hour on YouTube trending",
+   "why": "South Indian cinema has a massive following in Bangladesh, and debate-centric analyses on cinema trends foster high comment participation.",
+   "risk": "low",
    "from_trends": true
   }
  ],
  "made": "short",
- "chosen": "Global virality and streaming success of the 49-second track 'Bangladesh'"
+ "chosen": "Remake vs Original: Modern Bollywood adaptation of Boney M's 1976 classic"
 }
