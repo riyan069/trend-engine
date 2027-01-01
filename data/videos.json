@@ -25036,9 +25036,9 @@
      322
     ]
    ],
-   "yt_avg_pct": 46.9,
+   "yt_avg_pct": 47.2,
    "yt_avg_sec": 13.0,
-   "yt_minutes": 32.0,
+   "yt_minutes": 33.0,
    "yt_subs": 1,
    "yt_shares": 0
   }
@@ -28686,9 +28686,9 @@
      130
     ]
    ],
-   "yt_avg_pct": 35.3,
+   "yt_avg_pct": 35.0,
    "yt_avg_sec": 12.0,
-   "yt_minutes": 12.0,
+   "yt_minutes": 13.0,
    "yt_subs": 0,
    "yt_shares": 0
   }
@@ -30129,9 +30129,9 @@
      354
     ]
    ],
-   "yt_avg_pct": 40.7,
+   "yt_avg_pct": 40.8,
    "yt_avg_sec": 13.0,
-   "yt_minutes": 51.0,
+   "yt_minutes": 52.0,
    "yt_subs": 1,
    "yt_shares": 0
   }
@@ -30323,7 +30323,7 @@
      73
     ]
    ],
-   "yt_avg_pct": 40.0,
+   "yt_avg_pct": 41.2,
    "yt_avg_sec": 15.0,
    "yt_minutes": 10.0,
    "yt_subs": 0,
@@ -30695,9 +30695,9 @@
      401
     ]
    ],
-   "yt_avg_pct": 39.5,
-   "yt_avg_sec": 13.0,
-   "yt_minutes": 43.0,
+   "yt_avg_pct": 40.1,
+   "yt_avg_sec": 14.0,
+   "yt_minutes": 47.0,
    "yt_subs": 0,
    "yt_shares": 0
   }
@@ -30852,7 +30852,12 @@
      "2027-01-01T21:49:09+00:00",
      262
     ]
-   ]
+   ],
+   "yt_avg_pct": 45.7,
+   "yt_avg_sec": 12.0,
+   "yt_minutes": 10.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261230-0938-cccc": {
@@ -31005,7 +31010,12 @@
      "2027-01-01T21:49:09+00:00",
      0
     ]
-   ]
+   ],
+   "yt_avg_pct": 0.0,
+   "yt_avg_sec": 0.0,
+   "yt_minutes": 0.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261230-1028-eedc": {
@@ -31160,7 +31170,12 @@
      "2027-01-01T21:49:09+00:00",
      7
     ]
-   ]
+   ],
+   "yt_avg_pct": 34.7,
+   "yt_avg_sec": 12.0,
+   "yt_minutes": 0.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261230-1155-9e39": {
@@ -31309,7 +31324,12 @@
      "2027-01-01T21:49:09+00:00",
      11
     ]
-   ]
+   ],
+   "yt_avg_pct": 20.1,
+   "yt_avg_sec": 5.0,
+   "yt_minutes": 0.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261230-1347-2b41": {
@@ -31459,7 +31479,12 @@
      "2027-01-01T21:49:09+00:00",
      2
     ]
-   ]
+   ],
+   "yt_avg_pct": 0.0,
+   "yt_avg_sec": 0.0,
+   "yt_minutes": 0.0,
+   "yt_subs": 0,
+   "yt_shares": 0
   }
  },
  "20261230-1453-2690": {
