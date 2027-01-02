@@ -1,95 +1,5 @@
 [
  {
-  "t": "2027-01-01T10:26:54+00:00",
-  "run": "53125349115",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2027-01-01T10:26:54+00:00",
-  "run": "53125349115",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"Bhalobashia Gelam Fasia | 4K Ultra HD | ভালোবাসিয়া গেলাম ফাঁসিয়া | Salman Shah & Moushumi | Anupam\", trying the next idea"
- },
- {
-  "t": "2027-01-01T10:26:54+00:00",
-  "run": "53125349115",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Remake vs Original: Modern Bollywood adaptation of Boney M's 1976 classic\" (score 98, trend: Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar)"
- },
- {
-  "t": "2027-01-01T10:26:55+00:00",
-  "run": "53125349115",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 2 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Testing SCARY Mario Myths You Should NEVER Try... - Dosya Haber",
-    "SZA - Low (Official Video) ft. Travis Scott - Dosya Haber"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T10:26:55+00:00",
-  "run": "53125349115",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Remake vs Original: Modern Bollywood adaptation of Boney M's 1976 classic\" for a short video (score 98)",
-  "detail": {
-   "why": "Celebrity and music debate formats provoke strong opinions and trigger high comment volume, which powers algorithm distribution.",
-   "audience": "Music lovers, Bollywood fans, and SRK enthusiasts (est. 8,000-30,000 views)"
-  }
- },
- {
-  "t": "2027-01-01T10:26:55+00:00",
-  "run": "53125349115",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Testing SCARY Mario Myths You Should NEVER Try... - Dosya Haber (Dosya Haber, Tue, 29 Dec 2026)\n- SZA - Low (Official Video) ft. Travis Scott - Dosya Haber (Dosya Haber, Tue, 29 Dec 2026)"
-  }
- },
- {
-  "t": "2027-01-01T10:26:55+00:00",
-  "run": "53125349115",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "remake vs original movies",
-    "original vs remake bollywood movies",
-    "remake vs original",
-    "bollywood original vs remake"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T10:27:09+00:00",
-  "run": "53125349115",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4162 tokens in, 1462 out"
- },
- {
-  "t": "2027-01-01T10:27:09+00:00",
-  "run": "53125349115",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "Remake vs Original গান: সেরা কোনটি? 😱"
-  }
- },
- {
   "t": "2027-01-01T10:27:25+00:00",
   "run": "53125349115",
   "step": "voice",
@@ -9269,6 +9179,116 @@
  {
   "t": "2027-01-02T13:40:35+00:00",
   "run": "53305158490",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T13:49:18+00:00",
+  "run": "53306128620",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T13:49:18+00:00",
+  "run": "53306128620",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T13:49:18+00:00",
+  "run": "53306128620",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T13:49:18+00:00",
+  "run": "53306128620",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "rayo vs atlético (20,000+)",
+    "brighton vs man utd (20,000+)",
+    "আজকের আবহাওয়ার পূর্বাভাস (5,000+)",
+    "kashmir avalanche death (500+)",
+    "বাংলাদেশ জামায়াতে ইসলামী (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T13:49:19+00:00",
+  "run": "53306128620",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (1,016,576/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (555,615/h)",
+    "$10,000 Every Bank You Rob (412,242/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (326,990/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (238,710/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T13:49:19+00:00",
+  "run": "53306128620",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T13:49:20+00:00",
+  "run": "53306128620",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "rayo vs atlético": 10,
+    "brighton vs man utd": 10,
+    "আজকের আবহাওয়ার পূর্বাভাস": 10,
+    "kashmir avalanche death": 4,
+    "বাংলাদেশ জামায়াতে ইসলামী": 10,
+    "বাংলাদেশ জাতীয় ক্রিকেট দল": 8,
+    "julián alvarez": 10,
+    "কৃষক": 10,
+    "পাসপোর্ট": 10,
+    "lisandro martínez": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T13:49:20+00:00",
+  "run": "53306128620",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T13:49:20+00:00",
+  "run": "53306128620",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
