@@ -1,98 +1,5 @@
 [
  {
-  "t": "2027-01-01T08:49:38+00:00",
-  "run": "53115292609",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 16:00. The short video for it will be made from 14:50, so its topic is fresh (5 still to make today)"
- },
- {
-  "t": "2027-01-01T08:49:38+00:00",
-  "run": "53115292609",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2027-01-01T09:09:28+00:00",
-  "run": "53116165321",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2027-01-01T09:09:28+00:00",
-  "run": "53116165321",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2027-01-01T09:09:28+00:00",
-  "run": "53116165321",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 21 recent videos: 6,538 views in total"
- },
- {
-  "t": "2027-01-01T09:09:28+00:00",
-  "run": "53116165321",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2027-01-01T09:09:29+00:00",
-  "run": "53116165321",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "sydney sixers vs melbourne renegades standings (5,000+)",
-    "হেফাজতে ইসলাম বাংলাদেশ (200+)",
-    "14 (200+)",
-    "play store (200+)",
-    "আজকের স্বর্ণের দাম (200+)"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T09:09:29+00:00",
-  "run": "53116165321",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (348,478/h)",
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (291,746/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (62,592/h)",
-    "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|S (52,097/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (50,642/h)"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T09:09:29+00:00",
-  "run": "53116165321",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "নববর্ষের প্রাক্কাল (গ্রেগরীয় বর্ষপঞ্জি) (1,627)",
-    "ফ্যামিলি কার্ড (790)",
-    "পরীমনি (723)",
-    "সনিক এক্স (697)",
-    "বাংলা ভাষা (557)"
-   ]
-  }
- },
- {
   "t": "2027-01-01T09:09:30+00:00",
   "run": "53116165321",
   "step": "trends",
@@ -9036,6 +8943,116 @@
  {
   "t": "2027-01-02T12:12:05+00:00",
   "run": "53295543139",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T12:20:54+00:00",
+  "run": "53296522249",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T12:20:54+00:00",
+  "run": "53296522249",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T12:20:54+00:00",
+  "run": "53296522249",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T12:20:54+00:00",
+  "run": "53296522249",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "brighton vs man utd (10,000+)",
+    "আজকের আবহাওয়ার পূর্বাভাস (5,000+)",
+    "rayo vs atlético (2,000+)",
+    "রুমিন ফারহানা (2,000+)",
+    "sydney thunder vs perth scorchers standings (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T12:20:55+00:00",
+  "run": "53296522249",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (857,782/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (565,510/h)",
+    "$10,000 Every Bank You Rob (417,444/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (328,019/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (240,941/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T12:20:55+00:00",
+  "run": "53296522249",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T12:20:55+00:00",
+  "run": "53296522249",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "brighton vs man utd": 10,
+    "আজকের আবহাওয়ার পূর্বাভাস": 10,
+    "rayo vs atlético": 10,
+    "রুমিন ফারহানা": 10,
+    "sydney thunder vs perth scorchers standings": 4,
+    "পদ্মা সেতু": 10,
+    "zimbabwe national cricket team": 8,
+    "বেতন": 10,
+    "সোহরাওয়ার্দী উদ্যান": 10,
+    "শবে বরাত": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T12:20:55+00:00",
+  "run": "53296522249",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T12:20:55+00:00",
+  "run": "53296522249",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
