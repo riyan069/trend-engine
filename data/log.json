@@ -1,68 +1,5 @@
 [
  {
-  "t": "2027-01-01T12:47:36+00:00",
-  "run": "53140535065",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2027-01-01T12:47:36+00:00",
-  "run": "53140535065",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 2 views in total"
- },
- {
-  "t": "2027-01-01T12:47:38+00:00",
-  "run": "53140535065",
-  "step": "comments",
-  "level": "info",
-  "msg": "No new viewer comments (0 on recent videos)"
- },
- {
-  "t": "2027-01-01T12:47:38+00:00",
-  "run": "53140535065",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2027-01-01T12:47:38+00:00",
-  "run": "53140535065",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2027-01-01T12:56:30+00:00",
-  "run": "53141484290",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2027-01-01T12:56:30+00:00",
-  "run": "53141484290",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2027-01-01T12:56:30+00:00",
-  "run": "53141484290",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2027-01-01T12:56:30+00:00",
-  "run": "53141484290",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2027-01-01T13:06:21+00:00",
   "run": "53142457866",
   "step": "start",
@@ -9682,6 +9619,116 @@
  {
   "t": "2027-01-02T15:43:30+00:00",
   "run": "53319297095",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T15:52:16+00:00",
+  "run": "53320334376",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T15:52:16+00:00",
+  "run": "53320334376",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T15:52:16+00:00",
+  "run": "53320334376",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T15:52:16+00:00",
+  "run": "53320334376",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "al wasl vs al nasr (1,000+)",
+    "levante vs valencia (1,000+)",
+    "nottm forest vs fulham (1,000+)",
+    "mateo pellegrino (500+)",
+    "fylde vs boreham wood (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T15:52:16+00:00",
+  "run": "53320334376",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (1,227,444/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (559,915/h)",
+    "$10,000 Every Bank You Rob (406,681/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (325,608/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (235,750/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T15:52:16+00:00",
+  "run": "53320334376",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T15:52:17+00:00",
+  "run": "53320334376",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "al wasl vs al nasr": 10,
+    "levante vs valencia": 6,
+    "nottm forest vs fulham": 2,
+    "mateo pellegrino": 10,
+    "fylde vs boreham wood": 3,
+    "solar eclipse": 10,
+    "bangladesh assistant high commission": 5,
+    "নিয়োগ": 10,
+    "love and war sanjay leela bhansali": 10,
+    "pascal groß": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T15:52:17+00:00",
+  "run": "53320334376",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T15:52:17+00:00",
+  "run": "53320334376",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
