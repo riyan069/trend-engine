@@ -1,68 +1,5 @@
 [
  {
-  "t": "2027-01-01T07:49:55+00:00",
-  "run": "53109121795",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2027-01-01T07:49:55+00:00",
-  "run": "53109121795",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2027-01-01T07:58:50+00:00",
-  "run": "53109973425",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2027-01-01T07:58:50+00:00",
-  "run": "53109973425",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2027-01-01T07:58:51+00:00",
-  "run": "53109973425",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2027-01-01T07:58:51+00:00",
-  "run": "53109973425",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2027-01-01T08:07:38+00:00",
-  "run": "53110916324",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2027-01-01T08:07:38+00:00",
-  "run": "53110916324",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2027-01-01T08:07:38+00:00",
-  "run": "53110916324",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 9 recent videos: 716 views in total"
- },
- {
   "t": "2027-01-01T08:09:07+00:00",
   "run": "53110916324",
   "step": "playbook",
@@ -8868,6 +8805,116 @@
  {
   "t": "2027-01-02T11:19:19+00:00",
   "run": "53289944043",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T11:28:03+00:00",
+  "run": "53290887553",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T11:28:03+00:00",
+  "run": "53290887553",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T11:28:03+00:00",
+  "run": "53290887553",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T11:28:04+00:00",
+  "run": "53290887553",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "১৪৪ ধারা (2,000+)",
+    "sydney thunder vs perth scorchers standings (500+)",
+    "রুমিন ফারহানা (500+)",
+    "cagliari vs genoa (500+)",
+    "অবকাশ (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T11:28:04+00:00",
+  "run": "53290887553",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (716,459/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (571,043/h)",
+    "$10,000 Every Bank You Rob (421,242/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (328,635/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (242,295/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T11:28:04+00:00",
+  "run": "53290887553",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T11:28:05+00:00",
+  "run": "53290887553",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "১৪৪ ধারা": 10,
+    "sydney thunder vs perth scorchers standings": 4,
+    "রুমিন ফারহানা": 10,
+    "cagliari vs genoa": 1,
+    "অবকাশ": 10,
+    "বেতন": 10,
+    "zimbabwe national cricket team": 8,
+    "পার্ক বো-ইয়ং": 10,
+    "মিচেল স্টার্ক": 10,
+    "শবে বরাত": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T11:28:05+00:00",
+  "run": "53290887553",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T11:28:05+00:00",
+  "run": "53290887553",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
