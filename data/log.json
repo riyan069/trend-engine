@@ -1,71 +1,5 @@
 [
  {
-  "t": "2027-01-01T09:12:18+00:00",
-  "run": "53116165321",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2027-01-01T09:13:05+00:00",
-  "run": "53116165321",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2027-01-01T09:13:05+00:00",
-  "run": "53116165321",
-  "step": "script",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2027-01-01T09:13:28+00:00",
-  "run": "53116165321",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-lite-latest: 4156 tokens in, 1090 out"
- },
- {
-  "t": "2027-01-01T09:13:28+00:00",
-  "run": "53116165321",
-  "step": "error",
-  "level": "error",
-  "msg": "JSONDecodeError: Expecting property name enclosed in double quotes: line 36 column 3 (char 1396)",
-  "detail": {
-   "trace": " kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 698, in generate\n    script = ai.write_script(ctl, pick, kind, facts, learn_notes(videos, yp, feedback), searches)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 419, in write_script\n    script = gemini(prompt, ctl.get(\"gemini_model\"), step=\"script\")\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 70, in gemini\n    return parse_json(text)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/trend-engine/trend-engine/engine/ai.py\", line 81, in parse_json\n    return json.loads(m.group(0))\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py\", line 338, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py\", line 354, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 36 column 3 (char 1396)\n"
-  }
- },
- {
-  "t": "2027-01-01T09:13:28+00:00",
-  "run": "53116165321",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2027-01-01T09:22:18+00:00",
-  "run": "53118676483",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2027-01-01T09:22:18+00:00",
-  "run": "53118676483",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2027-01-01T09:22:19+00:00",
-  "run": "53118676483",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 5 recent videos: 1,057 views in total"
- },
- {
   "t": "2027-01-01T09:22:19+00:00",
   "run": "53118676483",
   "step": "analyse",
@@ -9059,6 +8993,116 @@
  {
   "t": "2027-01-02T12:29:56+00:00",
   "run": "53297475501",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T12:38:44+00:00",
+  "run": "53298469607",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T12:38:44+00:00",
+  "run": "53298469607",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T12:38:44+00:00",
+  "run": "53298469607",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T12:38:44+00:00",
+  "run": "53298469607",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "rayo vs atlético (10,000+)",
+    "brighton vs man utd (10,000+)",
+    "আজকের আবহাওয়ার পূর্বাভাস (5,000+)",
+    "রুমিন ফারহানা (2,000+)",
+    "পদ্মা সেতু (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T12:38:45+00:00",
+  "run": "53298469607",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (882,093/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (564,265/h)",
+    "$10,000 Every Bank You Rob (416,735/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (327,811/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (240,486/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T12:38:45+00:00",
+  "run": "53298469607",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T12:38:45+00:00",
+  "run": "53298469607",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "rayo vs atlético": 10,
+    "brighton vs man utd": 10,
+    "আজকের আবহাওয়ার পূর্বাভাস": 10,
+    "রুমিন ফারহানা": 10,
+    "পদ্মা সেতু": 10,
+    "sydney thunder vs perth scorchers standings": 4,
+    "zimbabwe national cricket team": 8,
+    "সোহরাওয়ার্দী উদ্যান": 10,
+    "বেতন": 10,
+    "শবে বরাত": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T12:38:45+00:00",
+  "run": "53298469607",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T12:38:45+00:00",
+  "run": "53298469607",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
