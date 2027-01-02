@@ -1,36 +1,5 @@
 [
  {
-  "t": "2027-01-01T14:58:35+00:00",
-  "run": "53154931643",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5040 tokens in, 1287 out"
- },
- {
-  "t": "2027-01-01T14:58:35+00:00",
-  "run": "53154931643",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "NEOM vs Al Ahli: তারকা ছাড়াই কীভাবে জিতল? 😱"
-  }
- },
- {
-  "t": "2027-01-01T14:58:54+00:00",
-  "run": "53154931643",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2027-01-01T14:58:57+00:00",
-  "run": "53154931643",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
   "t": "2027-01-01T15:01:56+00:00",
   "run": "53154931643",
   "step": "footage",
@@ -9739,6 +9708,34 @@
  {
   "t": "2027-01-02T18:45:22+00:00",
   "run": "53341309626",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T18:54:07+00:00",
+  "run": "53342362268",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T18:54:07+00:00",
+  "run": "53342362268",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T18:54:07+00:00",
+  "run": "53342362268",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 14:30. The short video for it will be made from 13:20, so its topic is fresh (6 still to make today)"
+ },
+ {
+  "t": "2027-01-02T18:54:07+00:00",
+  "run": "53342362268",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
