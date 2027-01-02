@@ -1,36 +1,5 @@
 [
  {
-  "t": "2027-01-01T14:57:02+00:00",
-  "run": "53154931643",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Salman Shah's timeless box office aura and 90s fashion craze revived in 4K\" (score 99, trend: Bhalobashia Gelam Fasia | 4K Ultra HD | ভালোবাসিয়া গেলাম ফাঁসিয়া | Salman Shah & Moushumi | Anupam)"
- },
- {
-  "t": "2027-01-01T14:57:03+00:00",
-  "run": "53154931643",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2027-01-01T14:57:03+00:00",
-  "run": "53154931643",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"Bhalobashia Gelam Fasia | 4K Ultra HD | ভালোবাসিয়া গেলাম ফাঁসিয়া | Salman Shah & Moushumi | Anupam\", trying the next idea"
- },
- {
-  "t": "2027-01-01T14:57:03+00:00",
-  "run": "53154931643",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Saudi Pro League clash featuring high-profile international football stars\" (score 94, trend: neom vs al-ahli)"
- },
- {
   "t": "2027-01-01T14:57:03+00:00",
   "run": "53154931643",
   "step": "research",
@@ -9771,6 +9740,34 @@
  {
   "t": "2027-01-02T18:27:59+00:00",
   "run": "53339172154",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T18:36:34+00:00",
+  "run": "53340285767",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T18:36:34+00:00",
+  "run": "53340285767",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T18:36:34+00:00",
+  "run": "53340285767",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 14:30. The short video for it will be made from 13:20, so its topic is fresh (6 still to make today)"
+ },
+ {
+  "t": "2027-01-02T18:36:34+00:00",
+  "run": "53340285767",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
