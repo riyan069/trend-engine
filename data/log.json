@@ -1,68 +1,5 @@
 [
  {
-  "t": "2027-01-01T11:32:34+00:00",
-  "run": "53132418199",
-  "step": "upload",
-  "level": "info",
-  "msg": "Added to playlist 'entertainment'"
- },
- {
-  "t": "2027-01-01T11:32:35+00:00",
-  "run": "53132418199",
-  "step": "upload",
-  "level": "info",
-  "msg": "Posted the first comment. Pin it in YouTube Studio for more replies."
- },
- {
-  "t": "2027-01-01T11:32:35+00:00",
-  "run": "53132418199",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 2 recent videos: 1 views in total"
- },
- {
-  "t": "2027-01-01T11:32:35+00:00",
-  "run": "53132418199",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
-  "t": "2027-01-01T11:32:35+00:00",
-  "run": "53132418199",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2027-01-01T11:41:24+00:00",
-  "run": "53133374550",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2027-01-01T11:41:24+00:00",
-  "run": "53133374550",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2027-01-01T11:41:25+00:00",
-  "run": "53133374550",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 25 recent videos: 4,164 views in total"
- },
- {
-  "t": "2027-01-01T11:41:25+00:00",
-  "run": "53133374550",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 19:00. The short video for it will be made from 17:50, so its topic is fresh (3 still to make today)"
- },
- {
   "t": "2027-01-01T11:41:25+00:00",
   "run": "53133374550",
   "step": "end",
@@ -9466,6 +9403,116 @@
  {
   "t": "2027-01-02T14:40:40+00:00",
   "run": "53311921144",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T14:49:42+00:00",
+  "run": "53312977833",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T14:49:42+00:00",
+  "run": "53312977833",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T14:49:42+00:00",
+  "run": "53312977833",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T14:49:42+00:00",
+  "run": "53312977833",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "arsenal vs ipswich town (5,000+)",
+    "liverpool vs coventry (5,000+)",
+    "brentford vs palace (1,000+)",
+    "levante vs valencia (500+)",
+    "nottm forest vs fulham (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T14:49:43+00:00",
+  "run": "53312977833",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (1,166,621/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (550,502/h)",
+    "$10,000 Every Bank You Rob (408,917/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (326,301/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (237,234/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T14:49:43+00:00",
+  "run": "53312977833",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T14:49:43+00:00",
+  "run": "53312977833",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "arsenal vs ipswich town": 6,
+    "liverpool vs coventry": 8,
+    "brentford vs palace": 9,
+    "levante vs valencia": 6,
+    "nottm forest vs fulham": 2,
+    "sunderland vs hull": 10,
+    "বাংলাদেশ ক্রিকেট বোর্ড": 10,
+    "fylde vs boreham wood": 3,
+    "solar eclipse": 10,
+    "সজীব ওয়াজেদ": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T14:49:43+00:00",
+  "run": "53312977833",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T14:49:43+00:00",
+  "run": "53312977833",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
