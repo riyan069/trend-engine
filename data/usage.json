@@ -280,8 +280,9 @@
    "suggest_calls": 560
   },
   "2027-01-03": {
-   "runs": 3,
-   "minutes": 0.04
+   "runs": 4,
+   "minutes": 0.07,
+   "yt_units": 8
   }
  },
  "totals": {
@@ -290,9 +291,9 @@
   "gemini_out": 894719,
   "tts_chars": 85645,
   "pixabay_calls": 1804,
-  "runs": 2723,
-  "minutes": 1527.06,
-  "yt_units": 214446,
+  "runs": 2724,
+  "minutes": 1527.09,
+  "yt_units": 214454,
   "gemini_tts_calls": 145,
   "cf_images": 193,
   "commons_calls": 685,
@@ -311,6 +312,6 @@
  "cost_usd": 0,
  "yt_quota": {
   "day": "2027-01-02",
-  "units": 211
+  "units": 219
  }
 }
