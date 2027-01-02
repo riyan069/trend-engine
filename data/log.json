@@ -1,111 +1,5 @@
 [
  {
-  "t": "2027-01-01T09:23:33+00:00",
-  "run": "53118676483",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 6 of 6 scenes have clips that really fit (96 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 338
-   },
-   "approved": {
-    "0": [
-     "pb163058",
-     "pb156078",
-     "pb218905",
-     "pb1360"
-    ],
-    "1": [
-     "pb122737",
-     "pb120954",
-     "pb239456",
-     "pb121121"
-    ],
-    "2": [
-     "pb145608",
-     "pb1360",
-     "pb134872",
-     "pb26774"
-    ],
-    "3": [
-     "pb11832",
-     "pb41823",
-     "pb1630",
-     "pb28976"
-    ],
-    "4": [
-     "pb65390",
-     "pb38388",
-     "pb57307",
-     "pb8437"
-    ],
-    "5": [
-     "pb202987",
-     "pb3176",
-     "pb204527",
-     "pb148493"
-    ]
-   }
-  }
- },
- {
-  "t": "2027-01-01T09:23:55+00:00",
-  "run": "53118676483",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/6 ready (28s so far, 5 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2027-01-01T09:24:01+00:00",
-  "run": "53118676483",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 6/6 ready (35s so far, 6 video clips, 0 real photos, 0 AI pictures)"
- },
- {
-  "t": "2027-01-01T09:24:15+00:00",
-  "run": "53118676483",
-  "step": "render",
-  "level": "info",
-  "msg": "Checked the file: picture and sound both 35.4s"
- },
- {
-  "t": "2027-01-01T09:24:16+00:00",
-  "run": "53118676483",
-  "step": "render",
-  "level": "info",
-  "msg": "Video rendered: 35 seconds, 14.4 MB"
- },
- {
-  "t": "2027-01-01T09:24:18+00:00",
-  "run": "53118676483",
-  "step": "plan",
-  "level": "info",
-  "msg": "Auto mode: will post at 2027-01-01T10:00:00+00:00"
- },
- {
-  "t": "2027-01-01T09:24:18+00:00",
-  "run": "53118676483",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2027-01-01T09:33:06+00:00",
-  "run": "53119808564",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2027-01-01T09:33:06+00:00",
-  "run": "53119808564",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
   "t": "2027-01-01T09:33:06+00:00",
   "run": "53119808564",
   "step": "plan",
@@ -9121,6 +9015,116 @@
  {
   "t": "2027-01-02T12:56:27+00:00",
   "run": "53300356265",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T13:05:11+00:00",
+  "run": "53301297841",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T13:05:11+00:00",
+  "run": "53301297841",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T13:05:11+00:00",
+  "run": "53301297841",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T13:05:11+00:00",
+  "run": "53301297841",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "brighton vs man utd (20,000+)",
+    "rayo vs atlético (10,000+)",
+    "আজকের আবহাওয়ার পূর্বাভাস (5,000+)",
+    "রুমিন ফারহানা (5,000+)",
+    "পদ্মা সেতু (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T13:05:11+00:00",
+  "run": "53301297841",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (930,774/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (561,206/h)",
+    "$10,000 Every Bank You Rob (414,823/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (327,501/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (239,819/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T13:05:11+00:00",
+  "run": "53301297841",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T13:05:12+00:00",
+  "run": "53301297841",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "brighton vs man utd": 10,
+    "rayo vs atlético": 10,
+    "আজকের আবহাওয়ার পূর্বাভাস": 10,
+    "রুমিন ফারহানা": 10,
+    "পদ্মা সেতু": 10,
+    "sydney thunder vs perth scorchers standings": 4,
+    "বাংলাদেশ জামায়াতে ইসলামী": 10,
+    "বেতন": 10,
+    "পাসপোর্ট": 10,
+    "শবে বরাত": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T13:05:12+00:00",
+  "run": "53301297841",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T13:05:12+00:00",
+  "run": "53301297841",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
