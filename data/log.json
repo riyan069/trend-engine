@@ -1,122 +1,5 @@
 [
  {
-  "t": "2027-01-01T09:22:19+00:00",
-  "run": "53118676483",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2027-01-01T09:22:19+00:00",
-  "run": "53118676483",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "sydney sixers vs melbourne renegades standings (5,000+)",
-    "বাংলাদেশ (1,000+)",
-    "hur vs hea (200+)",
-    "হেফাজতে ইসলাম বাংলাদেশ (200+)",
-    "14 (200+)"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T09:22:19+00:00",
-  "run": "53118676483",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (348,310/h)",
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (291,263/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (62,547/h)",
-    "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|S (52,147/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (50,615/h)"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T09:22:20+00:00",
-  "run": "53118676483",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "নববর্ষের প্রাক্কাল (গ্রেগরীয় বর্ষপঞ্জি) (1,627)",
-    "ফ্যামিলি কার্ড (790)",
-    "পরীমনি (723)",
-    "সনিক এক্স (697)",
-    "বাংলা ভাষা (557)"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T09:22:20+00:00",
-  "run": "53118676483",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "sydney sixers vs melbourne renegades standings": 4,
-    "বাংলাদেশ": 10,
-    "hur vs hea": 10,
-    "হেফাজতে ইসলাম বাংলাদেশ": 10,
-    "14": 10,
-    "play store": 10,
-    "মো. কামরুজ্জামান রতন": 0,
-    "jonny bairstow": 10,
-    "natok": 10,
-    "lottery sambad": 10
-   }
-  }
- },
- {
-  "t": "2027-01-01T09:22:21+00:00",
-  "run": "53118676483",
-  "step": "research",
-  "level": "warn",
-  "msg": "Google News unavailable: not well-formed (invalid token): line 1, column 252"
- },
- {
-  "t": "2027-01-01T09:22:24+00:00",
-  "run": "53118676483",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Creator slot: 39 recent headlines about Bangladeshi creators",
-  "detail": {
-   "headlines": [
-    "Bangladesh Breaking | আজই ফিরছেন হাসিনা! যে কোনও মুহূর্তে পেট্রাপোলে হাসিনা, বাংলাদেশের সব ছবি, সবার আগে | Zee 24 Ghanta Live  \n\nদেখুন Live | https://youtube.com/live/vbsu2puWDz8?feature=share\n\n#SheikhHasina #BangladeshBreaking #BangladeshNews #Zee24Ghanta #Zee24GhantaLive - Facebook",
-    "ডিসেম্বরে ইউটিউবে ভিউয়ের ঝড়, এগিয়ে যেসব বাংলা নাটক - Jagonews24",
-    "পাকিস্তানে ইউটিউবে আসছে না শেষ পর্ব, আর বাংলাদেশে? - দৈনিক এদিন",
-    "২০২৬ : বাংলাদেশের সংস্কৃতি ও শিল্পভুবনের সালতামামি | বিনোদন | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-    "২০২৬ সালে সবচেয়ে বেশি ভিউ হওয়া ১০ গান - প্রথম আলো",
-    "দুর্গাপুজোর দৃশ্য ঘিরে বিতর্কের আঁচ! ইউটিউব-সোশ্যাল মিডিয়া থেকে সরল শাহরুখের ‘কিং’-এর ট্রেলার - KOLKATA TV"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T09:22:40+00:00",
-  "run": "53118676483",
-  "step": "creators",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 3560 tokens in, 951 out"
- },
- {
-  "t": "2027-01-01T09:22:40+00:00",
-  "run": "53118676483",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Global virality and streaming success of the 49-second track 'Bangladesh'\" (score 92, trend: ৪৯ সেকেন্ডের ‘বাংলাদেশ’ গানেই বিশ্বজুড়ে ভাইরাল, বছরজুড়ে আলোচনায় - https://bhorerdarpan.com/)"
- },
- {
   "t": "2027-01-01T09:22:40+00:00",
   "run": "53118676483",
   "step": "research",
@@ -9103,6 +8986,116 @@
  {
   "t": "2027-01-02T12:38:45+00:00",
   "run": "53298469607",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T12:47:43+00:00",
+  "run": "53299409434",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T12:47:43+00:00",
+  "run": "53299409434",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T12:47:44+00:00",
+  "run": "53299409434",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T12:47:44+00:00",
+  "run": "53299409434",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "brighton vs man utd (20,000+)",
+    "rayo vs atlético (10,000+)",
+    "আজকের আবহাওয়ার পূর্বাভাস (5,000+)",
+    "রুমিন ফারহানা (2,000+)",
+    "পদ্মা সেতু (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T12:47:44+00:00",
+  "run": "53299409434",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (904,844/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (563,396/h)",
+    "$10,000 Every Bank You Rob (416,248/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (327,708/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (240,258/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T12:47:44+00:00",
+  "run": "53299409434",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T12:47:45+00:00",
+  "run": "53299409434",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "brighton vs man utd": 10,
+    "rayo vs atlético": 9,
+    "আজকের আবহাওয়ার পূর্বাভাস": 10,
+    "রুমিন ফারহানা": 10,
+    "পদ্মা সেতু": 10,
+    "sydney thunder vs perth scorchers standings": 4,
+    "zimbabwe national cricket team": 8,
+    "সোহরাওয়ার্দী উদ্যান": 10,
+    "বেতন": 10,
+    "শবে বরাত": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T12:47:45+00:00",
+  "run": "53299409434",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T12:47:45+00:00",
+  "run": "53299409434",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
