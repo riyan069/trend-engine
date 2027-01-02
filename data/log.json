@@ -1,90 +1,5 @@
 [
  {
-  "t": "2027-01-01T09:22:40+00:00",
-  "run": "53118676483",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 1 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "৪৯ সেকেন্ডের ‘বাংলাদেশ’ গানেই বিশ্বজুড়ে ভাইরাল, বছরজুড়ে আলোচনায় - https://bhorerdarpan.com/"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T09:22:40+00:00",
-  "run": "53118676483",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Global virality and streaming success of the 49-second track 'Bangladesh'\" for a short video (score 92)",
-  "detail": {
-   "why": "Micro-content and viral short music pieces resonate strongly with Gen-Z viewers looking for cultural milestones.",
-   "audience": "Bangladeshi youth, music enthusiasts, TikTok & Reels creators"
-  }
- },
- {
-  "t": "2027-01-01T09:22:40+00:00",
-  "run": "53118676483",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- ৪৯ সেকেন্ডের ‘বাংলাদেশ’ গানেই বিশ্বজুড়ে ভাইরাল, বছরজুড়ে আলোচনায় - https://bhorerdarpan.com/ (https://bhorerdarpan.com/, Thu, 31 Dec 2026)"
-  }
- },
- {
-  "t": "2027-01-01T09:22:40+00:00",
-  "run": "53118676483",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "global influencers",
-    "global stats",
-    "global economy stock footage"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T09:23:02+00:00",
-  "run": "53118676483",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4154 tokens in, 1375 out"
- },
- {
-  "t": "2027-01-01T09:23:02+00:00",
-  "run": "53118676483",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 6 scenes",
-  "detail": {
-   "title": "Global Stats কাঁপিয়ে ৪৯ সেকেন্ডের বাংলাদেশ গান ভাইরাল! 😱"
-  }
- },
- {
-  "t": "2027-01-01T09:23:18+00:00",
-  "run": "53118676483",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2027-01-01T09:23:20+00:00",
-  "run": "53118676483",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2027-01-01T09:23:33+00:00",
-  "run": "53118676483",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 5430 tokens in, 232 out"
- },
- {
   "t": "2027-01-01T09:23:33+00:00",
   "run": "53118676483",
   "step": "footage",
@@ -9096,6 +9011,116 @@
  {
   "t": "2027-01-02T12:47:45+00:00",
   "run": "53299409434",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T12:56:26+00:00",
+  "run": "53300356265",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T12:56:26+00:00",
+  "run": "53300356265",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T12:56:26+00:00",
+  "run": "53300356265",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T12:56:26+00:00",
+  "run": "53300356265",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "brighton vs man utd (20,000+)",
+    "rayo vs atlético (10,000+)",
+    "আজকের আবহাওয়ার পূর্বাভাস (5,000+)",
+    "রুমিন ফারহানা (5,000+)",
+    "পদ্মা সেতু (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T12:56:27+00:00",
+  "run": "53300356265",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (921,723/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (561,978/h)",
+    "$10,000 Every Bank You Rob (415,675/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (327,604/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (240,039/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T12:56:27+00:00",
+  "run": "53300356265",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T12:56:27+00:00",
+  "run": "53300356265",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "brighton vs man utd": 10,
+    "rayo vs atlético": 10,
+    "আজকের আবহাওয়ার পূর্বাভাস": 10,
+    "রুমিন ফারহানা": 10,
+    "পদ্মা সেতু": 10,
+    "sydney thunder vs perth scorchers standings": 4,
+    "সোহরাওয়ার্দী উদ্যান": 10,
+    "বেতন": 10,
+    "পাসপোর্ট": 10,
+    "শবে বরাত": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T12:56:27+00:00",
+  "run": "53300356265",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T12:56:27+00:00",
+  "run": "53300356265",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
