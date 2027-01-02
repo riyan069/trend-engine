@@ -1,89 +1,5 @@
 [
  {
-  "t": "2027-01-01T13:15:37+00:00",
-  "run": "53143591971",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2027-01-01T13:15:38+00:00",
-  "run": "53143591971",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 1 recent videos: 0 views in total"
- },
- {
-  "t": "2027-01-01T13:15:38+00:00",
-  "run": "53143591971",
-  "step": "plan",
-  "level": "info",
-  "msg": "Next posting time is 20:30. The short video for it will be made from 19:20, so its topic is fresh (2 still to make today)"
- },
- {
-  "t": "2027-01-01T13:15:38+00:00",
-  "run": "53143591971",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2027-01-01T13:24:26+00:00",
-  "run": "53144604744",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2027-01-01T13:24:26+00:00",
-  "run": "53144604744",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2027-01-01T13:24:26+00:00",
-  "run": "53144604744",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2027-01-01T13:24:26+00:00",
-  "run": "53144604744",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "hobart hurricanes vs brisbane heat standings (2,000+)",
-    "শিক্ষাপ্রতিষ্ঠান (1,000+)",
-    "অপু বিশ্বাস (500+)",
-    "millwall vs wolves (500+)",
-    "সাবিলা নূর (500+)"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T13:24:26+00:00",
-  "run": "53144604744",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "$10,000 Every Bank You Rob (546,043/h)",
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (345,150/h)",
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (282,476/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (61,642/h)",
-    "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|S (52,461/h)"
-   ]
-  }
- },
- {
   "t": "2027-01-01T13:24:26+00:00",
   "run": "53144604744",
   "step": "trends",
@@ -9776,6 +9692,116 @@
  {
   "t": "2027-01-02T16:01:37+00:00",
   "run": "53321346645",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T16:10:24+00:00",
+  "run": "53322488505",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T16:10:24+00:00",
+  "run": "53322488505",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T16:10:24+00:00",
+  "run": "53322488505",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T16:10:24+00:00",
+  "run": "53322488505",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "al wasl vs al nasr (2,000+)",
+    "mateo pellegrino (500+)",
+    "fylde vs boreham wood (500+)",
+    "উপদেষ্টা (200+)",
+    "bangladesh assistant high commission (100+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T16:10:24+00:00",
+  "run": "53322488505",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (1,253,810/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (561,280/h)",
+    "$10,000 Every Bank You Rob (405,797/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (325,408/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (235,335/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T16:10:25+00:00",
+  "run": "53322488505",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T16:10:25+00:00",
+  "run": "53322488505",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "al wasl vs al nasr": 10,
+    "mateo pellegrino": 10,
+    "fylde vs boreham wood": 3,
+    "উপদেষ্টা": 10,
+    "bangladesh assistant high commission": 5,
+    "lazio": 10,
+    "নিয়োগ": 10,
+    "love and war sanjay leela bhansali": 10,
+    "আতলেতিকো মাদ্রিদ": 10,
+    "pascal groß": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T16:10:25+00:00",
+  "run": "53322488505",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T16:10:25+00:00",
+  "run": "53322488505",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
