@@ -1,102 +1,5 @@
 [
  {
-  "t": "2027-01-01T11:50:51+00:00",
-  "run": "53134301122",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"The enduring legacy of Salman Shah and 90s Dhallywood remaster craze\" (score 94, trend: Bhalobashia Gelam Fasia | 4K Ultra HD | ভালোবাসিয়া গেলাম ফাঁসিয়া | Salman Shah & Moushumi | Anupam)"
- },
- {
-  "t": "2027-01-01T11:50:51+00:00",
-  "run": "53134301122",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 0 recent news articles about the topic",
-  "detail": {
-   "headlines": []
-  }
- },
- {
-  "t": "2027-01-01T11:50:51+00:00",
-  "run": "53134301122",
-  "step": "research",
-  "level": "warn",
-  "msg": "No recent news found for \"Bhalobashia Gelam Fasia | 4K Ultra HD | ভালোবাসিয়া গেলাম ফাঁসিয়া | Salman Shah & Moushumi | Anupam\", trying the next idea"
- },
- {
-  "t": "2027-01-01T11:50:51+00:00",
-  "run": "53134301122",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"Sabila Nur's transition from OTT and Natok to big screen cinemas\" (score 91, trend: সাবিলা নূর)"
- },
- {
-  "t": "2027-01-01T11:50:52+00:00",
-  "run": "53134301122",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "বছরটা ভালোবাসায় কেটেছে, অপ্রাপ্তির কথা ভাবতে চাই না : সাবিলা নূর - dhakapost.com",
-    "ফিরছে অ্যালেন স্বপন ও ‘ঊনলৌকিক’, সঙ্গে তিন সিনেমা - প্রথম আলো",
-    "লিলি সিরাম সোপের নতুন ব্র্যান্ড অ্যাম্বাসেডর সাবিলা নূর - bvnews24",
-    "এশিয়ার সেরা বিশে বাংলাদেশের চার - Amader Shomoy",
-    "স্টার অব দ্য ইয়ার : সাবিলা নূর - কালের কণ্ঠ"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T11:50:52+00:00",
-  "run": "53134301122",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Sabila Nur's transition from OTT and Natok to big screen cinemas\" for a short video (score 91)",
-  "detail": {
-   "why": "Debating whether top Natok actors can successfully transition to cinema creates strong audience engagement.",
-   "audience": "Bangla natok and movie enthusiasts, OTT followers (~1.2M pool)."
-  }
- },
- {
-  "t": "2027-01-01T11:50:52+00:00",
-  "run": "53134301122",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- বছরটা ভালোবাসায় কেটেছে, অপ্রাপ্তির কথা ভাবতে চাই না : সাবিলা নূর - dhakapost.com (dhakapost.com, Fri, 01 Jan 2027)\n- ফিরছে অ্যালেন স্বপন ও ‘ঊনলৌকিক’, সঙ্গে তিন সিনেমা - প্রথম আলো (প্রথম আলো, Fri, 01 Jan 2027)\n- লিলি সিরাম সোপের নতুন ব্র্যান্ড অ্যাম্বাসেডর সাবিলা নূর - bvnews24 (bvnews24, Thu, 31 Dec 2026)\n- এশিয়ার সেরা বিশে বাংলাদেশের চার - Amader Shomoy (Amader Shomoy, Wed, 30 Dec 2026)\n- স্টার অব দ্য ইয়ার : সাবিলা নূর - কালের কণ্ঠ (কালের কণ্ঠ, Wed, 30 Dec 2026)\n- ট্যাগ: \"অভিনেত্রী সাবিলা নূর\" - The Daily Campus (The Daily Campus, Tue, 29 Dec 2026)\n- শাকিবের ‘রকস্টার’ নিয়ে সিঙ্গেল স্ক্রিনে চরম হতাশা - https://www.dailysakalbela.com/ (https://www.dailysakalbela.com/, Fri, 01 Jan 2027)\n- ২০২৬-এ দেশের প্রেক্ষ"
-  }
- },
- {
-  "t": "2027-01-01T11:50:52+00:00",
-  "run": "53134301122",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "সাবিলা নূরের নাটক",
-    "সাবিলা নূর",
-    "সাবিলা নূরের নতুন নাটক",
-    "সাবিলা নূর ও অপূর্ব নাটক",
-    "সাবিলা নূর নতুন নাটক",
-    "সাবিলা নূর শাকিব খান মুভি",
-    "সাবিলা নূর আর অপূর্ব নাটক",
-    "সাবিলা নূর অপূর্ব নাটক",
-    "সাবিলা নূরের স্বামী",
-    "সাবিলা নূরের মুভি",
-    "bd natoker naika"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T11:51:17+00:00",
-  "run": "53134301122",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4537 tokens in, 1303 out"
- },
- {
   "t": "2027-01-01T11:51:17+00:00",
   "run": "53134301122",
   "step": "script",
@@ -9516,6 +9419,116 @@
  {
   "t": "2027-01-02T14:58:33+00:00",
   "run": "53313998003",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T15:07:49+00:00",
+  "run": "53315040424",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T15:07:49+00:00",
+  "run": "53315040424",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T15:07:50+00:00",
+  "run": "53315040424",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T15:07:50+00:00",
+  "run": "53315040424",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "arsenal vs ipswich town (10,000+)",
+    "liverpool vs coventry (5,000+)",
+    "nottm forest vs fulham (1,000+)",
+    "levante vs valencia (500+)",
+    "sunderland vs hull (500+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T15:07:50+00:00",
+  "run": "53315040424",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (1,195,027/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (555,427/h)",
+    "$10,000 Every Bank You Rob (408,543/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (326,103/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (236,808/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T15:07:50+00:00",
+  "run": "53315040424",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T15:07:51+00:00",
+  "run": "53315040424",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "arsenal vs ipswich town": 6,
+    "liverpool vs coventry": 8,
+    "nottm forest vs fulham": 2,
+    "levante vs valencia": 6,
+    "sunderland vs hull": 10,
+    "fylde vs boreham wood": 3,
+    "pascal groß": 10,
+    "man u": 10,
+    "solar eclipse": 10,
+    "সজীব ওয়াজেদ": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T15:07:51+00:00",
+  "run": "53315040424",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T15:07:51+00:00",
+  "run": "53315040424",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
