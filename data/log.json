@@ -1,112 +1,5 @@
 [
  {
-  "t": "2027-01-01T10:25:43+00:00",
-  "run": "53125349115",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2027-01-01T10:25:43+00:00",
-  "run": "53125349115",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Scanning trends",
-  "detail": {
-   "region": "BD"
-  }
- },
- {
-  "t": "2027-01-01T10:25:44+00:00",
-  "run": "53125349115",
-  "step": "trends",
-  "level": "info",
-  "msg": "Google Trends BD: 10 rising searches",
-  "detail": {
-   "top": [
-    "sydney sixers vs melbourne renegades standings (5,000+)",
-    "বাংলাদেশ (2,000+)",
-    "হেফাজতে ইসলাম বাংলাদেশ (500+)",
-    "15 (200+)",
-    "hur vs hea (200+)"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T10:25:44+00:00",
-  "run": "53125349115",
-  "step": "trends",
-  "level": "info",
-  "msg": "YouTube trending BD: 50 videos",
-  "detail": {
-   "top": [
-    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (347,479/h)",
-    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (288,910/h)",
-    "Aakasamlo Oka Tara | Hindi Trailer | Dulquer Salmaan | Satvi (62,319/h)",
-    "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|S (52,209/h)",
-    "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan  (50,478/h)"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T10:25:44+00:00",
-  "run": "53125349115",
-  "step": "trends",
-  "level": "info",
-  "msg": "Bangla Wikipedia most read: 25 pages",
-  "detail": {
-   "top": [
-    "নববর্ষের প্রাক্কাল (গ্রেগরীয় বর্ষপঞ্জি) (1,627)",
-    "ফ্যামিলি কার্ড (790)",
-    "পরীমনি (723)",
-    "সনিক এক্স (697)",
-    "বাংলা ভাষা (557)"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T10:25:44+00:00",
-  "run": "53125349115",
-  "step": "trends",
-  "level": "info",
-  "msg": "Checked YouTube search demand for 10 trends",
-  "detail": {
-   "searched": {
-    "sydney sixers vs melbourne renegades standings": 5,
-    "বাংলাদেশ": 10,
-    "হেফাজতে ইসলাম বাংলাদেশ": 10,
-    "15": 10,
-    "hur vs hea": 10,
-    "মো. কামরুজ্জামান রতন": 1,
-    "play store": 10,
-    "14": 10,
-    "jonny bairstow": 10,
-    "natok": 10
-   }
-  }
- },
- {
-  "t": "2027-01-01T10:25:45+00:00",
-  "run": "53125349115",
-  "step": "analyse",
-  "level": "warn",
-  "msg": "Gemini busy (503), waiting before retry"
- },
- {
-  "t": "2027-01-01T10:26:54+00:00",
-  "run": "53125349115",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 7399 tokens in, 1854 out"
- },
- {
-  "t": "2027-01-01T10:26:54+00:00",
-  "run": "53125349115",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Checking \"The unmatchable legacy and timeless stardom of Salman Shah\" (score 100, trend: Bhalobashia Gelam Fasia | 4K Ultra HD | ভালোবাসিয়া গেলাম ফাঁসিয়া | Salman Shah & Moushumi | Anupam)"
- },
- {
   "t": "2027-01-01T10:26:54+00:00",
   "run": "53125349115",
   "step": "research",
@@ -9266,6 +9159,116 @@
  {
   "t": "2027-01-02T13:31:39+00:00",
   "run": "53304188290",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T13:40:33+00:00",
+  "run": "53305158490",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T13:40:33+00:00",
+  "run": "53305158490",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T13:40:33+00:00",
+  "run": "53305158490",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T13:40:34+00:00",
+  "run": "53305158490",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "rayo vs atlético (20,000+)",
+    "brighton vs man utd (20,000+)",
+    "আজকের আবহাওয়ার পূর্বাভাস (5,000+)",
+    "sydney thunder vs perth scorchers standings (2,000+)",
+    "পদ্মা সেতু (1,000+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T13:40:34+00:00",
+  "run": "53305158490",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (1,001,109/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (556,665/h)",
+    "$10,000 Every Bank You Rob (412,537/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (327,089/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (238,932/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T13:40:34+00:00",
+  "run": "53305158490",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T13:40:35+00:00",
+  "run": "53305158490",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "rayo vs atlético": 10,
+    "brighton vs man utd": 10,
+    "আজকের আবহাওয়ার পূর্বাভাস": 10,
+    "sydney thunder vs perth scorchers standings": 4,
+    "পদ্মা সেতু": 10,
+    "বাংলাদেশ জামায়াতে ইসলামী": 10,
+    "julián alvarez": 10,
+    "কৃষক": 10,
+    "পাসপোর্ট": 10,
+    "lisandro martínez": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T13:40:35+00:00",
+  "run": "53305158490",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T13:40:35+00:00",
+  "run": "53305158490",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
