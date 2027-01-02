@@ -1,100 +1,5 @@
 [
  {
-  "t": "2027-01-01T08:10:10+00:00",
-  "run": "53110916324",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 10 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "Highlights: Ipswich Town 0-4 Chelsea | Video | Official Site - Chelsea Football Club",
-    "Ipswich Town 0-4 Chelsea | Highlights - beIN SPORTS",
-    "[+!LIVESTREAMs@HQ!!]!* Ipswich Town vs Chelsea Live free Premier League (EPL) 30 December 2026 - Steady",
-    "Ipswich Town 0-4 Chelsea | Premier League highlights - Sky Sports",
-    "Ipswich Town vs. Chelsea: Premier League Match Highlight (12/30) - Scoreline - CBS Sports"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T08:10:10+00:00",
-  "run": "53110916324",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Chelsea's tactical evolution and Premier League resurgence\" for a short video (score 100)",
-  "detail": {
-   "why": "Chelsea has a massive, passionate fanbase in Bangladesh eager for concise match analysis rather than dry highlight replays.",
-   "audience": "Bangladeshi football fans and Premier League viewers (large, 800k+ potential)"
-  }
- },
- {
-  "t": "2027-01-01T08:10:10+00:00",
-  "run": "53110916324",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- Highlights: Ipswich Town 0-4 Chelsea | Video | Official Site - Chelsea Football Club (Chelsea Football Club, Thu, 31 Dec 2026)\n- Ipswich Town 0-4 Chelsea | Highlights - beIN SPORTS (beIN SPORTS, Wed, 30 Dec 2026)\n- [+!LIVESTREAMs@HQ!!]!* Ipswich Town vs Chelsea Live free Premier League (EPL) 30 December 2026 - Steady (Steady, Thu, 31 Dec 2026)\n- Ipswich Town 0-4 Chelsea | Premier League highlights - Sky Sports (Sky Sports, Wed, 30 Dec 2026)\n- Ipswich Town vs. Chelsea: Premier League Match Highlight (12/30) - Scoreline - CBS Sports (CBS Sports, Thu, 31 Dec 2026)\n- Premier League highlights: Ipswich 0-4 Chelsea - BBC (BBC, Wed, 30 Dec 2026)\n- LIVESTREAMs!EPL* Ipswich Town VS Chelsea Live fREE On Premier League 30"
-  }
- },
- {
-  "t": "2027-01-01T08:10:10+00:00",
-  "run": "53110916324",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "ipswich town fc vs chelsea highlights",
-    "barcelona vs inter milan",
-    "fc barcelona vs real madrid",
-    "ea sports",
-    "fc barcelona",
-    "chelsea 2023/24 kit",
-    "chelsea 04/05 tactics",
-    "chelsea squad 2023/24",
-    "chelsea jersey 2023/24"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T08:12:08+00:00",
-  "run": "53110916324",
-  "step": "script",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4538 tokens in, 1380 out"
- },
- {
-  "t": "2027-01-01T08:12:08+00:00",
-  "run": "53110916324",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "Ipswich Town vs Chelsea Highlights: ৪-০ গোলের বিধ্বংসী জয়! 🤯"
-  }
- },
- {
-  "t": "2027-01-01T08:12:46+00:00",
-  "run": "53110916324",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2027-01-01T08:12:47+00:00",
-  "run": "53110916324",
-  "step": "footage",
-  "level": "info",
-  "msg": "Found 10 free-licensed clips of Joao Pedro on Wikimedia Commons"
- },
- {
-  "t": "2027-01-01T08:12:52+00:00",
-  "run": "53110916324",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
   "t": "2027-01-01T08:13:09+00:00",
   "run": "53110916324",
   "step": "footage",
@@ -8915,6 +8820,116 @@
  {
   "t": "2027-01-02T11:36:52+00:00",
   "run": "53291813664",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T11:45:38+00:00",
+  "run": "53292734498",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T11:45:38+00:00",
+  "run": "53292734498",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T11:45:38+00:00",
+  "run": "53292734498",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T11:45:38+00:00",
+  "run": "53292734498",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "১৪৪ ধারা (2,000+)",
+    "রুমিন ফারহানা (1,000+)",
+    "sydney thunder vs perth scorchers standings (500+)",
+    "cagliari vs genoa (500+)",
+    "পদ্মা সেতু (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T11:45:38+00:00",
+  "run": "53292734498",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (761,004/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (568,587/h)",
+    "$10,000 Every Bank You Rob (419,705/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (328,426/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (241,844/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T11:45:38+00:00",
+  "run": "53292734498",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T11:45:38+00:00",
+  "run": "53292734498",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "১৪৪ ধারা": 10,
+    "রুমিন ফারহানা": 10,
+    "sydney thunder vs perth scorchers standings": 4,
+    "cagliari vs genoa": 1,
+    "পদ্মা সেতু": 10,
+    "বেতন": 10,
+    "zimbabwe national cricket team": 8,
+    "পার্ক বো-ইয়ং": 10,
+    "মিচেল স্টার্ক": 10,
+    "শবে বরাত": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T11:45:38+00:00",
+  "run": "53292734498",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T11:45:39+00:00",
+  "run": "53292734498",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
