@@ -1,62 +1,5 @@
 [
  {
-  "t": "2027-01-01T14:57:03+00:00",
-  "run": "53154931643",
-  "step": "research",
-  "level": "info",
-  "msg": "Found 20 recent news articles about the topic",
-  "detail": {
-   "headlines": [
-    "NEOM vs Al-Ahli Live: Team News and How to Watch - jadwallive.com",
-    "WATCH HERE! Neom SC vs Al Ahli Saudi Pro League Matchday 17: Live stream, team news, kickoff time - Goal.com",
-    "NEOM vs Al Ahli today: Saudi Pro League kick-off time and TV broadcast - jadwallive.com",
-    "NEOM vs Al-Ahli Prediction: Expecting A Close Game Here - Telecom Asia Sport",
-    "Al-Ittihad Club vs Neom SC Box Score - November 06, 2026 - The Athletic - The New York Times"
-   ]
-  }
- },
- {
-  "t": "2027-01-01T14:57:03+00:00",
-  "run": "53154931643",
-  "step": "analyse",
-  "level": "info",
-  "msg": "Chose \"Saudi Pro League clash featuring high-profile international football stars\" for a short video (score 94)",
-  "detail": {
-   "why": "Football star power and club breakdowns have a proven median of 800+ views on our channel.",
-   "audience": "International football and Saudi Pro League followers in BD, ~800k reach"
-  }
- },
- {
-  "t": "2027-01-01T14:57:03+00:00",
-  "run": "53154931643",
-  "step": "research",
-  "level": "info",
-  "msg": "Fact sheet ready for the script",
-  "detail": {
-   "facts": "Latest news headlines and snippets (treat as the only reliable recent facts):\n- NEOM vs Al-Ahli Live: Team News and How to Watch - jadwallive.com (jadwallive.com, Fri, 01 Jan 2027)\n- WATCH HERE! Neom SC vs Al Ahli Saudi Pro League Matchday 17: Live stream, team news, kickoff time - Goal.com (Goal.com, Fri, 01 Jan 2027)\n- NEOM vs Al Ahli today: Saudi Pro League kick-off time and TV broadcast - jadwallive.com (jadwallive.com, Fri, 01 Jan 2027)\n- NEOM vs Al-Ahli Prediction: Expecting A Close Game Here - Telecom Asia Sport (Telecom Asia Sport, Fri, 01 Jan 2027)\n- Al-Ittihad Club vs Neom SC Box Score - November 06, 2026 - The Athletic - The New York Times (The New York Times, Fri, 01 Jan 2027)\n- NEOM vs Al Ahli: Saudi Pro League stats & head-to-head - BBC (BBC, Thu, 31 Dec 2026)\n- Neom SC vs Al"
-  }
- },
- {
-  "t": "2027-01-01T14:57:03+00:00",
-  "run": "53154931643",
-  "step": "research",
-  "level": "info",
-  "msg": "What people search on YouTube about it",
-  "detail": {
-   "searches": [
-    "neom vs al ahli",
-    "neom sc vs al ahli",
-    "neom",
-    "neom city saudi arabia",
-    "the line saudi arabia",
-    "neom city",
-    "saudi pro league all teams",
-    "saudi pro league explained",
-    "saudi pro league clubs"
-   ]
-  }
- },
- {
   "t": "2027-01-01T14:58:35+00:00",
   "run": "53154931643",
   "step": "script",
@@ -9768,6 +9711,34 @@
  {
   "t": "2027-01-02T18:36:34+00:00",
   "run": "53340285767",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T18:45:22+00:00",
+  "run": "53341309626",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T18:45:22+00:00",
+  "run": "53341309626",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T18:45:22+00:00",
+  "run": "53341309626",
+  "step": "plan",
+  "level": "info",
+  "msg": "Next posting time is 14:30. The short video for it will be made from 13:20, so its topic is fresh (6 still to make today)"
+ },
+ {
+  "t": "2027-01-02T18:45:22+00:00",
+  "run": "53341309626",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
