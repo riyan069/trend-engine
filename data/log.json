@@ -1,82 +1,5 @@
 [
  {
-  "t": "2027-01-01T05:08:31+00:00",
-  "run": "53092464429",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2027-01-01T05:08:31+00:00",
-  "run": "53092464429",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2027-01-01T05:17:20+00:00",
-  "run": "53093376894",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2027-01-01T05:17:20+00:00",
-  "run": "53093376894",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2027-01-01T05:17:20+00:00",
-  "run": "53093376894",
-  "step": "learn",
-  "level": "info",
-  "msg": "Updated views for 3 recent videos: 6 views in total"
- },
- {
-  "t": "2027-01-01T05:17:20+00:00",
-  "run": "53093376894",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2027-01-01T05:17:20+00:00",
-  "run": "53093376894",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
-  "t": "2027-01-01T05:26:08+00:00",
-  "run": "53094280738",
-  "step": "start",
-  "level": "info",
-  "msg": "Engine cycle started (running, auto mode)"
- },
- {
-  "t": "2027-01-01T05:26:08+00:00",
-  "run": "53094280738",
-  "step": "setup",
-  "level": "warn",
-  "msg": "Missing secrets: facebook"
- },
- {
-  "t": "2027-01-01T05:26:08+00:00",
-  "run": "53094280738",
-  "step": "plan",
-  "level": "info",
-  "msg": "Today's target reached (6 shorts, 0 long). Next videos after YouTube's daily reset."
- },
- {
-  "t": "2027-01-01T05:26:08+00:00",
-  "run": "53094280738",
-  "step": "end",
-  "level": "info",
-  "msg": "Cycle finished"
- },
- {
   "t": "2027-01-01T05:34:51+00:00",
   "run": "53095188332",
   "step": "start",
@@ -8477,6 +8400,130 @@
  {
   "t": "2027-01-02T10:03:24+00:00",
   "run": "53282002176",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T10:11:08+00:00",
+  "run": "53282800324",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T10:11:08+00:00",
+  "run": "53282800324",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T10:11:08+00:00",
+  "run": "53282800324",
+  "step": "learn",
+  "level": "info",
+  "msg": "Updated views for 83 recent videos: 13,129 views in total"
+ },
+ {
+  "t": "2027-01-02T10:11:09+00:00",
+  "run": "53282800324",
+  "step": "comments",
+  "level": "info",
+  "msg": "No new viewer comments (0 on recent videos)"
+ },
+ {
+  "t": "2027-01-02T10:11:09+00:00",
+  "run": "53282800324",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T10:11:10+00:00",
+  "run": "53282800324",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "robinio vaz hull city (2,000+)",
+    "গোপালগঞ্জ জেলা (2,000+)",
+    "মন্ত্রী (1,000+)",
+    "অবকাশ (500+)",
+    "kashmir avalanche (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T10:11:10+00:00",
+  "run": "53282800324",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (579,588/h)",
+    "$10,000 Every Bank You Rob (427,027/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (329,535/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (244,295/h)",
+    "STEALING A SUPERCAR FROM A TRUCK | GTA 6 GAMEPLAY #14 (219,800/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T10:11:10+00:00",
+  "run": "53282800324",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T10:11:11+00:00",
+  "run": "53282800324",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "robinio vaz hull city": 4,
+    "গোপালগঞ্জ জেলা": 10,
+    "মন্ত্রী": 10,
+    "অবকাশ": 10,
+    "kashmir avalanche": 6,
+    "13": 10,
+    "bsf": 10,
+    "দুর্নীতি দমন কমিশন": 10,
+    "স্থায়ী আমানত": 2,
+    "14": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T10:11:11+00:00",
+  "run": "53282800324",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T10:11:11+00:00",
+  "run": "53282800324",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
