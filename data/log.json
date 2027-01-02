@@ -1,103 +1,5 @@
 [
  {
-  "t": "2027-01-01T11:51:17+00:00",
-  "run": "53134301122",
-  "step": "script",
-  "level": "info",
-  "msg": "Script ready: 5 scenes",
-  "detail": {
-   "title": "সাবিলা নূরের মুভি কি বড় পর্দা কাঁপাতে পারবে? 😱"
-  }
- },
- {
-  "t": "2027-01-01T11:51:36+00:00",
-  "run": "53134301122",
-  "step": "voice",
-  "level": "info",
-  "msg": "Natural AI voice 'Puck' (gemini-2.5-flash-preview-tts)"
- },
- {
-  "t": "2027-01-01T11:51:45+00:00",
-  "run": "53134301122",
-  "step": "footage",
-  "level": "warn",
-  "msg": "Wikimedia is busy, no Commons clips for the rest of this video"
- },
- {
-  "t": "2027-01-01T11:52:43+00:00",
-  "run": "53134301122",
-  "step": "footage",
-  "level": "info",
-  "msg": "Gemini gemini-flash-latest: 4740 tokens in, 189 out"
- },
- {
-  "t": "2027-01-01T11:52:43+00:00",
-  "run": "53134301122",
-  "step": "footage",
-  "level": "info",
-  "msg": "Matched video clips: 5 of 5 scenes have clips that really fit (80 candidates checked)",
-  "detail": {
-   "sources": {
-    "Pixabay": 331
-   },
-   "approved": {
-    "0": [
-     "pb161887",
-     "pb105437",
-     "pb161885"
-    ],
-    "1": [
-     "pb105437",
-     "pb5159",
-     "pb161887",
-     "pb161885"
-    ],
-    "2": [
-     "pb1823",
-     "pb5129",
-     "pb1630"
-    ],
-    "3": [
-     "pb105438",
-     "pb51167",
-     "pb9596",
-     "pb4050"
-    ],
-    "4": [
-     "pb73714"
-    ]
-   }
-  }
- },
- {
-  "t": "2027-01-01T11:53:14+00:00",
-  "run": "53134301122",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Sabila nur 2025 3 (cropped).jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2027-01-01T11:53:56+00:00",
-  "run": "53134301122",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Sabila nur 2025 3 (cropped).jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2027-01-01T11:54:34+00:00",
-  "run": "53134301122",
-  "step": "images",
-  "level": "warn",
-  "msg": "Could not download File:Sabila nur 2025 3 (cropped).jpg: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia."
- },
- {
-  "t": "2027-01-01T11:54:37+00:00",
-  "run": "53134301122",
-  "step": "render",
-  "level": "info",
-  "msg": "Scene 5/5 ready (32s so far, 2 video clips, 3 real photos, 0 AI pictures)"
- },
- {
   "t": "2027-01-01T11:54:45+00:00",
   "run": "53134301122",
   "step": "render",
@@ -9529,6 +9431,116 @@
  {
   "t": "2027-01-02T15:07:51+00:00",
   "run": "53315040424",
+  "step": "end",
+  "level": "info",
+  "msg": "Cycle finished"
+ },
+ {
+  "t": "2027-01-02T15:16:42+00:00",
+  "run": "53316145490",
+  "step": "start",
+  "level": "info",
+  "msg": "Engine cycle started (running, auto mode)"
+ },
+ {
+  "t": "2027-01-02T15:16:42+00:00",
+  "run": "53316145490",
+  "step": "setup",
+  "level": "warn",
+  "msg": "Missing secrets: facebook"
+ },
+ {
+  "t": "2027-01-02T15:16:43+00:00",
+  "run": "53316145490",
+  "step": "analyse",
+  "level": "info",
+  "msg": "Scanning trends",
+  "detail": {
+   "region": "BD"
+  }
+ },
+ {
+  "t": "2027-01-02T15:16:43+00:00",
+  "run": "53316145490",
+  "step": "trends",
+  "level": "info",
+  "msg": "Google Trends BD: 10 rising searches",
+  "detail": {
+   "top": [
+    "arsenal vs ipswich town (10,000+)",
+    "nottm forest vs fulham (1,000+)",
+    "levante vs valencia (500+)",
+    "sunderland vs hull (500+)",
+    "উপদেষ্টা (200+)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T15:16:44+00:00",
+  "run": "53316145490",
+  "step": "trends",
+  "level": "info",
+  "msg": "YouTube trending BD: 50 videos",
+  "detail": {
+   "top": [
+    "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky K (1,199,461/h)",
+    "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti |  (555,743/h)",
+    "$10,000 Every Bank You Rob (407,817/h)",
+    "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth A (326,000/h)",
+    "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Pa (236,588/h)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T15:16:44+00:00",
+  "run": "53316145490",
+  "step": "trends",
+  "level": "info",
+  "msg": "Bangla Wikipedia most read: 25 pages",
+  "detail": {
+   "top": [
+    "নববর্ষ (গ্রেগরীয় বর্ষপঞ্জি) (2,697)",
+    "কল্পতরু উৎসব (1,583)",
+    "ফ্যামিলি কার্ড (736)",
+    "পরীমনি (678)",
+    "চ (623)"
+   ]
+  }
+ },
+ {
+  "t": "2027-01-02T15:16:44+00:00",
+  "run": "53316145490",
+  "step": "trends",
+  "level": "info",
+  "msg": "Checked YouTube search demand for 10 trends",
+  "detail": {
+   "searched": {
+    "arsenal vs ipswich town": 6,
+    "nottm forest vs fulham": 2,
+    "levante vs valencia": 5,
+    "sunderland vs hull": 10,
+    "উপদেষ্টা": 10,
+    "fylde vs boreham wood": 3,
+    "love and war sanjay leela bhansali": 9,
+    "pascal groß": 10,
+    "solar eclipse": 10,
+    "সজীব ওয়াজেদ": 10
+   }
+  }
+ },
+ {
+  "t": "2027-01-02T15:16:44+00:00",
+  "run": "53316145490",
+  "step": "error",
+  "level": "error",
+  "msg": "AttributeError: 'list' object has no attribute 'get'",
+  "detail": {
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 794, in main\n    generate(ctl, videos, yt, kind)\n  File \"/home/runner/work/trend-engine/trend-engine/engine/main.py\", line 640, in generate\n    {k: pbk.get(k) for k in (\"summary\", \"hot_topic_types\", \"our_gap\")} if pbk else None, wiki)\n        ^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n"
+  }
+ },
+ {
+  "t": "2027-01-02T15:16:44+00:00",
+  "run": "53316145490",
   "step": "end",
   "level": "info",
   "msg": "Cycle finished"
